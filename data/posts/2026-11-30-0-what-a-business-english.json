@@ -1,0 +1,53 @@
+{
+  "alt_text": "Photo in Rúa do Franco, Santiago de Compostela. Text on the image: What a Business English programme should include",
+  "attempts": 0,
+  "caption": "What a Business English programme should include. • A level test, not a guess.\n• Goals tied to real meetings.\n• Practice with your own documents.\n• Progress you can measure.\n\n#cursodeingles #businesscommunication #professionaldevelopment #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-11-30-0-what-a-business-english/cover.jpg",
+  "created": "2026-11-28T19:12:23.905204+00:00",
+  "date": "2026-11-30",
+  "headline": "What a Business English programme should include",
+  "id": "2026-11-30-0-what-a-business-english",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Rúa do Franco, Santiago de Compostela",
+  "media": [
+    "posts/2026-11-30-0-what-a-business-english/reel.mp4",
+    "posts/2026-11-30-0-what-a-business-english/cover.jpg"
+  ],
+  "moment": null,
+  "photo": null,
+  "photo_credit": null,
+  "pillar": "consulting",
+  "place": "rua_franco_santiago",
+  "region": "galicia",
+  "scheduled_for": "2026-11-30T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "",
+      "headline": "What a Business English programme should include",
+      "role": "cover"
+    },
+    {
+      "body": "A level test, not a guess.",
+      "headline": "1",
+      "role": "body"
+    },
+    {
+      "body": "Goals tied to real meetings.",
+      "headline": "2",
+      "role": "body"
+    },
+    {
+      "body": "WhatsApp +52 1 55 1370 6864",
+      "headline": "Book your free level chat",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "co_programme",
+  "warnings": [
+    "no verified real photo available; slides use the brand background",
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "alt_text": "Photo in Barrio Santa Cruz, Seville. Text on the image: Small talk that builds client trust",
+  "attempts": 0,
+  "caption": "Small talk is not a delay before the real meeting. It is where a client decides whether you are easy to work with. In English, the strongest small talk is simple. Ask an open, easy question: \"How was the trip in?\" or \"What's keeping you busy these days?\" Then listen, and follow up on one detail they gave you. That follow-up shows you were paying attention. When the conversation settles, bridge to business: \"That's helpful context, and it connects to today's agenda.\" It sounds natural and keeps the meeting moving. Whether your client has come across Seville or joined from another city, the first five minutes set the tone for the rest.\n\n#englishforprofessionals #learnenglishonline #businessenglish #sevilla #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-11-30-2-small-talk-that-builds-c/cover.jpg",
+  "created": "2026-11-28T19:13:06.509659+00:00",
+  "date": "2026-11-30",
+  "headline": "Small talk that builds client trust",
+  "id": "2026-11-30-2-small-talk-that-builds-c",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Barrio Santa Cruz, Seville",
+  "media": [
+    "posts/2026-11-30-2-small-talk-that-builds-c/reel.mp4",
+    "posts/2026-11-30-2-small-talk-that-builds-c/cover.jpg"
+  ],
+  "moment": null,
+  "photo": null,
+  "photo_credit": null,
+  "pillar": "business_english",
+  "place": "santa_cruz_seville",
+  "region": "seville",
+  "scheduled_for": "2026-12-01T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Three small moves for the first five minutes of any client meeting.",
+      "headline": "Small talk that builds client trust",
+      "role": "cover"
+    },
+    {
+      "body": "Try “How was the trip in?” or “What's keeping you busy these days?” Let their answer shape your next question.",
+      "headline": "Ask, then really listen",
+      "role": "body"
+    },
+    {
+      "body": "“That's helpful context, and it connects to today's agenda.” One sentence turns a friendly chat into a focused meeting.",
+      "headline": "Link it to the agenda",
+      "role": "body"
+    },
+    {
+      "body": "Practical language for the moments that build relationships.",
+      "headline": "Business English that fits your meetings",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "be_smalltalk",
+  "warnings": [
+    "no verified real photo available; slides use the brand background",
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
