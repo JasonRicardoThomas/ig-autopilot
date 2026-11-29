@@ -1,8 +1,9 @@
 {
   "alt_text": "Photo in Passeig de Gràcia, Barcelona. Text on the image: Used to work or used to working?",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "\"I'm used to working late\" and \"I used to work late\" look almost identical, but they say opposite things about your present. I'm used to working late: it's normal for me now. I'm familiar with it. Here, \"to\" is a preposition, so it's followed by -ing. I used to work late: I did it in the past, but I don't anymore. Here, \"used to\" is followed by the base verb. A common slip is \"I'm used to work late.\" If there is a form of \"be\" before \"used to\", the verb that follows needs -ing. A quick test: can you swap in \"familiar with\"? If so, use -ing. If you mean \"I did this regularly before\", use used to + verb. Try it with your own schedule: what are you used to, and what did you use to do?\n\n#englishvocabulary #aprenderingles #englishgrammar #barcelona #growingconnections\n\nBook a free 15-min level chat: WhatsApp +52 1 55 1370 6864 or livinwithme.net/custom-offers\nReserva tu llamada gratis de nivel: WhatsApp +52 1 55 1370 6864",
   "cover_path": "posts/2026-11-29-1-used-to-work-or-used-to/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-29-1-used-to-work-or-used-to/cover.jpg",
   "created": "2026-11-27T20:23:39.259472+00:00",
   "date": "2026-11-29",
   "headline": "Used to work or used to working?",
@@ -14,11 +15,16 @@
     "posts/2026-11-29-1-used-to-work-or-used-to/reel.mp4",
     "posts/2026-11-29-1-used-to-work-or-used-to/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-29-1-used-to-work-or-used-to/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-29-1-used-to-work-or-used-to/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "english_tips",
   "place": "passeig_gracia_barcelona",
+  "published_at": "2026-11-29T21:01:13.322683+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-11-29T19:00:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "Same words, different story"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "et_used_to",
   "warnings": [
     "no verified real photo available; slides use the brand background",
