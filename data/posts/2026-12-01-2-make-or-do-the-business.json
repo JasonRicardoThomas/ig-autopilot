@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-02T01:00:00+00:00",
   "slides": [
     {
-      "body": "One small verb choice changes how professional you sound.",
-      "headline": "Make or do? Get it right at work",
-      "role": "cover"
+      "headline": "Make or do? Get it right at work"
     },
     {
-      "body": "Not: \"We need to do a decision by Friday.\" Say: \"We need to make a decision by Friday.\"",
-      "headline": "A common mistake, and the fix",
-      "role": "body"
+      "headline": "A common mistake, and the fix"
     },
     {
-      "body": "Make a decision, a call, a proposal, progress, money. Something new exists at the end.",
-      "headline": "Make: you create something",
-      "role": "body"
+      "headline": "Make: you create something"
     },
     {
-      "body": "Do business, research, the numbers, your best. Think of tasks, work and activities.",
-      "headline": "Do: you carry out the work",
-      "role": "body"
+      "headline": "Do: you carry out the work"
     },
     {
-      "body": "Premium Business English for professionals in Mexico City, Madrid and Seville.",
-      "headline": "Book a conversation with us",
-      "role": "cta"
+      "headline": "Book a conversation with us"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_make_do",
   "warnings": [
     "no verified real photo available; slides use the brand background",
