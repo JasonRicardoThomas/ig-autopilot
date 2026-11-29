@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-01T01:00:00+00:00",
   "slides": [
     {
-      "body": "Three small moves for the first five minutes of any client meeting.",
-      "headline": "Small talk that builds client trust",
-      "role": "cover"
+      "headline": "Small talk that builds client trust"
     },
     {
-      "body": "Try “How was the trip in?” or “What's keeping you busy these days?” Let their answer shape your next question.",
-      "headline": "Ask, then really listen",
-      "role": "body"
+      "headline": "Ask, then really listen"
     },
     {
-      "body": "“That's helpful context, and it connects to today's agenda.” One sentence turns a friendly chat into a focused meeting.",
-      "headline": "Link it to the agenda",
-      "role": "body"
+      "headline": "Link it to the agenda"
     },
     {
-      "body": "Practical language for the moments that build relationships.",
-      "headline": "Business English that fits your meetings",
-      "role": "cta"
+      "headline": "Business English that fits your meetings"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "be_smalltalk",
   "warnings": [
     "no verified real photo available; slides use the brand background",
