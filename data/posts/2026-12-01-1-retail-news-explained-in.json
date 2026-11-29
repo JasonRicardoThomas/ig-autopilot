@@ -1,0 +1,71 @@
+{
+  "alt_text": "Photo in Lomas de Chapultepec, Mexico City. Text on the image: Retail news, explained in plain English",
+  "attempts": 0,
+  "caption": "Book fair week is a good reminder that reading is one of the best ways to learn English, and the news counts. This week's story: a UK discount chain is closing its shops, and people are asking what happens to staff and suppliers. Three useful words: staff (employees), suppliers (firms that sell goods to a shop), close down (stop trading). One grammar point: questions about the future use will + subject + base verb. When will the sale end? What will happen to the team? Reporters use these questions to organise a story. Reading one short news piece a day gives you language you can use in meetings. Story: BBC News\n\n#aprenderingles #englishvocabulary #newsenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-01-1-retail-news-explained-in/cover.jpg",
+  "created": "2026-11-29T19:37:16.207222+00:00",
+  "date": "2026-12-01",
+  "headline": "Retail news, explained in plain English",
+  "id": "2026-12-01-1-retail-news-explained-in",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_1f475a1b7e",
+    "live": "news",
+    "points": [
+      "Why is Poundland closing down, and what will happen to staff and suppliers?"
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "When will Poundland shops close? Five key questions answered"
+  },
+  "location_id": null,
+  "location_name": "Lomas de Chapultepec, Mexico City",
+  "media": [
+    "posts/2026-12-01-1-retail-news-explained-in/reel.mp4",
+    "posts/2026-12-01-1-retail-news-explained-in/cover.jpg"
+  ],
+  "moment": "fil_guadalajara",
+  "photo": null,
+  "photo_credit": null,
+  "pillar": "news_english",
+  "place": "lomas_chapultepec_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-01T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Three useful words and one grammar point from this week's retail news.",
+      "headline": "Learn English from a shop closure",
+      "role": "cover"
+    },
+    {
+      "body": "A UK discount chain is closing its shops, and people want to know what happens to staff and suppliers.",
+      "headline": "The story, simply",
+      "role": "body"
+    },
+    {
+      "body": "Staff: employees. \"Staff start at nine.\" Suppliers: firms that sell to shops. \"Suppliers deliver weekly.\" Close down: stop trading. \"It closed down.\"",
+      "headline": "Three words to borrow",
+      "role": "body"
+    },
+    {
+      "body": "News questions use will + subject + base verb. When will the sale end? What will happen to the team?",
+      "headline": "Grammar: asking about the future",
+      "role": "body"
+    },
+    {
+      "body": "Premium English teaching for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Keep learning from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_1f475a1b7e",
+  "warnings": [
+    "no verified real photo available; slides use the brand background",
+    "event dates are approximate: check before approving",
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
