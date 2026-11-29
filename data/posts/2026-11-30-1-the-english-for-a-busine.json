@@ -24,27 +24,19 @@
   "scheduled_for": "2026-11-30T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four moments in Mexico City, from the menu to the follow-up message.",
-      "headline": "The English for a business lunch",
-      "role": "cover"
+      "headline": "The English for a business lunch"
     },
     {
-      "body": "“The mole is excellent here; I’d start with it.” Then: “Shall we talk about the project while we wait?”",
-      "headline": "Recommend a dish, then shift to business",
-      "role": "body"
+      "headline": "Recommend a dish, then shift to business"
     },
     {
-      "body": "“Please, let me get this one.” Next morning: “Thank you for lunch. Here’s the summary we discussed.”",
-      "headline": "Pay gracefully, follow up warmly",
-      "role": "body"
+      "headline": "Pay gracefully, follow up warmly"
     },
     {
-      "body": "Say these lines aloud once or twice, and the lunch feels like a conversation, not a test.",
-      "headline": "Practise before you sit down",
-      "role": "cta"
+      "headline": "Practise before you sit down"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "cl_lunch",
   "warnings": [
     "no verified real photo available; slides use the brand background",
