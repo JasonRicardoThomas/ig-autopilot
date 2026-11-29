@@ -2,6 +2,8 @@ name: Draft new posts
 on:
   schedule: [{cron: "0 12 * * *"}]
   workflow_dispatch:
+    inputs:
+      days: {description: "How many days ahead to fill", default: "2"}
 concurrency: {group: autopilot-data, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -24,5 +26,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pip install -e . 2>/dev/null || echo "PYTHONPATH=src" >> $GITHUB_ENV
       - run: pip install -r requirements-render.txt && playwright install --with-deps chromium && sudo apt-get install -y ffmpeg
-      - run: PYTHONPATH=src python -m autopilot draft --days 2
+      - run: PYTHONPATH=src python -m autopilot draft --days ${{ inputs.days || '2' }}
       - run: ./scripts/commit.sh "draft new posts"
