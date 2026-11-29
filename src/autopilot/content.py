@@ -78,7 +78,7 @@ def llm_content(plan, client, recent_headlines=()):
             "news, each with a plain meaning and a short example, then 1 grammar point the story shows (e.g. present perfect for news, "
             "passive voice, reporting verbs, future forms) with an example. Never quote the article; paraphrase everything. Stay neutral: "
             "no opinions, predictions or advice about money. Caption: same lesson in brief, then a line 'Story: <source>'.")
-    msg = client.messages.create(model=s["text_model"], max_tokens=1500, system=SYSTEM,
+    msg = client.messages.create(model=s["text_model"], max_tokens=8000, system=SYSTEM,
                                  messages=[{"role": "user", "content": json.dumps(brief, ensure_ascii=False)}])
     text = "".join(getattr(b, "text", "") for b in msg.content)
     try:

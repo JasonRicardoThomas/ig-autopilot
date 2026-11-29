@@ -55,7 +55,7 @@ def claude_check(path, client):
     for _ in range(2):
         try:
             msg = client.messages.create(
-                model=s["vision_model"], max_tokens=1200,
+                model=s["vision_model"], max_tokens=6000,
                 messages=[{"role": "user", "content": [
                     {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": _encode(path)}},
                     {"type": "text", "text": PROMPT}]}])
