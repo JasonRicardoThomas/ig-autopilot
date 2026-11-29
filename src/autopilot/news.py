@@ -21,7 +21,8 @@ AVOID = re.compile(
     r"abuse\w*|assault\w*|rape|suicide|crash\w*|disaster|victim\w*|hostage\w*|missile\w*|genocide|famine|"
     r"election\w*|trump|biden|harris|putin|netanyahu|hamas|israel\w*|gaza|ukrain\w*|russia\w*|iran\w*|"
     r"sex\w*|porn\w*|drug\w*|cartel\w*|arrest\w*|jail\w*|prison\w*|court|trial|lawsuit|sued|charged|"
-    r"layoff\w*|redundanc\w*|bankrupt\w*|scam\w*|fraud\w*|hack\w*|breach\w*)\b", re.I)
+    r"layoff\w*|redundanc\w*|bankrupt\w*|scam\w*|fraud\w*|hack\w*|breach\w*|collaps\w*|tariff\w*|at risk|"
+    r"jobs? cuts?|cuts? jobs|strike\w*|recession\w*)\b", re.I)
 
 UA = {"User-Agent": "ig-autopilot/1.0 (https://livinwithme.net)"}
 

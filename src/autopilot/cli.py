@@ -138,7 +138,13 @@ def main(argv=None):
         if topic:
             plan = {"kind": "reel", "n_slides": 5, "pillar": "news_english", "topic": topic, "region": next(iter(cfg("regions"))),
                     "moment": None}
-            print(json.dumps(content.generate_content(plan), indent=2, ensure_ascii=False))
+            try:
+                import anthropic
+                out = content.llm_content(plan, anthropic.Anthropic())
+            except Exception as e:  # show why, then the fallback
+                print("writer error:", type(e).__name__, str(e)[:500])
+                out = content.generate_content(plan)
+            print(json.dumps(out, indent=2, ensure_ascii=False))
     elif a.cmd == "test":
         sys.exit(subprocess.call([sys.executable, "-m", "pytest", "-q", str(ROOT / "tests")]))
 
