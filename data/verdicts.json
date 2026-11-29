@@ -82,6 +82,27 @@
     "source_key": "pixabay-10174576",
     "stage": "claude"
   },
+  "pixabay-10184896": {
+    "alt": "A woman in a dark blazer points at an illuminated wall display titled 'Cultural Exchange' and 'Art Analysis' while a small group of people in a gallery watches attentively.",
+    "categories": [
+      "people",
+      "culture",
+      "events",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "museum or gallery interior with an interactive display",
+    "season": "any",
+    "source_key": "pixabay-10184896",
+    "stage": "claude"
+  },
   "pixabay-10209984": {
     "alt": "A presenter and a co-presenter stand before a yellow whiteboard labeled LEADERSHIP and STRATEGY while a group of business professionals sits around tables with laptops and notebooks in a bright, modern meeting room.",
     "categories": [
@@ -100,6 +121,25 @@
     "place": "modern indoor conference room with a yellow wall displaying leadership and strategy diagrams",
     "season": "any",
     "source_key": "pixabay-10209984",
+    "stage": "claude"
+  },
+  "pixabay-10222194": {
+    "alt": "Colleagues in a bright modern conference room shake hands across a long wooden table while others review papers and use a laptop, with a wall screen showing charts behind them.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern conference room",
+    "season": "any",
+    "source_key": "pixabay-10222194",
     "stage": "claude"
   },
   "pixabay-10234773": {
@@ -122,6 +162,82 @@
     "source_key": "pixabay-10234773",
     "stage": "claude"
   },
+  "pixabay-10260387": {
+    "alt": "A tall glass of iced layered coffee with milk at the bottom sits on burlap beside ice cubes and scattered coffee beans against a dark background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10260387",
+    "stage": "claude"
+  },
+  "pixabay-10363743": {
+    "alt": "A blank white flip chart on a tripod stands in the foreground of a blurred indoor event hall, with an audience seated in white chairs and a speaker on a distant stage.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor conference or event hall with an audience",
+    "season": "any",
+    "source_key": "pixabay-10363743",
+    "stage": "claude"
+  },
+  "pixabay-10486917": {
+    "alt": "A woman with long curly hair sits across a wooden table from a gray-haired man in a dark suit during an office meeting, with papers, a notebook, a pen, and a phone on the table.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10486917",
+    "stage": "claude"
+  },
+  "pixabay-10570500": {
+    "alt": "A woman in a purple blazer gestures mid-conversation with a man across a black desk in a modern glass-walled office, with a black water bottle, a notebook, a pen, and a small succulent nearby.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10570500",
+    "stage": "claude"
+  },
   "pixabay-10578787": {
     "alt": "A young woman with curly hair sits on a wooden bench outdoors, writing with a pencil on a notepad, with green trees blurred in the background.",
     "categories": [
@@ -141,6 +257,25 @@
     "place": "outdoor bench in a park or plaza with trees in the background",
     "season": "summer",
     "source_key": "pixabay-10578787",
+    "stage": "claude"
+  },
+  "pixabay-10579154": {
+    "alt": "A smiling woman in a navy blazer talks on her phone at a wooden desk with a laptop, a coffee cup, a notebook, and a potted plant in a bright room with large windows.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern bright indoor workspace with a wooden desk and large window",
+    "season": "any",
+    "source_key": "pixabay-10579154",
     "stage": "claude"
   },
   "pixabay-10584246": {
@@ -183,6 +318,46 @@
     "source_key": "pixabay-1416607",
     "stage": "claude"
   },
+  "pixabay-1850268": {
+    "alt": "A woman with her hair pulled back rests her hand on her forehead while looking intently at a laptop, with a glass of water in the foreground.",
+    "categories": [
+      "people",
+      "work",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1850268",
+    "stage": "claude"
+  },
+  "pixabay-2583442": {
+    "alt": "A woman in a denim jacket sits at a window counter in a bright café, holding a white coffee cup while working on a laptop beside a teapot and a backpack.",
+    "categories": [
+      "people",
+      "cafe",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "cafe interior by a window",
+    "season": "any",
+    "source_key": "pixabay-2583442",
+    "stage": "claude"
+  },
   "pixabay-2593187": {
     "alt": "An open book with printed pages lies on a marble table beside a blue notebook, lit by a lamp with a pleated fabric shade and a twisted metal base, with a wooden chair in the foreground.",
     "categories": [
@@ -200,6 +375,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-2593187",
+    "stage": "claude"
+  },
+  "pixabay-2730650": {
+    "alt": "Two wooden artist's mannequins shake hands against a heavily streaked, digitally distorted background.",
+    "categories": [
+      "work",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": true,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2730650",
     "stage": "claude"
   },
   "pixabay-2750431": {
@@ -241,6 +435,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-3025558",
+    "stage": "claude"
+  },
+  "pixabay-3147067": {
+    "alt": "Two wooden artist's mannequins shake hands in front of an orange textured wall, a business-style handshake image.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3147067",
     "stage": "claude"
   },
   "pixabay-3176775": {
@@ -285,6 +497,29 @@
     "place": "Palacio de Cristal, Parque del Retiro",
     "season": "any",
     "source_key": "pixabay-3646684",
+    "stage": "claude"
+  },
+  "pixabay-374078": {
+    "alt": "A conference-style table set with spiral notebooks, pencils, a pen, a mug, a water bottle, glass jugs and glasses, and name cards, in an indoor room with no visible location clues.",
+    "categories": [
+      "work",
+      "study",
+      "books",
+      "writing",
+      "classroom",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-374078",
     "stage": "claude"
   },
   "pixabay-3888314": {
@@ -413,6 +648,118 @@
     "source_key": "pixabay-4850060",
     "stage": "claude"
   },
+  "pixabay-5252372": {
+    "alt": "A pour-over coffee brewing in a glass Chemex on a digital scale beside a black gooseneck kettle and a grinder on a white kitchen counter.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5252372",
+    "stage": "claude"
+  },
+  "pixabay-5252373": {
+    "alt": "A matte black gooseneck kettle sits on a white kitchen counter, with a Chemex pour-over coffee maker brewing in the blurred background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5252373",
+    "stage": "claude"
+  },
+  "pixabay-5453288": {
+    "alt": "An empty boardroom with red armchairs, a long wooden table with conference phone and grey place mats, and a large window overlooking railway tracks and a city skyline under an overcast sky.",
+    "categories": [
+      "work",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "office boardroom overlooking railway tracks and city towers",
+    "season": "any",
+    "source_key": "pixabay-5453288",
+    "stage": "claude"
+  },
+  "pixabay-563800": {
+    "alt": "Milk is poured into a cup of black coffee on a saucer, with scattered coffee beans and a red-and-black painted mask in the background.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-563800",
+    "stage": "claude"
+  },
+  "pixabay-5678998": {
+    "alt": "A smiling woman with glasses and a dark blazer talks on her phone while working on a silver Apple laptop on a sofa, with a potted plant behind her.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5678998",
+    "stage": "claude"
+  },
+  "pixabay-5705180": {
+    "alt": "A breakfast spread of waffles with blackberries, a cup of coffee, a small pitcher of cream, and a bowl of blackberries on a floral bedsheet, beside an open laptop.",
+    "categories": [
+      "food",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5705180",
+    "stage": "claude"
+  },
   "pixabay-5737040": {
     "alt": "The Plaza de España in Seville, Spain, with its brick Renaissance Revival palace, decorative blue-and-white tiled bench along the canal, lantern-lit walkways, and a Spanish flag flying under a clear blue sky.",
     "categories": [
@@ -475,6 +822,79 @@
     "source_key": "pixabay-6078679",
     "stage": "claude"
   },
+  "pixabay-6657322": {
+    "alt": "A black-and-white photo of an empty conference room with a long polished table, leather executive chairs, a notebook and pen on the table, and a suspended ceiling with recessed lights.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "corporate boardroom or conference room",
+    "season": "any",
+    "source_key": "pixabay-6657322",
+    "stage": "claude"
+  },
+  "pixabay-6756396": {
+    "alt": "A row of cream leather high-back chairs with dark wooden arms sits along a long table in an empty, white-walled meeting room.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "conference room with leather chairs",
+    "season": "any",
+    "source_key": "pixabay-6756396",
+    "stage": "claude"
+  },
+  "pixabay-733239": {
+    "alt": "Two people shake hands in a business-style greeting, one wearing a metal-link wristwatch, against a blurred background with no identifiable location.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-733239",
+    "stage": "claude"
+  },
+  "pixabay-7830087": {
+    "alt": "A vintage twin-bell alarm clock sits beside a hand coffee grinder and scattered coffee beans on a dark wooden table.",
+    "categories": [
+      "cafe"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-7830087",
+    "stage": "claude"
+  },
   "pixabay-8169401": {
     "alt": "Visitors stroll along a paved park path toward a large brown steel replica of the Eiffel Tower, framed by cypress trees, lampposts, and flowerbeds under a clear blue sky.",
     "categories": [
@@ -494,6 +914,194 @@
     "place": "replica of the Eiffel Tower in a park with a tree-lined walkway",
     "season": "summer",
     "source_key": "pixabay-8169401",
+    "stage": "claude"
+  },
+  "pixabay-8342636": {
+    "alt": "A cup of black coffee on a blue-and-white patterned saucer, surrounded by roasted coffee beans on a white plate.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8342636",
+    "stage": "claude"
+  },
+  "pixabay-8398212": {
+    "alt": "A smiling man in a white T-shirt and wireless headphones lies on a light wooden sofa with a laptop on his legs, making a hand gesture while working or video chatting in a bright, minimalist room.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8398212",
+    "stage": "claude"
+  },
+  "pixabay-8421840": {
+    "alt": "Two professionals in navy blazers talk at a round wooden table with laptops and printed papers in a modern office with exposed ceiling pipes and an orange-and-charcoal accent wall.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8421840",
+    "stage": "claude"
+  },
+  "pixabay-843612": {
+    "alt": "An empty conference room with black chairs arranged around grey tables set with water bottles and glasses, a blank flipchart, recessed ceiling lights, and a plaid carpet.",
+    "categories": [
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-843612",
+    "stage": "claude"
+  },
+  "unsplash--jz_6IlCGYw": {
+    "alt": "Four people in a bright office meeting room brainstorm with colorful sticky notes on a wooden table while one woman writes on a whiteboard covered with photos and notes, with a wall screen showing a web page.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office meeting room",
+    "season": "any",
+    "source_key": "unsplash--jz_6IlCGYw",
+    "stage": "claude"
+  },
+  "unsplash-0BYro12S36w": {
+    "alt": "Two people sit across a dark wooden cafe table, one holding a latte with a leaf-pattern foam, with a smartphone, a glass of water, and a second coffee cup nearby.",
+    "categories": [
+      "people",
+      "cafe",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-0BYro12S36w",
+    "stage": "claude"
+  },
+  "unsplash-0WFE46jwO8o": {
+    "alt": "A smiling young man with curly hair, wearing plaid pajama pants, laughs while looking at a tablet in a cozy living room decorated for the holidays.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor living room at home",
+    "season": "winter",
+    "source_key": "unsplash-0WFE46jwO8o",
+    "stage": "claude"
+  },
+  "unsplash-3IJbPn9sL_w": {
+    "alt": "Two men sit at a wooden conference table in a bright office, one smiling and gesturing while the other listens, with small flags and an open notebook on the table.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office meeting room",
+    "season": "any",
+    "source_key": "unsplash-3IJbPn9sL_w",
+    "stage": "claude"
+  },
+  "unsplash-3gAiajAfjXI": {
+    "alt": "Two people sit across a white table, each with a ceramic mug of coffee, one with a hand resting near the other's mug, beside a window with natural light.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-3gAiajAfjXI",
+    "stage": "claude"
+  },
+  "unsplash-5FRDoTNMvfI": {
+    "alt": "A laptop on a table shows a video call with several participants beside a spreadsheet titled 'Plataforma Shopify' with a red-highlighted column.",
+    "categories": [
+      "work",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-5FRDoTNMvfI",
     "stage": "claude"
   },
   "unsplash-8Jw2WhafOOg": {
@@ -537,6 +1145,25 @@
     "source_key": "unsplash-8eSrC43qdro",
     "stage": "claude"
   },
+  "unsplash-91HFUXYi_Jg": {
+    "alt": "A smiling person in a maroon sweater works on a silver Microsoft Surface tablet at a marble kitchen island, beside a ceramic mug and silver ornaments.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "home kitchen",
+    "season": "winter",
+    "source_key": "unsplash-91HFUXYi_Jg",
+    "stage": "claude"
+  },
   "unsplash-9XuimM9GXDg": {
     "alt": "Evening view of a pedestrian street in a Mexican colonial city, lined with pink stone buildings and restaurants, with baroque church towers at the far end.",
     "categories": [
@@ -556,6 +1183,43 @@
     "place": "Pedestrian street in the historic center, likely Calle Madero, with colonial stone buildings and baroque church towers",
     "season": "any",
     "source_key": "unsplash-9XuimM9GXDg",
+    "stage": "claude"
+  },
+  "unsplash-9h8Nhj8fy_E": {
+    "alt": "Two men in business attire shake hands across a wooden desk in a bright office, with small flags and an open notebook in the foreground.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office interior",
+    "season": "any",
+    "source_key": "unsplash-9h8Nhj8fy_E",
+    "stage": "claude"
+  },
+  "unsplash-AT5vuPoi8vc": {
+    "alt": "A glowing white neon handshake sign mounted in a clear acrylic box on a dark wall, lit by recessed ceiling spotlights.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-AT5vuPoi8vc",
     "stage": "claude"
   },
   "unsplash-Bgd_03zqF9Q": {
@@ -597,6 +1261,45 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-DJsbfCjhnJ4",
+    "stage": "claude"
+  },
+  "unsplash-EtyBBUByPSQ": {
+    "alt": "Two freckled hands shake firmly against a plain light gray background, suggesting a business agreement or greeting.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-EtyBBUByPSQ",
+    "stage": "claude"
+  },
+  "unsplash-GCwrj5073FA": {
+    "alt": "Overhead view of two people working at a round café table with a laptop, smartphones, coffee cups, and printed charts.",
+    "categories": [
+      "people",
+      "cafe",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-GCwrj5073FA",
     "stage": "claude"
   },
   "unsplash-Hx-4TbpsoIw": {
@@ -660,6 +1363,26 @@
     "source_key": "unsplash-JWuMQZlLygk",
     "stage": "claude"
   },
+  "unsplash-KHQJf0Gq3RA": {
+    "alt": "Two people in business attire talk at an indoor event, one gesturing while the other stands with arms crossed, with white-draped tables and a branch-motif wall behind them.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-KHQJf0Gq3RA",
+    "stage": "claude"
+  },
   "unsplash-L0MTvo-s5TU": {
     "alt": "A blue-and-white azulejo ceramic urn in the foreground frames the brick Renaissance Revival tower of Seville's Plaza de España under a partly cloudy sky, with a few people walking near the arches.",
     "categories": [
@@ -680,6 +1403,25 @@
     "place": "Plaza de España",
     "season": "any",
     "source_key": "unsplash-L0MTvo-s5TU",
+    "stage": "claude"
+  },
+  "unsplash-MtHiQ8NCIoM": {
+    "alt": "Two women talk and smile across a dark desk in a modern office, with a laptop and a black mug with partial lettering in the foreground.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-MtHiQ8NCIoM",
     "stage": "claude"
   },
   "unsplash-MtcBG4y3JJ8": {
@@ -723,6 +1465,101 @@
     "source_key": "unsplash-QsusPXj3f54",
     "stage": "claude"
   },
+  "unsplash-Qx7A7SChpnI": {
+    "alt": "Three people collaborate over laptops at a black table in an office, with a frosted glass wall bearing a circular logo behind them.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office meeting room",
+    "season": "any",
+    "source_key": "unsplash-Qx7A7SChpnI",
+    "stage": "claude"
+  },
+  "unsplash-Rnd5TjLs0xg": {
+    "alt": "Two masked people sit at a wooden conference table in a meeting room, facing a wall-mounted screen that shows a beach with sea stacks and a partially visible date reading 'Sept 15'.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room",
+    "season": "any",
+    "source_key": "unsplash-Rnd5TjLs0xg",
+    "stage": "claude"
+  },
+  "unsplash-T74mVg__F_k": {
+    "alt": "A group of people in a bright office meeting room with a brick wall and arched window, as one woman points to papers pinned on a board while others sit at a table with a laptop and tablet.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office meeting room",
+    "season": "any",
+    "source_key": "unsplash-T74mVg__F_k",
+    "stage": "claude"
+  },
+  "unsplash-VOLl-MR6xiQ": {
+    "alt": "Three men talk around a dark conference table in a modern office with floor-to-ceiling windows, a laptop, a calculator, and loose papers on the table.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-VOLl-MR6xiQ",
+    "stage": "claude"
+  },
+  "unsplash-VfDX9EXTwEA": {
+    "alt": "Two smiling young men look at a Microsoft Surface tablet on a marble coffee table in a living room with a fireplace, a stocking, and a snow globe.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-VfDX9EXTwEA",
+    "stage": "claude"
+  },
   "unsplash-WDg7DlQmfhg": {
     "alt": "An open blank notebook, a closed-screen laptop, and a glass of water sit on a light wooden desk in a bright room near a window.",
     "categories": [
@@ -744,6 +1581,62 @@
     "source_key": "unsplash-WDg7DlQmfhg",
     "stage": "claude"
   },
+  "unsplash-XdWkFaHI97c": {
+    "alt": "Three friends relax in a loft-style room with string lights, wrapped gift boxes, popcorn and mugs, while one of them opens a package and another uses a laptop.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-XdWkFaHI97c",
+    "stage": "claude"
+  },
+  "unsplash-Y5bvRlcCx8k": {
+    "alt": "Several people stack their hands together in a team gesture over a desk covered with papers in a bright office.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office",
+    "season": "any",
+    "source_key": "unsplash-Y5bvRlcCx8k",
+    "stage": "claude"
+  },
+  "unsplash-Ymb6h8gUk3o": {
+    "alt": "Close-up of a person's hands typing on a silver laptop showing a 'Creator Network' dashboard with profile names and stats, on a white desk beside a dark notebook and pen.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-Ymb6h8gUk3o",
+    "stage": "claude"
+  },
   "unsplash-Z44qEGdwaIo": {
     "alt": "An open English-language book, a takeaway coffee cup with a chevron pattern, and a pen holder sit on a warm wooden desk in soft sunlight.",
     "categories": [
@@ -763,6 +1656,46 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-Z44qEGdwaIo",
+    "stage": "claude"
+  },
+  "unsplash-ZJRvNHh4ln8": {
+    "alt": "Two men in suits shake hands in an office with a red desk, a flag, and a framed portrait with a text plaque on the wall.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office interior",
+    "season": "any",
+    "source_key": "unsplash-ZJRvNHh4ln8",
+    "stage": "claude"
+  },
+  "unsplash-_ubRB7WvPe8": {
+    "alt": "Overhead view of two people sitting across a dark leather cafe table, each with a cup of coffee on a white saucer, with wooden floors and no identifiable location.",
+    "categories": [
+      "people",
+      "cafe",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-_ubRB7WvPe8",
     "stage": "claude"
   },
   "unsplash-aMWePU__xQo": {
@@ -805,6 +1738,26 @@
     "source_key": "unsplash-alw-CwGFmwQ",
     "stage": "claude"
   },
+  "unsplash-bZ6QldN2rg4": {
+    "alt": "Two smiling people talk across a café table with a laptop, a camera with a lens, iced drinks, and a notebook, in a scene with no visible location clues.",
+    "categories": [
+      "people",
+      "cafe",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-bZ6QldN2rg4",
+    "stage": "claude"
+  },
   "unsplash-c-lUYtNjqxw": {
     "alt": "A woman in a coral top and white pants works on a silver laptop while sitting on sunlit outdoor steps, with a notebook and a white thermos beside her.",
     "categories": [
@@ -844,6 +1797,25 @@
     "place": "Palacio de Cibeles (Palacio de Comunicaciones), Plaza de Cibeles",
     "season": "any",
     "source_key": "unsplash-d5vpK2XFF5E",
+    "stage": "claude"
+  },
+  "unsplash-dGrDvseyRhs": {
+    "alt": "Two smiling men in blazers stand indoors near a large window with blurred trees outside, while a third person's hand holds up a phone to take a photo.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-dGrDvseyRhs",
     "stage": "claude"
   },
   "unsplash-ddwbTn5HDdQ": {
@@ -1050,6 +2022,143 @@
     "source_key": "unsplash-x2Or94kjaqo",
     "stage": "claude"
   },
+  "unsplash-yK5f4NpE-Rs": {
+    "alt": "Two smiling people sit on a wooden bench and a stool in a leafy courtyard cafe, one holding an iced coffee, surrounded by potted plants and a concrete block wall.",
+    "categories": [
+      "people",
+      "cafe",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-yK5f4NpE-Rs",
+    "stage": "claude"
+  },
+  "unsplash-z8DcWATjs1w": {
+    "alt": "A woman stands and presents design samples pinned to a board while another woman sits at a table in a bright indoor office, with a blurred plant in the foreground.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-z8DcWATjs1w",
+    "stage": "claude"
+  },
+  "wikimedia-105463873": {
+    "alt": "Ornate terracotta turrets and a scaffolded tower rise above red-brick Victorian buildings under a pale blue sky, with a tree in the foreground.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Victorian red-brick and terracotta building with ornate turrets, partly under scaffolding",
+    "season": "spring",
+    "source_key": "wikimedia-105463873",
+    "stage": "claude"
+  },
+  "wikimedia-111984642": {
+    "alt": "An audience sits in rows in a bright, green-lit industrial hall with exposed green trusses while two speakers in green sit on a small stage at left.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "converted industrial hall with green-painted steel trusses, used for a seated audience talk",
+    "season": "winter",
+    "source_key": "wikimedia-111984642",
+    "stage": "claude"
+  },
+  "wikimedia-111984671": {
+    "alt": "Conference attendees with name badges sit and stand on white cube seats in an indoor lounge with a white draped backdrop, holding cups and chatting.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor conference or event lounge with white draped backdrop",
+    "season": "any",
+    "source_key": "wikimedia-111984671",
+    "stage": "claude"
+  },
+  "wikimedia-111984685": {
+    "alt": "A speaker stands on a red-carpeted stage in front of a large red TEDx sign while a seated audience watches in a dark indoor auditorium.",
+    "categories": [
+      "events",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-111984685",
+    "stage": "claude"
+  },
+  "wikimedia-111984697": {
+    "alt": "Three smiling men pose in an office with a bright orange wall and cube shelves displaying toys, models, and small electronics.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office interior with a red accent wall and shelves of toys and models",
+    "season": "any",
+    "source_key": "wikimedia-111984697",
+    "stage": "claude"
+  },
   "wikimedia-112963110": {
     "alt": "A bright pink mesh pencil cup holding scissors, pens, and a highlighter, topped with a colorful hair-tie ball, on a wooden desk in front of an open laptop.",
     "categories": [
@@ -1091,6 +2200,22 @@
     "source_key": "wikimedia-117883894",
     "stage": "claude"
   },
+  "wikimedia-120210456": {
+    "alt": "A Sony laptop on a desk displays a live camera feed of a bedroom with a blurred person lying in bed.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor desk with a Sony laptop showing a camera feed of a bedroom",
+    "season": "any",
+    "source_key": "wikimedia-120210456",
+    "stage": "claude"
+  },
   "wikimedia-123492589": {
     "alt": "Close-up of a warm orange brick wall with a decorative pattern of recessed and projecting bricks that cast strong shadows in the sunlight.",
     "categories": [
@@ -1107,6 +2232,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-123492589",
+    "stage": "claude"
+  },
+  "wikimedia-126867621": {
+    "alt": "A smiling man with gray hair and a gray beard, wearing glasses, a white coat, a red patterned tie, and a stethoscope, posed against a plain beige backdrop.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-126867621",
     "stage": "claude"
   },
   "wikimedia-127367605": {
@@ -1171,6 +2315,26 @@
     "source_key": "wikimedia-132640697",
     "stage": "claude"
   },
+  "wikimedia-141914721": {
+    "alt": "A group of people sits around a long wooden conference table while a man stands beside a wall screen showing a 'History of GGE' timeline.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor conference room",
+    "season": "any",
+    "source_key": "wikimedia-141914721",
+    "stage": "claude"
+  },
   "wikimedia-149941400": {
     "alt": "Three people pose in front of an American Hockey League backdrop at an awards event, with the middle woman holding a certificate for Most Unique Social Media Content.",
     "categories": [
@@ -1190,6 +2354,44 @@
     "source_key": "wikimedia-149941400",
     "stage": "claude"
   },
+  "wikimedia-149941413": {
+    "alt": "Four people pose with an award certificate for 'Most Unique Community Relations Promotion' in front of an American Hockey League backdrop, with a Chicago, IL banner beside them.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL event backdrop with a Chicago, IL banner",
+    "season": "any",
+    "source_key": "wikimedia-149941413",
+    "stage": "claude"
+  },
+  "wikimedia-149941432": {
+    "alt": "Five people pose in front of an AHL step-and-repeat backdrop at an indoor event, and one man in a checked shirt holds a glass award while a banner reading 'Chicago, IL' is visible.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL (American Hockey League) event backdrop with a 'Chicago, IL' banner, likely an indoor awards ceremony",
+    "season": "any",
+    "source_key": "wikimedia-149941432",
+    "stage": "claude"
+  },
   "wikimedia-149941470": {
     "alt": "Three people pose in front of an American Hockey League backdrop at an indoor awards event, with the woman in the center holding a wooden award plaque.",
     "categories": [
@@ -1207,6 +2409,45 @@
     "place": "indoor awards event with American Hockey League (AHL) backdrop",
     "season": "any",
     "source_key": "wikimedia-149941470",
+    "stage": "claude"
+  },
+  "wikimedia-149941510": {
+    "alt": "Four people pose in front of an American Hockey League backdrop at an awards event, two of them holding wooden award plaques.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "American Hockey League awards event backdrop (partial sign reads \"...ago, IL\")",
+    "season": "any",
+    "source_key": "wikimedia-149941510",
+    "stage": "claude"
+  },
+  "wikimedia-149941552": {
+    "alt": "A group of professionals, several holding awards or certificates, pose on a stage in front of AHL backdrops labeled Team Business Meetings in Chicago, Illinois.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Team Business Meetings event stage with AHL backdrops (Chicago, IL)",
+    "season": "any",
+    "source_key": "wikimedia-149941552",
     "stage": "claude"
   },
   "wikimedia-149941668": {
@@ -1249,6 +2490,46 @@
     "source_key": "wikimedia-149941703",
     "stage": "claude"
   },
+  "wikimedia-149975249": {
+    "alt": "Two women pose in front of an AHL logo backdrop at an indoor hockey league event, with one holding an award plaque and banners for the Team Business Meetings behind them.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor stage with AHL Team Business Meetings backdrop banners",
+    "season": "any",
+    "source_key": "wikimedia-149975249",
+    "stage": "claude"
+  },
+  "wikimedia-17426425": {
+    "alt": "Silhouette illustration of a business presentation in a meeting room, with a presenter pointing at a blank screen while seated colleagues listen around a conference table with laptops and coffee cups.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.95,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-17426425",
+    "stage": "claude"
+  },
   "wikimedia-185815500": {
     "alt": "Visitors row a small boat along the canal at Seville's Plaza de España, past the tiled bridge and ornate brick regionalist buildings under a clear blue sky.",
     "categories": [
@@ -1270,6 +2551,44 @@
     "place": "Plaza de España",
     "season": "summer",
     "source_key": "wikimedia-185815500",
+    "stage": "claude"
+  },
+  "wikimedia-186094255": {
+    "alt": "A smiling woman with curly blonde hair and glasses waves at her laptop during a video call while seated at a wooden table in front of an exposed brick wall.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-186094255",
+    "stage": "claude"
+  },
+  "wikimedia-186214229": {
+    "alt": "A smiling woman with curly blonde hair and glasses, hands pressed together in a friendly gesture, sits in a bright living room in front of a silver laptop.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-186214229",
     "stage": "claude"
   },
   "wikimedia-190586217": {
@@ -1357,6 +2676,64 @@
     "source_key": "wikimedia-190586239",
     "stage": "claude"
   },
+  "wikimedia-192387490": {
+    "alt": "A smiling woman with long dark hair gestures while video chatting on a silver laptop at a wooden table in a cozy, book-lined room with a bowl of oranges nearby.",
+    "categories": [
+      "people",
+      "work",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-192387490",
+    "stage": "claude"
+  },
+  "wikimedia-192409085": {
+    "alt": "A smiling woman with her hands clasped in excitement sits in a wooden chair at a window desk, looking at a laptop beside a blue mug.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "wooden cabin interior with a window desk",
+    "season": "any",
+    "source_key": "wikimedia-192409085",
+    "stage": "claude"
+  },
+  "wikimedia-200472104": {
+    "alt": "A woman in a white coat and stethoscope gestures while speaking at a laptop on a wooden table, holding her glasses, in an indoor room with a framed landscape painting.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor consultation or home office with a laptop",
+    "season": "any",
+    "source_key": "wikimedia-200472104",
+    "stage": "claude"
+  },
   "wikimedia-201257723": {
     "alt": "An open illuminated manuscript rests on a dark wooden desk beside an antique inkwell, a floral wingback chair, and a black metal chest in a wood-paneled room.",
     "categories": [
@@ -1398,6 +2775,27 @@
     "source_key": "wikimedia-201257724",
     "stage": "claude"
   },
+  "wikimedia-23400788": {
+    "alt": "A black-and-white contact sheet of Kodak film frames showing officials at formal indoor dinners, a motorcade with men in suits outside a building, and a banquet hall with a Tanzania banner.",
+    "categories": [
+      "events",
+      "people",
+      "food",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "banquet hall with a 'Tanzania' banner and an outdoor motorcade, likely an official event",
+    "season": "any",
+    "source_key": "wikimedia-23400788",
+    "stage": "claude"
+  },
   "wikimedia-39964310": {
     "alt": "Handmade notebooks with snowflake and deer patterned covers and blank name labels sit on lined paper beside a ballpoint pen and a sprig of yellow flowers.",
     "categories": [
@@ -1416,6 +2814,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-39964310",
+    "stage": "claude"
+  },
+  "wikimedia-40620301": {
+    "alt": "Two U.S. Air Force airmen in camouflage uniforms face each other in an office kitchenette beside a Keurig coffee maker and a green mug.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "military office break room with a Keurig coffee maker",
+    "season": "any",
+    "source_key": "wikimedia-40620301",
     "stage": "claude"
   },
   "wikimedia-43494048": {
@@ -1437,6 +2854,126 @@
     "place": "Plaza de España",
     "season": "any",
     "source_key": "wikimedia-43494048",
+    "stage": "claude"
+  },
+  "wikimedia-48946587": {
+    "alt": "A group of people in matching purple-and-white shirts marches on a red running track past white-and-red event tents, with a yellow flag and Chinese-character banners visible.",
+    "categories": [
+      "people",
+      "events",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor sports track with tents and a parade, likely a public community event",
+    "season": "summer",
+    "source_key": "wikimedia-48946587",
+    "stage": "claude"
+  },
+  "wikimedia-48947105": {
+    "alt": "A large group in matching gray shirts and pink caps marches on a red running track past red-and-white event tents and Chinese-language banners.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor sports track with a community event, red-and-white tents, and Chinese-language banners",
+    "season": "summer",
+    "source_key": "wikimedia-48947105",
+    "stage": "claude"
+  },
+  "wikimedia-48947274": {
+    "alt": "A line of uniformed students in black and yellow-green marches on a red athletics track past red-and-white event tents, a yellow flag with Chinese characters, and a student carrying a sign.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor school athletics track with red-and-white event tents and yellow flags",
+    "season": "summer",
+    "source_key": "wikimedia-48947274",
+    "stage": "claude"
+  },
+  "wikimedia-48947275": {
+    "alt": "A large group in red-and-white striped shirts and red caps marches along an outdoor running track during a community sports event, with white tents and Chinese-language banners in the background.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor athletics track at a community sports event with tents and a parade of people in red-and-white striped shirts",
+    "season": "any",
+    "source_key": "wikimedia-48947275",
+    "stage": "claude"
+  },
+  "wikimedia-48947361": {
+    "alt": "A line of people in matching pink shirts and khaki pants marches around an outdoor running track past red-and-white tents at a sports event, with a flag and a child holding a sign.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor sports track with tents at a community sports event",
+    "season": "summer",
+    "source_key": "wikimedia-48947361",
+    "stage": "claude"
+  },
+  "wikimedia-64887137": {
+    "alt": "Two people in traditional Hanfu-style robes pose indoors in a shopping area, with a partially visible red sign and pedestrians in the background.",
+    "categories": [
+      "people",
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor shopping area or mall corridor with a partially visible sign",
+    "season": "any",
+    "source_key": "wikimedia-64887137",
     "stage": "claude"
   },
   "wikimedia-74504797": {
