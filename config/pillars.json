@@ -78,7 +78,10 @@
      "Link small talk to the agenda."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 1.5
+  }
  },
  {
   "id": "english_tips",
@@ -138,7 +141,10 @@
      "Say it out loud, then record yourself."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 0.5
+  }
  },
  {
   "id": "writing",
@@ -198,7 +204,10 @@
      "Pick one detail the senses can check."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 0.5
+  }
  },
  {
   "id": "resources",
@@ -258,7 +267,10 @@
      "One minute, no pauses."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 0.5
+  }
  },
  {
   "id": "consulting",
@@ -308,7 +320,10 @@
      "Review results each quarter."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 1
+  }
  },
  {
   "id": "city_life",
@@ -360,7 +375,10 @@
      "Exchange contacts, then follow up."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 0.5
+  }
  },
  {
   "id": "level_test",
@@ -400,7 +418,10 @@
      "C1: lead in English."
     ]
    }
-  ]
+  ],
+  "weight_by_month": {
+   "12": 1
+  }
  },
  {
   "id": "sectors",
@@ -639,6 +660,344 @@
      "Explain your market simply.",
      "Answer 'why now?' clearly.",
      "Follow up within 24 hours."
+    ]
+   }
+  ],
+  "weight_by_month": {
+   "12": 1.5
+  }
+ },
+ {
+  "id": "high_impact",
+  "name": "High-impact tips",
+  "weight": 0,
+  "weight_by_month": {
+   "12": 4
+  },
+  "needs_place": false,
+  "categories": [
+   "work",
+   "people",
+   "study"
+  ],
+  "hashtags": [
+   "#englishtips",
+   "#learnenglish",
+   "#businessenglish",
+   "#englishforwork",
+   "#aprenderingles"
+  ],
+  "brief": "One fix that instantly makes the learner sound more professional or natural. Show the common mistake, then the better version, then why. Concrete, before/after, no filler.",
+  "topics": [
+   {
+    "id": "hi_actually",
+    "title": "Stop saying 'actually' when you mean 'currently'",
+    "points": [
+     "Actually = in fact / really.",
+     "Currently = right now (actualmente).",
+     "'I currently work in sales.'",
+     "'Actually, the deadline moved.'"
+    ]
+   },
+   {
+    "id": "hi_please_find",
+    "title": "Replace 'Please find attached' with something human",
+    "points": [
+     "'I've attached the report.'",
+     "'Here's the deck for tomorrow.'",
+     "'The figures are in the attached file.'",
+     "Shorter, warmer, still professional."
+    ]
+   },
+   {
+    "id": "hi_i_agree",
+    "title": "'I am agree' → 'I agree': the 3-second fix",
+    "points": [
+     "Agree is a verb, not an adjective.",
+     "'I agree with you.'",
+     "'I don't agree.'",
+     "'Are you agree?' → 'Do you agree?'"
+    ]
+   },
+   {
+    "id": "hi_depend",
+    "title": "'It depends of' → 'It depends on'",
+    "points": [
+     "Depend on, rely on, count on.",
+     "'It depends on the budget.'",
+     "'We're relying on your input.'",
+     "Prepositions: learn them with the verb."
+    ]
+   },
+   {
+    "id": "hi_soften",
+    "title": "Sound less direct in one word: 'just', 'quite', 'a bit'",
+    "points": [
+     "'Can you just confirm the date?'",
+     "'It's a bit late for changes.'",
+     "'I'm quite concerned about cost.'",
+     "Small words, softer tone."
+    ]
+   },
+   {
+    "id": "hi_meetings_open",
+    "title": "Open a meeting like a native speaker",
+    "points": [
+     "'Shall we get started?'",
+     "'Thanks for making the time.'",
+     "'The aim today is to…'",
+     "'Let's keep it to 30 minutes.'"
+    ]
+   },
+   {
+    "id": "hi_numbers",
+    "title": "Say big numbers clearly in meetings",
+    "points": [
+     "2.5M = 'two point five million'.",
+     "15% = 'fifteen percent'.",
+     "Q4 = 'Q four', not 'fourth Q'.",
+     "Pause before the number for impact."
+    ]
+   },
+   {
+    "id": "hi_followup",
+    "title": "The follow-up email that actually gets answers",
+    "points": [
+     "Subject: one clear action.",
+     "First line: what you need.",
+     "A date: 'by Thursday'.",
+     "One question only."
+    ]
+   },
+   {
+    "id": "hi_th",
+    "title": "Fix the 'th' sound in 30 seconds",
+    "points": [
+     "Tongue lightly between your teeth.",
+     "Think, three, thanks: air out.",
+     "This, that, there: add voice.",
+     "Practise: 'three things this Thursday'."
+    ]
+   },
+   {
+    "id": "hi_since_for",
+    "title": "'Since' or 'for'? Never mix them up again",
+    "points": [
+     "For + a period: for two years.",
+     "Since + a starting point: since 2021.",
+     "'I've worked here for six months.'",
+     "'…since June.'"
+    ]
+   },
+   {
+    "id": "hi_make_do",
+    "title": "Make or do? The business English version",
+    "points": [
+     "Make a decision, a call, a proposal.",
+     "Do business, a deal (or make a deal), research.",
+     "Do your best, do the numbers.",
+     "Make progress, make money."
+    ]
+   },
+   {
+    "id": "hi_ending_calls",
+    "title": "End a call politely without sounding rude",
+    "points": [
+     "'I'll let you get back to your day.'",
+     "'Let's pick this up on Monday.'",
+     "'Thanks, that was really helpful.'",
+     "'Speak soon.'"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "trending",
+  "name": "Trending now",
+  "weight": 0,
+  "weight_by_month": {
+   "12": 3
+  },
+  "needs_place": false,
+  "categories": [
+   "work",
+   "people",
+   "city",
+   "culture"
+  ],
+  "hashtags": [
+   "#learnenglish",
+   "#englishvocabulary",
+   "#businessenglish",
+   "#trending",
+   "#aprenderingles"
+  ],
+  "brief": "Use a topic people are talking about this month as the doorway to useful English: the words and phrases they need to talk about it at work or with friends. Timely, light, practical. Never mention prices or make claims you can't support.",
+  "topics": [
+   {
+    "id": "tr_wrapped",
+    "title": "Your year 'Wrapped': English to review your year",
+    "points": [
+     "'My biggest win this year was…'",
+     "'I'm proud that I…'",
+     "'Looking back, I'd…'",
+     "'Next year I want to…'"
+    ]
+   },
+   {
+    "id": "tr_ai_work",
+    "title": "Talking about AI tools at work in English",
+    "points": [
+     "'I use it to draft, not to decide.'",
+     "'It saves me time on…'",
+     "'We still double-check the output.'",
+     "Vocabulary: prompt, draft, workflow, automate."
+    ]
+   },
+   {
+    "id": "tr_office_party",
+    "title": "English for the office holiday party",
+    "points": [
+     "'How's your December been?'",
+     "'Any plans for the break?'",
+     "'Cheers to a great year!'",
+     "Leave politely: 'I'm going to head off.'"
+    ]
+   },
+   {
+    "id": "tr_out_of_office",
+    "title": "Write the perfect out-of-office for the holidays",
+    "points": [
+     "'I'm away until 5 January.'",
+     "'For urgent matters, contact…'",
+     "'I'll reply when I'm back.'",
+     "Short, clear, friendly."
+    ]
+   },
+   {
+    "id": "tr_year_review",
+    "title": "The year-end review: phrases that show impact",
+    "points": [
+     "'I led…' / 'I delivered…'",
+     "'This resulted in…'",
+     "'One area to develop is…'",
+     "'Next year I'd like to take on…'"
+    ]
+   },
+   {
+    "id": "tr_resolutions",
+    "title": "New Year's resolutions: 'going to' vs 'will'",
+    "points": [
+     "Plans: 'I'm going to study 20 minutes a day.'",
+     "Promises: 'I'll reply faster.'",
+     "Hopes: 'I hope to…'",
+     "Make it specific and small."
+    ]
+   },
+   {
+    "id": "tr_cyber_monday",
+    "title": "Shopping English: deals, discounts and returns",
+    "points": [
+     "'Is this on sale?'",
+     "'Can I return it if…?'",
+     "'It's out of stock.'",
+     "Vocabulary: deal, voucher, refund, checkout."
+    ]
+   },
+   {
+    "id": "tr_gifts",
+    "title": "Secret Santa English: giving and thanking",
+    "points": [
+     "'I hope you like it!'",
+     "'You shouldn't have!'",
+     "'It's just a little something.'",
+     "'That's so thoughtful, thank you.'"
+    ]
+   },
+   {
+    "id": "tr_greetings",
+    "title": "Season's greetings for clients (not just 'Merry Christmas')",
+    "points": [
+     "'Wishing you a restful break.'",
+     "'All the best for the new year.'",
+     "'Thank you for a great year working together.'",
+     "Inclusive and professional."
+    ]
+   },
+   {
+    "id": "tr_travel",
+    "title": "Holiday travel English: delays, gates and changes",
+    "points": [
+     "'My flight's been delayed.'",
+     "'Which gate are we boarding from?'",
+     "'Can I change to an earlier flight?'",
+     "'Is there a later connection?'"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "news_english",
+  "name": "English from the news",
+  "weight": 0,
+  "weight_by_month": {
+   "12": 4
+  },
+  "needs_place": false,
+  "live": "news",
+  "categories": [
+   "work",
+   "city",
+   "people",
+   "study"
+  ],
+  "hashtags": [
+   "#englishvocabulary",
+   "#englishgrammar",
+   "#learnenglish",
+   "#newsenglish",
+   "#aprenderingles"
+  ],
+  "brief": "Learn real English from this week's business and tech news: the words reporters use, and the grammar behind headlines.",
+  "topics": [
+   {
+    "id": "ne_verbs",
+    "title": "5 verbs reporters love: soar, slump, surge, slip, rebound",
+    "points": [
+     "Soar / surge = rise fast.",
+     "Slump / slip = fall.",
+     "Rebound = go back up.",
+     "'Sales surged 20% in November.'"
+    ]
+   },
+   {
+    "id": "ne_headlines",
+    "title": "Why headlines drop words (and how to read them)",
+    "points": [
+     "Articles disappear: 'Firm cuts costs'.",
+     "Present simple for past news.",
+     "'To' + verb for the future: 'CEO to step down'.",
+     "Passive without 'be': 'Deal signed'."
+    ]
+   },
+   {
+    "id": "ne_reporting",
+    "title": "Reporting verbs: said, claimed, announced, warned",
+    "points": [
+     "Announced: official news.",
+     "Claimed: not proven.",
+     "Warned: a risk.",
+     "'The company announced a new product.'"
+    ]
+   },
+   {
+    "id": "ne_present_perfect",
+    "title": "Present perfect: the tense of breaking news",
+    "points": [
+     "'Prices have risen.'",
+     "'The company has launched…'",
+     "Focus on the result now.",
+     "Past simple for the details: 'It launched on Monday.'"
     ]
    }
   ]

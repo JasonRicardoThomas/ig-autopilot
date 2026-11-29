@@ -64,14 +64,32 @@ def llm_content(plan, client, recent_headlines=()):
         "pillar": plan["pillar"], "seed_idea": fill_city(topic["title"], plan), "seed_points": topic["points"],
         "city": city_for(plan), "seasonal_moment": moment["hook"] if moment else None,
         "avoid_repeating": list(recent_headlines)[-15:],
+        "pillar_brief": next((x.get("brief") for x in cfg("pillars") if x["id"] == plan["pillar"]), None),
         "schema": {"headline": "str", "slides": [{"role": "cover|body|cta", "headline": "str", "body": "str"}],
                    "caption_body": "str, max 800 chars", "alt_subject": "str, describes the ideal photo"},
     }
+    if topic.get("live") == "news":
+        brief["news_story"] = {"headline": topic["title"], "summary": " ".join(topic["points"]), "source": topic["source"]["name"]}
+        brief["seed_idea"] = "English from the news"
+        brief["seed_points"] = []
+        brief["news_rules"] = (
+            "Teach English FROM this story for learners. Cover slide: a short hook in your own words (do not copy the headline). "
+            "Body slides: one sentence explaining the story simply in your own words, then 3 useful words or phrases from this kind of "
+            "news, each with a plain meaning and a short example, then 1 grammar point the story shows (e.g. present perfect for news, "
+            "passive voice, reporting verbs, future forms) with an example. Never quote the article; paraphrase everything. Stay neutral: "
+            "no opinions, predictions or advice about money. Caption: same lesson in brief, then a line 'Story: <source>'.")
     msg = client.messages.create(model=s["text_model"], max_tokens=1500, system=SYSTEM,
                                  messages=[{"role": "user", "content": json.dumps(brief, ensure_ascii=False)}])
     out = _extract_json("".join(getattr(b, "text", "") for b in msg.content))
     if len(out["slides"]) != plan["n_slides"] and plan["n_slides"] > 1:
         raise ValueError("wrong slide count")
+    return out
+
+
+def _with_source(out, plan):
+    src = plan["topic"].get("source") if plan["topic"].get("live") == "news" else None
+    if src and src["name"] not in out.get("caption_body", ""):
+        out["caption_body"] = out.get("caption_body", "").rstrip() + f"\n\nStory: {src['name']}"
     return out
 
 
@@ -84,7 +102,11 @@ def generate_content(plan, client=None, recent_headlines=()):
             client = None
     if client is not None:
         try:
-            return llm_content(plan, client, recent_headlines)
+            return _with_source(llm_content(plan, client, recent_headlines), plan)
         except Exception:
             pass
+    if plan["topic"].get("live") == "news":
+        # Without the writing model a news post can't be made properly: teach a standing news-English topic instead.
+        pillar = next(x for x in cfg("pillars") if x["id"] == plan["pillar"])
+        plan = {**plan, "topic": pillar["topics"][hash(plan["topic"]["id"]) % len(pillar["topics"])]}
     return fallback_content(plan)

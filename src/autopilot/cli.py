@@ -100,6 +100,7 @@ def main(argv=None):
     sub.add_parser("boost")
     sub.add_parser("test")
     sub.add_parser("webhook-test")
+    sub.add_parser("news-preview")
     a = ap.parse_args(argv)
     if a.cmd == "draft":
         print(json.dumps(pipeline.draft(a.days, render=not a.no_render)))
@@ -126,6 +127,18 @@ def main(argv=None):
         payload = publisher.build_payload(sample)
         payload["is_test"] = True
         print(publisher.send_webhook(payload))
+    elif a.cmd == "news-preview":
+        import random
+        from . import content, news
+        stories = news.fetch_stories()
+        print(f"{len(stories)} usable stories after filtering")
+        for st in stories[:15]:
+            print(f"- [{st['source']}] {st['title']}")
+        topic = news.pick_story({}, random.Random(), stories)
+        if topic:
+            plan = {"kind": "reel", "n_slides": 5, "pillar": "news_english", "topic": topic, "region": next(iter(cfg("regions"))),
+                    "moment": None}
+            print(json.dumps(content.generate_content(plan), indent=2, ensure_ascii=False))
     elif a.cmd == "test":
         sys.exit(subprocess.call([sys.executable, "-m", "pytest", "-q", str(ROOT / "tests")]))
 

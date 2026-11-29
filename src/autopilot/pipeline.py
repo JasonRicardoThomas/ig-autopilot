@@ -53,6 +53,8 @@ def make_post(plan, day, index, used, render=True, client=None):
         "created": now_utc().isoformat(),
         "topic_id": plan["topic"]["id"], "place": plan["place"],
     }
+    if plan["topic"].get("live"):
+        post["live_topic"] = plan["topic"]
     if photo:
         photos.mark_used(used, photo["id"], day, pid)
     if render:
@@ -104,7 +106,8 @@ def draft(days_ahead=2, render=True, client=None, today=None):
 def _redo_plan(p):
     """Rebuild the plan a post was made from, keeping its topic, place, format and size."""
     pillar = next(pl for pl in cfg("pillars") if pl["id"] == p["pillar"])
-    topic = (next((t for t in pillar["topics"] if t["id"] == p.get("topic_id")), None)
+    topic = (p.get("live_topic")
+             or next((t for t in pillar["topics"] if t["id"] == p.get("topic_id")), None)
              or next((t for t in pillar["topics"] if t["title"].strip().lower() == p["headline"].strip().lower()), None)
              or pillar["topics"][0])
     region = cfg("regions")[p["region"]]

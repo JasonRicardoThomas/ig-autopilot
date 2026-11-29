@@ -32,7 +32,20 @@ def iso_week_key(day):
     return f"{y}-W{w:02d}"
 
 
+def pillar_weight(p, day):
+    """A pillar's weight for this month: weight_by_month {"12": 3} overrides weight; 0 switches it off."""
+    return float(p.get("weight_by_month", {}).get(str(day.month), p["weight"]))
+
+
 def pick_topic(pillar, state, day, rng):
+    if pillar.get("live") == "news":
+        from . import news
+        try:
+            story = news.pick_story(state, rng)
+        except Exception:
+            story = None
+        if story:
+            return story
     used = state["topic_used"]
     topics = pillar["topics"]
     topics_sorted = sorted(topics, key=lambda t: (used.get(t["id"], "0000-00-00"), rng.random()))
@@ -74,7 +87,8 @@ def plan_day(day, state=None, rng=None, count=None):
     slots = []
     for i in range(n):
         kind = pick_weighted(s["mix"], state["mix_debt"])
-        pillar_id = pick_weighted({p["id"]: p["weight"] for p in pillars.values()}, state["pillar_debt"])
+        pillar_id = pick_weighted({p["id"]: w for p in pillars.values() if (w := pillar_weight(p, day)) > 0},
+                                  state["pillar_debt"])
         region_key = pick_weighted({k: v["weight"] for k, v in regions.items()}, state["region_debt"])
         moment = None
         if chosen_moment and i == moment_slot:
