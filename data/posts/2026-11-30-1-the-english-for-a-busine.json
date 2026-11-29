@@ -1,0 +1,53 @@
+{
+  "alt_text": "Photo in Polanco, Mexico City. Text on the image: The English for a business lunch in Mexico City",
+  "attempts": 0,
+  "caption": "A business lunch in Mexico City is rarely just about the food. It is where trust is built, often slowly, over a long table. The English you need is small but specific. When you recommend a dish, be concrete and warm: “I’d start with…” sounds more confident than “Maybe you can try…”. To move into business, ask permission with a soft question: “Shall we talk about the project while we wait?” When the bill arrives, keep it simple: “Please, let me get this one.” The next morning, a short message closes the loop: thank them, then summarise what you agreed. Four moments, four sentences you can carry with you.\n\n#workremote #networking #expatlife #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "created": "2026-11-29T07:44:03.276088+00:00",
+  "date": "2026-11-30",
+  "headline": "The English for a business lunch in Mexico City",
+  "id": "2026-11-30-1-the-english-for-a-busine",
+  "kind": "carousel",
+  "location_id": null,
+  "location_name": "Polanco, Mexico City",
+  "media": [
+    "posts/2026-11-30-1-the-english-for-a-busine/slide_1.jpg",
+    "posts/2026-11-30-1-the-english-for-a-busine/slide_2.jpg",
+    "posts/2026-11-30-1-the-english-for-a-busine/slide_3.jpg",
+    "posts/2026-11-30-1-the-english-for-a-busine/slide_4.jpg"
+  ],
+  "moment": null,
+  "photo": null,
+  "photo_credit": null,
+  "pillar": "city_life",
+  "place": "polanco_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-11-30T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Four moments in Mexico City, from the menu to the follow-up message.",
+      "headline": "The English for a business lunch",
+      "role": "cover"
+    },
+    {
+      "body": "“The mole is excellent here; I’d start with it.” Then: “Shall we talk about the project while we wait?”",
+      "headline": "Recommend a dish, then shift to business",
+      "role": "body"
+    },
+    {
+      "body": "“Please, let me get this one.” Next morning: “Thank you for lunch. Here’s the summary we discussed.”",
+      "headline": "Pay gracefully, follow up warmly",
+      "role": "body"
+    },
+    {
+      "body": "Say these lines aloud once or twice, and the lunch feels like a conversation, not a test.",
+      "headline": "Practise before you sit down",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "cl_lunch",
+  "warnings": [
+    "no verified real photo available; slides use the brand background",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

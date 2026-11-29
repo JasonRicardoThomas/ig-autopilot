@@ -1,9 +1,9 @@
 {
   "alt_text": "Photo in Barrio Santa Cruz, Seville. Text on the image: Small talk that builds client trust",
   "attempts": 0,
-  "caption": "Small talk is not a delay before the real meeting. It is where a client decides whether you are easy to work with. In English, the strongest small talk is simple. Ask an open, easy question: \"How was the trip in?\" or \"What's keeping you busy these days?\" Then listen, and follow up on one detail they gave you. That follow-up shows you were paying attention. When the conversation settles, bridge to business: \"That's helpful context, and it connects to today's agenda.\" It sounds natural and keeps the meeting moving. Whether your client has come across Seville or joined from another city, the first five minutes set the tone for the rest.\n\n#englishforprofessionals #learnenglishonline #businessenglish #sevilla #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "caption": "Small talk is not filler. In the first two minutes, your client is quietly deciding whether you are easy to work with. Two openers that work well in English: \"How was the trip in?\" and \"What's keeping you busy these days?\" Both are open questions, so they invite more than a yes or no. They also sound warmer than a fast \"How are you?\", which most people answer on autopilot. The real skill is the next step: listen, then follow up on one detail. \"Which route did you take?\" or \"Is that project new?\" shows you heard the answer. When the moment feels right, link back to the meeting: \"Good to catch up. Shall we start with the timeline?\" It closes the chat without feeling abrupt. Try it in your next client call, and keep it to a minute or two.\n\n#learnenglishonline #englishforwork #businessenglish #sevilla #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-11-30-2-small-talk-that-builds-c/cover.jpg",
-  "created": "2026-11-28T19:13:06.509659+00:00",
+  "created": "2026-11-29T07:44:18.437481+00:00",
   "date": "2026-11-30",
   "headline": "Small talk that builds client trust",
   "id": "2026-11-30-2-small-talk-that-builds-c",
@@ -23,19 +23,27 @@
   "scheduled_for": "2026-12-01T01:00:00+00:00",
   "slides": [
     {
-      "headline": "Small talk that builds client trust"
+      "body": "Two natural questions, one habit, and a smooth way into the meeting.",
+      "headline": "Small talk that builds client trust",
+      "role": "cover"
     },
     {
-      "headline": "Ask, then really listen"
+      "body": "“How was the trip in?” “What's keeping you busy these days?” Then listen, and follow up on one detail.",
+      "headline": "Two openers that invite a real answer",
+      "role": "body"
     },
     {
-      "headline": "Link it to the agenda"
+      "body": "“Good to catch up. Shall we start with the timeline?” A short bridge keeps warmth and respects their time.",
+      "headline": "Bridge from small talk to the agenda",
+      "role": "body"
     },
     {
-      "headline": "Business English that fits your meetings"
+      "body": "Business English for professionals in Seville, Madrid and Mexico City.",
+      "headline": "English that builds trust in the room",
+      "role": "cta"
     }
   ],
-  "status": "rejected",
+  "status": "pending",
   "topic_id": "be_smalltalk",
   "warnings": [
     "no verified real photo available; slides use the brand background",
