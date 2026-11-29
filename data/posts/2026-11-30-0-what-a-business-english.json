@@ -23,27 +23,19 @@
   "scheduled_for": "2026-11-30T14:30:00+00:00",
   "slides": [
     {
-      "body": "Four things to look for before you commit your time or your team's.",
-      "headline": "What a Business English programme should include",
-      "role": "cover"
+      "headline": "What a Business English programme should include"
     },
     {
-      "body": "A level test, not a guess. Then goals tied to the meetings, calls and emails your work actually involves.",
-      "headline": "Start with a test, aim at real meetings",
-      "role": "body"
+      "headline": "Start with a test, aim at real meetings"
     },
     {
-      "body": "Practise with your own slides, reports and emails. Then check progress against the starting point, in clear, measurable terms.",
-      "headline": "Use your documents. Measure your progress.",
-      "role": "body"
+      "headline": "Use your documents. Measure your progress."
     },
     {
-      "body": "Any programme worth choosing can explain each one clearly, before the first class.",
-      "headline": "Ask for these four things",
-      "role": "cta"
+      "headline": "Ask for these four things"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "co_programme",
   "warnings": [
     "no verified real photo available; slides use the brand background",
