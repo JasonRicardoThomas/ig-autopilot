@@ -19,11 +19,11 @@ def http_get(url, **kw):
     return requests.get(url, **kw)
 
 
-def search_pexels(query, n=10):
+def search_pexels(query, n=10, page=1):
     key = os.environ.get("PEXELS_API_KEY")
     if not key:
         return []
-    r = http_get("https://api.pexels.com/v1/search", params={"query": query, "per_page": n, "orientation": "portrait"},
+    r = http_get("https://api.pexels.com/v1/search", params={"query": query, "per_page": n, "page": page, "orientation": "portrait"},
                  headers={**UA, "Authorization": key})
     r.raise_for_status()
     return [{"id": f"pexels-{p['id']}", "origin": "pexels", "url": p["src"]["large2x"], "page": p["url"],
@@ -31,12 +31,12 @@ def search_pexels(query, n=10):
              "alt": p.get("alt", "")} for p in r.json().get("photos", [])]
 
 
-def search_unsplash(query, n=10):
+def search_unsplash(query, n=10, page=1):
     key = os.environ.get("UNSPLASH_ACCESS_KEY")
     if not key:
         return []
     h = {**UA, "Authorization": f"Client-ID {key}"}
-    r = http_get("https://api.unsplash.com/search/photos", params={"query": query, "per_page": n, "orientation": "portrait"}, headers=h)
+    r = http_get("https://api.unsplash.com/search/photos", params={"query": query, "per_page": n, "page": page, "orientation": "portrait"}, headers=h)
     r.raise_for_status()
     out = []
     for p in r.json().get("results", []):
@@ -46,12 +46,12 @@ def search_unsplash(query, n=10):
     return out
 
 
-def search_pixabay(query, n=10):
+def search_pixabay(query, n=10, page=1):
     key = os.environ.get("PIXABAY_API_KEY")
     if not key:
         return []
     r = http_get("https://pixabay.com/api/", params={"key": key, "q": query, "image_type": "photo", "orientation": "vertical",
-                                                      "per_page": max(n, 3), "safesearch": "true"})
+                                                      "per_page": max(n, 3), "page": page, "safesearch": "true"})
     r.raise_for_status()
     return [{"id": f"pixabay-{h['id']}", "origin": "pixabay", "url": h["largeImageURL"], "page": h["pageURL"],
              "credit": f"{h['user']} / Pixabay", "license": "Pixabay Content License", "attribution_required": False,
@@ -61,9 +61,9 @@ def search_pixabay(query, n=10):
 OK_LICENSES = ("cc0", "public domain", "pdm", "cc by 4.0", "cc by 3.0", "cc by 2.0", "cc by-sa 4.0", "cc by-sa 3.0", "cc by-sa 2.0")
 
 
-def search_wikimedia(query, n=10):
+def search_wikimedia(query, n=10, page=1):
     r = http_get("https://commons.wikimedia.org/w/api.php", params={
-        "action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n,
+        "action": "query", "generator": "search", "gsrsearch": f"{query} filetype:bitmap", "gsrnamespace": 6, "gsrlimit": n, "gsroffset": (page - 1) * n,
         "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600, "format": "json"})
     r.raise_for_status()
     out = []
@@ -172,6 +172,22 @@ def ensure_local(photo):
         raw = ROOT / photo["inbox_path"]
     elif photo["origin"] == "drive":
         download_drive(drive_service(), photo["drive_id"], raw)
+    elif photo["origin"] == "pixabay":
+        # Pixabay doesn't allow permanent links, so ask the API for a fresh one each time.
+        download(pixabay_fresh_url(photo) or photo["url"], raw)
     else:
         download(photo["url"], raw)
     return normalise_jpeg(raw, dest)
+
+
+def pixabay_fresh_url(photo):
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    try:
+        r = http_get("https://pixabay.com/api/", params={"key": key, "id": photo["id"].split("-", 1)[1]})
+        r.raise_for_status()
+        hits = r.json().get("hits") or []
+        return hits[0]["largeImageURL"] if hits else None
+    except Exception:
+        return None

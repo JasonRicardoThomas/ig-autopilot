@@ -1,0 +1,74 @@
+{
+ "people": [
+  "business meeting professionals",
+  "team meeting office",
+  "video call laptop work",
+  "colleagues talking coffee",
+  "presentation boardroom",
+  "handshake business",
+  "woman working laptop office",
+  "man on phone call office",
+  "coworking space people",
+  "job interview"
+ ],
+ "study": [
+  "student studying laptop",
+  "online class headphones",
+  "notes and laptop desk",
+  "library study",
+  "learning english notebook"
+ ],
+ "books": [
+  "open book desk",
+  "bookshelf reading",
+  "reading coffee cafe"
+ ],
+ "writing": [
+  "writing notebook pen",
+  "email on laptop",
+  "planner desk"
+ ],
+ "classroom": [
+  "classroom teacher",
+  "training workshop adults",
+  "whiteboard meeting"
+ ],
+ "work": [
+  "office desk workspace",
+  "laptop and coffee morning",
+  "business lunch restaurant",
+  "airport business travel",
+  "conference event"
+ ],
+ "city": [
+  "Mexico City street",
+  "Mexico City skyline",
+  "Reforma Mexico City",
+  "Roma Norte Mexico City",
+  "Coyoacan Mexico",
+  "Polanco Mexico City",
+  "Madrid street",
+  "Gran Via Madrid",
+  "Seville street",
+  "Barcelona street"
+ ],
+ "architecture": [
+  "Madrid architecture",
+  "Palacio de Bellas Artes",
+  "Seville cathedral",
+  "Mexico City architecture"
+ ],
+ "culture": [
+  "Seville plaza",
+  "Madrid plaza mayor",
+  "Mexico City market",
+  "Spanish tapas bar",
+  "Mexican food table"
+ ],
+ "season": [
+  "christmas office",
+  "winter city lights",
+  "new year planning",
+  "holiday market"
+ ]
+}

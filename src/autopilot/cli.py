@@ -51,14 +51,32 @@ def cmd_index(args):
             ok, why = vision.judge(v)
             if ok:
                 idx["photos"][pid] = vision.to_photo_record(pid, "drive", v, {"drive_id": f["id"]})
-    for cat, q in [("people", "business meeting professionals"), ("study", "student studying laptop"), ("books", "open book desk"),
-                   ("writing", "writing notebook pen"), ("classroom", "classroom teacher"), ("city", "Mexico City street"),
-                   ("architecture", "Madrid architecture"), ("culture", "Seville plaza")]:
+    # Web photos: a rotating set of searches each run, moving one page further on each time,
+    # so every run brings in photos we haven't seen yet.
+    from .vision import VERDICTS_PATH
+    from .util import read_json, write_json
+    seen = read_json(VERDICTS_PATH, {})
+    search_state_path = ROOT / "data" / "photo_search.json"
+    st = read_json(search_state_path, {"next_page": {}, "last_run": {}})
+    queries = [(cat, q) for cat, qs in cfg("photo_queries").items() for q in qs]
+    queries.sort(key=lambda cq: st["last_run"].get(cq[1], ""))  # least recently searched first
+    per_run = cfg("settings").get("photo_queries_per_run", 12)
+    stamp = __import__("datetime").datetime.utcnow().isoformat(timespec="seconds")
+    new_photos = 0
+    for cat, q in queries[:per_run]:
+        if calls >= budget:
+            break
+        page = st["next_page"].get(q, 1)
         for fn in sources.WEB_SOURCES:
             if calls >= budget:
                 break
-            for cand in fn(q, 3):
-                if cand["id"] in idx["photos"] or calls >= budget:
+            try:
+                cands = fn(q, 6, page)
+            except Exception as e:
+                print(f"index: {fn.__name__} '{q}' p{page} failed: {type(e).__name__}")
+                continue
+            for cand in cands:
+                if cand["id"] in idx["photos"] or cand["id"] in seen or calls >= budget:
                     continue
                 dest = sources.CACHE / "photos" / f"{cand['id']}.jpg"
                 try:
@@ -70,8 +88,13 @@ def cmd_index(args):
                 calls += 1
                 ok, why = vision.judge(v)
                 if ok:
+                    new_photos += 1
                     idx["photos"][cand["id"]] = vision.to_photo_record(cand["id"], cand["origin"], v, {
                         k: cand[k] for k in ("url", "credit", "license", "attribution_required") if k in cand})
+        st["next_page"][q] = page + 1 if page < 15 else 1
+        st["last_run"][q] = stamp
+    write_json(search_state_path, st)
+    print(f"web: {new_photos} new photos accepted this run")
     photos.save_index(idx)
     print(f"indexed {len(idx['photos'])} photos, {calls} vision calls")
 

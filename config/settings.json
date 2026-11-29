@@ -25,7 +25,7 @@
   ],
   "require_verified_country": "place_posts",
   "min_vision_confidence": 0.7,
-  "max_vision_calls_per_run": 60,
+  "max_vision_calls_per_run": 80,
   "text_model": "claude-sonnet-5-5",
   "vision_model": "claude-haiku-5-5",
   "media_branch": "media",
@@ -48,5 +48,6 @@
   "caption_max_chars": 2200,
   "clip_reject_below": 0.0,
   "reel_seconds": 30,
-  "drain_gap_minutes": 77
+  "drain_gap_minutes": 77,
+  "photo_queries_per_run": 12
 }

@@ -1,5 +1,7 @@
 name: Index photos and find locations
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule: [{cron: "0 11 * * *"}]  # daily, an hour before drafting
 concurrency: {group: autopilot-data, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
