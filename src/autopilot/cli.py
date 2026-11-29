@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 from . import boost, calendar, locations, photos, pipeline, sources, vision
-from .util import ROOT, cfg
+from .util import ROOT, cfg, settings
 
 
 def cmd_index(args):
@@ -143,6 +143,13 @@ def main(argv=None):
                 out = content.llm_content(plan, anthropic.Anthropic())
             except Exception as e:  # show why, then the fallback
                 print("writer error:", type(e).__name__, str(e)[:500])
+                try:
+                    import anthropic
+                    m = anthropic.Anthropic().messages.create(model=settings()["text_model"], max_tokens=300,
+                                                              messages=[{"role": "user", "content": 'Reply with {"ok": true}'}])
+                    print("probe:", m.stop_reason, [(b.type, getattr(b, "text", "")[:200]) for b in m.content])
+                except Exception as e2:
+                    print("probe error:", type(e2).__name__, str(e2)[:500])
                 out = content.generate_content(plan)
             print(json.dumps(out, indent=2, ensure_ascii=False))
     elif a.cmd == "test":
