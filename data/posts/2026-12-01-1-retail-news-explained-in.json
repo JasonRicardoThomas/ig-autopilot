@@ -9,16 +9,7 @@
   "id": "2026-12-01-1-retail-news-explained-in",
   "kind": "reel",
   "live_topic": {
-    "id": "news_1f475a1b7e",
-    "live": "news",
-    "points": [
-      "Why is Poundland closing down, and what will happen to staff and suppliers?"
-    ],
-    "source": {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss"
-    },
-    "title": "When will Poundland shops close? Five key questions answered"
+    "id": "news_1f475a1b7e"
   },
   "location_id": null,
   "location_name": "Lomas de Chapultepec, Mexico City",
@@ -35,32 +26,22 @@
   "scheduled_for": "2026-12-01T19:00:00+00:00",
   "slides": [
     {
-      "body": "Three useful words and one grammar point from this week's retail news.",
-      "headline": "Learn English from a shop closure",
-      "role": "cover"
+      "headline": "Learn English from a shop closure"
     },
     {
-      "body": "A UK discount chain is closing its shops, and people want to know what happens to staff and suppliers.",
-      "headline": "The story, simply",
-      "role": "body"
+      "headline": "The story, simply"
     },
     {
-      "body": "Staff: employees. \"Staff start at nine.\" Suppliers: firms that sell to shops. \"Suppliers deliver weekly.\" Close down: stop trading. \"It closed down.\"",
-      "headline": "Three words to borrow",
-      "role": "body"
+      "headline": "Three words to borrow"
     },
     {
-      "body": "News questions use will + subject + base verb. When will the sale end? What will happen to the team?",
-      "headline": "Grammar: asking about the future",
-      "role": "body"
+      "headline": "Grammar: asking about the future"
     },
     {
-      "body": "Premium English teaching for professionals in Mexico City, Madrid and Seville.",
-      "headline": "Keep learning from real news",
-      "role": "cta"
+      "headline": "Keep learning from real news"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "news_1f475a1b7e",
   "warnings": [
     "no verified real photo available; slides use the brand background",
