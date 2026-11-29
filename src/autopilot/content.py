@@ -80,7 +80,11 @@ def llm_content(plan, client, recent_headlines=()):
             "no opinions, predictions or advice about money. Caption: same lesson in brief, then a line 'Story: <source>'.")
     msg = client.messages.create(model=s["text_model"], max_tokens=1500, system=SYSTEM,
                                  messages=[{"role": "user", "content": json.dumps(brief, ensure_ascii=False)}])
-    out = _extract_json("".join(getattr(b, "text", "") for b in msg.content))
+    text = "".join(getattr(b, "text", "") for b in msg.content)
+    try:
+        out = _extract_json(text)
+    except Exception as e:
+        raise ValueError(f"{e}; stop={msg.stop_reason}; got: {text[:600]!r}") from e
     if len(out["slides"]) != plan["n_slides"] and plan["n_slides"] > 1:
         raise ValueError("wrong slide count")
     return out
