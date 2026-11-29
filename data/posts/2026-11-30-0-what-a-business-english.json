@@ -1,8 +1,9 @@
 {
   "alt_text": "Photo in Rúa do Franco, Santiago de Compostela. Text on the image: What a Business English programme should include",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A good Business English programme is easy to recognise once you know what to look for. It begins with a proper level test, because a guess leads to lessons that are too easy for some people and too hard for others. It ties goals to real situations: the weekly update, the client call, the negotiation you are preparing for next month. It uses your own material. Your presentations, reports and email threads are the best textbook you have, because they contain the exact language you need. And it lets you see progress. If you cannot compare today's work with where you started, it is hard to know what is improving. Whether you work in Santiago de Compostela, Madrid or Mexico City, these four points are a useful checklist for any course or consultant.\n\n#corporatetraining #languagetraining #businesscommunication #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-11-30-0-what-a-business-english/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-30-0-what-a-business-english/cover.jpg",
   "created": "2026-11-29T07:43:35.152994+00:00",
   "date": "2026-11-30",
   "headline": "What a Business English programme should include",
@@ -14,11 +15,16 @@
     "posts/2026-11-30-0-what-a-business-english/reel.mp4",
     "posts/2026-11-30-0-what-a-business-english/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-30-0-what-a-business-english/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-11-30-0-what-a-business-english/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "consulting",
   "place": "rua_franco_santiago",
+  "published_at": "2026-11-29T23:35:47.057589+00:00",
   "region": "galicia",
   "scheduled_for": "2026-11-30T14:30:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "Ask for these four things"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "co_programme",
   "warnings": [
     "no verified real photo available; slides use the brand background",
