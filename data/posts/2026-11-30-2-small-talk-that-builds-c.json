@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-01T01:00:00+00:00",
   "slides": [
     {
-      "body": "Two natural questions, one habit, and a smooth way into the meeting.",
-      "headline": "Small talk that builds client trust",
-      "role": "cover"
+      "headline": "Small talk that builds client trust"
     },
     {
-      "body": "“How was the trip in?” “What's keeping you busy these days?” Then listen, and follow up on one detail.",
-      "headline": "Two openers that invite a real answer",
-      "role": "body"
+      "headline": "Two openers that invite a real answer"
     },
     {
-      "body": "“Good to catch up. Shall we start with the timeline?” A short bridge keeps warmth and respects their time.",
-      "headline": "Bridge from small talk to the agenda",
-      "role": "body"
+      "headline": "Bridge from small talk to the agenda"
     },
     {
-      "body": "Business English for professionals in Seville, Madrid and Mexico City.",
-      "headline": "English that builds trust in the room",
-      "role": "cta"
+      "headline": "English that builds trust in the room"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "be_smalltalk",
   "warnings": [
     "no verified real photo available; slides use the brand background",
