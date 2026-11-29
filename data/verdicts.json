@@ -1,4 +1,521 @@
 {
+  "pixabay-10022697": {
+    "alt": "A desk at dusk with a lit brass lamp, a stack of handwritten papers and a red pen, books, a mug, and a small Christmas tree with lights by a window.",
+    "categories": [
+      "work",
+      "study",
+      "books",
+      "writing",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "office or classroom desk by a window",
+    "season": "winter",
+    "source_key": "pixabay-10022697",
+    "stage": "claude"
+  },
+  "pixabay-10022705": {
+    "alt": "A person in a knit sweater studies at a wooden desk by a window strung with fairy lights, surrounded by handwritten notes, highlighters, a steaming mug, and an open organic chemistry textbook.",
+    "categories": [
+      "people",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10022705",
+    "stage": "claude"
+  },
+  "pixabay-10174566": {
+    "alt": "A smiling woman with curly hair in a dark blazer gestures while speaking with a bespectacled man holding a tablet in a bright office with binders, plants, and a city view through the window.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office interior",
+    "season": "any",
+    "source_key": "pixabay-10174566",
+    "stage": "claude"
+  },
+  "pixabay-10174576": {
+    "alt": "Smiling students in orange-and-blue uniforms chat at desks in a bright classroom while a teacher stands near a bookshelf and whiteboard.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "classroom",
+    "season": "any",
+    "source_key": "pixabay-10174576",
+    "stage": "claude"
+  },
+  "pixabay-10209984": {
+    "alt": "A presenter and a co-presenter stand before a yellow whiteboard labeled LEADERSHIP and STRATEGY while a group of business professionals sits around tables with laptops and notebooks in a bright, modern meeting room.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern indoor conference room with a yellow wall displaying leadership and strategy diagrams",
+    "season": "any",
+    "source_key": "pixabay-10209984",
+    "stage": "claude"
+  },
+  "pixabay-10234773": {
+    "alt": "Six professionals meet around a light wood conference table in a bright office, with notebooks and a tablet in front of them while one woman points at the table.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "conference room",
+    "season": "any",
+    "source_key": "pixabay-10234773",
+    "stage": "claude"
+  },
+  "pixabay-10578787": {
+    "alt": "A young woman with curly hair sits on a wooden bench outdoors, writing with a pencil on a notepad, with green trees blurred in the background.",
+    "categories": [
+      "people",
+      "study",
+      "writing",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor bench in a park or plaza with trees in the background",
+    "season": "summer",
+    "source_key": "pixabay-10578787",
+    "stage": "claude"
+  },
+  "pixabay-10584246": {
+    "alt": "A black-and-white street photo of an older man in a cap and jacket, looking down beside a doorway, with a parked white car and a slatted metal gate behind him.",
+    "categories": [
+      "people",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10584246",
+    "stage": "claude"
+  },
+  "pixabay-1416607": {
+    "alt": "A tiled bridge with ornate railings crosses a canal at Seville's Plaza de España, framed by pink and purple flowers in the foreground and reflected in the water.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "spring",
+    "source_key": "pixabay-1416607",
+    "stage": "claude"
+  },
+  "pixabay-2593187": {
+    "alt": "An open book with printed pages lies on a marble table beside a blue notebook, lit by a lamp with a pleated fabric shade and a twisted metal base, with a wooden chair in the foreground.",
+    "categories": [
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2593187",
+    "stage": "claude"
+  },
+  "pixabay-2750431": {
+    "alt": "A narrow stone staircase alley in a Mexican hillside town, lined with bright teal, terracotta, and yellow walls, a red-domed church, and utility poles, with a view of pastel houses on the slopes beyond.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Guanajuato",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "narrow stepped alley (callejón) with a red-domed church and colorful colonial walls on a hillside town",
+    "season": "any",
+    "source_key": "pixabay-2750431",
+    "stage": "claude"
+  },
+  "pixabay-3025558": {
+    "alt": "A rose gold pen rests on a white marble-patterned journal labeled \"JOURNAL\" beside an open silver laptop on a white desk.",
+    "categories": [
+      "work",
+      "writing",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3025558",
+    "stage": "claude"
+  },
+  "pixabay-3176775": {
+    "alt": "A rose-gold pen rests on a lined notebook beside an open hardcover book with English printed text, all on a gray concrete surface.",
+    "categories": [
+      "books",
+      "writing",
+      "study",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3176775",
+    "stage": "claude"
+  },
+  "pixabay-3646684": {
+    "alt": "The illuminated glass-and-iron Palacio de Cristal in Madrid's Retiro Park is reflected in the lake at dusk, with small groups of people on the front steps.",
+    "categories": [
+      "architecture",
+      "nature",
+      "sunset",
+      "attractions",
+      "people",
+      "city"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio de Cristal, Parque del Retiro",
+    "season": "any",
+    "source_key": "pixabay-3646684",
+    "stage": "claude"
+  },
+  "pixabay-3888314": {
+    "alt": "The central tower of Seville's Plaza de España rises above the canal, with its blue-and-white azulejo tiled balustrades and benches in the foreground and green trees lining the water.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-3888314",
+    "stage": "claude"
+  },
+  "pixabay-3997040": {
+    "alt": "Rows of red-and-white Ecobici bikes sit at a Mexico City docking station beside a 30 km/h sign, with a red bus marked Centro Histórico behind them.",
+    "categories": [
+      "city",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.9,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Ecobici bike-share docking station on a street near a red Metrobús-style bus labeled Centro Histórico Downtown",
+    "season": "any",
+    "source_key": "pixabay-3997040",
+    "stage": "claude"
+  },
+  "pixabay-4357748": {
+    "alt": "A black-and-white street view of Madrid's Gran Vía, with pedestrians on the sidewalk, a curved white corner building with a domed tower, and a Dani Martínez theater billboard beside a Los Mostenses directional sign.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "events"
+    ],
+    "city": "Madrid",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Gran Vía, near Los Mostenses, with the Teatro Gran Vía billboard",
+    "season": "spring",
+    "source_key": "pixabay-4357748",
+    "stage": "claude"
+  },
+  "pixabay-4491416": {
+    "alt": "A close-up of a person's hand in a cream sweater writing with a blue pen in a spiral notebook, with reading glasses resting on the table.",
+    "categories": [
+      "people",
+      "study",
+      "writing",
+      "books",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4491416",
+    "stage": "claude"
+  },
+  "pixabay-4511613": {
+    "alt": "A woman in glasses, a plaid skirt, and a black top stands before a chalkboard covered with equations and a stack of books with chalk in a small dish at her feet.",
+    "categories": [
+      "people",
+      "classroom",
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "studio set with a chalkboard backdrop",
+    "season": "any",
+    "source_key": "pixabay-4511613",
+    "stage": "claude"
+  },
+  "pixabay-4850060": {
+    "alt": "A white cup of black coffee on a saucer sits beside a stack of hardcover books, one open, a blue folder, and a notebook with a pen on a dark desk, with a leafy plant behind.",
+    "categories": [
+      "books",
+      "study",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4850060",
+    "stage": "claude"
+  },
+  "pixabay-5737040": {
+    "alt": "The Plaza de España in Seville, Spain, with its brick Renaissance Revival palace, decorative blue-and-white tiled bench along the canal, lantern-lit walkways, and a Spanish flag flying under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-5737040",
+    "stage": "claude"
+  },
+  "pixabay-5906362": {
+    "alt": "A young woman with a ponytail, seen from behind, works at a table with a laptop showing a video call with several participants, plus notebooks and a phone on a colorful patterned tablecloth.",
+    "categories": [
+      "people",
+      "work",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5906362",
+    "stage": "claude"
+  },
+  "pixabay-6078679": {
+    "alt": "Three young people sit on concrete outdoor steps with a curved handrail and ivy wall, studying together on a laptop covered in stickers.",
+    "categories": [
+      "people",
+      "study",
+      "architecture",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor concrete stairway with curved metal handrail, likely a campus or public building",
+    "season": "autumn",
+    "source_key": "pixabay-6078679",
+    "stage": "claude"
+  },
+  "pixabay-8169401": {
+    "alt": "Visitors stroll along a paved park path toward a large brown steel replica of the Eiffel Tower, framed by cypress trees, lampposts, and flowerbeds under a clear blue sky.",
+    "categories": [
+      "attractions",
+      "architecture",
+      "nature",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "replica of the Eiffel Tower in a park with a tree-lined walkway",
+    "season": "summer",
+    "source_key": "pixabay-8169401",
+    "stage": "claude"
+  },
+  "unsplash-8Jw2WhafOOg": {
+    "alt": "Four people gather around a white table covered in papers, material swatches, and a laptop while reviewing documents together in a bright room with a window behind them.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room or studio with a white table",
+    "season": "any",
+    "source_key": "unsplash-8Jw2WhafOOg",
+    "stage": "claude"
+  },
   "unsplash-8eSrC43qdro": {
     "alt": "A hand holding a black gel pen writes handwritten notes in an open notebook beside a red book, with blurred potted plants on a windowsill in the background.",
     "categories": [
@@ -690,6 +1207,26 @@
     "place": "indoor awards event with American Hockey League (AHL) backdrop",
     "season": "any",
     "source_key": "wikimedia-149941470",
+    "stage": "claude"
+  },
+  "wikimedia-149941668": {
+    "alt": "A group of nine people in business-casual clothing pose on a stage with award certificates and a trophy in front of an AHL-branded backdrop at a Team Business Meetings event in Chicago, IL.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor awards stage at a Team Business Meetings event (AHL-branded backdrop)",
+    "season": "any",
+    "source_key": "wikimedia-149941668",
     "stage": "claude"
   },
   "wikimedia-149941703": {

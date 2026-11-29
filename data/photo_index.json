@@ -1,5 +1,136 @@
 {
   "photos": {
+    "pixabay-10174566": {
+      "alt": "A smiling woman with curly hair in a dark blazer gestures while speaking with a bespectacled man holding a tablet in a bright office with binders, plants, and a city view through the window.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "geralt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10174566",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "office interior",
+      "season": "any",
+      "url": "https://pixabay.com/get/g67f9a7b39931bdaa98cec9dd338d52f74c5c5e966d6b254b50144d4233fc156106fa52096c4102effde601059c91fc61978617feafae6d266cfee6604486c22d_1280.jpg",
+      "verified": true
+    },
+    "pixabay-10234773": {
+      "alt": "Six professionals meet around a light wood conference table in a bright office, with notebooks and a tablet in front of them while one woman points at the table.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "geralt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10234773",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "conference room",
+      "season": "any",
+      "url": "https://pixabay.com/get/g478cd1f729bc6b0525737a55298f291319c38d44c4a7d25fe1ca74f3df894733c2477e04533c5d7015f4f68179f63371cd1da2432326bced23f99150bf4059f7_1280.jpg",
+      "verified": true
+    },
+    "pixabay-1416607": {
+      "alt": "A tiled bridge with ornate railings crosses a canal at Seville's Plaza de España, framed by pink and purple flowers in the foreground and reflected in the water.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "MemoryCatcher / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-1416607",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "spring",
+      "url": "https://pixabay.com/get/g346508af84adea32a3d4fec2655bc75283ec92ba7939cd58e7f84ca44df31b5593fd1d1eec778f661fc9004427cfe87d5a3cf94f4cdf02514fa50ddf39ee0239_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3646684": {
+      "alt": "The illuminated glass-and-iron Palacio de Cristal in Madrid's Retiro Park is reflected in the lake at dusk, with small groups of people on the front steps.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "nature",
+        "sunset",
+        "attractions",
+        "people",
+        "city"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "9624038 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3646684",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Palacio de Cristal, Parque del Retiro",
+      "season": "any",
+      "url": "https://pixabay.com/get/ge36165abe98926422e02079529258d81966de318743c3bfaa5c941c81f1fe5d11a1a9be5e32222bc8cbdba7f8d87339f31505a0537aba6f03b4b8192b866636c_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3888314": {
+      "alt": "The central tower of Seville's Plaza de España rises above the canal, with its blue-and-white azulejo tiled balustrades and benches in the foreground and green trees lining the water.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "MrsBrown / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3888314",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://pixabay.com/get/g741d80630f5b1088526b583653758979c57432e8a331c51f52553b9f11a2550701fe712b0c706995cf95e97db19a4acaf68d9629ae754428f46e249c9415f14e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5737040": {
+      "alt": "The Plaza de España in Seville, Spain, with its brick Renaissance Revival palace, decorative blue-and-white tiled bench along the canal, lantern-lit walkways, and a Spanish flag flying under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Alcantrez / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-5737040",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://pixabay.com/get/gcd2d62b106fc03704186c68f45c152f31926582b6065ca6533de6af3e4e2c45763f1648a1c88680a6a018b30b01528a8164c01462acbc6175c6d28a2b07fcf4b_1280.jpg",
+      "verified": true
+    },
     "unsplash-L0MTvo-s5TU": {
       "alt": "A blue-and-white azulejo ceramic urn in the foreground frames the brick Renaissance Revival tower of Seville's Plaza de España under a partly cloudy sky, with a few people walking near the arches.",
       "attribution_required": false,
