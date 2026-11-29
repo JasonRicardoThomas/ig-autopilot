@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-01T14:30:00+00:00",
   "slides": [
     {
-      "body": "A free online test. No sign-up needed to start.",
-      "headline": "Your Business English level in 15 minutes",
-      "role": "cover"
+      "headline": "Your Business English level in 15 minutes"
     },
     {
-      "body": "Grammar, vocabulary and reading together show how you actually use English at work, not just what you remember from school.",
-      "headline": "Three skills, one short test",
-      "role": "body"
+      "headline": "Three skills, one short test"
     },
     {
-      "body": "A1 to C2 is the international scale. At B2, you can usually follow meetings and make your point clearly.",
-      "headline": "You get a CEFR level",
-      "role": "body"
+      "headline": "You get a CEFR level"
     },
     {
-      "body": "Your result comes with what to practise next, so you focus on the right things instead of guessing.",
-      "headline": "And clear next steps",
-      "role": "body"
+      "headline": "And clear next steps"
     },
     {
-      "body": "We talk through your result and what you need English for in your day-to-day work.",
-      "headline": "Then, a free chat",
-      "role": "cta"
+      "headline": "Then, a free chat"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "lt_find",
   "warnings": [
     "no verified real photo available; slides use the brand background",
