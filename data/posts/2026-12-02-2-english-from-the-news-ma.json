@@ -1,0 +1,69 @@
+{
+  "alt_text": "Colleagues in a bright modern conference room shake hands across a long wooden table while others review papers and use a laptop, with a wall screen showing charts behind them. in Centro Histórico, Mexico City. Text on the image: English from the news: markets and AI worries",
+  "attempts": 0,
+  "caption": "Market headlines have their own English. Today's story: share prices dropped in the US as investors worried more about AI. Three useful words:\n• sell-off: a period of heavy selling. \"There was a tech sell-off.\"\n• jitters: nervous feelings. \"Market jitters affected prices.\"\n• slide (slid): to fall steadily. \"Shares slid this morning.\" Grammar: headlines use the present simple for recent events (\"Shares fall\"). In conversation, switch to the present perfect: \"Shares have fallen today.\" Try it: choose a headline from today and say it again as you would in a meeting. Story: BBC News\n\n#englishvocabulary #aprenderingles #englishgrammar #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-02-2-english-from-the-news-ma/cover.jpg",
+  "created": "2026-11-29T21:03:09.921432+00:00",
+  "date": "2026-12-02",
+  "headline": "English from the news: markets and AI worries",
+  "id": "2026-12-02-2-english-from-the-news-ma",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_8366bafb9d",
+    "live": "news",
+    "points": [
+      "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "US stocks fall further as fears over AI intensify"
+  },
+  "location_id": null,
+  "location_name": "Centro Histórico, Mexico City",
+  "media": [
+    "posts/2026-12-02-2-english-from-the-news-ma/reel.mp4",
+    "posts/2026-12-02-2-english-from-the-news-ma/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-10222194",
+  "photo_credit": "ZaidAysh_Graphix / Pixabay",
+  "pillar": "news_english",
+  "place": "centro_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-03T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Three useful words and one grammar point from this week's tech-market story.",
+      "headline": "Read market news like a native",
+      "role": "cover"
+    },
+    {
+      "body": "Share prices dropped in the US as investors grew more worried about artificial intelligence.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "Sell-off: heavy selling, 'a tech sell-off'. Jitters: nervousness, 'market jitters'. Slid: fell steadily, 'Shares slid.'",
+      "headline": "Three words reporters use",
+      "role": "body"
+    },
+    {
+      "body": "Headlines use the present for recent events: 'Shares fall.' In conversation: 'Shares have fallen today.'",
+      "headline": "Grammar: headlines use present tense",
+      "role": "body"
+    },
+    {
+      "body": "Practical Business English for professionals in Mexico City, built around the topics you actually discuss at work.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_8366bafb9d",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
