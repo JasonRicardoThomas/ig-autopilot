@@ -20,6 +20,27 @@
       "url": "https://pixabay.com/get/g67f9a7b39931bdaa98cec9dd338d52f74c5c5e966d6b254b50144d4233fc156106fa52096c4102effde601059c91fc61978617feafae6d266cfee6604486c22d_1280.jpg",
       "verified": true
     },
+    "pixabay-10219130": {
+      "alt": "A woman in a white shirt stretches with her arms overhead at a glass desk beside a open laptop and notebook, with white binders on shelves behind her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "geralt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10219130",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "office interior",
+      "season": "any",
+      "url": "https://pixabay.com/get/g3d46b889520199ba3425fd5f400bcb5b7ffca1c7cb0f27ec44e664fe6a3ee0ed23be894eaba19aeaf27ed3f881daadd2d5494d3c3cc4edba39eb7fd8ffd74493_1280.jpg",
+      "verified": true
+    },
     "pixabay-10222194": {
       "alt": "Colleagues in a bright modern conference room shake hands across a long wooden table while others review papers and use a laptop, with a wall screen showing charts behind them.",
       "attribution_required": false,
@@ -204,6 +225,90 @@
       "url": "https://pixabay.com/get/g8d91c9e45768a08ed0cc62012f35b66cfb99e2137079d6dd02be793164d7bba5373c598432fe9e72df500dc98b18137db9ccd894b9a814f1e3270dd732375f27_1280.jpg",
       "verified": true
     },
+    "pixabay-19148": {
+      "alt": "A short-haired woman with red lipstick wears a black top and a white polka-dot blouse while talking on a mobile phone against a plain white background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "PublicDomainPictures / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-19148",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "plain white studio backdrop, no location visible",
+      "season": "any",
+      "url": "https://pixabay.com/get/gd21dc8903034ff4c996e67dd17b9b79631e55930d46faead9ea724f05262772b6bcc78e2fbb0c2402de2a8b9ef90e552_1280.jpg",
+      "verified": true
+    },
+    "pixabay-19156": {
+      "alt": "A short-haired woman in red-framed glasses and a polka-dot blouse yawns widely while holding a tall stack of colorful binders full of papers against a white studio background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "PublicDomainPictures / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-19156",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gbdd2bc87a44a4c7f615a604a8697bb971adcfce6733ba7f8114b9965f72367f093f36ca629b401a25ae52727632a6425_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2245807": {
+      "alt": "People study and work with laptops and books at long wooden desks under green banker's lamps in a library reading room, with shelves of books blurred in the background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "books",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "doctor-a / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2245807",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "library reading room with long wooden desks and green banker's lamps",
+      "season": "any",
+      "url": "https://pixabay.com/get/g96c1c017e55093709c7eb2722505a0a894824e7884848d30ad9028a04b27d769ee48fd459d47bef58c26d6fc42700ffe92314a04b1effa037e0e84ea90e6491b_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2569404": {
+      "alt": "A woman with long wavy hair works on a silver laptop at a wooden table by a bright cafe window, next to a coffee cup, an orange external hard drive, and a gray backpack.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "StockSnap / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2569404",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g48d6de6dedf01f4df6ce324257cdd0496ba60896e8a2f8269b5783fc235ec35ac6154a2e2184e04af12f57b0103b0103cf21b7302e4b2aecfa8a2307f6225f4d_1280.jpg",
+      "verified": true
+    },
     "pixabay-2583442": {
       "alt": "A woman in a denim jacket sits at a window counter in a bright café, holding a white coffee cup while working on a laptop beside a teapot and a backpack.",
       "attribution_required": false,
@@ -242,6 +347,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g349ec665f1884d1fde803d835a62ce02203b705775fc4842d2914d618ea738ab32f10b08bdbbc3791040655e6c1a17ca6c8700545c13948cce82c75323e58aa9_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3362687": {
+      "alt": "Two young girls in pink leotards and ballet shoes practice in a bright studio with wooden and white barres and framed ballet performance photos on the wall.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture",
+        "classroom"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "sobima / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3362687",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "ballet studio with barre and mirrored wall posters",
+      "season": "any",
+      "url": "https://pixabay.com/get/g8df77e5b0c603f031e051c45dd1375efaa48165e088b42918da03747325081e69802f090ebe2e6a732774b1a5ae0e956725365d24f512f8ed3b2f3b83fe58553_1280.jpg",
       "verified": true
     },
     "pixabay-3646684": {
@@ -307,6 +433,45 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gee1d6f3bde48282c77d94146dc06af86ab875546b8143ea17053e98efca4fb7d32a3c4b9e88b51e4de70b5907c076b76bff0200f50d494540e50c59e528a3d26_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5321358": {
+      "alt": "A smiling woman in glasses and a white button-up shirt with a black skirt holds a black folder while talking on a smartphone against a plain white background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "outsideclick / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5321358",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "plain white studio backdrop",
+      "season": "any",
+      "url": "https://pixabay.com/get/g47fbb678e9041b332ee151452b9a94fedaa631bade58610a080588e25d2552c20888ab01b1a6800d8ad318853ee17e495889f9da089e3b1fd07bde28558d13f9_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5352231": {
+      "alt": "A ballet dancer in a black dress and pointe shoes holds a wooden barre while extending one leg high and raising an arm in a studio with a plain white background.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "sobima / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5352231",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "ballet studio with barre against a plain white backdrop",
+      "season": "any",
+      "url": "https://pixabay.com/get/g0a7eafc0b139c26fb10005f517d1bb26545ab5cca1f99ce6119a052de96b8becc7ab8aa2e896d18683db52973c19fdba7c31a51c0e9d27c873d68a71711b0989_1280.jpg",
       "verified": true
     },
     "pixabay-563800": {
@@ -389,6 +554,27 @@
       "url": "https://pixabay.com/get/g06e4f9780379dddb23605f78bff389c8c296542327a2f5f5a5aa970f4f7b9fb9066c77943e84dea8cd4da11e3cf29775c37c36c97be66762862e0e3278602c04_1280.jpg",
       "verified": true
     },
+    "pixabay-791942": {
+      "alt": "Several people sit at tables in a dimly lit cafe with whitewashed brick walls, industrial pendant lights, and a large arched window with a grid of panes.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "architecture"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "kaboompics / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-791942",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "cafe interior with exposed brick walls, an arched window, and industrial pendant lights",
+      "season": "any",
+      "url": "https://pixabay.com/get/gf01222734b8237c888ce73f8b1a372cfe04f84fb3cd3f7433b1d344155411523e1fa9ca5fb2453da0263ceb0a83dcfc686b750c7edaad20b92632fb8f21dbf8a_1280.jpg",
+      "verified": true
+    },
     "pixabay-8342636": {
       "alt": "A cup of black coffee on a blue-and-white patterned saucer, surrounded by roasted coffee beans on a white plate.",
       "attribution_required": false,
@@ -426,6 +612,66 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb840a8ff2a75cfdaf68f02eb57b28295836ea7b6081dcc38717b08e01a477b3fa671dfa6ed69836d4e3eb16e0693d34f78823d04b1adbabd1407ea55ca3e2ff6_1280.jpg",
+      "verified": true
+    },
+    "unsplash--fzDMsg9_Yc": {
+      "alt": "A bearded man in a backwards black cap and dark t-shirt talks on a phone while looking at a screen at an office desk.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Jonathan Borba / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash--fzDMsg9_Yc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1661983228411-177afaa8f01c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash--isGP1KYQnU": {
+      "alt": "A tattooed man in a light knit sweater holds up a smartphone in warm, backlit indoor light near a wooden surface, with blurred windows behind him.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Alexander Jawfox / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash--isGP1KYQnU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1702557284144-65456839581c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-03wFmOPaTMA": {
+      "alt": "A woman with long brown hair in a white blouse types on a laptop at an indoor desk, with no visible location clues.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Ellie Ellien / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-03wFmOPaTMA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1601097874965-f940d4f012b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8c3R1ZGVudCUyMHN0dWR5aW5nJTIwbGFwdG9wfGVufDB8MXx8fDE3OTYwODI2ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-0BYro12S36w": {
@@ -468,6 +714,26 @@
       "url": "https://images.unsplash.com/photo-1604881991405-b273c7a4386a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-5I263mnTkPc": {
+      "alt": "A woman with glasses in a red patterned dress works on a laptop at a glass dining table in a bright, minimalist apartment with a white sofa and an abstract painting.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Aleksei Zhivilov / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-5I263mnTkPc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "modern apartment living room with a dining table",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1743865319740-32121cae5959?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-AT5vuPoi8vc": {
       "alt": "A glowing white neon handshake sign mounted in a clear acrylic box on a dark wall, lit by recessed ceiling spotlights.",
       "attribution_required": false,
@@ -485,6 +751,26 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1496115965489-21be7e6e59a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8aGFuZHNoYWtlJTIwYnVzaW5lc3N8ZW58MHwxfHx8MTc5NTk4NTcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Cnm1FgMIUHA": {
+      "alt": "A man in a mustard-yellow shirt sits with his head bowed at a wooden table in a dimly lit cafe, with green foliage visible through the window behind him.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Marthinus Howay / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Cnm1FgMIUHA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor cafe with metal chairs and wooden tables",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1642165004304-7d5514a88a13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5NjA4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-EtyBBUByPSQ": {
@@ -551,6 +837,27 @@
       "url": "https://images.unsplash.com/photo-1658096719610-93a52614c495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-O4nTgxWr5Sc": {
+      "alt": "A woman with her hair in a bun and a red scrunchie works on a laptop at a wooden desk beside a potted plant, a mug, and a notebook, under a framed black-and-white mountain photo.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Jan Baborák / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-O4nTgxWr5Sc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1581668181500-08c6a6e006f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-QsusPXj3f54": {
       "alt": "Visitors stroll across the tiled plaza in front of the ornate brick Renaissance Revival arcades and towers of Seville's Plaza de España under a clear blue sky.",
       "attribution_required": false,
@@ -573,6 +880,26 @@
       "url": "https://images.unsplash.com/photo-1704825466346-3cdb6be7727d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-Vd24YgaQ-hk": {
+      "alt": "A woman with long blonde hair works at a computer desk in a modern open-plan office, with a blue block wall, potted plants, and a pink tumbler on the desk.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "nrd / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Vd24YgaQ-hk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1720139291006-585bc5d18b3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5NjA4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-WDg7DlQmfhg": {
       "alt": "An open blank notebook, a closed-screen laptop, and a glass of water sit on a light wooden desk in a bright room near a window.",
       "attribution_required": false,
@@ -593,6 +920,26 @@
       "place": "indoor desk by a window",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1554325139-bbd006cd3e5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8b3BlbiUyMGJvb2slMjBkZXNrfGVufDB8MXx8fDE3OTQ4OTc2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-WkGgzJ6D7X4": {
+      "alt": "A man in a navy double-breasted suit and striped tie takes a phone call while walking through an indoor space lit by woven pendant lamps, with a tree-silhouette mural behind him.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Praise Judah / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-WkGgzJ6D7X4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor restaurant or hotel lounge with woven pendant lamps and a tree-silhouette wall mural",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1763739530599-44d1f6369a32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Y5bvRlcCx8k": {
@@ -759,6 +1106,83 @@
       "url": "https://images.unsplash.com/photo-1579389083046-e3df9c2b3325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8YnVzaW5lc3MlMjBtZWV0aW5nJTIwcHJvZmVzc2lvbmFsc3xlbnwwfDF8fHwxNzk0ODk3NTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-psXNymQI7Pk": {
+      "alt": "Two people work at laptops and monitors in a bright office, with paper airplanes hanging from the ceiling above them.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Compagnons / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-psXNymQI7Pk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "office workspace with hanging paper airplane decorations",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1629904888132-038af9df34ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-qV0uZSffBb4": {
+      "alt": "A smiling woman in glasses and a white blazer sits across a table from a visitor, with brochures and a pen in a bright, minimal office with white cabinets.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Alexander Mass / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-qV0uZSffBb4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1733685372632-a611004ae5b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-qa1wvrlWCio": {
+      "alt": "A woman with a hair bun in a dark t-shirt and black leggings stretches sideways on a blue yoga mat in a bright room, with a laptop playing a yoga video on the wood floor behind her.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kari Shea / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-qa1wvrlWCio",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor home space with wood floor and a yoga mat",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1586439496903-c96e9f18f212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8b25saW5lJTIwY2xhc3MlMjBoZWFkcGhvbmVzfGVufDB8MXx8fDE3OTYwODI3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-qgzr0k-VYQE": {
+      "alt": "A man in a white t-shirt and beige trousers sits barefoot on the floor of a hotel room, holding a red telephone beside an orange lacquered desk, a lamp, and a framed dog portrait.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Antonio Araujo / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-qgzr0k-VYQE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1731336251044-92beac562bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-rRWiVQzLm7k": {
       "alt": "A woman with her hair in a bun, seen from behind in a dark green shirt, talks with a man in a gray t-shirt beside a whiteboard in a warmly lit indoor workspace, with a plastic cup with a red straw on the table.",
       "attribution_required": false,
@@ -823,6 +1247,87 @@
       "url": "https://images.unsplash.com/photo-1571081334408-45c7a65ffc23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-wKtu9VLr5JM": {
+      "alt": "A smiling woman with curly hair and glasses, wearing a blue long-sleeved top and a heart pendant necklace, sits at a round white table in a bright room while talking with someone across from her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Christina @ wocintechchat.com M / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-wKtu9VLr5JM",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1573497620166-aef748c8c792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "wikimedia-100898012": {
+      "alt": "People study and work at desks separated by red partitions in a bright, open-plan indoor space with a staircase and a potted plant.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/w/index.php?title=User:D00264450&amp;action=edit / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-100898012",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "open-plan study or coworking space with red partitions",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Study_Areas_on_3rd_Floor_at_the_HCC.jpg/1920px-Study_Areas_on_3rd_Floor_at_the_HCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-156815879": {
+      "alt": "A blonde woman in glasses and a dark jacket talks across a glass table with a pen and a printed document while a gray-haired woman, seen from behind, sits opposite in what looks like an office meeting or interview.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "amtec_photos / Wikimedia Commons (CC BY-SA 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-156815879",
+      "license": "CC BY-SA 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Woman_on_a_Job_Interview_-_38826218972.jpg/1920px-Woman_on_a_Job_Interview_-_38826218972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-156815882": {
+      "alt": "A smiling young woman with glasses and blonde hair holds papers across a glass table from an older woman with gray hair, seen from behind, in a bright office or meeting room with green and white walls.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "amtec_photos / Wikimedia Commons (CC BY-SA 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-156815882",
+      "license": "CC BY-SA 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Woman_on_a_Job_Interview_-_23992122197.jpg/1920px-Woman_on_a_Job_Interview_-_23992122197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-185815500": {
       "alt": "Visitors row a small boat along the canal at Seville's Plaza de España, past the tiled bridge and ornate brick regionalist buildings under a clear blue sky.",
       "attribution_required": true,
@@ -867,6 +1372,51 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Cheerful_woman_smiling_and_making_gestures_with_her_hands_while_talking_on_a_video_call_on_her_laptop.jpg/1920px-Cheerful_woman_smiling_and_making_gestures_with_her_hands_while_talking_on_a_video_call_on_her_laptop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-186269466": {
+      "alt": "A woman with curly blonde hair in a dark blazer writes in a notebook beside a open laptop on a white desk, with a red apple, books, and a framed photo nearby in a bright room.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186269466",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Professional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg/1920px-Professional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-189825795": {
+      "alt": "A smiling woman with curly blonde hair in a grey blazer holds a white mug while working on a laptop at a wooden desk with a notebook, croissant, pastry, and stacked books near a window.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "food",
+        "work",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-189825795",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor home or office workspace",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Elderly_woman_sitting_at_her_office_table_and_holding_a_cup_of_coffee_while_working_on_her_laptop._Croissant_and_a_donut_on_the_trays_next_to_her.jpg/1920px-Elderly_woman_sitting_at_her_office_table_and_holding_a_cup_of_coffee_while_working_on_her_laptop._Croissant_and_a_donut_on_the_trays_next_to_her.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-192387490": {
       "alt": "A smiling woman with long dark hair gestures while video chatting on a silver laptop at a wooden table in a cozy, book-lined room with a bowl of oranges nearby.",
       "attribution_required": true,
@@ -906,6 +1456,50 @@
       "place": "wooden cabin interior with a window desk",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Happy_woman_enjoying_video_call_inside_cabin_with_laptop_and_coffee_cup.jpg/1920px-Happy_woman_enjoying_video_call_inside_cabin_with_laptop_and_coffee_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-193126446": {
+      "alt": "A woman in a dark pinstriped blazer and beige blouse types on a silver laptop, with no visible location clues.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-193126446",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Woman_working_on_laptop_indoors_in_a_modern_office.jpg/1920px-Woman_working_on_laptop_indoors_in_a_modern_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-194137060": {
+      "alt": "A woman with curly hair holds her glasses and a pen while working on a laptop at a wooden desk beside a yellow book, a glass of water, and a vase of red tulips.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-194137060",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Woman_reading_and_working_on_laptop_at_home.jpg/1920px-Woman_reading_and_working_on_laptop_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-200472104": {
@@ -991,6 +1585,26 @@
       "place": null,
       "season": "any",
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Laptop_and_girl_biting_pencil-pixabay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "verified": true
+    },
+    "wikimedia-78488509": {
+      "alt": "Several people work on laptops at wooden cable-spool tables with white modern chairs in a bright open-plan coworking space with exposed ceilings and hexagonal wood wall panels.",
+      "attribution_required": true,
+      "categories": [
+        "work",
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/w/index.php?title=User:MyOfficePanama&amp;action / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-78488509",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "coworking space with wooden cable-spool tables and modern chairs",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/My_Office_Panama_Coworking_Space.jpg/1920px-My_Office_Panama_Coworking_Space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     }
   }
