@@ -25,32 +25,22 @@
   "scheduled_for": "2026-12-02T14:30:00+00:00",
   "slides": [
     {
-      "body": "Three phrases and four words for sounding clear and confident in English.",
-      "headline": "Talking about AI tools at work",
-      "role": "cover"
+      "headline": "Talking about AI tools at work"
     },
     {
-      "body": "“I use it to draft, not to decide.” Then add: “It saves me time on summarising reports.”",
-      "headline": "Say what AI does for you",
-      "role": "body"
+      "headline": "Say what AI does for you"
     },
     {
-      "body": "“We still double-check the output.” Useful with clients and managers: it signals good judgement, not fear of the tool.",
-      "headline": "Show that people stay in charge",
-      "role": "body"
+      "headline": "Show that people stay in charge"
     },
     {
-      "body": "Prompt: the instruction you give. Draft: a first version. Workflow: the steps of a task. Automate: let a tool do it.",
-      "headline": "Four words you will need",
-      "role": "body"
+      "headline": "Four words you will need"
     },
     {
-      "body": "Rehearse how you describe your own workflow in a Business English session built around your work.",
-      "headline": "Practise it in your own context",
-      "role": "cta"
+      "headline": "Practise it in your own context"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "tr_ai_work",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
