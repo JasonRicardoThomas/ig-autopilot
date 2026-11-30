@@ -1,8 +1,9 @@
 {
   "alt_text": "Six professionals meet around a light wood conference table in a bright office, with notebooks and a tablet in front of them while one woman points at the table. in Gran Vía, Madrid. Text on the image: End a call without sounding rude",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Ending a call is where many fluent professionals suddenly sound abrupt. \"I have to go\" or \"Okay, bye\" is accurate, but in English it can feel like you are leaving the person behind. A smoother close usually does one or two of these things: 1. Respects their time: \"I'll let you get back to your day.\"\n2. Names the next step: \"Let's pick this up on Monday.\"\n3. Shows appreciation: \"Thanks, that was really helpful.\"\n4. Signs off lightly: \"Speak soon.\" Why it works: the last sentence is the one people remember. It tells them the call mattered and that the relationship continues. Try combining two: \"Thanks, that was really helpful. Let's pick this up on Monday.\" It works with a client in Madrid or a team across time zones.\n\n#aprenderingles #englishtips #learnenglish #madrid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-03-0-end-a-call-without-sound/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-03-0-end-a-call-without-sound/cover.jpg",
   "created": "2026-11-29T21:03:43.748185+00:00",
   "date": "2026-12-03",
   "headline": "End a call without sounding rude",
@@ -14,11 +15,16 @@
     "posts/2026-12-03-0-end-a-call-without-sound/reel.mp4",
     "posts/2026-12-03-0-end-a-call-without-sound/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-03-0-end-a-call-without-sound/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-03-0-end-a-call-without-sound/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10234773",
   "photo_credit": "geralt / Pixabay",
   "pillar": "high_impact",
   "place": "granvia_madrid",
+  "published_at": "2026-11-30T11:11:14.853689+00:00",
   "region": "madrid",
   "scheduled_for": "2026-12-03T14:30:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "The ending is part of the message"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_ending_calls",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
