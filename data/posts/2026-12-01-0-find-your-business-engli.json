@@ -1,8 +1,9 @@
 {
   "alt_text": "Photo in Paseo de la Reforma, Mexico City. Text on the image: Find your Business English level in 15 minutes",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Many professionals in Mexico City say their English is \"intermediate\" and leave it there. The word is too broad to plan anything around. A CEFR level is more useful. It places you on a shared scale from A1 to C2, so you know what you can already do and what comes next. A level is also not one number for everything. Reading an email is often easier than leading a call, and a good result shows that gap. The 15-minute test is free, online, and you can start without signing up. It covers grammar, vocabulary and reading, and gives you a level with practical next steps. After that, we can talk it through together in a free chat.\n\n#cefr #nivelingles #englishlevel #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-01-0-find-your-business-engli/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-0-find-your-business-engli/cover.jpg",
   "created": "2026-11-29T19:36:33.159251+00:00",
   "date": "2026-12-01",
   "headline": "Find your Business English level in 15 minutes",
@@ -14,11 +15,16 @@
     "posts/2026-12-01-0-find-your-business-engli/reel.mp4",
     "posts/2026-12-01-0-find-your-business-engli/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-0-find-your-business-engli/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-0-find-your-business-engli/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "level_test",
   "place": "reforma_cdmx",
+  "published_at": "2026-11-30T03:27:40.703837+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-01T14:30:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Then, a free chat"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "lt_find",
   "warnings": [
     "no verified real photo available; slides use the brand background",
