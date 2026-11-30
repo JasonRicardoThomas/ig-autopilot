@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-02T19:00:00+00:00",
   "slides": [
     {
-      "body": "Three moves for when a client says, 'That's too expensive.'",
-      "headline": "Handling the price objection in English",
-      "role": "cover"
+      "headline": "Handling the price objection in English"
     },
     {
-      "body": "Say: 'I understand, it's an important investment.' Agreeing with the feeling keeps the conversation open.",
-      "headline": "Acknowledge it, don't argue",
-      "role": "body"
+      "headline": "Acknowledge it, don't argue"
     },
     {
-      "body": "Try: 'Let's look at what it saves you, not only what it costs.' Then name one concrete result.",
-      "headline": "Compare cost with value",
-      "role": "body"
+      "headline": "Compare cost with value"
     },
     {
-      "body": "Ask: 'What budget did you have in mind?' Then offer options: 'We could adjust the scope.' No discount needed.",
-      "headline": "Ask, then offer options",
-      "role": "body"
+      "headline": "Ask, then offer options"
     },
     {
-      "body": "Business English for sales professionals, built around your real client conversations.",
-      "headline": "Practise sales English with us",
-      "role": "cta"
+      "headline": "Practise sales English with us"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "sec_sales_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
