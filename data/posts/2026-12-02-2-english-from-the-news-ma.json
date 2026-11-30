@@ -9,16 +9,7 @@
   "id": "2026-12-02-2-english-from-the-news-ma",
   "kind": "reel",
   "live_topic": {
-    "id": "news_8366bafb9d",
-    "live": "news",
-    "points": [
-      "All three main US indexes were down in early trading, with the tech-dominated Nasdaq down almost 4%."
-    ],
-    "source": {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss"
-    },
-    "title": "US stocks fall further as fears over AI intensify"
+    "id": "news_8366bafb9d"
   },
   "location_id": null,
   "location_name": "Centro Histórico, Mexico City",
@@ -35,32 +26,22 @@
   "scheduled_for": "2026-12-03T01:00:00+00:00",
   "slides": [
     {
-      "body": "Three useful words and one grammar point from this week's tech-market story.",
-      "headline": "Read market news like a native",
-      "role": "cover"
+      "headline": "Read market news like a native"
     },
     {
-      "body": "Share prices dropped in the US as investors grew more worried about artificial intelligence.",
-      "headline": "The story in one sentence",
-      "role": "body"
+      "headline": "The story in one sentence"
     },
     {
-      "body": "Sell-off: heavy selling, 'a tech sell-off'. Jitters: nervousness, 'market jitters'. Slid: fell steadily, 'Shares slid.'",
-      "headline": "Three words reporters use",
-      "role": "body"
+      "headline": "Three words reporters use"
     },
     {
-      "body": "Headlines use the present for recent events: 'Shares fall.' In conversation: 'Shares have fallen today.'",
-      "headline": "Grammar: headlines use present tense",
-      "role": "body"
+      "headline": "Grammar: headlines use present tense"
     },
     {
-      "body": "Practical Business English for professionals in Mexico City, built around the topics you actually discuss at work.",
-      "headline": "Learn English from real news",
-      "role": "cta"
+      "headline": "Learn English from real news"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "news_8366bafb9d",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
