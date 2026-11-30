@@ -1,6 +1,6 @@
 {
   "alt_text": "A smiling woman with curly hair in a dark blazer gestures while speaking with a bespectacled man holding a tablet in a bright office with binders, plants, and a city view through the window. in Bosque de Chapultepec. Text on the image: Talking about AI at work in English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "AI tools are now part of everyday work conversations, from team meetings in Mexico City to calls with international clients. The English you need is simpler than it seems. Start with your role: “I use it to draft, not to decide.” Add the benefit: “It saves me time on…” and finish with responsibility: “We still double-check the output.” That structure sounds balanced and professional. Then build your vocabulary: a prompt is the instruction you give a tool, a draft is a first version, a workflow is the sequence of steps in a task, and to automate is to let a tool do it for you. Try it with your own tasks: “I automate the first draft of our weekly report.” Say it aloud once or twice. It is the best way to make it yours.\n\n#trending #englishvocabulary #businessenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-11-29T21:02:16.303436+00:00",
   "date": "2026-12-02",
@@ -16,11 +16,19 @@
     "posts/2026-12-02-0-talking-about-ai-at-work/slide_4.jpg",
     "posts/2026-12-02-0-talking-about-ai-at-work/slide_5.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-0-talking-about-ai-at-work/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-0-talking-about-ai-at-work/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-0-talking-about-ai-at-work/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-0-talking-about-ai-at-work/slide_4.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-0-talking-about-ai-at-work/slide_5.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10174566",
   "photo_credit": "geralt / Pixabay",
   "pillar": "trending",
   "place": "chapultepec_cdmx",
+  "published_at": "2026-11-30T07:19:36.408824+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-02T14:30:00+00:00",
   "slides": [
@@ -40,7 +48,7 @@
       "headline": "Practise it in your own context"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_ai_work",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
