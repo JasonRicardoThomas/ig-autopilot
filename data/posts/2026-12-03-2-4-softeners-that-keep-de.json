@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-04T01:00:00+00:00",
   "slides": [
     {
-      "body": "Negotiation English that stays firm without closing the door.",
-      "headline": "4 softeners that keep deals alive",
-      "role": "cover"
+      "headline": "4 softeners that keep deals alive"
     },
     {
-      "body": "Offer: \"We'd be open to a longer payment term.\" Ask: \"Would it be possible to move delivery to May?\"",
-      "headline": "Offer and ask without pressure",
-      "role": "body"
+      "headline": "Offer and ask without pressure"
     },
     {
-      "body": "\"If we could commit to a two-year term, we'd be able to hold the price.\" Condition first, benefit second.",
-      "headline": "Trade, don't demand",
-      "role": "body"
+      "headline": "Trade, don't demand"
     },
     {
-      "body": "\"That might be difficult, but we could look at…\" Name the obstacle, then steer towards what is possible.",
-      "headline": "Say no without ending the talk",
-      "role": "body"
+      "headline": "Say no without ending the talk"
     },
     {
-      "body": "Bring a real deal. We'll rehearse the language together, step by step.",
-      "headline": "Practise your next negotiation",
-      "role": "cta"
+      "headline": "Practise your next negotiation"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "be_negotiate",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
