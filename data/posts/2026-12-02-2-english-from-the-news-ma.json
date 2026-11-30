@@ -1,8 +1,9 @@
 {
   "alt_text": "Colleagues in a bright modern conference room shake hands across a long wooden table while others review papers and use a laptop, with a wall screen showing charts behind them. in Centro Histórico, Mexico City. Text on the image: English from the news: markets and AI worries",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Market headlines have their own English. Today's story: share prices dropped in the US as investors worried more about AI. Three useful words:\n• sell-off: a period of heavy selling. \"There was a tech sell-off.\"\n• jitters: nervous feelings. \"Market jitters affected prices.\"\n• slide (slid): to fall steadily. \"Shares slid this morning.\" Grammar: headlines use the present simple for recent events (\"Shares fall\"). In conversation, switch to the present perfect: \"Shares have fallen today.\" Try it: choose a headline from today and say it again as you would in a meeting. Story: BBC News\n\n#englishvocabulary #aprenderingles #englishgrammar #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-02-2-english-from-the-news-ma/cover.jpg",
+  "cover_url": "https://raw.githubusercontent.com/JasonRicardoThomas/ig-autopilot/media/posts/2026-12-02-2-english-from-the-news-ma/cover.jpg",
   "created": "2026-11-29T21:03:09.921432+00:00",
   "date": "2026-12-02",
   "headline": "English from the news: markets and AI worries",
@@ -17,11 +18,16 @@
     "posts/2026-12-02-2-english-from-the-news-ma/reel.mp4",
     "posts/2026-12-02-2-english-from-the-news-ma/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-2-english-from-the-news-ma/reel.mp4",
+    "https://raw.githubusercontent.com/JasonRicardoThomas/ig-autopilot/media/posts/2026-12-02-2-english-from-the-news-ma/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10222194",
   "photo_credit": "ZaidAysh_Graphix / Pixabay",
   "pillar": "news_english",
   "place": "centro_cdmx",
+  "published_at": "2026-11-30T09:53:47.515306+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-03T01:00:00+00:00",
   "slides": [
@@ -41,7 +47,7 @@
       "headline": "Learn English from real news"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_8366bafb9d",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
