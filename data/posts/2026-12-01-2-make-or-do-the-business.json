@@ -1,8 +1,9 @@
 {
   "alt_text": "Photo in Paseo de Pereda, Santander. Text on the image: Make or do? The Business English fix",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Make or do? Even advanced speakers hesitate, because the verbs often look interchangeable. A useful rule of thumb: make is for creating a result (a decision, a call, a proposal, progress, money). Do is for carrying out work or an activity (business, research, your best). So: \"We need to make a decision by Friday.\" Not: \"We need to do a decision.\" And: \"I'll do my best.\" Not: \"I'll make my best.\" A few phrases are worth memorising as blocks: do business with a client, do research, do the numbers (informal, meaning to calculate them), make a deal, make progress. These are collocations, so the rule of thumb has exceptions. Learn the pairs, not just the verbs, and they start to sound automatic in meetings and emails.\n\n#aprenderingles #learnenglish #englishtips #cantabria #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-01-2-make-or-do-the-business/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-2-make-or-do-the-business/cover.jpg",
   "created": "2026-11-29T19:37:46.276018+00:00",
   "date": "2026-12-01",
   "headline": "Make or do? The Business English fix",
@@ -14,11 +15,16 @@
     "posts/2026-12-01-2-make-or-do-the-business/reel.mp4",
     "posts/2026-12-01-2-make-or-do-the-business/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-2-make-or-do-the-business/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-01-2-make-or-do-the-business/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "high_impact",
   "place": "pereda_santander",
+  "published_at": "2026-11-30T06:01:51.916455+00:00",
   "region": "cantabria",
   "scheduled_for": "2026-12-02T01:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Book a conversation with us"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_make_do",
   "warnings": [
     "no verified real photo available; slides use the brand background",
