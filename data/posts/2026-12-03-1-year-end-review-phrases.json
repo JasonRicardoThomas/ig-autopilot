@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-03T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four phrases to describe your work clearly and confidently.",
-      "headline": "Year-End Review English That Shows Impact",
-      "role": "cover"
+      "headline": "Year-End Review English That Shows Impact"
     },
     {
-      "body": "Strong verbs claim your contribution. Try: 'I led the supplier migration' or 'I delivered the new onboarding process on schedule.'",
-      "headline": "Start with 'I led…' or 'I delivered…'",
-      "role": "body"
+      "headline": "Start with 'I led…' or 'I delivered…'"
     },
     {
-      "body": "'This resulted in…' links your action to a change. 'This resulted in faster handovers between teams.'",
-      "headline": "Link what you did to what changed",
-      "role": "body"
+      "headline": "Link what you did to what changed"
     },
     {
-      "body": "'One area to develop is…' sounds honest, not weak. Then look ahead: 'Next year I'd like to take on…'",
-      "headline": "Name growth, then look ahead",
-      "role": "body"
+      "headline": "Name growth, then look ahead"
     },
     {
-      "body": "Practise these phrases with your own results, guided by a teacher who knows Business English.",
-      "headline": "Rehearse your review in English",
-      "role": "cta"
+      "headline": "Rehearse your review in English"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "tr_year_review",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
