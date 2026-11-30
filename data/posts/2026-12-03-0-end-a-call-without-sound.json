@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-03T14:30:00+00:00",
   "slides": [
     {
-      "body": "Four phrases that close a conversation warmly.",
-      "headline": "End a call without sounding rude",
-      "role": "cover"
+      "headline": "End a call without sounding rude"
     },
     {
-      "body": "\"Okay, bye.\" or \"I have to go.\" Clear, but cold. Nothing acknowledges the other person or what comes next.",
-      "headline": "The abrupt ending",
-      "role": "body"
+      "headline": "The abrupt ending"
     },
     {
-      "body": "\"I'll let you get back to your day.\" \"Let's pick this up on Monday.\" \"Thanks, that was really helpful.\" \"Speak soon.\"",
-      "headline": "Four warmer ways to close",
-      "role": "body"
+      "headline": "Four warmer ways to close"
     },
     {
-      "body": "People remember how a call closed. Make it sound warm and professional.",
-      "headline": "The ending is part of the message",
-      "role": "cta"
+      "headline": "The ending is part of the message"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_ending_calls",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
