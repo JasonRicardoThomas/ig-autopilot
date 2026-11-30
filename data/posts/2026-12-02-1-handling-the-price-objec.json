@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with her hair pulled back rests her hand on her forehead while looking intently at a laptop, with a glass of water in the foreground. in Passeig de Gràcia, Barcelona. Text on the image: Handling the price objection in English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A price objection is rarely a final no. Usually it means the client can't yet see the value, or the proposal doesn't fit their budget. The English you choose in that moment matters. Arguing ('But it's really good value') puts you on opposite sides. Acknowledging ('I understand, it's an important investment') keeps you on the same side. From there, move the conversation to value: 'Let's look at what it saves you, not only what it costs.' Then find out where they stand: 'What budget did you have in mind?' Finally, give choices instead of a lower price: 'We could adjust the scope, or phase the work.' Options protect your value and give the client control. Try saying these aloud before your next call. Short, calm phrases sound confident.\n\n#professionalenglish #englishforwork #corporatetraining #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-02-1-handling-the-price-objec/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-1-handling-the-price-objec/cover.jpg",
   "created": "2026-11-29T21:02:33.738994+00:00",
   "date": "2026-12-02",
   "headline": "Handling the price objection in English",
@@ -14,11 +15,16 @@
     "posts/2026-12-02-1-handling-the-price-objec/reel.mp4",
     "posts/2026-12-02-1-handling-the-price-objec/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-1-handling-the-price-objec/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-02-1-handling-the-price-objec/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-1850268",
   "photo_credit": "Pexels / Pixabay",
   "pillar": "sectors",
   "place": "passeig_gracia_barcelona",
+  "published_at": "2026-11-30T08:36:42.782562+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-02T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Practise sales English with us"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "sec_sales_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
