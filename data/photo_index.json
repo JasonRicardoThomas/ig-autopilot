@@ -394,6 +394,46 @@
       "url": "https://pixabay.com/get/ge36165abe98926422e02079529258d81966de318743c3bfaa5c941c81f1fe5d11a1a9be5e32222bc8cbdba7f8d87339f31505a0537aba6f03b4b8192b866636c_1280.jpg",
       "verified": true
     },
+    "pixabay-3733892": {
+      "alt": "A stack of hardcover and paperback books topped with clear eyeglasses with tortoiseshell temples, sitting on a wooden table against a plain white wall.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "karishea / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3733892",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gf678408736a2c7cdf99670d4cd16bc4648f7870a17e30e450ef8dd321468ca7d4fe62dd7f06f647682a3a01510220cbb7ad7a649f5d834cddd20f90518e71552_1280.jpg",
+      "verified": true
+    },
+    "pixabay-378903": {
+      "alt": "Floor-to-ceiling wooden shelves hold rows of old leather-bound books with faded gilt spines in a quiet library.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "RonPorter / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-378903",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "library bookshelves",
+      "season": "any",
+      "url": "https://pixabay.com/get/gcef711fc15436f00f4ea1c526f2c1a26252d85eb2904c56cdde17a11b1869fc64ccfa238c00404c5ebbd2c114feda0cb365c0ad89cf5b1a166e6f8af2b66330e_1280.jpg",
+      "verified": true
+    },
     "pixabay-3888314": {
       "alt": "The central tower of Seville's Plaza de España rises above the canal, with its blue-and-white azulejo tiled balustrades and benches in the foreground and green trees lining the water.",
       "attribution_required": false,
@@ -414,6 +454,88 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://pixabay.com/get/g741d80630f5b1088526b583653758979c57432e8a331c51f52553b9f11a2550701fe712b0c706995cf95e97db19a4acaf68d9629ae754428f46e249c9415f14e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3964050": {
+      "alt": "A stack of hardcover books on a wooden surface, with the top book fanned open against a dark background.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "congerdesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3964050",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gb74dd977661bd0dc026fcaac70df2ed7ce53a42d0fe6a219f0e280cc553f2edb047407bdc8c85447e99a7661872bddcf12d7066d4275ac7b7f8b50b04653e239_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4222025": {
+      "alt": "A steaming patterned mug, a pair of wire-rimmed glasses, and an open laptop sit on a white desk in a bright, softly lit workspace.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "monicore / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4222025",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gb253297608923bff2ec5a343dad60be026d695e7a774e4d4b4fd40a3afb207ab224849695ef1a33a7948b202bb797a544bb1724695e60e24a3924a2b596e07e7_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4226020": {
+      "alt": "A bright reading nook with white built-in shelves holding books, a desk lamp, a small grey box, and a cushioned sofa with teal and orange pillows beside a sash window.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "atanaspaskalev / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4226020",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "indoor reading nook with built-in shelves beside a sash window",
+      "season": "any",
+      "url": "https://pixabay.com/get/g5e088611572193d6707b7ed8bf573efdc8981b35af94c49e1c894cd23a325ae1c36d55922ed2d962b20911f45feb4fcf4f0289f5176c799fada7e81d2bf62d3d_1280.jpg",
+      "verified": true
+    },
+    "pixabay-476977": {
+      "alt": "A woman with auburn hair in a purple top writes in a notebook at a wooden table in a library reading room, with bookshelves and a framed portrait on the wall behind her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "videorevive / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-476977",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "library reading room",
+      "season": "any",
+      "url": "https://pixabay.com/get/g961520946c2a925f71e4203ca3f87b4cd666b91983aa089320da01ddf43c546cfd7e2ab1ebf9517a8ddc57c379e80c0df95d7d1a47153980246ae308655d5c6f_1280.jpg",
       "verified": true
     },
     "pixabay-5252373": {
@@ -552,6 +674,27 @@
       "place": "conference room with leather chairs",
       "season": "any",
       "url": "https://pixabay.com/get/g06e4f9780379dddb23605f78bff389c8c296542327a2f5f5a5aa970f4f7b9fb9066c77943e84dea8cd4da11e3cf29775c37c36c97be66762862e0e3278602c04_1280.jpg",
+      "verified": true
+    },
+    "pixabay-7292247": {
+      "alt": "A person with crossed legs on a wooden desk writes in a spiral notebook beside a computer monitor, keyboard, and mouse.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "yousafbhutta / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7292247",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g3cdd36c24128d2c265b7683c14729473a071aa6a220a125c26fb2dcba2e3c3b69b0caacbd37bbb66f511594e710c145e5e134f94d44068603b44cb2631b8cebf_1280.jpg",
       "verified": true
     },
     "pixabay-791942": {
@@ -771,6 +914,27 @@
       "place": "indoor cafe with metal chairs and wooden tables",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1642165004304-7d5514a88a13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5NjA4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-DLuorYRjxJw": {
+      "alt": "Two people sit across a white table by a window, one reading an open book and the other holding a mug of coffee, with a plate of muffins and a potted pothos plant nearby.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "food",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Priscilla Du Preez 🇨🇦 / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-DLuorYRjxJw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1604882356818-9100fce260a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8cmVhZGluZyUyMGNvZmZlZSUyMGNhZmV8ZW58MHwxfHx8MTc5NjE5OTkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-EtyBBUByPSQ": {
@@ -1224,6 +1388,28 @@
       "url": "https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMHN0dWR5aW5nJTIwbGFwdG9wfGVufDB8MXx8fDE3OTQ4OTc2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-vYcADOyUrdA": {
+      "alt": "A woman in a grey cap sits alone in a dimly lit cafe, reading a book at a small wooden table beneath a spotlight on a textured concrete wall.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Bundo Kim / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-vYcADOyUrdA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "cafe interior",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1535688391459-479d308104f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8cmVhZGluZyUyMGNvZmZlZSUyMGNhZmV8ZW58MHwxfHx8MTc5NjE5OTkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-vpgx4xHLtE4": {
       "alt": "Visitors walk across the tiled plaza of Seville's Plaza de España, with its brick Renaissance Revival palace, tall tower, fountain, and canal under a clear blue sky.",
       "attribution_required": false,
@@ -1286,6 +1472,26 @@
       "place": "open-plan study or coworking space with red partitions",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Study_Areas_on_3rd_Floor_at_the_HCC.jpg/1920px-Study_Areas_on_3rd_Floor_at_the_HCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-147139638": {
+      "alt": "Vintage black-and-white studio photograph of three women in dark dresses supporting a nude woman who arches backward in a dramatic pose against a plain backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "bdia href=\"https://en.wikipedia.org/wiki/en:Rudolf_Koppitz\" class=\"extiw\" title= / Wikimedia Commons (Public domain)",
+      "generic_ok": true,
+      "id": "wikimedia-147139638",
+      "license": "Public domain",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bewegungsstudie_%28Movement_Study%29_1925%2C_black_and_white_photograph_by_Rudolf_Koppitz.jpg/1920px-Bewegungsstudie_%28Movement_Study%29_1925%2C_black_and_white_photograph_by_Rudolf_Koppitz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-156815879": {
@@ -1542,6 +1748,49 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/1920px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-49374478": {
+      "alt": "A woman in a dark dress sits on a wooden chair reading a book in a dimly lit room lined with bookshelves, with a framed painting on the wall above.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "FOTO:Fortepan — bID 11603/b: span typeof=\"mw:File\"a href=\"https://fortepan.hu/\"  / Wikimedia Commons (CC BY-SA 3.0)",
+      "generic_ok": true,
+      "id": "wikimedia-49374478",
+      "license": "CC BY-SA 3.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Reading%2C_interior%2C_bookshelf_Fortepan_11603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "verified": true
+    },
+    "wikimedia-61739578": {
+      "alt": "A wooden desk with a open laptop, a black adjustable desk lamp, stacks of books and papers, and a white file holder against a plain white wall.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "freddie marriage a rel=\"nofollow\" class=\"external text\" href=\"https://unsplash.c / Wikimedia Commons (CC0)",
+      "generic_ok": true,
+      "id": "wikimedia-61739578",
+      "license": "CC0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1920px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-74504797": {
