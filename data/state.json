@@ -1,46 +1,47 @@
 {
   "last_published": "2026-11-30T13:46:13.464618+00:00",
   "mix_debt": {
-    "carousel": 0.20000000000000018,
-    "reel": -0.5999999999999979,
-    "single": 0.3999999999999999
+    "carousel": 0.6500000000000002,
+    "reel": -0.19999999999999774,
+    "single": -0.45
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
-    "fil_guadalajara:2026-11-28": 1
+    "fil_guadalajara:2026-11-28": 2
   },
   "moment_week": {
     "2026-W47": 1,
     "2026-W48": 2,
-    "2026-W49": 1
+    "2026-W49": 2
   },
   "news_used": {
     "news_1f475a1b7e": "When will Poundland shops close? Five key questions answered",
+    "news_72d697f951": "Should I fix my energy bill? Four things to consider as prices soar",
     "news_8366bafb9d": "US stocks fall further as fears over AI intensify"
   },
   "pillar_debt": {
-    "business_english": -0.6778846153846153,
-    "city_life": 0.03605769230769243,
-    "consulting": 0.2860576923076924,
-    "english_tips": 0.2980769230769232,
-    "high_impact": -1.1102230246251565e-16,
-    "level_test": 0.024038461538461647,
-    "news_english": -1.1102230246251565e-16,
-    "resources": 0.2980769230769232,
-    "sectors": -0.0625000000000001,
-    "trending": -0.5000000000000001,
-    "writing": 0.2980769230769232
+    "business_english": -0.42788461538461525,
+    "city_life": 0.11939102564102576,
+    "consulting": -0.5472756410256409,
+    "english_tips": 0.38141025641025655,
+    "high_impact": -0.3333333333333335,
+    "level_test": 0.1907051282051283,
+    "news_english": -0.3333333333333335,
+    "resources": 0.38141025641025655,
+    "sectors": 0.1874999999999999,
+    "trending": -1.6653345369377348e-16,
+    "writing": 0.38141025641025655
   },
   "region_debt": {
-    "barcelona": 0.039999999999999813,
-    "basque_country": 0.19999999999999998,
-    "cantabria": -0.05999999999999972,
-    "galicia": 0.3600000000000003,
-    "madrid": -0.40000000000000013,
-    "mallorca": -0.47999999999999987,
-    "mexico_city": 0.059999999999999665,
-    "seville": -0.23999999999999935,
-    "valladolid": 0.52
+    "barcelona": 0.3999999999999998,
+    "basque_country": 0.5,
+    "cantabria": 0.1500000000000003,
+    "galicia": -0.3999999999999997,
+    "madrid": -0.25000000000000017,
+    "mallorca": -0.2999999999999999,
+    "mexico_city": 0.3499999999999997,
+    "seville": -0.14999999999999936,
+    "valladolid": -0.29999999999999993
   },
   "topic_used": {
     "be_disagree": "2026-11-27",
@@ -52,7 +53,7 @@
     "cl_cafe": "2026-11-26",
     "cl_intro": "2026-11-23",
     "cl_lunch": "2026-11-30",
-    "co_curriculum": "2026-11-22",
+    "co_curriculum": "2026-12-04",
     "co_generic": "2026-11-25",
     "co_programme": "2026-11-30",
     "et_ed_endings": "2026-11-27",
@@ -60,6 +61,7 @@
     "et_make_do": "2026-11-24",
     "et_used_to": "2026-11-29",
     "hi_ending_calls": "2026-12-03",
+    "hi_i_agree": "2026-12-04",
     "hi_make_do": "2026-12-01",
     "lt_find": "2026-12-01",
     "lt_levels": "2026-11-25",

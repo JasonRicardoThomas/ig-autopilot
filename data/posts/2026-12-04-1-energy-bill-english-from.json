@@ -1,0 +1,65 @@
+{
+  "alt_text": "People study and work with laptops and books at long wooden desks under green banker's lamps in a library reading room, with shelves of books blurred in the background. in Roma Norte, Mexico City. Text on the image: Energy bill English from the news",
+  "attempts": 0,
+  "caption": "Book fair week: what are you reading? The news counts, and this week's energy story is full of useful English. The story: household energy bills are about to go up, and there are ways to limit what a household spends. Three phrases:\n• soar = rise very quickly. \"Prices soar when demand grows.\"\n• keep a lid on = control. \"We keep a lid on travel costs.\"\n• fix a rate = agree one price for a set period. \"They fixed the rate for a year.\" Grammar: be about to + verb describes something very near in time. \"Bills are about to rise.\" \"The meeting is about to start.\" Story: BBC News\n\n#englishgrammar #newsenglish #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-04-1-energy-bill-english-from/cover.jpg",
+  "created": "2026-12-02T09:36:10.323246+00:00",
+  "date": "2026-12-04",
+  "headline": "Energy bill English from the news",
+  "id": "2026-12-04-1-energy-bill-english-from",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_72d697f951",
+    "live": "news",
+    "points": [
+      "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Should I fix my energy bill? Four things to consider as prices soar"
+  },
+  "location_id": null,
+  "location_name": "Roma Norte, Mexico City",
+  "media": [
+    "posts/2026-12-04-1-energy-bill-english-from/reel.mp4",
+    "posts/2026-12-04-1-energy-bill-english-from/cover.jpg"
+  ],
+  "moment": "fil_guadalajara",
+  "photo": "pixabay-2245807",
+  "photo_credit": "doctor-a / Pixabay",
+  "pillar": "news_english",
+  "place": "roma_condesa_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-04T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Household energy bills are set to rise, and the story is full of useful English.",
+      "headline": "Reading the news? Learn these energy words",
+      "role": "cover"
+    },
+    {
+      "body": "Soar: rise quickly. Prices soar. Keep a lid on: control. Keep a lid on costs. Fix a rate: lock one price.",
+      "headline": "Three phrases from the story",
+      "role": "body"
+    },
+    {
+      "body": "Use it for something very near. Bills are about to rise. Our contract is about to end.",
+      "headline": "Grammar: be about to + verb",
+      "role": "body"
+    },
+    {
+      "body": "Business English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_72d697f951",
+  "warnings": [
+    "event dates are approximate: check before approving",
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
