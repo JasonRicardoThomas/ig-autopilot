@@ -1,9 +1,9 @@
 {
   "last_published": "2026-11-30T13:46:13.464618+00:00",
   "mix_debt": {
-    "carousel": 0.6500000000000002,
-    "reel": -0.19999999999999774,
-    "single": -0.45
+    "carousel": 0.10000000000000026,
+    "reel": 0.2000000000000024,
+    "single": -0.30000000000000004
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
@@ -20,28 +20,28 @@
     "news_8366bafb9d": "US stocks fall further as fears over AI intensify"
   },
   "pillar_debt": {
-    "business_english": -0.42788461538461525,
-    "city_life": 0.11939102564102576,
-    "consulting": -0.5472756410256409,
-    "english_tips": 0.38141025641025655,
-    "high_impact": -0.3333333333333335,
-    "level_test": 0.1907051282051283,
-    "news_english": -0.3333333333333335,
-    "resources": 0.38141025641025655,
-    "sectors": 0.1874999999999999,
-    "trending": -1.6653345369377348e-16,
-    "writing": 0.38141025641025655
+    "business_english": -0.1778846153846153,
+    "city_life": 0.2027243589743591,
+    "consulting": -0.3806089743589741,
+    "english_tips": 0.4647435897435899,
+    "high_impact": 0.33333333333333315,
+    "level_test": 0.35737179487179493,
+    "news_english": 0.33333333333333315,
+    "resources": -0.53525641025641,
+    "sectors": 0.43749999999999983,
+    "trending": -0.5000000000000002,
+    "writing": -0.5352564102564101
   },
   "region_debt": {
-    "barcelona": 0.3999999999999998,
-    "basque_country": 0.5,
-    "cantabria": 0.1500000000000003,
-    "galicia": -0.3999999999999997,
-    "madrid": -0.25000000000000017,
-    "mallorca": -0.2999999999999999,
-    "mexico_city": 0.3499999999999997,
-    "seville": -0.14999999999999936,
-    "valladolid": -0.29999999999999993
+    "barcelona": -0.2400000000000002,
+    "basque_country": -0.20000000000000004,
+    "cantabria": 0.3600000000000003,
+    "galicia": -0.15999999999999964,
+    "madrid": -0.10000000000000019,
+    "mallorca": -0.11999999999999988,
+    "mexico_city": 0.6399999999999997,
+    "seville": -0.05999999999999936,
+    "valladolid": -0.11999999999999994
   },
   "topic_used": {
     "be_disagree": "2026-11-27",
@@ -68,7 +68,7 @@
     "re_fact_claim": "2026-11-27",
     "re_free_plans": "2026-11-24",
     "re_news_class": "2026-11-29",
-    "re_warmups": "2026-11-21",
+    "re_warmups": "2026-12-05",
     "sec_csuite_2": "2026-11-22",
     "sec_fashion_1": "2026-11-26",
     "sec_fashion_2": "2026-11-29",
@@ -77,8 +77,9 @@
     "sec_retail_1": "2026-11-20",
     "sec_sales_2": "2026-12-02",
     "tr_ai_work": "2026-12-02",
+    "tr_cyber_monday": "2026-12-05",
     "tr_year_review": "2026-12-03",
-    "wr_cut_20": "2026-11-21",
+    "wr_cut_20": "2026-12-05",
     "wr_first_line": "2026-11-28",
     "wr_habit": "2026-11-23",
     "wr_show": "2026-11-26"
