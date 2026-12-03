@@ -26,37 +26,25 @@
   "scheduled_for": "2026-12-05T14:30:00+00:00",
   "slides": [
     {
-      "body": "Shorter business English is clearer, sounds more confident and is easier for your reader to act on.",
-      "headline": "Cut 20% of your words",
-      "role": "cover"
+      "headline": "Cut 20% of your words"
     },
     {
-      "body": "\"I just wanted to really confirm\" becomes \"I wanted to confirm.\" These fillers soften your message without adding any meaning.",
-      "headline": "Delete \"very\", \"really\", \"just\"",
-      "role": "body"
+      "headline": "Delete \"very\", \"really\", \"just\""
     },
     {
-      "body": "\"Looked at carefully\" → \"reviewed.\" \"Made bigger\" → \"expanded.\" \"Said no politely\" → \"declined.\" Let the verb do the work.",
-      "headline": "One strong verb beats two words",
-      "role": "body"
+      "headline": "One strong verb beats two words"
     },
     {
-      "body": "\"We need it Friday. Please send it by the end of the week.\" Keep one: \"Please send it by Friday.\"",
-      "headline": "Remove the sentence that repeats",
-      "role": "body"
+      "headline": "Remove the sentence that repeats"
     },
     {
-      "body": "Ask of each phrase: does it change what they know, decide or do? If not, cut it.",
-      "headline": "Keep what changes the reader",
-      "role": "body"
+      "headline": "Keep what changes the reader"
     },
     {
-      "body": "Practical Business English coaching for professionals in Mexico City, Madrid and Seville.",
-      "headline": "Write English that gets read",
-      "role": "cta"
+      "headline": "Write English that gets read"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "wr_cut_20",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
