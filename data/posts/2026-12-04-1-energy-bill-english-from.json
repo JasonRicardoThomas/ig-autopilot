@@ -9,16 +9,7 @@
   "id": "2026-12-04-1-energy-bill-english-from",
   "kind": "reel",
   "live_topic": {
-    "id": "news_72d697f951",
-    "live": "news",
-    "points": [
-      "Household energy bills are about to increase but there are ways to keep a lid on your expenditure."
-    ],
-    "source": {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
-    },
-    "title": "Should I fix my energy bill? Four things to consider as prices soar"
+    "id": "news_72d697f951"
   },
   "location_id": null,
   "location_name": "Roma Norte, Mexico City",
@@ -35,27 +26,19 @@
   "scheduled_for": "2026-12-04T19:00:00+00:00",
   "slides": [
     {
-      "body": "Household energy bills are set to rise, and the story is full of useful English.",
-      "headline": "Reading the news? Learn these energy words",
-      "role": "cover"
+      "headline": "Reading the news? Learn these energy words"
     },
     {
-      "body": "Soar: rise quickly. Prices soar. Keep a lid on: control. Keep a lid on costs. Fix a rate: lock one price.",
-      "headline": "Three phrases from the story",
-      "role": "body"
+      "headline": "Three phrases from the story"
     },
     {
-      "body": "Use it for something very near. Bills are about to rise. Our contract is about to end.",
-      "headline": "Grammar: be about to + verb",
-      "role": "body"
+      "headline": "Grammar: be about to + verb"
     },
     {
-      "body": "Business English for professionals in Mexico City, Madrid and Seville.",
-      "headline": "Learn English from real news",
-      "role": "cta"
+      "headline": "Learn English from real news"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "news_72d697f951",
   "warnings": [
     "event dates are approximate: check before approving",
