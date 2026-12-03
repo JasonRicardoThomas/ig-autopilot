@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-06T01:00:00+00:00",
   "slides": [
     {
-      "body": "Useful phrases for asking about sales, returns and stock.",
-      "headline": "Shopping English: deals, discounts, returns",
-      "role": "cover"
+      "headline": "Shopping English: deals, discounts, returns"
     },
     {
-      "body": "Ask 'Is this on sale?' to check for a reduced price. Not 'for sale', which just means it can be bought.",
-      "headline": "'Is this on sale?'",
-      "role": "body"
+      "headline": "'Is this on sale?'"
     },
     {
-      "body": "Finish it your way: '…if it doesn't fit?' Then ask: 'Would I get a refund or a voucher?'",
-      "headline": "'Can I return it if…?'",
-      "role": "body"
+      "headline": "'Can I return it if…?'"
     },
     {
-      "body": "The shop has none left. Ask: 'Will you get more in?' or 'Can I order it online and pay at checkout?'",
-      "headline": "'It's out of stock.'",
-      "role": "body"
+      "headline": "'It's out of stock.'"
     },
     {
-      "body": "Book a class and rehearse the phrases you need, in shops, at work and beyond.",
-      "headline": "Practise English you'll really use",
-      "role": "cta"
+      "headline": "Practise English you'll really use"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "tr_cyber_monday",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
