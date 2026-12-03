@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-05T01:00:00+00:00",
   "slides": [
     {
-      "body": "One small fix makes your English sound more natural in every meeting. It takes three seconds.",
-      "headline": "Stop saying 'I am agree'",
-      "role": "cover"
+      "headline": "Stop saying 'I am agree'"
     },
     {
-      "body": "✗ I am agree with you.\n✓ I agree with you.\nNo 'am', no 'is'. Just the verb, like 'I think' or 'I know'.",
-      "headline": "Agree is a verb, not an adjective",
-      "role": "body"
+      "headline": "Agree is a verb, not an adjective"
     },
     {
-      "body": "In Spanish, 'estoy de acuerdo' uses 'estar'. English doesn't. Translating word for word gives 'I am agree'.",
-      "headline": "Why this mistake happens",
-      "role": "body"
+      "headline": "Why this mistake happens"
     },
     {
-      "body": "✗ Are you agree? → ✓ Do you agree?\n✗ I am not agree. → ✓ I don't agree.",
-      "headline": "Negatives and questions need 'do'",
-      "role": "body"
+      "headline": "Negatives and questions need 'do'"
     },
     {
-      "body": "Practical Business English for professionals, built around the way you actually work.",
-      "headline": "Sound sharper in every meeting",
-      "role": "cta"
+      "headline": "Sound sharper in every meeting"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_i_agree",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
