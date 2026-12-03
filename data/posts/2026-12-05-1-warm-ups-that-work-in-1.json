@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-05T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four quick ways to start a class with real, useful English.",
-      "headline": "Warm-ups that work in 1-to-1 classes",
-      "role": "cover"
+      "headline": "Warm-ups that work in 1-to-1 classes"
     },
     {
-      "body": "Share three statements about your job. Your teacher guesses the lie, then asks follow-up questions. Real vocabulary, zero pressure.",
-      "headline": "Two truths and a lie, at work",
-      "role": "body"
+      "headline": "Two truths and a lie, at work"
     },
     {
-      "body": "Show one image: a meeting room, a street, a product. Describe it, then answer three questions about it.",
-      "headline": "A photo and three questions",
-      "role": "body"
+      "headline": "A photo and three questions"
     },
     {
-      "body": "Start sentences fast: 'The best part of my week is…' Keep going for one minute, no pauses. Fluency first, accuracy later.",
-      "headline": "Answer without thinking",
-      "role": "body"
+      "headline": "Answer without thinking"
     },
     {
-      "body": "Book a 1-to-1 class and we'll start with the English you actually use.",
-      "headline": "Warm up with your own work",
-      "role": "cta"
+      "headline": "Warm up with your own work"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "re_warmups",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
