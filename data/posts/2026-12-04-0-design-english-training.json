@@ -21,12 +21,10 @@
   "scheduled_for": "2026-12-04T14:30:00+00:00",
   "slides": [
     {
-      "body": "Map levels to job tasks, build reusable units, train teachers on the method, and review results every quarter.",
-      "headline": "Design English training around real job tasks",
-      "role": "cover"
+      "headline": "Design English training around real job tasks"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "co_curriculum",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
