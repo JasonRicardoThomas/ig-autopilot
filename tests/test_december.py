@@ -41,3 +41,21 @@ def test_hard_news_filtered():
     assert news.AVOID.search("Three killed in factory fire")
     assert news.AVOID.search("Election result shakes markets")
     assert not news.AVOID.search("Streaming giant launches cheaper plan with adverts")
+
+
+def test_photo_download_failure_falls_back(monkeypatch):
+    import datetime as dt
+    from autopilot import pipeline, sources, photos
+    a, b = {"id": "pixabay-1"}, {"id": "unsplash-2"}
+    calls = []
+    def ensure(p):
+        calls.append(p["id"])
+        if p["id"] == "pixabay-1":
+            raise RuntimeError("429 Too Many Requests")
+        return "x.jpg"
+    monkeypatch.setattr(sources, "ensure_local", ensure)
+    monkeypatch.setattr(photos, "pick", lambda index, used, ctx, day: b if "pixabay-1" in used else a)
+    got = pipeline._downloadable(a, {}, {}, {}, dt.date(2026, 12, 4))
+    assert got is b and calls == ["pixabay-1", "unsplash-2"]
+    monkeypatch.setattr(photos, "pick", lambda index, used, ctx, day: a)
+    assert pipeline._downloadable(a, {}, {}, {}, dt.date(2026, 12, 4)) is None

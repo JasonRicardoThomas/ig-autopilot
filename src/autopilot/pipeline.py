@@ -30,6 +30,8 @@ def make_post(plan, day, index, used, render=True, client=None):
     moment = next((m for m in cfg("moments") if m["id"] == plan["moment"]), None) if plan["moment"] else None
     ctx = photos.context_for(plan, pillar, moment, day)
     photo = photos.pick(index, used, ctx, day)
+    if render:
+        photo = _downloadable(photo, index, used, ctx, day)
     c = content.generate_content(plan, client=client, recent_headlines=recent_headlines())
     loc_name, loc_id = locations.resolve(plan["place"])
     pid = f"{day.isoformat()}-{plan['slot']}-{slugify(c['headline'], 24)}"
@@ -62,12 +64,33 @@ def make_post(plan, day, index, used, render=True, client=None):
     return post
 
 
+def _downloadable(photo, index, used, ctx, day, tries=4):
+    """Make sure the chosen photo can actually be fetched; if not, try another one.
+    A photo site refusing a download must never stop the whole draft."""
+    skip = dict(used)
+    for _ in range(tries):
+        if photo is None:
+            return None
+        try:
+            sources.ensure_local(photo)
+            return photo
+        except Exception as e:
+            print(f"photo {photo['id']} could not be downloaded ({type(e).__name__}: {str(e)[:120]}); trying another")
+            skip[photo["id"]] = {"date": day.isoformat(), "post": "download-failed"}
+            photo = photos.pick(index, skip, ctx, day)
+    return None
+
+
 def render_post(post, photo):
     from . import media_store, reels, render
     work = BUILD / "posts" / post["id"]
     shutil.rmtree(work, ignore_errors=True)
     fmt = "reel" if post["kind"] == "reel" else "feed"
-    local = sources.ensure_local(photo) if photo else None
+    try:
+        local = sources.ensure_local(photo) if photo else None
+    except Exception as e:  # last line of defence: brand background instead of a crash
+        print(f"render: photo unavailable ({type(e).__name__}); using the brand background")
+        local = None
     files = render.render_slides(post["slides"], fmt, work, photo_path=local)
     out = {}
     if post["kind"] == "reel":

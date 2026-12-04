@@ -3,6 +3,7 @@ Pinterest is intentionally not a source: it has no free-licence API; use it only
 import io
 import json
 import os
+import time
 from pathlib import Path
 
 import requests
@@ -86,10 +87,17 @@ def search_wikimedia(query, n=10, page=1):
 WEB_SOURCES = [search_pexels, search_unsplash, search_pixabay, search_wikimedia]
 
 
-def download(url, dest):
+def download(url, dest, tries=3):
     dest = Path(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    r = http_get(url, stream=True)
+    for attempt in range(tries):
+        r = http_get(url, stream=True)
+        # "Too many requests" or a server hiccup: wait a little and try again.
+        if r.status_code in (429, 500, 502, 503, 504) and attempt < tries - 1:
+            wait = int(r.headers.get("Retry-After", "0") or 0) if str(r.headers.get("Retry-After", "")).isdigit() else 0
+            time.sleep(max(wait, 10 * (attempt + 1)))
+            continue
+        break
     r.raise_for_status()
     dest.write_bytes(r.content)
     return dest
