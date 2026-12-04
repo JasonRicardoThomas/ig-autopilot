@@ -109,12 +109,12 @@ def summarise(items):
     for i in items:
         if not i.get("pillar"):
             continue
-        g = groups.setdefault(i["pillar"], {"posts": 0, "reach": 0, "saved": 0, "shares": 0, "views": 0})
+        g = groups.setdefault(i["pillar"], {"posts": 0, "likes": 0, "comments": 0, "reach": 0, "saved": 0, "shares": 0, "views": 0})
         g["posts"] += 1
-        for k in ("reach", "saved", "shares", "views"):
+        for k in ("likes", "comments", "reach", "saved", "shares", "views"):
             g[k] += i.get(k) or 0
     for g in groups.values():
         n = g["posts"]
-        for k in ("reach", "saved", "shares", "views"):
+        for k in ("likes", "comments", "reach", "saved", "shares", "views"):
             g[k] = round(g[k] / n, 1)
-    return dict(sorted(groups.items(), key=lambda kv: -(kv[1]["saved"] + kv[1]["shares"] * 2 + kv[1]["reach"] / 100)))
+    return dict(sorted(groups.items(), key=lambda kv: -(kv[1]["saved"] * 3 + kv[1]["shares"] * 4 + kv[1]["comments"] * 2 + kv[1]["likes"] + kv[1]["reach"] / 100)))
