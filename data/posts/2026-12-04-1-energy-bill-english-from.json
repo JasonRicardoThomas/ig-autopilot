@@ -1,8 +1,9 @@
 {
   "alt_text": "People study and work with laptops and books at long wooden desks under green banker's lamps in a library reading room, with shelves of books blurred in the background. in Roma Norte, Mexico City. Text on the image: Energy bill English from the news",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Book fair week: what are you reading? The news counts, and this week's energy story is full of useful English. The story: household energy bills are about to go up, and there are ways to limit what a household spends. Three phrases:\n• soar = rise very quickly. \"Prices soar when demand grows.\"\n• keep a lid on = control. \"We keep a lid on travel costs.\"\n• fix a rate = agree one price for a set period. \"They fixed the rate for a year.\" Grammar: be about to + verb describes something very near in time. \"Bills are about to rise.\" \"The meeting is about to start.\" Story: BBC News\n\n#englishgrammar #newsenglish #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-04-1-energy-bill-english-from/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-04-1-energy-bill-english-from/cover.jpg",
   "created": "2026-12-02T09:36:10.323246+00:00",
   "date": "2026-12-04",
   "headline": "Energy bill English from the news",
@@ -17,11 +18,16 @@
     "posts/2026-12-04-1-energy-bill-english-from/reel.mp4",
     "posts/2026-12-04-1-energy-bill-english-from/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-04-1-energy-bill-english-from/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-04-1-energy-bill-english-from/cover.jpg"
+  ],
   "moment": "fil_guadalajara",
   "photo": "pixabay-2245807",
   "photo_credit": "doctor-a / Pixabay",
   "pillar": "news_english",
   "place": "roma_condesa_cdmx",
+  "published_at": "2026-12-04T23:56:21.859800+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-04T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Learn English from real news"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_72d697f951",
   "warnings": [
     "event dates are approximate: check before approving",
