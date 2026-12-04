@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-07T01:00:00+00:00",
   "slides": [
     {
-      "body": "Four moves for retail conversations in English.",
-      "headline": "Talking to suppliers and buyers",
-      "role": "cover"
+      "headline": "Talking to suppliers and buyers"
     },
     {
-      "body": "\"Could you tell us your usual lead time? If we order more units, is there any flexibility on price?\"",
-      "headline": "Ask about lead times, then volume",
-      "role": "body"
+      "headline": "Ask about lead times, then volume"
     },
     {
-      "body": "\"Just to confirm, delivery is the 12th. I'll email that today.\" After the first order: \"How did everything arrive?\"",
-      "headline": "Confirm in writing, then follow up",
-      "role": "body"
+      "headline": "Confirm in writing, then follow up"
     },
     {
-      "body": "Practise the exact phrases for your own products and your own buyers.",
-      "headline": "Rehearse your next supplier call",
-      "role": "cta"
+      "headline": "Rehearse your next supplier call"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "sec_retail_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
