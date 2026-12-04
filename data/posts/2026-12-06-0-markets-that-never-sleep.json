@@ -9,16 +9,7 @@
   "id": "2026-12-06-0-markets-that-never-sleep",
   "kind": "reel",
   "live_topic": {
-    "id": "news_b43160d56f",
-    "live": "news",
-    "points": [
-      "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
-    ],
-    "source": {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
-    },
-    "title": "Wall Street to launch all-night share trading"
+    "id": "news_b43160d56f"
   },
   "location_id": null,
   "location_name": "Polanco, Mexico City",
@@ -35,32 +26,22 @@
   "scheduled_for": "2026-12-06T14:30:00+00:00",
   "slides": [
     {
-      "body": "Learn the English behind this week's trading news.",
-      "headline": "Markets that never sleep",
-      "role": "cover"
+      "headline": "Markets that never sleep"
     },
     {
-      "body": "Five major US stock exchanges will let people trade shares through the night, starting this Sunday.",
-      "headline": "The story, in plain English",
-      "role": "body"
+      "headline": "The story, in plain English"
     },
     {
-      "body": "Kick off: start. 'Work kicks off Monday.' Round the clock: nonstop. 'We work round the clock.' Exchange: share market. 'The exchange opens.'",
-      "headline": "3 phrases from the story",
-      "role": "body"
+      "headline": "3 phrases from the story"
     },
     {
-      "body": "Announced plans: will + verb. 'Trading will start Sunday.' Timetables: present simple. 'The market opens at nine.'",
-      "headline": "Grammar: 'will' for announced plans",
-      "role": "body"
+      "headline": "Grammar: 'will' for announced plans"
     },
     {
-      "body": "Practical Business English for professionals in Mexico City, Madrid and Seville.",
-      "headline": "Learn English from real news",
-      "role": "cta"
+      "headline": "Learn English from real news"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "news_b43160d56f",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
