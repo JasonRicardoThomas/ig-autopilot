@@ -1,6 +1,6 @@
 {
   "alt_text": "A woman with long curly hair sits across a wooden table from a gray-haired man in a dark suit during an office meeting, with papers, a notebook, a pen, and a phone on the table. in Museo Nacional de Escultura, Valladolid. Text on the image: Design English training around real job tasks",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A good in-company English programme starts with the job, not the textbook. 1. Map levels to job tasks. Instead of \"B1\" or \"B2\" alone, write what the person must do: give a status update, handle a supplier complaint, lead a short client call. 2. Build units teachers can reuse. One task, one language focus, one speaking activity, one way to check it worked. Any teacher can pick it up and deliver it consistently. 3. Train teachers on the method. Even strong teachers need to know how your units work, how to give feedback, and what \"done\" looks like. 4. Review results each quarter. Look at what people can now do at work, then adjust the units. The result is a programme that stays coherent when teachers, teams or priorities change.\n\n#languagetraining #professionaldevelopment #businesscommunication #valladolid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-02T09:35:49.135769+00:00",
   "date": "2026-12-04",
@@ -12,11 +12,15 @@
   "media": [
     "posts/2026-12-04-0-design-english-training/slide_1.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-04-0-design-english-training/slide_1.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10486917",
   "photo_credit": "erwinbosman / Pixabay",
   "pillar": "consulting",
   "place": "escultura_valladolid",
+  "published_at": "2026-12-04T17:10:11.089428+00:00",
   "region": "valladolid",
   "scheduled_for": "2026-12-04T14:30:00+00:00",
   "slides": [
@@ -24,7 +28,7 @@
       "headline": "Design English training around real job tasks"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "co_curriculum",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
