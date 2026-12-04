@@ -1,0 +1,69 @@
+{
+  "alt_text": "A short-haired woman in red-framed glasses and a polka-dot blouse yawns widely while holding a tall stack of colorful binders full of papers against a white studio background. in Polanco, Mexico City. Text on the image: Markets that never sleep: news English",
+  "attempts": 0,
+  "caption": "News English is full of short, reusable phrases. This week's story: five major US stock exchanges will offer trading through the night, starting this Sunday. Three useful phrases:\n• kick off = start. \"The project kicks off on Monday.\"\n• round the clock = all day and night. \"Our support team works round the clock.\"\n• exchange = a market where shares are bought and sold. \"The exchange opens at nine.\" Grammar to notice: reporters use will + verb for announced plans (\"Trading will start on Sunday\") and the present simple for fixed timetables (\"The market opens at nine\"). Try writing one sentence about your own team's schedule using each phrase. Story: BBC News\n\n#aprenderingles #learnenglish #newsenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-06-0-markets-that-never-sleep/cover.jpg",
+  "created": "2026-12-04T21:08:25.289351+00:00",
+  "date": "2026-12-06",
+  "headline": "Markets that never sleep: news English",
+  "id": "2026-12-06-0-markets-that-never-sleep",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_b43160d56f",
+    "live": "news",
+    "points": [
+      "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Wall Street to launch all-night share trading"
+  },
+  "location_id": null,
+  "location_name": "Polanco, Mexico City",
+  "media": [
+    "posts/2026-12-06-0-markets-that-never-sleep/reel.mp4",
+    "posts/2026-12-06-0-markets-that-never-sleep/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-19156",
+  "photo_credit": "PublicDomainPictures / Pixabay",
+  "pillar": "news_english",
+  "place": "polanco_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-06T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Learn the English behind this week's trading news.",
+      "headline": "Markets that never sleep",
+      "role": "cover"
+    },
+    {
+      "body": "Five major US stock exchanges will let people trade shares through the night, starting this Sunday.",
+      "headline": "The story, in plain English",
+      "role": "body"
+    },
+    {
+      "body": "Kick off: start. 'Work kicks off Monday.' Round the clock: nonstop. 'We work round the clock.' Exchange: share market. 'The exchange opens.'",
+      "headline": "3 phrases from the story",
+      "role": "body"
+    },
+    {
+      "body": "Announced plans: will + verb. 'Trading will start Sunday.' Timetables: present simple. 'The market opens at nine.'",
+      "headline": "Grammar: 'will' for announced plans",
+      "role": "body"
+    },
+    {
+      "body": "Practical Business English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_b43160d56f",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

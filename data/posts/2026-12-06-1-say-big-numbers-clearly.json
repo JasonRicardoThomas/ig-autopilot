@@ -1,0 +1,57 @@
+{
+  "alt_text": "A smiling woman with curly hair gives a thumbs-up at a laptop in a bright bedroom, with a notebook, croissant, donut, orange juice, latte, and a potted plant on the desk. in Paseo de Pereda, Santander. Text on the image: Say big numbers clearly in meetings",
+  "attempts": 0,
+  "caption": "Numbers are where many professionals lose confidence in meetings. The content is right, but the delivery gets rushed or unclear. Four quick fixes: 1. 2.5M is “two point five million”. English uses a point for decimals, not a comma, so “two comma five” sounds off.\n2. 15% is “fifteen percent”. Number first, then percent.\n3. Q4 is “Q four”, not “fourth Q”. Letter first, then the number.\n4. Pause just before the number. That half-second tells the room: this matters. Say them out loud a few times before your next presentation in Santander, Madrid, Mexico City or on a video call. The more familiar they feel in your mouth, the calmer you will sound when it counts.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)\n\n#aprenderingles #learnenglish #englishtips #cantabria #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-06-1-say-big-numbers-clearly/cover.jpg",
+  "created": "2026-12-04T21:09:02.093924+00:00",
+  "date": "2026-12-06",
+  "headline": "Say big numbers clearly in meetings",
+  "id": "2026-12-06-1-say-big-numbers-clearly",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Paseo de Pereda, Santander",
+  "media": [
+    "posts/2026-12-06-1-say-big-numbers-clearly/reel.mp4",
+    "posts/2026-12-06-1-say-big-numbers-clearly/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "wikimedia-186338735",
+  "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+  "pillar": "high_impact",
+  "place": "pereda_santander",
+  "region": "cantabria",
+  "scheduled_for": "2026-12-06T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Four small fixes that make your figures sound confident and professional.",
+      "headline": "Say big numbers clearly in meetings",
+      "role": "cover"
+    },
+    {
+      "body": "2.5M → “two point five million”. 15% → “fifteen percent”. In English, the decimal is a point, never a comma.",
+      "headline": "Say the number in full",
+      "role": "body"
+    },
+    {
+      "body": "Say the letter first, then the number: “Q four”. Not “fourth Q”. Try: “Q four targets are on track.”",
+      "headline": "Q4 is “Q four”",
+      "role": "body"
+    },
+    {
+      "body": "“Our growth this year was… fifteen percent.” A short pause makes people listen. Then say the number slowly and clearly.",
+      "headline": "Pause before the number",
+      "role": "body"
+    },
+    {
+      "body": "Premium English teaching and Business English consulting for professionals. Booking details below.",
+      "headline": "Make your meeting English sharper",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "hi_numbers",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
