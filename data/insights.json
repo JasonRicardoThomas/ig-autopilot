@@ -2,94 +2,112 @@
   "account": "yungjaywonder",
   "by_pillar": {
     "business_english": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 5,
-      "reach": 0.0,
+      "reach": 33.8,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 55.6
     },
     "city_life": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 15.5,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 36.0
     },
     "consulting": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 4,
-      "reach": 0.0,
+      "reach": 16.5,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 27.8
     },
     "english_tips": {
+      "comments": 0.0,
+      "likes": 0.2,
       "posts": 4,
-      "reach": 0.0,
+      "reach": 53.5,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 64.8
     },
     "high_impact": {
+      "comments": 0.0,
+      "likes": 0.5,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 82.0,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 87.5
     },
     "level_test": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 74.0,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 76.5
     },
     "news_english": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 70.0,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 76.0
     },
     "resources": {
+      "comments": 0.0,
+      "likes": 0.3,
       "posts": 3,
-      "reach": 0.0,
+      "reach": 67.3,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 75.0
     },
     "sectors": {
+      "comments": 0.0,
+      "likes": 0.4,
       "posts": 7,
-      "reach": 0.0,
+      "reach": 55.3,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 64.7
     },
     "trending": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 12.0,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 27.5
     },
     "writing": {
+      "comments": 0.0,
+      "likes": 0.0,
       "posts": 2,
-      "reach": 0.0,
+      "reach": 20.5,
       "saved": 0.0,
       "shares": 0.0,
-      "views": 0.0
+      "views": 24.5
     }
   },
-  "metrics_unavailable": [
-    "reach",
-    "saved",
-    "shares",
-    "total_interactions",
-    "views"
-  ],
+  "metrics_unavailable": [],
   "permissions": [
     "business_management",
     "instagram_basic",
     "instagram_content_publish",
+    "instagram_manage_insights",
+    "pages_read_engagement",
     "pages_show_list",
     "public_profile"
   ],
@@ -103,8 +121,13 @@
       "permalink": "https://www.instagram.com/p/DgiNW6ADYG-/",
       "pillar": "consulting",
       "post_id": "2026-12-04-0-design-english-training",
+      "reach": 5,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-12-04T17:10:18+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 6
     },
     {
       "comments": 0,
@@ -115,8 +138,13 @@
       "permalink": "https://www.instagram.com/reel/DghGfCFDF39/",
       "pillar": null,
       "post_id": null,
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-12-04T06:51:24+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 9
     },
     {
       "comments": 0,
@@ -127,8 +155,13 @@
       "permalink": "https://www.instagram.com/p/Dgeb1p3jANN/",
       "pillar": null,
       "post_id": null,
+      "reach": 17,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-12-03T05:59:51+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 27
     },
     {
       "comments": 0,
@@ -139,8 +172,13 @@
       "permalink": "https://www.instagram.com/p/DgZUOV1j6fq/",
       "pillar": null,
       "post_id": null,
+      "reach": 21,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-12-01T06:17:07+0000",
-      "type": "FEED"
+      "total_interactions": 2,
+      "type": "FEED",
+      "views": 37
     },
     {
       "comments": 0,
@@ -151,8 +189,13 @@
       "permalink": "https://www.instagram.com/p/DgZTFumkfqm/",
       "pillar": null,
       "post_id": null,
+      "reach": 29,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-12-01T06:07:12+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 38
     },
     {
       "comments": 0,
@@ -163,8 +206,13 @@
       "permalink": "https://www.instagram.com/reel/DgXi4txppBt/",
       "pillar": "business_english",
       "post_id": "2026-12-03-2-4-softeners-that-keep-de",
+      "reach": 56,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T13:47:11+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 62
     },
     {
       "comments": 0,
@@ -175,8 +223,13 @@
       "permalink": "https://www.instagram.com/reel/DgXaBlbtonE/",
       "pillar": "trending",
       "post_id": "2026-12-03-1-year-end-review-phrases",
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T12:30:06+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 17
     },
     {
       "comments": 0,
@@ -187,8 +240,13 @@
       "permalink": "https://www.instagram.com/reel/DgXRHGshZd6/",
       "pillar": "high_impact",
       "post_id": "2026-12-03-0-end-a-call-without-sound",
+      "reach": 50,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T11:11:51+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 53
     },
     {
       "comments": 0,
@@ -199,8 +257,13 @@
       "permalink": "https://www.instagram.com/reel/DgXISdwxaag/",
       "pillar": "news_english",
       "post_id": "2026-12-02-2-english-from-the-news-ma",
+      "reach": 111,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T09:54:45+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 118
     },
     {
       "comments": 0,
@@ -211,8 +274,13 @@
       "permalink": "https://www.instagram.com/reel/DgW_eRMA9ab/",
       "pillar": "sectors",
       "post_id": "2026-12-02-1-handling-the-price-objec",
+      "reach": 37,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T08:37:38+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 42
     },
     {
       "comments": 0,
@@ -223,8 +291,13 @@
       "permalink": "https://www.instagram.com/p/DgW2pPYnLjC/",
       "pillar": "trending",
       "post_id": "2026-12-02-0-talking-about-ai-at-work",
+      "reach": 11,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T07:20:19+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 38
     },
     {
       "comments": 0,
@@ -235,8 +308,13 @@
       "permalink": "https://www.instagram.com/reel/DgWttChBwtP/",
       "pillar": "high_impact",
       "post_id": "2026-12-01-2-make-or-do-the-business",
+      "reach": 114,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T06:02:29+0000",
-      "type": "REELS"
+      "total_interactions": 1,
+      "type": "REELS",
+      "views": 122
     },
     {
       "comments": 0,
@@ -247,8 +325,13 @@
       "permalink": "https://www.instagram.com/reel/DgWk4cMJKKf/",
       "pillar": "news_english",
       "post_id": "2026-12-01-1-retail-news-explained-in",
+      "reach": 29,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T04:45:23+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 34
     },
     {
       "comments": 0,
@@ -259,8 +342,13 @@
       "permalink": "https://www.instagram.com/reel/DgWcDuJviZ4/",
       "pillar": "level_test",
       "post_id": "2026-12-01-0-find-your-business-engli",
+      "reach": 139,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T03:28:16+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 143
     },
     {
       "comments": 0,
@@ -271,8 +359,13 @@
       "permalink": "https://www.instagram.com/reel/DgWTQR4hoe7/",
       "pillar": "business_english",
       "post_id": "2026-11-30-2-small-talk-that-builds-c",
+      "reach": 48,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T02:11:26+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 50
     },
     {
       "comments": 0,
@@ -283,8 +376,13 @@
       "permalink": "https://www.instagram.com/p/DgWKXw-DpL3/",
       "pillar": "city_life",
       "post_id": "2026-11-30-1-the-english-for-a-busine",
+      "reach": 18,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-30T00:53:16+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 50
     },
     {
       "comments": 0,
@@ -295,8 +393,13 @@
       "permalink": "https://www.instagram.com/reel/DgWBhe_Kd_E/",
       "pillar": "consulting",
       "post_id": "2026-11-30-0-what-a-business-english",
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-29T23:36:25+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 19
     },
     {
       "comments": 0,
@@ -307,8 +410,13 @@
       "permalink": "https://www.instagram.com/reel/DgV4zAQgIBw/",
       "pillar": "sectors",
       "post_id": "2026-11-29-2-high-fashion-english-for",
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-29T22:19:59+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 16
     },
     {
       "comments": 0,
@@ -319,8 +427,13 @@
       "permalink": "https://www.instagram.com/reel/DgVv1HQhTzg/",
       "pillar": "english_tips",
       "post_id": "2026-11-29-1-used-to-work-or-used-to",
+      "reach": 118,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-29T21:02:11+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 129
     },
     {
       "comments": 0,
@@ -331,8 +444,13 @@
       "permalink": "https://www.instagram.com/reel/DgVhaIFNyhu/",
       "pillar": "resources",
       "post_id": "2026-11-29-0-turn-a-news-article-into",
+      "reach": 140,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-29T18:55:43+0000",
-      "type": "REELS"
+      "total_interactions": 1,
+      "type": "REELS",
+      "views": 145
     },
     {
       "comments": 0,
@@ -343,8 +461,13 @@
       "permalink": "https://www.instagram.com/p/DgS_-TGiWgb/",
       "pillar": null,
       "post_id": null,
+      "reach": 18,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:55+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 27
     },
     {
       "comments": 0,
@@ -355,8 +478,13 @@
       "permalink": "https://www.instagram.com/p/DgS_-bCiSyp/",
       "pillar": null,
       "post_id": null,
+      "reach": 32,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:54+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 34
     },
     {
       "comments": 0,
@@ -367,8 +495,13 @@
       "permalink": "https://www.instagram.com/p/DgS_-HzCRDz/",
       "pillar": null,
       "post_id": null,
+      "reach": 19,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:52+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 31
     },
     {
       "comments": 0,
@@ -379,8 +512,13 @@
       "permalink": "https://www.instagram.com/p/DgS_-KICfCh/",
       "pillar": null,
       "post_id": null,
+      "reach": 26,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:52+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 42
     },
     {
       "comments": 0,
@@ -391,8 +529,13 @@
       "permalink": "https://www.instagram.com/p/DgS_8PLidYi/",
       "pillar": null,
       "post_id": null,
+      "reach": 15,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:35+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 22
     },
     {
       "comments": 0,
@@ -403,8 +546,13 @@
       "permalink": "https://www.instagram.com/p/DgS_79zCREK/",
       "pillar": null,
       "post_id": null,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:34+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 15
     },
     {
       "comments": 0,
@@ -415,8 +563,13 @@
       "permalink": "https://www.instagram.com/p/DgS_8RRiVZl/",
       "pillar": null,
       "post_id": null,
+      "reach": 11,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:26+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 18
     },
     {
       "comments": 0,
@@ -427,8 +580,13 @@
       "permalink": "https://www.instagram.com/p/DgS_7XSCRts/",
       "pillar": null,
       "post_id": null,
+      "reach": 12,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T19:24:20+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 21
     },
     {
       "comments": 0,
@@ -439,8 +597,13 @@
       "permalink": "https://www.instagram.com/reel/DgRrPJZESMw/",
       "pillar": null,
       "post_id": null,
+      "reach": 21,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T07:04:46+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 24
     },
     {
       "comments": 0,
@@ -451,8 +614,13 @@
       "permalink": "https://www.instagram.com/p/DgRp3xgDDO0/",
       "pillar": null,
       "post_id": null,
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T06:52:21+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 19
     },
     {
       "comments": 0,
@@ -463,8 +631,13 @@
       "permalink": "https://www.instagram.com/p/DgRhw4ej_0L/",
       "pillar": null,
       "post_id": null,
+      "reach": 29,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-28T05:41:32+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 50
     },
     {
       "comments": 0,
@@ -475,8 +648,13 @@
       "permalink": "https://www.instagram.com/reel/DgPNmVYR-oq/",
       "pillar": "writing",
       "post_id": "2026-11-28-2-write-a-stronger-first-l",
+      "reach": 10,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T08:07:07+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 13
     },
     {
       "comments": 0,
@@ -487,8 +665,13 @@
       "permalink": "https://www.instagram.com/p/DgPErWqCQhP/",
       "pillar": "business_english",
       "post_id": "2026-11-28-1-how-to-interrupt-without",
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T06:48:50+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 58
     },
     {
       "comments": 0,
@@ -499,8 +682,13 @@
       "permalink": "https://www.instagram.com/p/DgO_C2Vo7wc/",
       "pillar": "sectors",
       "post_id": "2026-11-28-0-legal-explaining-legal-r",
+      "reach": 38,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T05:59:50+0000",
-      "type": "FEED"
+      "total_interactions": 3,
+      "type": "FEED",
+      "views": 75
     },
     {
       "comments": 0,
@@ -511,8 +699,13 @@
       "permalink": "https://www.instagram.com/reel/DgO70g4zmYP/",
       "pillar": "sectors",
       "post_id": "2026-11-28-0-legal-explaining-legal-r",
+      "reach": 149,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T05:31:47+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 153
     },
     {
       "comments": 0,
@@ -523,8 +716,13 @@
       "permalink": "https://www.instagram.com/p/DgO6BVsI91r/",
       "pillar": "sectors",
       "post_id": "2026-11-28-0-legal-explaining-legal-r",
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T05:15:47+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 19
     },
     {
       "comments": 0,
@@ -535,8 +733,13 @@
       "permalink": "https://www.instagram.com/reel/DgOy_ZHKo32/",
       "pillar": "business_english",
       "post_id": "2026-11-18-0-5-ways-to-disagree-polit",
+      "reach": 34,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T04:14:44+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 39
     },
     {
       "comments": 0,
@@ -547,8 +750,13 @@
       "permalink": "https://www.instagram.com/p/DgOqNJjFzI6/",
       "pillar": "english_tips",
       "post_id": "2026-11-27-1-the-three-sounds-of-ed-e",
+      "reach": 15,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T02:57:41+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 42
     },
     {
       "comments": 0,
@@ -559,8 +767,13 @@
       "permalink": "https://www.instagram.com/reel/DgOhVvuoRE7/",
       "pillar": "resources",
       "post_id": "2026-11-27-0-fact-claim-or-opinion-a",
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T01:40:28+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 16
     },
     {
       "comments": 0,
@@ -571,8 +784,13 @@
       "permalink": "https://www.instagram.com/reel/DgOYhMjyiUU/",
       "pillar": "writing",
       "post_id": "2026-11-26-2-show-don-t-tell-three-sw",
+      "reach": 31,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-27T00:23:22+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 36
     },
     {
       "comments": 0,
@@ -583,8 +801,13 @@
       "permalink": "https://www.instagram.com/reel/DgOPoSIh4Bb/",
       "pillar": "city_life",
       "post_id": "2026-11-26-1-a-writing-hour-in-a-mexi",
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-26T23:05:46+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 22
     },
     {
       "comments": 0,
@@ -595,8 +818,13 @@
       "permalink": "https://www.instagram.com/reel/DgOGz7NJxwI/",
       "pillar": "sectors",
       "post_id": "2026-11-26-0-high-fashion-describing",
+      "reach": 8,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-26T21:48:41+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 11
     },
     {
       "comments": 0,
@@ -607,8 +835,13 @@
       "permalink": "https://www.instagram.com/p/DgMrvO3oL8o/",
       "pillar": "consulting",
       "post_id": "2026-11-25-2-why-generic-courses-fail",
+      "reach": 35,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-26T08:32:29+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 65
     },
     {
       "comments": 0,
@@ -619,8 +852,13 @@
       "permalink": "https://www.instagram.com/reel/DgMds_JhoXV/",
       "pillar": "consulting",
       "post_id": "2026-11-25-2-why-generic-courses-fail",
+      "reach": 13,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-26T06:30:02+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 21
     },
     {
       "comments": 0,
@@ -631,8 +869,13 @@
       "permalink": "https://www.instagram.com/p/DgMHYBAlyAH/",
       "pillar": "business_english",
       "post_id": "2026-11-25-1-email-openers-that-sound",
+      "reach": 17,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-26T03:14:42+0000",
-      "type": "FEED"
+      "total_interactions": 0,
+      "type": "FEED",
+      "views": 69
     },
     {
       "comments": 0,
@@ -643,8 +886,13 @@
       "permalink": "https://www.instagram.com/reel/DgLanGHB5lI/",
       "pillar": "level_test",
       "post_id": "2026-11-25-0-a1-to-c1-what-each-level",
+      "reach": 9,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-25T20:44:00+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 10
     },
     {
       "comments": 0,
@@ -655,8 +903,13 @@
       "permalink": "https://www.instagram.com/reel/DgKc2ijhWNB/",
       "pillar": "sectors",
       "post_id": "2026-11-24-2-hr-running-an-interview",
+      "reach": 130,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-25T11:44:14+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 137
     },
     {
       "comments": 0,
@@ -667,8 +920,13 @@
       "permalink": "https://www.instagram.com/reel/DgJdvetucFW/",
       "pillar": "english_tips",
       "post_id": "2026-11-24-1-make-vs-do-stop-mixing-t",
+      "reach": 67,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-25T02:32:53+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 70
     },
     {
       "comments": 0,
@@ -679,8 +937,13 @@
       "permalink": "https://www.instagram.com/p/DgJQqHNmrzd/",
       "pillar": "english_tips",
       "post_id": "2026-11-24-1-make-vs-do-stop-mixing-t",
+      "reach": 14,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-25T00:38:16+0000",
-      "type": "FEED"
+      "total_interactions": 1,
+      "type": "FEED",
+      "views": 18
     },
     {
       "comments": 0,
@@ -691,9 +954,14 @@
       "permalink": "https://www.instagram.com/reel/DgIkSZkCsiu/",
       "pillar": "resources",
       "post_id": "2026-11-24-0-free-lesson-plans-for-en",
+      "reach": 54,
+      "saved": 0,
+      "shares": 0,
       "timestamp": "2026-11-24T18:10:38+0000",
-      "type": "REELS"
+      "total_interactions": 0,
+      "type": "REELS",
+      "views": 64
     }
   ],
-  "updated": "2026-12-04T21:19:34Z"
+  "updated": "2026-12-04T21:57:58Z"
 }
