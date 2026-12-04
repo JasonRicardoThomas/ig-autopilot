@@ -124,6 +124,7 @@ def main(argv=None):
     sub.add_parser("test")
     sub.add_parser("webhook-test")
     sub.add_parser("news-preview")
+    sub.add_parser("insights")
     a = ap.parse_args(argv)
     if a.cmd == "draft":
         print(json.dumps(pipeline.draft(a.days, render=not a.no_render)))
@@ -150,6 +151,15 @@ def main(argv=None):
         payload = publisher.build_payload(sample)
         payload["is_test"] = True
         print(publisher.send_webhook(payload))
+    elif a.cmd == "insights":
+        from . import insights
+        r = insights.collect()
+        print("account:", r.get("account"), "| error:", r.get("error"))
+        print("permissions:", ", ".join(r.get("permissions", [])))
+        print("posts read:", len(r.get("posts", [])), "| matched to ours:", sum(1 for i in r.get("posts", []) if i.get("post_id")))
+        print("metrics unavailable:", r.get("metrics_unavailable"))
+        for k, v in (r.get("by_pillar") or {}).items():
+            print(f"  {k}: {v}")
     elif a.cmd == "news-preview":
         import random
         from . import content, news
