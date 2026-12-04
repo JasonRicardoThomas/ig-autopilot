@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-06T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four small fixes that make your figures sound confident and professional.",
-      "headline": "Say big numbers clearly in meetings",
-      "role": "cover"
+      "headline": "Say big numbers clearly in meetings"
     },
     {
-      "body": "2.5M → “two point five million”. 15% → “fifteen percent”. In English, the decimal is a point, never a comma.",
-      "headline": "Say the number in full",
-      "role": "body"
+      "headline": "Say the number in full"
     },
     {
-      "body": "Say the letter first, then the number: “Q four”. Not “fourth Q”. Try: “Q four targets are on track.”",
-      "headline": "Q4 is “Q four”",
-      "role": "body"
+      "headline": "Q4 is “Q four”"
     },
     {
-      "body": "“Our growth this year was… fifteen percent.” A short pause makes people listen. Then say the number slowly and clearly.",
-      "headline": "Pause before the number",
-      "role": "body"
+      "headline": "Pause before the number"
     },
     {
-      "body": "Premium English teaching and Business English consulting for professionals. Booking details below.",
-      "headline": "Make your meeting English sharper",
-      "role": "cta"
+      "headline": "Make your meeting English sharper"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_numbers",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
