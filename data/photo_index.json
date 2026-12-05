@@ -758,6 +758,28 @@
       "url": "https://pixabay.com/get/gf678408736a2c7cdf99670d4cd16bc4648f7870a17e30e450ef8dd321468ca7d4fe62dd7f06f647682a3a01510220cbb7ad7a649f5d834cddd20f90518e71552_1280.jpg",
       "verified": true
     },
+    "pixabay-3786995": {
+      "alt": "The golden winged Angel of Independence statue rises atop a tall dark stone column against a bright blue sky with sunlight and clouds, with sculptural figures at its base.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "culture"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "mochilazocultural / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3786995",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Ángel de la Independencia (Monumento a la Independencia) on Paseo de la Reforma",
+      "season": "any",
+      "url": "https://pixabay.com/get/ge97dac74966d7cccc2263fc2d009bd70323b6236c58fc4377765bb92ee15119ef5512885cdcb8a807d5cc638baa7ff81e038bf074d46589ee6918040a2b7b518_1280.jpg",
+      "verified": true
+    },
     "pixabay-378903": {
       "alt": "Floor-to-ceiling wooden shelves hold rows of old leather-bound books with faded gilt spines in a quiet library.",
       "attribution_required": false,
@@ -819,6 +841,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb74dd977661bd0dc026fcaac70df2ed7ce53a42d0fe6a219f0e280cc553f2edb047407bdc8c85447e99a7661872bddcf12d7066d4275ac7b7f8b50b04653e239_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3997041": {
+      "alt": "The gilded winged Angel of Independence statue, holding a laurel wreath aloft, stands atop its ornate stone column against a clear blue sky in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "agustinbg / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3997041",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Angel of Independence monument (Ángel de la Independencia)",
+      "season": "any",
+      "url": "https://pixabay.com/get/geffcdb730e94928909855596094058444af5196cb26cf29a605401b67374ff60eb8b2ebd990a3fdfeea9f393aa365b35cb3afadacaeba67c3dfb7cea1dd9d8ff_1280.jpg",
       "verified": true
     },
     "pixabay-4222025": {
@@ -1426,6 +1470,28 @@
       "url": "https://images.unsplash.com/photo-1743865319740-32121cae5959?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-8L7mOETNgHA": {
+      "alt": "The stepped Maya pyramid El Castillo at Chichén Itzá stands under a pale blue sky, with agave plants in the grassy foreground.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "culture",
+        "nature"
+      ],
+      "city": null,
+      "country": "Mexico",
+      "credit": "Alex Azabache / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-8L7mOETNgHA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Chichén Itzá, El Castillo (Temple of Kukulcán), Yucatán",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1568402102990-bc541580b59f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8Q295b2FjYW4lMjBNZXhpY298ZW58MHwxfHx8MTc5NjQ5NzM0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-8yVzy_DL_eY": {
       "alt": "An empty restaurant dining room with set tables, carafes and glasses, green leather banquette seating, patterned armchairs, and warm pendant lights.",
       "attribution_required": false,
@@ -1613,6 +1679,26 @@
       "url": "https://images.unsplash.com/photo-1658096719610-93a52614c495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-MELoPfq2yAs": {
+      "alt": "A bowl of filled pasta with sliced mushrooms in a dark broth, served beside bread and an orange spritz on a wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Alexandra Tran / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-MELoPfq2yAs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1652742013549-d094c52b9866?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8Um9tYSUyME5vcnRlJTIwTWV4aWNvJTIwQ2l0eXxlbnwwfDF8fHwxNzk2NDk3MzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-O4nTgxWr5Sc": {
       "alt": "A woman with her hair in a bun and a red scrunchie works on a laptop at a wooden desk beside a potted plant, a mug, and a notebook, under a framed black-and-white mountain photo.",
       "attribution_required": false,
@@ -1676,6 +1762,30 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1647559709298-c0e3dcb47092?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTYzMDI4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Ux2le0HiXwE": {
+      "alt": "A narrow cobblestone street in San Miguel de Allende, Mexico, lined with colorful colonial buildings and framed by the pink spires of the Parroquia church.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture",
+        "people",
+        "nature"
+      ],
+      "city": "San Miguel de Allende",
+      "country": "Mexico",
+      "credit": "Miranda Garside / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-Ux2le0HiXwE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "cobblestone street with a view of the pink Parroquia de San Miguel Arcángel church, Guanajuato",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1598535989263-cb097f8ac3f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Q295b2FjYW4lMjBNZXhpY298ZW58MHwxfHx8MTc5NjQ5NzM0MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Vd24YgaQ-hk": {
@@ -1758,6 +1868,27 @@
       "place": "office",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8aGFuZHNoYWtlJTIwYnVzaW5lc3N8ZW58MHwxfHx8MTc5NTk4NTcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Z9FWDTAkvpg": {
+      "alt": "Water cascades from a circular canopy around a carved stone Tláloc column in the courtyard of the National Museum of Anthropology in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "culture",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Sebastian Monroy / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-Z9FWDTAkvpg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Fuente de Tláloc, National Museum of Anthropology, Chapultepec",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1786461717364-53f8a2a64e01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8UG9sYW5jbyUyME1leGljbyUyMENpdHl8ZW58MHwxfHx8MTc5NjQ5NzM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ZoOSU1TB63U": {
@@ -1923,6 +2054,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1719498861257-44589f1d6b73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Y2xhc3Nyb29tJTIwdGVhY2hlcnxlbnwwfDF8fHwxNzk0ODk3NjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-lSAPeZ1pxR4": {
+      "alt": "Hazy late-afternoon view over a dense city skyline, with an orange-tiled colonial-style church dome in the foreground, a tall glass tower behind it, and mountains in the distance.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Jimmy Hu / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-lSAPeZ1pxR4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "autumn",
+      "url": "https://images.unsplash.com/photo-1676383046356-2f798ffa1491?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8UmVmb3JtYSUyME1leGljbyUyMENpdHl8ZW58MHwxfHx8MTc5NjQ5NzIyOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-mTIer0UVf2k": {
@@ -2190,6 +2343,28 @@
       "place": "open-plan study or coworking space with red partitions",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Study_Areas_on_3rd_Floor_at_the_HCC.jpg/1920px-Study_Areas_on_3rd_Floor_at_the_HCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-110684050": {
+      "alt": "Golden-hour view of Almudena Cathedral's twin towers and neoclassical facade in Madrid, with the city skyline and green parkland stretching into the hazy distance.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "sunset"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Fernando\" title=\"User:Fernando\"Fernand / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": false,
+      "id": "wikimedia-110684050",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "Almudena Cathedral and the Royal Palace area",
+      "season": "summer",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Madrid_cathedral_2020_-_view_from_the_dome.jpg/1920px-Madrid_cathedral_2020_-_view_from_the_dome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-147139638": {
