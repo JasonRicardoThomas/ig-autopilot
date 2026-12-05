@@ -1,0 +1,69 @@
+{
+  "alt_text": "A woman with glasses and long hair works at a desk, turning the pages of a spiral-bound notebook with a black and white geometric cover, in a bright indoor room. in La Concha, San Sebastián. Text on the image: Same post, different comments?",
+  "attempts": 0,
+  "caption": "Two people can look at the same social media post and see different comments. This week's story explains how Facebook and Instagram can do this, and asks whether it matters. Three words to take from it:\n• feed: the stream of posts you see. \"My feed is full of work news.\"\n• algorithm: a set of rules a computer follows. \"The algorithm chooses what appears first.\"\n• tailored: made for one person. \"The content is tailored to each user.\" Grammar point: the passive voice. We use it when the action matters more than who does it. \"Different comments are shown to different people.\" Story: BBC News\n\n#englishvocabulary #newsenglish #learnenglish #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-07-2-same-post-different-comm/cover.jpg",
+  "created": "2026-12-05T19:38:09.300818+00:00",
+  "date": "2026-12-07",
+  "headline": "Same post, different comments?",
+  "id": "2026-12-07-2-same-post-different-comm",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_4cb0092f5b",
+    "live": "news",
+    "points": [
+      "Why do Facebook and Instagram show different comments to different people and does it matter?"
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Why people see totally different social media comments"
+  },
+  "location_id": null,
+  "location_name": "La Concha, San Sebastián",
+  "media": [
+    "posts/2026-12-07-2-same-post-different-comm/reel.mp4",
+    "posts/2026-12-07-2-same-post-different-comm/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-BI78HzYUetA",
+  "photo_credit": "Marissa Grootes / Unsplash",
+  "pillar": "news_english",
+  "place": "la_concha_san_sebastian",
+  "region": "basque_country",
+  "scheduled_for": "2026-12-08T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Why your feed may not match your colleague's.",
+      "headline": "Same post, different comments?",
+      "role": "cover"
+    },
+    {
+      "body": "Facebook and Instagram can show different people different comments under the same post. Some people ask whether it matters.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "Feed: posts you see. 'My feed is busy.' Algorithm: computer rules. 'The algorithm decides.' Tailored: made for you. 'Tailored ads.'",
+      "headline": "Three useful words from this story",
+      "role": "body"
+    },
+    {
+      "body": "Use it when the action matters more than who does it: 'Comments are shown to different people.'",
+      "headline": "Grammar: the passive voice",
+      "role": "body"
+    },
+    {
+      "body": "Practical English for work, one headline at a time.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_4cb0092f5b",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
