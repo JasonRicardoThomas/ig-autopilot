@@ -1,8 +1,9 @@
 {
   "alt_text": "Floor-to-ceiling wooden shelves hold rows of old leather-bound books with faded gilt spines in a quiet library. in La Concha, San Sebastián. Text on the image: Warm-ups that work in 1-to-1 classes",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A good warm-up does one job: it gets you speaking before you have time to worry about speaking. In one-to-one classes we use four simple routines. Two truths and a lie, with statements about your work, brings out natural questions and storytelling. A photo with three questions gives you something concrete to describe and give opinions on. 'Answer without thinking' starters, such as 'The best part of my week is…', push you to speak without editing yourself. And a one-minute round with no pauses trains you to keep going when you can't find the perfect word. Five minutes is enough. The goal isn't perfect English, it's a brain that's ready to use it.\n\n#teachingresources #eslteacher #eslresources #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-05-1-warm-ups-that-work-in-1/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-1-warm-ups-that-work-in-1/cover.jpg",
   "created": "2026-12-03T13:57:26.174260+00:00",
   "date": "2026-12-05",
   "headline": "Warm-ups that work in 1-to-1 classes",
@@ -14,11 +15,16 @@
     "posts/2026-12-05-1-warm-ups-that-work-in-1/reel.mp4",
     "posts/2026-12-05-1-warm-ups-that-work-in-1/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-1-warm-ups-that-work-in-1/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-1-warm-ups-that-work-in-1/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-378903",
   "photo_credit": "RonPorter / Pixabay",
   "pillar": "resources",
   "place": "la_concha_san_sebastian",
+  "published_at": "2026-12-05T22:48:02.460018+00:00",
   "region": "basque_country",
   "scheduled_for": "2026-12-05T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Warm up with your own work"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "re_warmups",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
