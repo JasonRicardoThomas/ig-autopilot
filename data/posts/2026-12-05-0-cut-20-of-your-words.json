@@ -1,6 +1,6 @@
 {
   "alt_text": "A flat-lay desk scene with a pink notebook, a pink pen, dried white-flowered plant stems, and a pink leather wristwatch resting on lined paper. in Bosque de Chapultepec. Text on the image: Cut 20% of your words",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Most emails in a second language are longer than they need to be. It's often not a grammar problem. It's the instinct to add words for safety: a \"just\" here, a \"really\" there, a second sentence that says the first one again. Try this edit on your next message. Delete the fillers. Swap a weak verb plus adverb for one precise verb. Remove any sentence that repeats. Then keep only what changes what your reader knows, decides or does. The result is rarely rude. It's usually clearer, and clear reads as confident, especially when your reader is skimming between meetings in Mexico City or anywhere else.\n\n#creativewriting #writingcommunity #escribir #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-03T13:57:06.571626+00:00",
   "date": "2026-12-05",
@@ -17,11 +17,20 @@
     "posts/2026-12-05-0-cut-20-of-your-words/slide_5.jpg",
     "posts/2026-12-05-0-cut-20-of-your-words/slide_6.jpg"
   ],
+  "media_urls": [
+    "https://raw.githubusercontent.com/JasonRicardoThomas/ig-autopilot/media/posts/2026-12-05-0-cut-20-of-your-words/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-0-cut-20-of-your-words/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-0-cut-20-of-your-words/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-0-cut-20-of-your-words/slide_4.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-0-cut-20-of-your-words/slide_5.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-0-cut-20-of-your-words/slide_6.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-3529981",
   "photo_credit": "JessBaileyDesign / Pixabay",
   "pillar": "writing",
   "place": "chapultepec_cdmx",
+  "published_at": "2026-12-05T16:28:34.841925+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-05T14:30:00+00:00",
   "slides": [
@@ -44,7 +53,7 @@
       "headline": "Write English that gets read"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "wr_cut_20",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
