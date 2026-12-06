@@ -1,18 +1,20 @@
 {
   "last_published": "2026-12-06T03:35:04.310363+00:00",
   "mix_debt": {
-    "carousel": 2.7755575615628914e-16,
-    "reel": 2.6645352591003757e-15,
-    "single": -6.938893903907228e-17
+    "carousel": -0.5499999999999997,
+    "reel": 0.4000000000000028,
+    "single": 0.14999999999999994
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
-    "fil_guadalajara:2026-11-28": 2
+    "fil_guadalajara:2026-11-28": 2,
+    "posadas:2026-12-16": 1
   },
   "moment_week": {
     "2026-W47": 1,
     "2026-W48": 2,
-    "2026-W49": 2
+    "2026-W49": 2,
+    "2026-W50": 1
   },
   "news_used": {
     "news_1f475a1b7e": "When will Poundland shops close? Five key questions answered",
@@ -22,35 +24,35 @@
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": 0.32211538461538464,
-    "city_life": 0.3693910256410258,
-    "consulting": -0.04727564102564075,
-    "english_tips": -0.3685897435897434,
-    "high_impact": 0.6666666666666664,
-    "level_test": -0.3092948717948716,
-    "news_english": -0.3333333333333336,
-    "resources": -0.3685897435897433,
-    "sectors": -0.06250000000000015,
-    "trending": 0.49999999999999967,
-    "writing": -0.3685897435897434
+    "business_english": -0.4278846153846154,
+    "city_life": 0.4527243589743592,
+    "consulting": 0.11939102564102591,
+    "english_tips": -0.28525641025641,
+    "high_impact": 0.33333333333333304,
+    "level_test": -0.1426282051282049,
+    "news_english": 0.33333333333333304,
+    "resources": -0.2852564102564099,
+    "sectors": 0.18749999999999983,
+    "trending": -4.163336342344337e-16,
+    "writing": -0.28525641025641
   },
   "region_debt": {
-    "barcelona": -0.5200000000000002,
-    "basque_country": -0.6,
-    "cantabria": -0.21999999999999964,
-    "galicia": 0.3200000000000004,
-    "madrid": 0.19999999999999984,
-    "mallorca": 0.2400000000000001,
-    "mexico_city": 0.21999999999999964,
-    "seville": 0.12000000000000063,
-    "valladolid": 0.24000000000000005
+    "barcelona": -0.16000000000000025,
+    "basque_country": -0.30000000000000004,
+    "cantabria": -0.00999999999999962,
+    "galicia": -0.43999999999999956,
+    "madrid": 0.3499999999999998,
+    "mallorca": 0.4200000000000001,
+    "mexico_city": -0.4900000000000003,
+    "seville": 0.21000000000000063,
+    "valladolid": 0.42000000000000004
   },
   "topic_used": {
     "be_disagree": "2026-11-27",
     "be_email_openers": "2026-11-25",
     "be_interrupt": "2026-11-28",
     "be_negotiate": "2026-12-03",
-    "be_numbers": "2026-11-23",
+    "be_numbers": "2026-12-08",
     "be_smalltalk": "2026-11-30",
     "cl_cafe": "2026-11-26",
     "cl_intro": "2026-11-23",
@@ -63,6 +65,7 @@
     "et_make_do": "2026-11-24",
     "et_used_to": "2026-11-29",
     "hi_ending_calls": "2026-12-03",
+    "hi_followup": "2026-12-08",
     "hi_i_agree": "2026-12-04",
     "hi_make_do": "2026-12-01",
     "hi_numbers": "2026-12-06",
@@ -82,6 +85,7 @@
     "sec_sales_2": "2026-12-02",
     "tr_ai_work": "2026-12-02",
     "tr_cyber_monday": "2026-12-05",
+    "tr_office_party": "2026-12-08",
     "tr_year_review": "2026-12-03",
     "wr_cut_20": "2026-12-05",
     "wr_first_line": "2026-11-28",

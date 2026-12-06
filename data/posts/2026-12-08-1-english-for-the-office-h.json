@@ -1,0 +1,57 @@
+{
+  "alt_text": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background. in Rúa do Franco, Santiago de Compostela. Text on the image: English for the office holiday party",
+  "attempts": 0,
+  "caption": "The office holiday party is one of the few moments when your English is judged less on grammar and more on warmth. Whether your celebration is in Santiago de Compostela, Madrid or Mexico City, a few simple phrases can make the evening easier. Start with an open question like “How's your December been?” or “Any plans for the break?” Keep toasts short and sincere: “Cheers to a great year!” And when it's time to go, “I'm going to head off” is polite, natural and needs no long explanation. Small talk is a real professional skill. Practise it aloud, and this Christmas the gift is a little more confidence in every conversation.\n\n#trending #englishvocabulary #learnenglish #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-08-1-english-for-the-office-h/cover.jpg",
+  "created": "2026-12-06T19:34:22.074065+00:00",
+  "date": "2026-12-08",
+  "headline": "English for the office holiday party",
+  "id": "2026-12-08-1-english-for-the-office-h",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Rúa do Franco, Santiago de Compostela",
+  "media": [
+    "posts/2026-12-08-1-english-for-the-office-h/reel.mp4",
+    "posts/2026-12-08-1-english-for-the-office-h/cover.jpg"
+  ],
+  "moment": "posadas",
+  "photo": "unsplash-ix8nCJflKhk",
+  "photo_credit": "Mark de Jong / Unsplash",
+  "pillar": "trending",
+  "place": "rua_franco_santiago",
+  "region": "galicia",
+  "scheduled_for": "2026-12-08T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Four phrases for small talk, toasts and graceful exits this Christmas.",
+      "headline": "English for the office holiday party",
+      "role": "cover"
+    },
+    {
+      "body": "Try “How's your December been?” or “Any plans for the break?” Both invite more than a yes or no.",
+      "headline": "Start with an easy question",
+      "role": "body"
+    },
+    {
+      "body": "“Cheers to a great year!” works with any team. Say it warmly, look up, and add a name if you can.",
+      "headline": "Raise a glass: keep it short",
+      "role": "body"
+    },
+    {
+      "body": "“I'm going to head off. It was lovely talking with you.” Clear, friendly, and no excuse needed.",
+      "headline": "Leave politely, without awkward goodbyes",
+      "role": "body"
+    },
+    {
+      "body": "Practise these phrases out loud before the party, and walk in ready to enjoy it.",
+      "headline": "Confident conversation is the best gift",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "tr_office_party",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
