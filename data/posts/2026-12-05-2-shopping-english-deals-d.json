@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman in a white shirt stretches with her arms overhead at a glass desk beside a open laptop and notebook, with white binders on shelves behind her. in Eixample, Barcelona. Text on the image: Shopping English: deals, discounts, returns",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Whether you're browsing a busy street in Barcelona or shopping online, the same few phrases keep coming up. A quick distinction that trips up many learners: 'on sale' means the price has been reduced, while 'for sale' simply means you can buy it. Four useful words:\n• deal: a good price or offer\n• voucher: credit you can spend later\n• refund: your money back\n• checkout: where you pay, in store or online And when you hear 'It's out of stock', the shop has none left. Asking 'Will you get more in?' keeps the conversation going politely. Small, practical phrases like these make everyday English feel much easier.\n\n#aprenderingles #businessenglish #learnenglish #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-05-2-shopping-english-deals-d/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-2-shopping-english-deals-d/cover.jpg",
   "created": "2026-12-03T13:58:05.824372+00:00",
   "date": "2026-12-05",
   "headline": "Shopping English: deals, discounts, returns",
@@ -14,11 +15,16 @@
     "posts/2026-12-05-2-shopping-english-deals-d/reel.mp4",
     "posts/2026-12-05-2-shopping-english-deals-d/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-2-shopping-english-deals-d/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-05-2-shopping-english-deals-d/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10219130",
   "photo_credit": "geralt / Pixabay",
   "pillar": "trending",
   "place": "eixample_barcelona",
+  "published_at": "2026-12-06T03:35:04.310363+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-06T01:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Practise English you'll really use"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_cyber_monday",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
