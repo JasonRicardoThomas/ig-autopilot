@@ -24,27 +24,19 @@
   "scheduled_for": "2026-12-07T14:30:00+00:00",
   "slides": [
     {
-      "body": "A quick map of what each level can do on the job.",
-      "headline": "A1 to C1: English levels at work",
-      "role": "cover"
+      "headline": "A1 to C1: English levels at work"
     },
     {
-      "body": "A2: simple emails and small talk. B1: handle most meetings, even if you sometimes search for words.",
-      "headline": "A2 and B1: from emails to meetings",
-      "role": "body"
+      "headline": "A2 and B1: from emails to meetings"
     },
     {
-      "body": "B2: negotiate and present with confidence. C1: lead in English, run meetings, shape decisions and adapt your tone to anyone.",
-      "headline": "B2 and C1: persuade, then lead",
-      "role": "body"
+      "headline": "B2 and C1: persuade, then lead"
     },
     {
-      "body": "A level test shows what you can do now and what your role needs next.",
-      "headline": "Where are you today?",
-      "role": "cta"
+      "headline": "Where are you today?"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "lt_levels",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
