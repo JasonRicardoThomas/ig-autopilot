@@ -1,8 +1,9 @@
 {
   "alt_text": "A short-haired woman in red-framed glasses and a polka-dot blouse yawns widely while holding a tall stack of colorful binders full of papers against a white studio background. in Polanco, Mexico City. Text on the image: Markets that never sleep: news English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "News English is full of short, reusable phrases. This week's story: five major US stock exchanges will offer trading through the night, starting this Sunday. Three useful phrases:\n• kick off = start. \"The project kicks off on Monday.\"\n• round the clock = all day and night. \"Our support team works round the clock.\"\n• exchange = a market where shares are bought and sold. \"The exchange opens at nine.\" Grammar to notice: reporters use will + verb for announced plans (\"Trading will start on Sunday\") and the present simple for fixed timetables (\"The market opens at nine\"). Try writing one sentence about your own team's schedule using each phrase. Story: BBC News\n\n#aprenderingles #learnenglish #newsenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-06-0-markets-that-never-sleep/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-0-markets-that-never-sleep/cover.jpg",
   "created": "2026-12-04T21:08:25.289351+00:00",
   "date": "2026-12-06",
   "headline": "Markets that never sleep: news English",
@@ -17,11 +18,16 @@
     "posts/2026-12-06-0-markets-that-never-sleep/reel.mp4",
     "posts/2026-12-06-0-markets-that-never-sleep/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-0-markets-that-never-sleep/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-0-markets-that-never-sleep/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-19156",
   "photo_credit": "PublicDomainPictures / Pixabay",
   "pillar": "news_english",
   "place": "polanco_cdmx",
+  "published_at": "2026-12-06T20:56:47.952077+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-06T14:30:00+00:00",
   "slides": [
@@ -41,7 +47,7 @@
       "headline": "Learn English from real news"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_b43160d56f",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
