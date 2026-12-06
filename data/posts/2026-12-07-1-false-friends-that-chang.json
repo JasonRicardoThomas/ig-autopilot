@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-07T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four false friends that can quietly change your meaning at work.",
-      "headline": "Words that look Spanish but aren't",
-      "role": "cover"
+      "headline": "Words that look Spanish but aren't"
     },
     {
-      "body": "Embarazada is pregnant. Say 'I'm embarrassed' for avergonzado. And 'actually' means de hecho, not actualmente: use 'currently'.",
-      "headline": "Embarrassed ≠ embarazada",
-      "role": "body"
+      "headline": "Embarrassed ≠ embarazada"
     },
     {
-      "body": "Library is biblioteca. Librería is bookshop. 'Assist' means help; for asistir a una reunión, say 'attend a meeting'.",
-      "headline": "Library ≠ librería",
-      "role": "body"
+      "headline": "Library ≠ librería"
     },
     {
-      "body": "Spot your own habits and your English instantly sounds more precise.",
-      "headline": "Which false friend catches you?",
-      "role": "cta"
+      "headline": "Which false friend catches you?"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "et_false_friends",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
