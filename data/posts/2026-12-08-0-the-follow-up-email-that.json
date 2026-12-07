@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-08T14:30:00+00:00",
   "slides": [
     {
-      "body": "Four small changes. Same email, much better chance of a reply.",
-      "headline": "The follow-up email that gets answers",
-      "role": "cover"
+      "headline": "The follow-up email that gets answers"
     },
     {
-      "body": "Before: 'Follow up'. After: 'Delivery date: please confirm'. The reader knows the task before opening the email.",
-      "headline": "Subject: one clear action",
-      "role": "body"
+      "headline": "Subject: one clear action"
     },
     {
-      "body": "Before: 'I hope you are well, I am writing to follow up…'. After: 'I need your approval by Thursday.'",
-      "headline": "Open with what you need, and when",
-      "role": "body"
+      "headline": "Open with what you need, and when"
     },
     {
-      "body": "Before: three questions in one paragraph. After: 'Can you confirm the date?' One question gets one clear answer.",
-      "headline": "Ask one question only",
-      "role": "body"
+      "headline": "Ask one question only"
     },
     {
-      "body": "Business English classes built around your own messages, meetings and deadlines.",
-      "headline": "Practise the emails you really send",
-      "role": "cta"
+      "headline": "Practise the emails you really send"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_followup",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
