@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with curly hair reads a magazine at a white desk beside an open laptop, with a croissant, a donut, orange juice, and a latte, in a bright indoor room with no identifiable location. in Paseo de la Reforma, Mexico City. Text on the image: Supplier and buyer English for retail",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Good supplier and buyer relationships in retail are built on small, clear exchanges. Four habits that work well in English: 1. Ask about lead times politely. \"Could you tell us your usual lead time?\" sounds curious, not demanding.\n2. Negotiate volume, not just price. \"If we order more, is there any flexibility?\" opens a real conversation.\n3. Confirm delivery in writing. \"Just to confirm, delivery is the 12th\" prevents misunderstandings later.\n4. Follow up after the first order. \"How did everything arrive?\" shows you plan to keep working together. For retail teams in Mexico City who deal with international suppliers, these short phrases do a lot of work. Save them for your next email or call.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)\n\n#englishforwork #corporatetraining #englishforprofessionals #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-06-2-supplier-and-buyer-engli/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-2-supplier-and-buyer-engli/cover.jpg",
   "created": "2026-12-04T21:09:32.061820+00:00",
   "date": "2026-12-06",
   "headline": "Supplier and buyer English for retail",
@@ -14,11 +15,16 @@
     "posts/2026-12-06-2-supplier-and-buyer-engli/reel.mp4",
     "posts/2026-12-06-2-supplier-and-buyer-engli/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-2-supplier-and-buyer-engli/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-06-2-supplier-and-buyer-engli/cover.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-186338737",
   "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
   "pillar": "sectors",
   "place": "reforma_cdmx",
+  "published_at": "2026-12-07T11:58:08.306393+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-07T01:00:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "Rehearse your next supplier call"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "sec_retail_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
