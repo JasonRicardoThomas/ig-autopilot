@@ -25,32 +25,22 @@
   "scheduled_for": "2026-12-09T01:00:00+00:00",
   "slides": [
     {
-      "body": "Four phrases for reporting results clearly in meetings and emails.",
-      "headline": "Talk about numbers like a pro",
-      "role": "cover"
+      "headline": "Talk about numbers like a pro"
     },
     {
-      "body": "Revenue rose by 12% describes the change. Revenue rose to 12 million describes the end point. Check which one you mean.",
-      "headline": "Rose by or rose to?",
-      "role": "body"
+      "headline": "Rose by or rose to?"
     },
     {
-      "body": "A slight dip in Q3. Costs remained flat. Add slight, sharp or steady to show how big and how fast.",
-      "headline": "Size and speed: choose your adjective",
-      "role": "body"
+      "headline": "Size and speed: choose your adjective"
     },
     {
-      "body": "Year-on-year growth of 8% compares with the same period last year. Say it, so nobody guesses your baseline.",
-      "headline": "Name the period you compare",
-      "role": "body"
+      "headline": "Name the period you compare"
     },
     {
-      "body": "Real figures, real meetings. We build your numbers English around the reports you actually present.",
-      "headline": "Practise with your own reports",
-      "role": "cta"
+      "headline": "Practise with your own reports"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "be_numbers",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
