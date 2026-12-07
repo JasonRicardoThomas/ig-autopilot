@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-08T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four phrases for small talk, toasts and graceful exits this Christmas.",
-      "headline": "English for the office holiday party",
-      "role": "cover"
+      "headline": "English for the office holiday party"
     },
     {
-      "body": "Try “How's your December been?” or “Any plans for the break?” Both invite more than a yes or no.",
-      "headline": "Start with an easy question",
-      "role": "body"
+      "headline": "Start with an easy question"
     },
     {
-      "body": "“Cheers to a great year!” works with any team. Say it warmly, look up, and add a name if you can.",
-      "headline": "Raise a glass: keep it short",
-      "role": "body"
+      "headline": "Raise a glass: keep it short"
     },
     {
-      "body": "“I'm going to head off. It was lovely talking with you.” Clear, friendly, and no excuse needed.",
-      "headline": "Leave politely, without awkward goodbyes",
-      "role": "body"
+      "headline": "Leave politely, without awkward goodbyes"
     },
     {
-      "body": "Practise these phrases out loud before the party, and walk in ready to enjoy it.",
-      "headline": "Confident conversation is the best gift",
-      "role": "cta"
+      "headline": "Confident conversation is the best gift"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "tr_office_party",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
