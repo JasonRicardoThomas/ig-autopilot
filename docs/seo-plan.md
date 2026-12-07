@@ -1,0 +1,47 @@
+# livinwithme.net — keyword plan and post queue
+
+Made 7 Dec 2026 from the site's own data (Jetpack stats, last 12 months). No paid keyword tool was used,
+so the queue is ranked by what already works on the site plus clear search intent, not by measured search volume.
+
+## What the data shows
+- Google sends ~90% of search visits (1,213 of 1,333 search views); Facebook, the WordPress Reader and Threads are the other big sources.
+- Visitors: United States, Mexico and the UK lead (China traffic is mostly bots). Mexico is the main paying audience.
+- Pages that pull search traffic: the sector "Top 100 words" posts (HR, Legal, Finance, Sales), the Business English Level Test,
+  the course page, and an accidental winner (the Logitech keyboard fix). Old poetry posts get steady visits too.
+- So: practical, specific, list- or test-style pages rank. Generic "learn English" pages don't.
+
+## Rules for every post
+- One clear search phrase in the title, first paragraph, one H2 and the SEO description (jetpack_seo_html_title + advanced_seo_description).
+- 900–1,500 words, real examples, a short table or list, 3–5 FAQ-style H3s at the end.
+- Link to: the Business English Level Test or the IELTS Level Check (whichever fits), one related older post, and WhatsApp (livinwithme.net/chat, or /chat/es for Spanish posts).
+- Written in Jason's warm, direct teacher voice; never name or hint at clients. No copied text from other sites.
+- Category: ESL Lessons (791722909) unless stated. Don't email subscribers (_jetpack_dont_email_post_to_subs true).
+- Featured image: navy #1F2A44 / gold #C9A227 card, 1200x630, with the title.
+
+## Queue (take the first unchecked; 2 per week)
+- [x] What's Your IELTS Band? Free 10-question level check — published 7 Dec 2026
+- [ ] Marketing English: the top 100 words and phrases (free list) — sector series
+- [ ] How to write a professional email in English: 12 templates you can copy
+- [ ] Cómo escribir un correo formal en inglés (con ejemplos) — Spanish, link /chat/es
+- [ ] IELTS band 6 vs 7: what actually changes in Writing and Speaking
+- [ ] IT and tech English: the top 100 words and phrases — sector series
+- [ ] English phrases for meetings: open, interrupt, disagree and close politely
+- [ ] Falsos amigos en el inglés de trabajo: actually, assist, eventually y más — Spanish
+- [ ] Job interview in English: 15 common questions and strong sample answers
+- [ ] Hospitality and tourism English: the top 100 words and phrases — sector series
+- [ ] CEFR levels explained: A1 to C2 and what each means at work
+- [ ] Small talk in English at work: 30 natural openers and follow-ups
+- [ ] Entrevista de trabajo en inglés: preguntas y respuestas — Spanish
+- [ ] Construction and engineering English: the top 100 words and phrases — sector series
+- [ ] How to give a presentation in English: phrases for every stage
+- [ ] IELTS vs Cambridge B2 First: which exam should you take?
+- [ ] Negotiating in English: phrases to make offers, push back and close
+- [ ] Healthcare English: the top 100 words and phrases — sector series
+- [ ] Linking words for IELTS Writing Task 2 (and the ones to avoid)
+- [ ] How to end a call or meeting politely in English
+- [ ] Frases en inglés para juntas de trabajo — Spanish
+- [ ] Retail and fashion English: the top 100 words and phrases — sector series
+- [ ] Reported speech at work: "She said that…" made simple
+- [ ] How to talk about numbers, trends and results in English
+
+When the queue runs low, add new topics in the same mix (sector lists, how-to-say-it-at-work, exams/levels, Spanish).
