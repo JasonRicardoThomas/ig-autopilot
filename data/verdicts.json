@@ -579,6 +579,24 @@
     "source_key": "pixabay-1416607",
     "stage": "claude"
   },
+  "pixabay-1428953": {
+    "alt": "Overhead studio shot of twisted fried pastry strips in a dark cloth-lined basket, with a small bread roll and a glass bowl of orange sauce with a breadstick on a white background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1428953",
+    "stage": "claude"
+  },
   "pixabay-143247": {
     "alt": "Rows of teal upholstered chairs with black metal frames face arched, softly lit alcoves in an empty hall with a speckled terrazzo floor.",
     "categories": [
@@ -788,6 +806,24 @@
     "source_key": "pixabay-1867381",
     "stage": "claude"
   },
+  "pixabay-1867923": {
+    "alt": "A woman with long dark hair lies on a bed under a white quilted duvet, resting her hand near her face and looking off to the side.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "bedroom (indoor)",
+    "season": "any",
+    "source_key": "pixabay-1867923",
+    "stage": "claude"
+  },
   "pixabay-187928": {
     "alt": "The ornate Baroque stone portal of the Palacio de San Telmo in Seville, with an iron cross, carved sculptures, and a red-walled facade under a clear blue sky.",
     "categories": [
@@ -980,6 +1016,26 @@
     "source_key": "pixabay-218581",
     "stage": "claude"
   },
+  "pixabay-2233820": {
+    "alt": "A woman in sunglasses and a colorful geometric-print jacket stands on a cobblestone street lined with blurred shops and mannequins.",
+    "categories": [
+      "people",
+      "city",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "pixabay-2233820",
+    "stage": "claude"
+  },
   "pixabay-2245807": {
     "alt": "People study and work with laptops and books at long wooden desks under green banker's lamps in a library reading room, with shelves of books blurred in the background.",
     "categories": [
@@ -999,6 +1055,70 @@
     "place": "library reading room with long wooden desks and green banker's lamps",
     "season": "any",
     "source_key": "pixabay-2245807",
+    "stage": "claude"
+  },
+  "pixabay-2246695": {
+    "alt": "A black-and-white photo of people browsing stamp and coin dealers' tables under the stone arcades of Madrid's Plaza Mayor, beneath a sign for Filatelia Arias.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor arcades (sign reads 'Filatelia Arias, Plza. Mayor, 28')",
+    "season": "winter",
+    "source_key": "pixabay-2246695",
+    "stage": "claude"
+  },
+  "pixabay-2257848": {
+    "alt": "A black-and-white view through a stone archway onto a narrow old-town street lined with balconied buildings, with pedestrians walking toward a distant church tower.",
+    "categories": [
+      "city",
+      "architecture",
+      "people",
+      "attractions",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Stone arcade passage with a narrow street beyond, likely near Plaza Mayor or Calle Mayor",
+    "season": "any",
+    "source_key": "pixabay-2257848",
+    "stage": "claude"
+  },
+  "pixabay-230351": {
+    "alt": "A plated dish of meat topped with roasted potatoes and herbs sits on a glass counter, with a blurred person in a dark top and wristband in the background.",
+    "categories": [
+      "food",
+      "people",
+      "cafe"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-230351",
     "stage": "claude"
   },
   "pixabay-2376116": {
@@ -1314,6 +1434,24 @@
     "source_key": "pixabay-2750431",
     "stage": "claude"
   },
+  "pixabay-2779570": {
+    "alt": "A glass pitcher of red sangria with fruit chunks and orange slices sits beside a bowl of green olives with a toothpick and a basket of potato chips on a table.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2779570",
+    "stage": "claude"
+  },
   "pixabay-2809947": {
     "alt": "Busy Gran Vía avenue in Madrid on a clear day, with the curved Edificio Carrión showing Schweppes and Vodafone signs and pedestrians and traffic along the street.",
     "categories": [
@@ -1474,6 +1612,27 @@
     "source_key": "pixabay-3230025",
     "stage": "claude"
   },
+  "pixabay-3278050": {
+    "alt": "The central tower and fountain of Seville's Plaza de España, a brick Renaissance Revival landmark under a cloudy sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Seville",
+    "season": "winter",
+    "source_key": "pixabay-3278050",
+    "stage": "claude"
+  },
   "pixabay-3362687": {
     "alt": "Two young girls in pink leotards and ballet shoes practice in a bright studio with wooden and white barres and framed ballet performance photos on the wall.",
     "categories": [
@@ -1599,6 +1758,25 @@
     "source_key": "pixabay-3646684",
     "stage": "claude"
   },
+  "pixabay-3678047": {
+    "alt": "A bowl of guacamole topped with crumbled white cheese, black beans, and a cherry tomato half, with a spoon resting in it on a wooden table next to a Campobaja napkin.",
+    "categories": [
+      "food",
+      "cafe"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Campobaja restaurant (based on the napkin logo)",
+    "season": "any",
+    "source_key": "pixabay-3678047",
+    "stage": "claude"
+  },
   "pixabay-3678419": {
     "alt": "A woman with long light-brown hair in a white blouse rests her chin on her hand at a table beside a laptop, with a brick wall and dark interior behind her.",
     "categories": [
@@ -1717,6 +1895,43 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-3846040",
+    "stage": "claude"
+  },
+  "pixabay-386712": {
+    "alt": "A styled food photo of Mexican-style dishes, including tacos with cheese and lettuce, fajita-style beef and peppers on tortillas, tortilla chips, salsa, fresh corn cobs, chilies, and a bowl of flour with a wooden scoop.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-386712",
+    "stage": "claude"
+  },
+  "pixabay-386719": {
+    "alt": "A staged Mexican-style table spread with tortilla chips and guacamole, pico de gallo, soft tortillas, fajita-style tacos with lime wedges, a painted candle holder, and a straw sombrero, with no people or identifiable location.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-386719",
     "stage": "claude"
   },
   "pixabay-3888314": {
@@ -1862,6 +2077,24 @@
     "source_key": "pixabay-4075134",
     "stage": "claude"
   },
+  "pixabay-4126107": {
+    "alt": "Two Tabasco sauce bottles, green pepper and smoked chipotle, stand on a wooden table beside a plate of tacos topped with tomato, lettuce, and corn, with a brick wall behind them.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "restaurant table with a plate of Mexican-style food and Tabasco bottles",
+    "season": "any",
+    "source_key": "pixabay-4126107",
+    "stage": "claude"
+  },
   "pixabay-4140659": {
     "alt": "A busy downtown street with cars driving between tall glass and stone skyscrapers under a pale sky, with a green-and-white taxi on the left and a street sign reading MADISON on the right.",
     "categories": [
@@ -1939,6 +2172,46 @@
     "source_key": "pixabay-4233900",
     "stage": "claude"
   },
+  "pixabay-4332989": {
+    "alt": "Visitors row boats on the canal at Plaza de España in Seville, with the ornate brick-and-tile Renaissance Revival buildings, arched arcades, and a small bridge in the background.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-4332989",
+    "stage": "claude"
+  },
+  "pixabay-4351813": {
+    "alt": "Tacos al pastor topped with diced onion, cilantro, pineapple and lime wedges sit on white plates, with salsa verde and pickled chiles in the background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4351813",
+    "stage": "claude"
+  },
   "pixabay-4357748": {
     "alt": "A black-and-white street view of Madrid's Gran Vía, with pedestrians on the sidewalk, a curved white corner building with a domed tower, and a Dani Martínez theater billboard beside a Los Mostenses directional sign.",
     "categories": [
@@ -1997,6 +2270,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4413792",
+    "stage": "claude"
+  },
+  "pixabay-4428806": {
+    "alt": "A heap of yellow-orange citrus fruit, some with brown spots, piled on a maroon surface with green-striped watermelons partly visible at the upper left.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4428806",
     "stage": "claude"
   },
   "pixabay-4491416": {
@@ -2061,6 +2352,28 @@
     "source_key": "pixabay-4511613",
     "stage": "claude"
   },
+  "pixabay-4595904": {
+    "alt": "An equestrian bronze statue on a stone pedestal behind iron railings stands in Madrid's Plaza Mayor, surrounded by red-brick buildings with slate roofs and tourists under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "pixabay-4595904",
+    "stage": "claude"
+  },
   "pixabay-4707537": {
     "alt": "Low-angle view of a tall, tapered modern tower with exposed diagonal bracing and horizontal fins, lit warmly against a clear blue sky.",
     "categories": [
@@ -2078,6 +2391,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4707537",
+    "stage": "claude"
+  },
+  "pixabay-4767757": {
+    "alt": "The ornate brick-and-tile Plaza de España in Seville, Spain, with its tall central tower and arched bridge reflected in the still canal under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-4767757",
     "stage": "claude"
   },
   "pixabay-476977": {
@@ -2553,6 +2887,27 @@
     "source_key": "pixabay-5818581",
     "stage": "claude"
   },
+  "pixabay-5819146": {
+    "alt": "Giant red holiday ornaments and tree lights decorate the plaza at Rockefeller Center, with the Radio City sign and flags in the background.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "events"
+    ],
+    "city": "New York City",
+    "confidence": 0.95,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Rockefeller Center, Radio City Music Hall area",
+    "season": "winter",
+    "source_key": "pixabay-5819146",
+    "stage": "claude"
+  },
   "pixabay-5906362": {
     "alt": "A young woman with a ponytail, seen from behind, works at a table with a laptop showing a video call with several participants, plus notebooks and a phone on a colorful patterned tablecloth.",
     "categories": [
@@ -2740,6 +3095,27 @@
     "source_key": "pixabay-6221021",
     "stage": "claude"
   },
+  "pixabay-6398811": {
+    "alt": "A woman in an embroidered blouse and black wool skirt, with a long braid, carries a cardboard box down a sunny cobblestone street past market stalls toward a red colonial church.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "colonial-style street with market stalls and a red-brick church with a dome",
+    "season": "summer",
+    "source_key": "pixabay-6398811",
+    "stage": "claude"
+  },
   "pixabay-6657322": {
     "alt": "A black-and-white photo of an empty conference room with a long polished table, leather executive chairs, a notebook and pen on the table, and a suspended ceiling with recessed lights.",
     "categories": [
@@ -2815,6 +3191,48 @@
     "source_key": "pixabay-67640",
     "stage": "claude"
   },
+  "pixabay-6884533": {
+    "alt": "A man smoking at a small street-side izakaya counter in a narrow, lantern-lit alley, with red autumn maple leaves overhead and Japanese signs and beer crates around him.",
+    "categories": [
+      "people",
+      "city",
+      "culture",
+      "nightlife",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "narrow izakaya alley at night",
+    "season": "autumn",
+    "source_key": "pixabay-6884533",
+    "stage": "claude"
+  },
+  "pixabay-6884534": {
+    "alt": "A narrow, lantern-lit alley in Japan lined with izakaya signs, menu boards and vending machines, with one person seated near the entrance at dusk.",
+    "categories": [
+      "city",
+      "nightlife",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "narrow izakaya alley with paper lanterns, Japanese signage and vending machines",
+    "season": "any",
+    "source_key": "pixabay-6884534",
+    "stage": "claude"
+  },
   "pixabay-7008737": {
     "alt": "A teal ceramic mug printed with 'THE BEST MORNING Coffee' sits on stacked notebooks in front of a blurred green background, with a red object at the right edge.",
     "categories": [
@@ -2872,6 +3290,24 @@
     "place": "restaurant interior",
     "season": "any",
     "source_key": "pixabay-7050555",
+    "stage": "claude"
+  },
+  "pixabay-7060302": {
+    "alt": "Close-up of tightly packed green apples, likely Granny Smith, with small price stickers, in a produce display.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-7060302",
     "stage": "claude"
   },
   "pixabay-7060911": {
@@ -3312,6 +3748,24 @@
     "source_key": "pixabay-7952871",
     "stage": "claude"
   },
+  "pixabay-8076610": {
+    "alt": "Three crispy taco shells with cream sauce, herbs, and edible flowers sit in a metal rack on a wooden board, with a glass of orange drink in the background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8076610",
+    "stage": "claude"
+  },
   "pixabay-8169401": {
     "alt": "Visitors stroll along a paved park path toward a large brown steel replica of the Eiffel Tower, framed by cypress trees, lampposts, and flowerbeds under a clear blue sky.",
     "categories": [
@@ -3522,6 +3976,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-8559592",
+    "stage": "claude"
+  },
+  "pixabay-86611": {
+    "alt": "Silhouetted bald cypress trees draped in Spanish moss rise from misty, still water as the low sun glows orange through the fog.",
+    "categories": [
+      "nature",
+      "sunrise"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "cypress swamp with Spanish moss at sunrise (location not identifiable)",
+    "season": "any",
+    "source_key": "pixabay-86611",
     "stage": "claude"
   },
   "pixabay-877834": {
@@ -4088,6 +4561,29 @@
     "source_key": "unsplash-5cbfusYmiHQ",
     "stage": "claude"
   },
+  "unsplash-5yYa4YSdy-g": {
+    "alt": "Evening view of Madrid's Plaza Mayor, with its red brick arcaded buildings, slate spires, and cobblestone square filled with people and outdoor café umbrellas.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture",
+      "sunset"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "unsplash-5yYa4YSdy-g",
+    "stage": "claude"
+  },
   "unsplash-6ZpITFRMVFk": {
     "alt": "A smiling man in a white T-shirt and jeans raises his fist while talking on his phone on a gray sofa in a bright loft with white brick walls, track lighting, and whiteboards.",
     "categories": [
@@ -4143,6 +4639,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-77wF52NV7zc",
+    "stage": "claude"
+  },
+  "unsplash-7FSCdunB0oA": {
+    "alt": "A woven basket of green leafy vegetables, each bundle wrapped in clear plastic, sits on a dark market stall beside plastic containers.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-7FSCdunB0oA",
     "stage": "claude"
   },
   "unsplash-7I2LtgmOiiE": {
@@ -4207,6 +4721,26 @@
     "place": "Monterrey skyline with mountains and an elevated highway interchange, viewed from a high building",
     "season": "any",
     "source_key": "unsplash-7ufpb3_iBbA",
+    "stage": "claude"
+  },
+  "unsplash-85DId0z3ngE": {
+    "alt": "A Nissan truck converted into a street fruit stand under a red tarp, selling bananas, melons, and produce on a sunny city street lined with balconied apartment buildings.",
+    "categories": [
+      "food",
+      "city",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "street fruit vendor's truck on a city street with apartment buildings with balconies",
+    "season": "summer",
+    "source_key": "unsplash-85DId0z3ngE",
     "stage": "claude"
   },
   "unsplash-8FCNO3t7fso": {
@@ -4391,6 +4925,70 @@
     "source_key": "unsplash-91fyuCdgtsM",
     "stage": "claude"
   },
+  "unsplash-91qu67CK_u4": {
+    "alt": "A black-and-white, motion-blurred night photo of a brick building with a 'FUSION' sign above a 'Bar & Sushi' awning and a wall lamp.",
+    "categories": [
+      "city",
+      "architecture",
+      "food",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Fusion bar and sushi restaurant storefront with a brick facade, shown in black and white with motion blur",
+    "season": "any",
+    "source_key": "unsplash-91qu67CK_u4",
+    "stage": "claude"
+  },
+  "unsplash-9EHi6JX0Vmg": {
+    "alt": "A horse-drawn carriage moves through a tree-lined street with autumn foliage, morning mist, and a distant church spire, with a dog and a few pedestrians nearby.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "autumn",
+    "source_key": "unsplash-9EHi6JX0Vmg",
+    "stage": "claude"
+  },
+  "unsplash-9O_Wm037Fh8": {
+    "alt": "People row small boats on the green-tinted canal in Seville's Plaza de España, in front of its ornate brick-and-tile Renaissance Revival palace under a clear blue sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "summer",
+    "source_key": "unsplash-9O_Wm037Fh8",
+    "stage": "claude"
+  },
   "unsplash-9XuimM9GXDg": {
     "alt": "Evening view of a pedestrian street in a Mexican colonial city, lined with pink stone buildings and restaurants, with baroque church towers at the far end.",
     "categories": [
@@ -4429,6 +5027,24 @@
     "place": "office interior",
     "season": "any",
     "source_key": "unsplash-9h8Nhj8fy_E",
+    "stage": "claude"
+  },
+  "unsplash-9w-3tPoEALQ": {
+    "alt": "Overhead view of a Mexican-style meal on a wooden table: enchiladas in red sauce, a cup of salsa, seasoned rice with corn and peas, and a sizzling skillet of creamy cheese-sauced dish.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-9w-3tPoEALQ",
     "stage": "claude"
   },
   "unsplash-AT5vuPoi8vc": {
@@ -4511,6 +5127,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-BI78HzYUetA",
+    "stage": "claude"
+  },
+  "unsplash-BY-Oy7dOCHg": {
+    "alt": "A blue-and-white floral ceramic plate holds green and red salsas, guacamole with a tortilla chip, and a cheese crumble, beside a basket of bread on a bright blue tablecloth.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "restaurant table with Talavera-style ceramic plate",
+    "season": "any",
+    "source_key": "unsplash-BY-Oy7dOCHg",
     "stage": "claude"
   },
   "unsplash-Bc4YXZmYN-U": {
@@ -5047,6 +5682,25 @@
     "source_key": "unsplash-IrQZkyhdOow",
     "stage": "claude"
   },
+  "unsplash-IsPzIjkpm2U": {
+    "alt": "A young man wearing a red and white Santa hat and wireless earbud works intently at a desk beside a laptop, with a colleague blurred in the background.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office or open-plan workspace",
+    "season": "winter",
+    "source_key": "unsplash-IsPzIjkpm2U",
+    "stage": "claude"
+  },
   "unsplash-JGhje7WBHdg": {
     "alt": "Travelers with rolling luggage walk along a sunlit airport terminal corridor, with tall glass windows on one side and long shadows striping the floor.",
     "categories": [
@@ -5083,6 +5737,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-JLVbRYeXVwg",
+    "stage": "claude"
+  },
+  "unsplash-JVpojSCn3xk": {
+    "alt": "Street artists display paintings and portraits under a stone arch of Madrid's red-facaded Plaza Mayor, with a church tower visible in the distance.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "people"
+    ],
+    "city": "Madrid",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "unsplash-JVpojSCn3xk",
     "stage": "claude"
   },
   "unsplash-JWuMQZlLygk": {
@@ -5210,6 +5886,26 @@
     "source_key": "unsplash-KfEAduS-4XQ",
     "stage": "claude"
   },
+  "unsplash-KsUU_J9nFbM": {
+    "alt": "A tapas bar display case holds plates of olives, pickled peppers with anchovies on skewers, and toasted bread topped with egg and peppers, beside a glass of white wine.",
+    "categories": [
+      "food",
+      "cafe",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "tapas bar counter with glass display case",
+    "season": "any",
+    "source_key": "unsplash-KsUU_J9nFbM",
+    "stage": "claude"
+  },
   "unsplash-L0MTvo-s5TU": {
     "alt": "A blue-and-white azulejo ceramic urn in the foreground frames the brick Renaissance Revival tower of Seville's Plaza de España under a partly cloudy sky, with a few people walking near the arches.",
     "categories": [
@@ -5307,6 +6003,25 @@
     "place": "empty classroom with sunlit windows and a chalkboard reading 'In The Beginning'",
     "season": "any",
     "source_key": "unsplash-MtcBG4y3JJ8",
+    "stage": "claude"
+  },
+  "unsplash-N6GwBdcce2s": {
+    "alt": "A Christmas tree decorated with red poinsettias, gold leaves, gold and red baubles, and warm string lights, with a blurred frosted-glass wall behind it in an indoor space.",
+    "categories": [
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor lobby with a decorated Christmas tree",
+    "season": "winter",
+    "source_key": "unsplash-N6GwBdcce2s",
     "stage": "claude"
   },
   "unsplash-NADWlDYmvlw": {
@@ -5548,6 +6263,25 @@
     "source_key": "unsplash-Pmw_LMwmOdU",
     "stage": "claude"
   },
+  "unsplash-QCSbDOsWfEw": {
+    "alt": "Piles of red pomegranates, one cut open to show its seeds, and orange and yellow passion-fruit-like fruits sit on white paper at a market stall.",
+    "categories": [
+      "food",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "outdoor fruit market stall",
+    "season": "autumn",
+    "source_key": "unsplash-QCSbDOsWfEw",
+    "stage": "claude"
+  },
   "unsplash-QnUywvDdI1o": {
     "alt": "A coffee cup, handwritten notebook, sunglasses, and phone sit on a wooden cafe table by a sunny window with a potted plant, with a street visible outside.",
     "categories": [
@@ -5609,6 +6343,28 @@
     "source_key": "unsplash-Qx7A7SChpnI",
     "stage": "claude"
   },
+  "unsplash-R1_TwF_OThQ": {
+    "alt": "Bronze equestrian statue of King Philip III stands on a stone pedestal in Madrid's Plaza Mayor, surrounded by tourists and red-brick arcaded buildings under a blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "people"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "unsplash-R1_TwF_OThQ",
+    "stage": "claude"
+  },
   "unsplash-RBGIWOZJVU0": {
     "alt": "A dimly lit home library with floor-to-ceiling bookshelves, stacks of books on a table, a hanging lantern, and a black-and-white chevron armchair on a patterned tile floor.",
     "categories": [
@@ -5649,6 +6405,24 @@
     "source_key": "unsplash-ReYnnUhN0DA",
     "stage": "claude"
   },
+  "unsplash-RkJ6tMIAviU": {
+    "alt": "A tall glass of iced green lime drink with a lime wheel sits on an orange tablecloth beside a jar of chipotle lime salsa and a paper plate of sliced avocado.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor dining table with a green lime-garnished drink, a jar of chipotle lime salsa, and a plate of sliced avocado on paper plates",
+    "season": "any",
+    "source_key": "unsplash-RkJ6tMIAviU",
+    "stage": "claude"
+  },
   "unsplash-Rnd5TjLs0xg": {
     "alt": "Two masked people sit at a wooden conference table in a meeting room, facing a wall-mounted screen that shows a beach with sea stacks and a partially visible date reading 'Sept 15'.",
     "categories": [
@@ -5669,6 +6443,27 @@
     "source_key": "unsplash-Rnd5TjLs0xg",
     "stage": "claude"
   },
+  "unsplash-RprZ49gV-c8": {
+    "alt": "A bronze equestrian statue of King Philip III rises on a carved stone pedestal in Madrid's Plaza Mayor, framed by red and orange arcaded buildings with balconies under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (equestrian statue of Philip III)",
+    "season": "any",
+    "source_key": "unsplash-RprZ49gV-c8",
+    "stage": "claude"
+  },
   "unsplash-SVD6o4tOC20": {
     "alt": "Wooden bookshelves filled with English-language paperbacks, including novels by Roald Dahl, Aldous Huxley, Primo Levi and T.C. Boyle, with no people or location clues visible.",
     "categories": [
@@ -5685,6 +6480,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-SVD6o4tOC20",
+    "stage": "claude"
+  },
+  "unsplash-T1c5qwFkdu4": {
+    "alt": "Overhead view of a restaurant table with tacos, refried beans, guacamole, chips, and a beer on pink-patterned plates.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-T1c5qwFkdu4",
     "stage": "claude"
   },
   "unsplash-T74mVg__F_k": {
@@ -5783,6 +6596,47 @@
     "source_key": "unsplash-U88iyzoZdlY",
     "stage": "claude"
   },
+  "unsplash-URAVtu4Wnp8": {
+    "alt": "A dim, modern lounge with black leather sofas and a stone-textured wall, decorated with a gold-ornamented Christmas tree and overlooking a city skyline at night.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-URAVtu4Wnp8",
+    "stage": "claude"
+  },
+  "unsplash-UgN6MLGspZE": {
+    "alt": "A woman sits at an outdoor pizzeria and tapas cafe with lemon-patterned tablecloths, a blue awning, yellow walls and blue-and-white tiles on a sunny cobblestone street.",
+    "categories": [
+      "city",
+      "architecture",
+      "cafe",
+      "food",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Pizzaria il Principe (Pizzeria & Tapas) outdoor cafe terrace with blue awning, yellow facade, azulejo tiles and lemon-print tablecloths",
+    "season": "any",
+    "source_key": "unsplash-UgN6MLGspZE",
+    "stage": "claude"
+  },
   "unsplash-Ux2le0HiXwE": {
     "alt": "A narrow cobblestone street in San Miguel de Allende, Mexico, lined with colorful colonial buildings and framed by the pink spires of the Parroquia church.",
     "categories": [
@@ -5823,6 +6677,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-VOLl-MR6xiQ",
+    "stage": "claude"
+  },
+  "unsplash-VUtVWShLlmM": {
+    "alt": "A black-and-white photo of crowds walking in front of the ornate brick towers and arcades of Seville's Plaza de España under a clear sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "summer",
+    "source_key": "unsplash-VUtVWShLlmM",
     "stage": "claude"
   },
   "unsplash-Vd24YgaQ-hk": {
@@ -6178,6 +7054,24 @@
     "source_key": "unsplash-Z44qEGdwaIo",
     "stage": "claude"
   },
+  "unsplash-Z8H471qoQsE": {
+    "alt": "A holiday-decorated home desk with a ceramic gift-box jar, a black USB control device, a candy cane, AirPods in a wooden holder, and a leafy plant beside a glowing monitor.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-Z8H471qoQsE",
+    "stage": "claude"
+  },
   "unsplash-Z9FWDTAkvpg": {
     "alt": "Water cascades from a circular canopy around a carved stone Tláloc column in the courtyard of the National Museum of Anthropology in Mexico City.",
     "categories": [
@@ -6236,6 +7130,24 @@
     "place": "tree-lined cobblestone street with parked cars and cream-colored buildings",
     "season": "summer",
     "source_key": "unsplash-ZRiSvL2IrCk",
+    "stage": "claude"
+  },
+  "unsplash-Z_0ycI-Gnho": {
+    "alt": "A modern lobby with a decorated Christmas tree beside a large marble wall, tan armchairs, and linear ceiling lights.",
+    "categories": [
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-Z_0ycI-Gnho",
     "stage": "claude"
   },
   "unsplash-ZbUHGM7c5hc": {
@@ -6815,6 +7727,26 @@
     "source_key": "unsplash-ejhjSZKTeeg",
     "stage": "claude"
   },
+  "unsplash-fKeJt_g-o9M": {
+    "alt": "Low-angle view of the frescoed facade and clock tower of Madrid's Plaza Mayor under a dramatic cloudy sky, with Spanish and Madrid regional flags hanging from a balcony.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "unsplash-fKeJt_g-o9M",
+    "stage": "claude"
+  },
   "unsplash-fRxvx7SsAs8": {
     "alt": "A narrow Barcelona street lined with colorful buildings, wrought-iron balconies, and a tiled modernista-style tower at the far end under a clear blue sky.",
     "categories": [
@@ -6917,6 +7849,26 @@
     "source_key": "unsplash-h2HpdAQftnU",
     "stage": "claude"
   },
+  "unsplash-i-dkCweUPbE": {
+    "alt": "A colorful table set with taco fixings, including tortillas, chips, guacamole, grilled shrimp and fish, sautéed peppers, avocado, lime, and a canned beer with a lime-garnished glass.",
+    "categories": [
+      "food",
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "home table with a taco spread (tortillas, chips, guacamole, shrimp and fish, sautéed peppers, avocado, lime, cilantro)",
+    "season": "any",
+    "source_key": "unsplash-i-dkCweUPbE",
+    "stage": "claude"
+  },
   "unsplash-iiaUVel-cJE": {
     "alt": "A blank spiral notebook on a dark wooden table, with a yellow-and-black pen, a black pen, and a marker laid beside it.",
     "categories": [
@@ -6997,6 +7949,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-k5Rltk9X1-U",
+    "stage": "claude"
+  },
+  "unsplash-kStD24x9PFo": {
+    "alt": "Customers gather at the counter of Marisquería El Yerno, a Spanish seafood bar with Cruzcampo beer signs and rows of hanging glasses.",
+    "categories": [
+      "food",
+      "people",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Marisquería El Yerno, a seafood bar counter with Cruzcampo beer signage",
+    "season": "any",
+    "source_key": "unsplash-kStD24x9PFo",
     "stage": "claude"
   },
   "unsplash-ksXr8TrRmvE": {
@@ -7252,6 +8224,27 @@
     "source_key": "unsplash-nXKEBi2KRgQ",
     "stage": "claude"
   },
+  "unsplash-nnXiJWBklMY": {
+    "alt": "A sunny, rustic outdoor café with bright yellow walls, cacti, animal skulls, and Spanish menu signs advertising empanadas de carne and burritos de machaca.",
+    "categories": [
+      "food",
+      "culture",
+      "cafe",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "rustic outdoor café with an artesanías shop, decorated with cacti and skulls",
+    "season": "any",
+    "source_key": "unsplash-nnXiJWBklMY",
+    "stage": "claude"
+  },
   "unsplash-o3o47HgOBjE": {
     "alt": "Pedestrians walk along a cobbled street lined with yellow and pink colonial buildings, with a tiled baroque church dome rising behind them in San Miguel de Allende, Mexico.",
     "categories": [
@@ -7444,6 +8437,27 @@
     "source_key": "unsplash-qgzr0k-VYQE",
     "stage": "claude"
   },
+  "unsplash-rCtHzprYjwI": {
+    "alt": "A market bar counter in Spain displays wine glasses, a Tio Pepe sherry bottle, and Champagne with handwritten chalk signs for Albariño, Godello, Cava and Atún.",
+    "categories": [
+      "food",
+      "culture",
+      "city",
+      "cafe"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Spanish market wine and seafood counter (tapas-style bar with Tio Pepe sherry, Albariño, Godello and Cava signage)",
+    "season": "any",
+    "source_key": "unsplash-rCtHzprYjwI",
+    "stage": "claude"
+  },
   "unsplash-rDaZKojqvyI": {
     "alt": "Outdoor terrace of the LEUT specialty coffee café on a brick-paved Dutch-style street, with cane-backed chairs, marble tables, and a wooden menu board listing breakfast, lunch, and barista workshops.",
     "categories": [
@@ -7628,6 +8642,24 @@
     "source_key": "unsplash-sm-u0yXfRG0",
     "stage": "claude"
   },
+  "unsplash-sq_LPZXcKoo": {
+    "alt": "A white desk setup with two monitors, a keyboard, game controllers, a speaker, and a pegboard with mounted cameras, with a gingerbread figure in a Santa hat and a coffee cup in the foreground.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-sq_LPZXcKoo",
+    "stage": "claude"
+  },
   "unsplash-t-tokDs2Rjg": {
     "alt": "A red-and-white illuminated 'FARMACIA' arrow sign hangs over a pharmacy entrance on a sunny street, with a Melate lottery sign and people walking in the background.",
     "categories": [
@@ -7784,6 +8816,28 @@
     "source_key": "unsplash-vGgaESc2M1Y",
     "stage": "claude"
   },
+  "unsplash-vP8GtqpgjjU": {
+    "alt": "Visitors stroll across Madrid's Plaza Mayor past its equestrian statue and red-brick arcaded buildings, reflected in a puddle under a cloudy blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "winter",
+    "source_key": "unsplash-vP8GtqpgjjU",
+    "stage": "claude"
+  },
   "unsplash-vYcADOyUrdA": {
     "alt": "A woman in a grey cap sits alone in a dimly lit cafe, reading a book at a small wooden table beneath a spotlight on a textured concrete wall.",
     "categories": [
@@ -7803,6 +8857,28 @@
     "place": "cafe interior",
     "season": "any",
     "source_key": "unsplash-vYcADOyUrdA",
+    "stage": "claude"
+  },
+  "unsplash-vg8Fh3kaYXA": {
+    "alt": "A corner view of the Bar Alfalfa bar in Seville, Spain, with ornate iron balconies, a tiled brick facade, and a zebra crosswalk in the foreground.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions",
+      "cafe"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Bar Alfalfa, street corner with wrought-iron balconies and tiled facade",
+    "season": "any",
+    "source_key": "unsplash-vg8Fh3kaYXA",
     "stage": "claude"
   },
   "unsplash-vlKawQ22Jxw": {
@@ -8061,6 +9137,26 @@
     "place": "airport terminal window overlooking the tarmac, with American Airlines and United aircraft visible",
     "season": "any",
     "source_key": "unsplash-yeYGZZBl65U",
+    "stage": "claude"
+  },
+  "unsplash-yfr30uVS3h8": {
+    "alt": "Two men stand beside a colorful Mexican craft market stall hung with woven textiles, serapes, and painted souvenirs, with Spanish-language signs visible.",
+    "categories": [
+      "people",
+      "culture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "artisan craft market stall selling textiles, woven bags, and painted souvenirs",
+    "season": "any",
+    "source_key": "unsplash-yfr30uVS3h8",
     "stage": "claude"
   },
   "unsplash-yki-mHFf6lQ": {
@@ -8439,6 +9535,43 @@
     "source_key": "wikimedia-116830643",
     "stage": "claude"
   },
+  "wikimedia-117576101": {
+    "alt": "A painted still life of a roasted pig's head, garlic, onions, Brussels sprouts, a tomato, a white teapot, a brass kettle, a glass decanter, a pipe, and a folded handwritten note on a table.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-117576101",
+    "stage": "claude"
+  },
+  "wikimedia-117576373": {
+    "alt": "A painted still life of a hen, a silver coffee pot, glassware, flowers in a crystal vase, bottles, sausages, bacon, and a tin of sardines arranged on a table, with an artist's signature at the bottom.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-117576373",
+    "stage": "claude"
+  },
   "wikimedia-117883894": {
     "alt": "A person in a purple top and jeans writes with a pen in an open notebook with an orange-edged cover, wearing a sparkly silver ring.",
     "categories": [
@@ -8480,6 +9613,87 @@
     "place": "Paseo de la Reforma skyline with a traffic roundabout, likely Glorieta de Insurgentes area",
     "season": "any",
     "source_key": "wikimedia-118485829",
+    "stage": "claude"
+  },
+  "wikimedia-120029450": {
+    "alt": "A person wearing a plastic head covering, a surgical mask, and glasses works behind an orange tub of marinated meat and onions in plastic bags at an outdoor food stall.",
+    "categories": [
+      "people",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor street food stall or market",
+    "season": "any",
+    "source_key": "wikimedia-120029450",
+    "stage": "claude"
+  },
+  "wikimedia-120029451": {
+    "alt": "A vendor in a white apron and black face mask fries large pork rinds (chicharrón) with a wooden paddle at a street food stall behind a plastic sneeze guard, while shoppers pass by.",
+    "categories": [
+      "people",
+      "food",
+      "culture",
+      "city"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "street food stall selling chicharrón",
+    "season": "any",
+    "source_key": "wikimedia-120029451",
+    "stage": "claude"
+  },
+  "wikimedia-120030039": {
+    "alt": "A busy outdoor market stall displays trays of dried fruits, nuts, candies, and tamarind-style sweets, with vendors working behind the counter under a 'Sabormex' sign.",
+    "categories": [
+      "food",
+      "culture",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor market stall selling dried fruits, nuts, and candies",
+    "season": "any",
+    "source_key": "wikimedia-120030039",
+    "stage": "claude"
+  },
+  "wikimedia-120030041": {
+    "alt": "A street food vendor in a white shirt and cap works behind a glass-covered stall, beneath a handwritten Spanish menu listing guisados, moronga, bistec, and tlalitos priced in pesos.",
+    "categories": [
+      "food",
+      "people",
+      "culture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "street food stall (guisados and taquería-style vendor) with handwritten menu",
+    "season": "any",
+    "source_key": "wikimedia-120030041",
     "stage": "claude"
   },
   "wikimedia-120210456": {
@@ -8640,6 +9854,27 @@
     "source_key": "wikimedia-127656578",
     "stage": "claude"
   },
+  "wikimedia-12997853": {
+    "alt": "Pedestrians stroll and diners sit outside under a canopy on a stone-built street, with a La Tasca Spanish tapas restaurant sign and hanging flower baskets.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "cafe"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Street with outdoor cafe seating and a 'La Tasca Spanish tapas restaurant' sign, in a stone-built town (appears to be the UK, not Spain or Mexico)",
+    "season": "summer",
+    "source_key": "wikimedia-12997853",
+    "stage": "claude"
+  },
   "wikimedia-131455374": {
     "alt": "An open handwritten notebook with a green-and-white pen rests on a wooden table beside a glass of iced tea with a lemon slice, in a booth with patterned upholstery.",
     "categories": [
@@ -8758,6 +9993,48 @@
     "source_key": "wikimedia-133379819",
     "stage": "claude"
   },
+  "wikimedia-136530209": {
+    "alt": "Tourists stroll across the cobblestone Plaza Mayor in Madrid, past the bronze equestrian statue of Philip III and the red-brick arcaded buildings under a clear blue sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "wikimedia-136530209",
+    "stage": "claude"
+  },
+  "wikimedia-136809992": {
+    "alt": "The painted facade and arcades of Madrid's Plaza Mayor under a clear blue sky, with Spanish flags hanging from the building.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "wikimedia-136809992",
+    "stage": "claude"
+  },
   "wikimedia-141417932": {
     "alt": "A bright library reading room with tall bookshelves, a black iron mezzanine walkway, wooden study tables with green-shaded lamps, and a skeleton model standing among the shelves.",
     "categories": [
@@ -8777,6 +10054,26 @@
     "place": "library reading room with bookshelves, a mezzanine, wooden study tables, and a human skeleton model",
     "season": "any",
     "source_key": "wikimedia-141417932",
+    "stage": "claude"
+  },
+  "wikimedia-14156658": {
+    "alt": "Pedestrians walk past the La Tasca restaurant, a modern sandstone and glass building with red umbrellas and bollards along a city pavement.",
+    "categories": [
+      "city",
+      "architecture",
+      "cafe"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "La Tasca restaurant exterior with a curved modern glass facade, sandstone columns, and a tall office building behind it",
+    "season": "any",
+    "source_key": "wikimedia-14156658",
     "stage": "claude"
   },
   "wikimedia-141864741": {
@@ -9453,6 +10750,25 @@
     "source_key": "wikimedia-156815882",
     "stage": "claude"
   },
+  "wikimedia-157954885": {
+    "alt": "A food truck selling tacos, burritos, and nachos sits under a lavender canopy beside a white stucco building with a green metal roof, with a silver pickup parked nearby and Spanish moss trees behind.",
+    "categories": [
+      "food",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "roadside food truck taco stand under a canopy, with a white stucco building and green metal roof",
+    "season": "any",
+    "source_key": "wikimedia-157954885",
+    "stage": "claude"
+  },
   "wikimedia-163459796": {
     "alt": "An impressionist oil painting of a sunlit European-style city street lined with tall stone buildings, with a church spire in the distance and small figures walking in the shadowed street.",
     "categories": [
@@ -10039,6 +11355,26 @@
     "place": "indoor classroom or workshop room with a chalkboard and bleacher-style seating",
     "season": "any",
     "source_key": "wikimedia-190586239",
+    "stage": "claude"
+  },
+  "wikimedia-192217281": {
+    "alt": "A red-brown Ronaldos Mexican Food restaurant with a drive-thru sign and empty outdoor picnic tables and red umbrellas, set against mountains and green trees under a clear blue sky.",
+    "categories": [
+      "food",
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Ronaldos Mexican Food restaurant with drive-thru",
+    "season": "spring",
+    "source_key": "wikimedia-192217281",
     "stage": "claude"
   },
   "wikimedia-192387490": {
@@ -10699,6 +12035,27 @@
     "source_key": "wikimedia-21177917",
     "stage": "claude"
   },
+  "wikimedia-21202910": {
+    "alt": "A bronze equestrian statue on a stone pedestal under a clear blue sky, with red-brick buildings and slate roofs of Madrid's Plaza Mayor behind it.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza Mayor (equestrian statue of Philip III)",
+    "season": "any",
+    "source_key": "wikimedia-21202910",
+    "stage": "claude"
+  },
   "wikimedia-21698034": {
     "alt": "A Gothic arched stained-glass window with a central Giralda tower, flanked by two figures and dated 1683, in a dark stone interior.",
     "categories": [
@@ -10799,6 +12156,69 @@
     "source_key": "wikimedia-23400788",
     "stage": "claude"
   },
+  "wikimedia-24935139": {
+    "alt": "A red-brick building facade with white-framed windows, wooden shutters, wrought-iron balconies, and stone corbels, resembling the Plaza Mayor in Madrid.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza Mayor facade",
+    "season": "any",
+    "source_key": "wikimedia-24935139",
+    "stage": "claude"
+  },
+  "wikimedia-259145": {
+    "alt": "A black-and-white historical photograph of vendors and shoppers at an open-air street market in Mexico, with cloth awnings, baskets, and produce under colonial-style buildings.",
+    "categories": [
+      "people",
+      "food",
+      "culture",
+      "city",
+      "architecture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "street market with colonial-style buildings (caption reads 'Mexico Street Market')",
+    "season": "any",
+    "source_key": "wikimedia-259145",
+    "stage": "claude"
+  },
+  "wikimedia-27824669": {
+    "alt": "A small tan dog watches from an upstairs window above a sign for Bar Willy, a Cruzcampo beer and 'Tapas Caseras' spot on a brick building.",
+    "categories": [
+      "city",
+      "architecture",
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Bar Willy, a tapas bar with a Cruzcampo beer sign, on a brick building with a dog in an upstairs window",
+    "season": "any",
+    "source_key": "wikimedia-27824669",
+    "stage": "claude"
+  },
   "wikimedia-28474430": {
     "alt": "A black leather airplane seat with a headrest and an airline logo sits beside an oval cabin window showing a bright sky.",
     "categories": [],
@@ -10813,6 +12233,28 @@
     "place": "airplane cabin interior",
     "season": "any",
     "source_key": "wikimedia-28474430",
+    "stage": "claude"
+  },
+  "wikimedia-28533195": {
+    "alt": "The Plaza Mayor in Madrid, with its arcaded red-brick facades, twin spires, and the bronze equestrian statue of Philip III under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "people"
+    ],
+    "city": "Madrid",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "wikimedia-28533195",
     "stage": "claude"
   },
   "wikimedia-30801298": {
@@ -11906,6 +13348,61 @@
     "source_key": "wikimedia-7805068",
     "stage": "claude"
   },
+  "wikimedia-78060151": {
+    "alt": "Breaded fried croquettes sit on a white plate beside a small dish of red sauce, with a basket of crusty bread and a bottle of water on a dark table.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor restaurant or bar table",
+    "season": "any",
+    "source_key": "wikimedia-78060151",
+    "stage": "claude"
+  },
+  "wikimedia-78060153": {
+    "alt": "Golden fried croquettes on a white plate with a small dish of reddish dipping sauce, with a wicker basket of bread in the background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-78060153",
+    "stage": "claude"
+  },
+  "wikimedia-78060156": {
+    "alt": "A glass of Heineken lager with a foamy head sits on a dark table beside a plate of cured ham in a dimly lit bar.",
+    "categories": [
+      "food",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "bar or restaurant table with a glass of Heineken beer and a plate of cured ham",
+    "season": "any",
+    "source_key": "wikimedia-78060156",
+    "stage": "claude"
+  },
   "wikimedia-78463645": {
     "alt": "A smiling woman in glasses bites a yellow pencil while looking at a laptop on a wooden desk, with colored pencils in a mesh cup beside her.",
     "categories": [
@@ -12104,6 +13601,25 @@
     "source_key": "wikimedia-86894660",
     "stage": "claude"
   },
+  "wikimedia-87152650": {
+    "alt": "Overhead view of a table laid with Levantine mezze, including stuffed grape leaves, hummus, tabbouleh, labneh, kibbeh, raw meat with herbs, and rice with fried onions, alongside oil bottles and a beer bottle.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "restaurant table with a Levantine-style mezze spread",
+    "season": "any",
+    "source_key": "wikimedia-87152650",
+    "stage": "claude"
+  },
   "wikimedia-87411355": {
     "alt": "Elevated view of a wide Mexico City avenue lined with palm trees and modern high-rises, including a red-brick tower and glass skyscraper, with Barceló hotel signs visible.",
     "categories": [
@@ -12241,6 +13757,47 @@
     "source_key": "wikimedia-91154813",
     "stage": "claude"
   },
+  "wikimedia-91187571": {
+    "alt": "Visitors walk across the sunlit cobblestone Plaza Mayor in Madrid, past its red-brick arcaded buildings, slate roofs, and spires, with outdoor café umbrellas along the edge.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "wikimedia-91187571",
+    "stage": "claude"
+  },
+  "wikimedia-92710238": {
+    "alt": "A catered buffet spread of tortilla chips, salsa, guacamole, pickled onions, jalapeños, corn, lime wedges and hot sauce bottles on a white table, with a cactus decoration and a chafing dish behind it.",
+    "categories": [
+      "food",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor catered buffet table with chips, salsa, guacamole and toppings",
+    "season": "any",
+    "source_key": "wikimedia-92710238",
+    "stage": "claude"
+  },
   "wikimedia-93057076": {
     "alt": "A pedestrian in a dark coat crosses a wet downtown street in the rain, passing a historic stone courthouse with a turret while a fog-covered skyscraper rises behind it.",
     "categories": [
@@ -12316,6 +13873,50 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-97404539",
+    "stage": "claude"
+  },
+  "wikimedia-98179213": {
+    "alt": "Sunny view of Seville's Plaza de España, with its tiled plaza, canal and bridges, ornate brick Renaissance Revival palace, and a Spanish flag under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "winter",
+    "source_key": "wikimedia-98179213",
+    "stage": "claude"
+  },
+  "wikimedia-98179215": {
+    "alt": "Visitors walk across the tiled plaza in front of the brick Renaissance Revival buildings of Seville's Plaza de España under a clear blue sky with a Spanish flag flying above.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture",
+      "people"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "winter",
+    "source_key": "wikimedia-98179215",
     "stage": "claude"
   }
 }
