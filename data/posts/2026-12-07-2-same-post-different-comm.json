@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with glasses and long hair works at a desk, turning the pages of a spiral-bound notebook with a black and white geometric cover, in a bright indoor room. in La Concha, San Sebastián. Text on the image: Same post, different comments?",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Two people can look at the same social media post and see different comments. This week's story explains how Facebook and Instagram can do this, and asks whether it matters. Three words to take from it:\n• feed: the stream of posts you see. \"My feed is full of work news.\"\n• algorithm: a set of rules a computer follows. \"The algorithm chooses what appears first.\"\n• tailored: made for one person. \"The content is tailored to each user.\" Grammar point: the passive voice. We use it when the action matters more than who does it. \"Different comments are shown to different people.\" Story: BBC News\n\n#englishvocabulary #newsenglish #learnenglish #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-07-2-same-post-different-comm/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-2-same-post-different-comm/cover.jpg",
   "created": "2026-12-05T19:38:09.300818+00:00",
   "date": "2026-12-07",
   "headline": "Same post, different comments?",
@@ -17,11 +18,16 @@
     "posts/2026-12-07-2-same-post-different-comm/reel.mp4",
     "posts/2026-12-07-2-same-post-different-comm/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-2-same-post-different-comm/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-2-same-post-different-comm/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-BI78HzYUetA",
   "photo_credit": "Marissa Grootes / Unsplash",
   "pillar": "news_english",
   "place": "la_concha_san_sebastian",
+  "published_at": "2026-12-08T23:46:32.844036+00:00",
   "region": "basque_country",
   "scheduled_for": "2026-12-08T01:00:00+00:00",
   "slides": [
@@ -41,7 +47,7 @@
       "headline": "Learn English from real news"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_4cb0092f5b",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
