@@ -20,7 +20,7 @@ so the queue is ranked by what already works on the site plus clear search inten
 
 ## Queue (take the first unchecked; 2 per week)
 - [x] What's Your IELTS Band? Free 10-question level check — published 7 Dec 2026
-- [x] Marketing English: the top 100 words and phrases (free list) — sector series — scheduled 9 Dec 2026, 09:00 Mexico City: https://livinwithme.net/2026/12/09/marketing-english-vocabulary-top-100/ (edit: https://wordpress.com/post/livinwithme.net/8990)
+- [x] Marketing English: the top 100 words and phrases (free list) — sector series — scheduled 9 Dec 2026, 09:00 Mexico City: https://livinwithme.net/2026/12/09/marketing-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=8990&action=edit)
 - [ ] How to write a professional email in English: 12 templates you can copy
 - [ ] Cómo escribir un correo formal en inglés (con ejemplos) — Spanish, link /chat/es
 - [ ] IELTS band 6 vs 7: what actually changes in Writing and Speaking
