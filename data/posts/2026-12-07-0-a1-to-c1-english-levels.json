@@ -1,6 +1,6 @@
 {
   "alt_text": "People study and work at desks separated by red partitions in a bright, open-plan indoor space with a staircase and a potted plant. in Lomas de Chapultepec, Mexico City. Text on the image: A1 to C1: English levels at work",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Levels from A1 to C1 are easy to misread. They are not school grades. They describe what you can do with English, and at work that means real tasks. A1 is the basics: introductions and simple questions. At A2 you can write short, clear emails and keep small talk going. B1 is the point where most meetings become manageable. B2 is where you can negotiate and present with confidence. At C1 you can lead: run the meeting, steer the decision, and adjust your tone for the person in front of you. Most professionals in Mexico City do not sit at one level for everything. Your emails may be B2 while live calls feel like B1. A good level test shows that gap, so training can focus on the tasks your job actually asks for.\n\n📷 a href=\"//commons.wikimedia.org/w/index.php?title=User:D00264450&amp;action=edit / Wikimedia Commons (CC BY-SA 4.0)\n\n#nivelingles #englishtest #cefr #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-05T19:37:14.078974+00:00",
   "date": "2026-12-07",
@@ -15,11 +15,18 @@
     "posts/2026-12-07-0-a1-to-c1-english-levels/slide_3.jpg",
     "posts/2026-12-07-0-a1-to-c1-english-levels/slide_4.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-0-a1-to-c1-english-levels/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-0-a1-to-c1-english-levels/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-0-a1-to-c1-english-levels/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-0-a1-to-c1-english-levels/slide_4.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-100898012",
   "photo_credit": "a href=\"//commons.wikimedia.org/w/index.php?title=User:D00264450&amp;action=edit / Wikimedia Commons (CC BY-SA 4.0)",
   "pillar": "level_test",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-08T01:49:41.536996+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-07T14:30:00+00:00",
   "slides": [
@@ -36,7 +43,7 @@
       "headline": "Where are you today?"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "lt_levels",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
