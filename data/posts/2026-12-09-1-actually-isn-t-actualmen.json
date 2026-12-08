@@ -1,0 +1,57 @@
+{
+  "alt_text": "A woman in a purple blazer gestures mid-conversation with a man across a black desk in a modern glass-walled office, with a black water bottle, a notebook, a pen, and a small succulent nearby. in Museo Nacional de Escultura, Valladolid. Text on the image: Actually isn't 'actualmente'",
+  "attempts": 0,
+  "caption": "Spanish speakers often say \"actually\" when they mean actualmente. It's one of the most common false friends in professional English, and it can make a simple sentence sound odd. Actually means in fact or really. We use it to correct something or add information that may be unexpected: \"Actually, the deadline moved.\" Currently means right now: \"I currently work in sales.\" A quick test before you speak: if you could replace the word with \"right now\", say currently. If you could replace it with \"in fact\", say actually. It's a small change, but it makes your introductions, updates and status reports clearer and more natural.\n\n#businessenglish #englishforwork #englishtips #valladolid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg",
+  "created": "2026-12-08T00:52:45.056488+00:00",
+  "date": "2026-12-09",
+  "headline": "Actually isn't 'actualmente'",
+  "id": "2026-12-09-1-actually-isn-t-actualmen",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Museo Nacional de Escultura, Valladolid",
+  "media": [
+    "posts/2026-12-09-1-actually-isn-t-actualmen/reel.mp4",
+    "posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-10570500",
+  "photo_credit": "Sdbtyyy / Pixabay",
+  "pillar": "high_impact",
+  "place": "escultura_valladolid",
+  "region": "valladolid",
+  "scheduled_for": "2026-12-09T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "One small false friend can change what you mean at work.",
+      "headline": "Actually isn't 'actualmente'",
+      "role": "cover"
+    },
+    {
+      "body": "You meant 'right now'. But this sounds like you're correcting someone or sharing a surprise.",
+      "headline": "Before: \"Actually, I work in sales.\"",
+      "role": "body"
+    },
+    {
+      "body": "Currently means right now, the same as actualmente. Use it for your present job, project or situation.",
+      "headline": "After: \"I currently work in sales.\"",
+      "role": "body"
+    },
+    {
+      "body": "Could you say 'right now'? Use currently. Could you say 'in fact'? Use actually: \"Actually, the deadline moved.\"",
+      "headline": "Quick test before you speak",
+      "role": "body"
+    },
+    {
+      "body": "We can work on the words you actually use in meetings, emails and calls.",
+      "headline": "Make your English sound like you",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "hi_actually",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
