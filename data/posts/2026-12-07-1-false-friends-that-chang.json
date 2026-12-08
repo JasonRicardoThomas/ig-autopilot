@@ -1,8 +1,9 @@
 {
   "alt_text": "An elderly woman with white curly hair and glasses writes with a pink-flowered pen beside an open book on a wooden table covered with a lace doily. in Passeig de Gràcia, Barcelona. Text on the image: False friends that change your meaning",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "False friends are words that look almost identical in Spanish and English but mean something different. They are easy to miss because they sound so natural. Four worth knowing: • Embarazada means pregnant. If you feel awkward, you are embarrassed.\n• Actually means in fact, not actualmente. For 'right now', say currently or at the moment.\n• A library is a biblioteca. Where you buy books is a bookshop (or bookstore).\n• Assist means to help. To asistir a una reunión, you attend a meeting. Compare: 'We currently have three suppliers' (actualmente) versus 'Actually, we have three suppliers' (in fact, correcting something). In meetings and emails, these small swaps keep your message exactly as you intended.\n\n#englishtips #englishgrammar #learnenglish #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-07-1-false-friends-that-chang/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-1-false-friends-that-chang/cover.jpg",
   "created": "2026-12-05T19:37:33.421861+00:00",
   "date": "2026-12-07",
   "headline": "False friends that change your meaning",
@@ -14,11 +15,16 @@
     "posts/2026-12-07-1-false-friends-that-chang/reel.mp4",
     "posts/2026-12-07-1-false-friends-that-chang/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-1-false-friends-that-chang/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-07-1-false-friends-that-chang/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-7787701",
   "photo_credit": "alandsmann / Pixabay",
   "pillar": "english_tips",
   "place": "passeig_gracia_barcelona",
+  "published_at": "2026-12-08T12:33:31.734685+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-07T19:00:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "Which false friend catches you?"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "et_false_friends",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
