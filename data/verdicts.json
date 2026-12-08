@@ -247,6 +247,25 @@
     "source_key": "pixabay-10222194",
     "stage": "claude"
   },
+  "pixabay-10224653": {
+    "alt": "Overhead view of four people working at a wooden conference table with laptops, a tablet, papers, notebooks, and coffee cups.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10224653",
+    "stage": "claude"
+  },
   "pixabay-10234773": {
     "alt": "Six professionals meet around a light wood conference table in a bright office, with notebooks and a tablet in front of them while one woman points at the table.",
     "categories": [
@@ -303,6 +322,25 @@
     "place": "conference hall with a blank easel in front of a seated audience",
     "season": "any",
     "source_key": "pixabay-10343410",
+    "stage": "claude"
+  },
+  "pixabay-10349672": {
+    "alt": "A gray-haired man in a dark suit works on a silver laptop at a light wooden table while a smiling woman in a navy dress leans over to look at the screen in a bright, minimalist room with an arched wall niche.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-10349672",
     "stage": "claude"
   },
   "pixabay-10363743": {
@@ -538,6 +576,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-10584246",
+    "stage": "claude"
+  },
+  "pixabay-1280964": {
+    "alt": "A smiling woman with long highlighted hair claps her hands at a white desk beside a silver laptop and a red mug, with a red chair and glass office walls behind her.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1280964",
     "stage": "claude"
   },
   "pixabay-1284656": {
@@ -1513,6 +1570,26 @@
     "source_key": "pixabay-2969375",
     "stage": "claude"
   },
+  "pixabay-3000311": {
+    "alt": "A lit silver kerosene lantern sits on a wooden ledge at a winter Christmas market, with white stall tents and a domed building in the background.",
+    "categories": [
+      "city",
+      "architecture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Christmas market stall with a domed neoclassical building in the background",
+    "season": "winter",
+    "source_key": "pixabay-3000311",
+    "stage": "claude"
+  },
   "pixabay-3025558": {
     "alt": "A rose gold pen rests on a white marble-patterned journal labeled \"JOURNAL\" beside an open silver laptop on a white desk.",
     "categories": [
@@ -2374,6 +2451,26 @@
     "source_key": "pixabay-4595904",
     "stage": "claude"
   },
+  "pixabay-4651978": {
+    "alt": "A red Renaissance-style town hall with a clock tower and lantern rises above snowy rooftops at dusk, with a lit Christmas tree beside it.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Historic red stepped-gable town hall with a clock tower and lantern, in a snowy old town (appears German, not Spanish or Mexican)",
+    "season": "winter",
+    "source_key": "pixabay-4651978",
+    "stage": "claude"
+  },
   "pixabay-4707537": {
     "alt": "Low-angle view of a tall, tapered modern tower with exposed diagonal bracing and horizontal fins, lit warmly against a clear blue sky.",
     "categories": [
@@ -2391,6 +2488,61 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4707537",
+    "stage": "claude"
+  },
+  "pixabay-4720869": {
+    "alt": "A black marker strikes through the printed year 2019 on a paper calendar, with the 'Sat' column and a '7' visible beside it.",
+    "categories": [
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4720869",
+    "stage": "claude"
+  },
+  "pixabay-4720871": {
+    "alt": "Close-up photo of a printed paper planner page showing Christmas Eve, Christmas Day, and New Year's Eve entries beside English-language monthly calendars.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-4720871",
+    "stage": "claude"
+  },
+  "pixabay-4720872": {
+    "alt": "A tilted close-up of a printed wall calendar showing the last days of December, with Christmas Eve and New Year's Eve labeled, and small monthly calendars along the left edge.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-4720872",
     "stage": "claude"
   },
   "pixabay-4767757": {
@@ -2435,6 +2587,25 @@
     "source_key": "pixabay-476977",
     "stage": "claude"
   },
+  "pixabay-4778380": {
+    "alt": "A illuminated, ornate European-style corner building with a rounded bay and tower stands beside a night street with light trails from passing traffic.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4778380",
+    "stage": "claude"
+  },
   "pixabay-4809593": {
     "alt": "A wooden bowl of kale, quinoa, shredded carrots, edamame, avocado, and sesame-crusted tofu, served with a small cup of green herb dip on a rustic wooden table.",
     "categories": [
@@ -2452,6 +2623,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4809593",
+    "stage": "claude"
+  },
+  "pixabay-4836037": {
+    "alt": "A illuminated vintage carousel with red-and-white striped canopies and green-lit ornaments stands beside decorated Christmas trees and a wooden chalet booth at a winter market at night.",
+    "categories": [
+      "city",
+      "attractions",
+      "events",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Christmas market carousel at night",
+    "season": "winter",
+    "source_key": "pixabay-4836037",
     "stage": "claude"
   },
   "pixabay-4850060": {
@@ -3191,6 +3383,26 @@
     "source_key": "pixabay-67640",
     "stage": "claude"
   },
+  "pixabay-6879624": {
+    "alt": "A large painted wooden nutcracker soldier stands inside a red-and-white striped sentry-box booth decorated with evergreen garland and lights, likely at a winter Christmas market.",
+    "categories": [
+      "culture",
+      "events",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "outdoor Christmas market nutcracker display booth",
+    "season": "winter",
+    "source_key": "pixabay-6879624",
+    "stage": "claude"
+  },
   "pixabay-6884533": {
     "alt": "A man smoking at a small street-side izakaya counter in a narrow, lantern-lit alley, with red autumn maple leaves overhead and Japanese signs and beer crates around him.",
     "categories": [
@@ -3231,6 +3443,24 @@
     "place": "narrow izakaya alley with paper lanterns, Japanese signage and vending machines",
     "season": "any",
     "source_key": "pixabay-6884534",
+    "stage": "claude"
+  },
+  "pixabay-6915819": {
+    "alt": "Lit sparklers fizz in a champagne flute on a table scattered with gold star confetti, with warm string fairy lights glowing in the background.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-6915819",
     "stage": "claude"
   },
   "pixabay-7008737": {
@@ -3530,6 +3760,26 @@
     "source_key": "pixabay-7563287",
     "stage": "claude"
   },
+  "pixabay-7564970": {
+    "alt": "A smiling woman in a tan blazer gestures while speaking to a seated audience in a bright indoor room with a framed landscape painting on the wall.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor room with white wainscoting and a framed landscape painting",
+    "season": "any",
+    "source_key": "pixabay-7564970",
+    "stage": "claude"
+  },
   "pixabay-7564972": {
     "alt": "A woman with a short bob, wearing a beige blazer, gestures while speaking in a bright indoor room with a framed floral painting, a white round table, and a wooden chair.",
     "categories": [
@@ -3586,6 +3836,69 @@
     "place": "cafe table with a glass of layered iced coffee on a saucer and a Vietnamese-language book",
     "season": "any",
     "source_key": "pixabay-7636924",
+    "stage": "claude"
+  },
+  "pixabay-7646752": {
+    "alt": "A smiling woman with curly blonde hair in a white fur coat and black heeled boots stands on a cobblestone street beside a white fence decorated with garlands, snowflakes and string lights at a winter holiday market.",
+    "categories": [
+      "people",
+      "culture",
+      "events",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor winter holiday market with white wooden stalls, garlands and string lights on a cobblestone street",
+    "season": "winter",
+    "source_key": "pixabay-7646752",
+    "stage": "claude"
+  },
+  "pixabay-7646767": {
+    "alt": "A smiling woman in a pink puffer jacket, knit hat, and leg warmers stands on a cobblestone street in front of a white picket fence decorated with fairy lights and snowflake ornaments at a winter holiday market.",
+    "categories": [
+      "people",
+      "city",
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor winter holiday market area with a white picket fence, string lights, and snowflake decorations",
+    "season": "winter",
+    "source_key": "pixabay-7646767",
+    "stage": "claude"
+  },
+  "pixabay-7654751": {
+    "alt": "A smiling woman in a white fur coat and white leg warmers stands on a cobblestone square beside a white picket fence decorated with fir garlands, lights, and snowflake ornaments at a winter Christmas market.",
+    "categories": [
+      "people",
+      "culture",
+      "events",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor Christmas market with a white picket fence, fir garlands and string lights on a cobblestone square",
+    "season": "winter",
+    "source_key": "pixabay-7654751",
     "stage": "claude"
   },
   "pixabay-7682172": {
@@ -3668,6 +3981,25 @@
     "source_key": "pixabay-7787701",
     "stage": "claude"
   },
+  "pixabay-779590": {
+    "alt": "Several people's hands hold printed reports with charts, one showing the header 'Estados Unidos Mexicanos' and a reference to the ENVIPE 2013 survey, during a document review at a desk.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room, with people reviewing printed charts and reports",
+    "season": "any",
+    "source_key": "pixabay-779590",
+    "stage": "claude"
+  },
   "pixabay-7830087": {
     "alt": "A vintage twin-bell alarm clock sits beside a hand coffee grinder and scattered coffee beans on a dark wooden table.",
     "categories": [
@@ -3748,6 +4080,25 @@
     "source_key": "pixabay-7952871",
     "stage": "claude"
   },
+  "pixabay-805769": {
+    "alt": "A smiling man in a pinstriped navy suit, light blue shirt, and patterned tie sits with his hands clasped at a glass table in front of a tufted white chair.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room",
+    "season": "any",
+    "source_key": "pixabay-805769",
+    "stage": "claude"
+  },
   "pixabay-8076610": {
     "alt": "Three crispy taco shells with cream sauce, herbs, and edible flowers sit in a metal rack on a wooden board, with a glass of orange drink in the background.",
     "categories": [
@@ -3787,6 +4138,22 @@
     "source_key": "pixabay-8169401",
     "stage": "claude"
   },
+  "pixabay-8180044": {
+    "alt": "A digital artwork of an anthropomorphic lynx wearing a dark hooded winter jacket, gazing sideways against a night background of warm and blue bokeh lights and falling sparkles.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8180044",
+    "stage": "claude"
+  },
   "pixabay-8205187": {
     "alt": "A woman in a black off-shoulder top sits by a wire-mesh window reading a magazine, with bookshelves behind her.",
     "categories": [
@@ -3805,6 +4172,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-8205187",
+    "stage": "claude"
+  },
+  "pixabay-8262467": {
+    "alt": "A red and black stylized dragon beside red '2024' numerals and the words 'HAPPY NEW YEAR' on a white background, a graphic greeting for the Lunar New Year.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.98,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8262467",
     "stage": "claude"
   },
   "pixabay-8342636": {
@@ -3921,6 +4306,85 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-843612",
+    "stage": "claude"
+  },
+  "pixabay-8437004": {
+    "alt": "A smiling woman in a red and white snowflake sweater, gray gloves, and earmuffs leans on a snow-dusted white railing in a snowy street lined with warm string lights and a blurred spired building.",
+    "categories": [
+      "people",
+      "city",
+      "events",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8437004",
+    "stage": "claude"
+  },
+  "pixabay-8457773": {
+    "alt": "A young woman in a navy coat stands at a crosswalk on a city street decorated with red ribbons, lit Christmas trees, and lamps, while pedestrians in winter clothing pass behind her.",
+    "categories": [
+      "people",
+      "city",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8457773",
+    "stage": "claude"
+  },
+  "pixabay-8472673": {
+    "alt": "A tan French Bulldog wears a black and gold 'Happy New Year' party hat with gold tinsel trim in front of a gold tinsel curtain.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8472673",
+    "stage": "claude"
+  },
+  "pixabay-8492413": {
+    "alt": "A woman with long platinum-blonde hair in a black puffer jacket with a brown fur collar stands on a street in front of blurred festive lights and red ribbons, with pedestrians in the background.",
+    "categories": [
+      "people",
+      "city",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-8492413",
     "stage": "claude"
   },
   "pixabay-8492812": {
@@ -4327,6 +4791,26 @@
     "source_key": "unsplash-19j818eW0s8",
     "stage": "claude"
   },
+  "unsplash-1KL9A05oIfo": {
+    "alt": "Two men sit at a white-draped round table by a large window, one in black sunglasses and a dark tunic, the other in a green bomber jacket, with a laptop, phone, and water glass in front of them.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-1KL9A05oIfo",
+    "stage": "claude"
+  },
   "unsplash-1anX1jA5Q6I": {
     "alt": "A vintage typing practice sheet with a QWERTY keyboard diagram and word drills lies open on a dark wooden table, with a blurred sheet of paper in the background.",
     "categories": [
@@ -4366,6 +4850,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-1k7TnX5GAww",
+    "stage": "claude"
+  },
+  "unsplash-2OvN5TyZVNg": {
+    "alt": "A large, star-topped Christmas tree glows above red-and-white striped market stall awnings in front of an illuminated historic cream-colored building at night.",
+    "categories": [
+      "city",
+      "architecture",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.2,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Christmas market square with a large illuminated tree, red-and-white striped market stall awnings, and an ornate cream-colored historic building",
+    "season": "winter",
+    "source_key": "unsplash-2OvN5TyZVNg",
     "stage": "claude"
   },
   "unsplash-2zDXbjtCpFc": {
@@ -4603,6 +5108,25 @@
     "source_key": "unsplash-6ZpITFRMVFk",
     "stage": "claude"
   },
+  "unsplash-6rLFNSw0Uuw": {
+    "alt": "Heavy snow falls under bright street lamps on a blue-lit city transit platform at night, with blue signs, a few distant pedestrians, and tall office buildings rising behind.",
+    "categories": [
+      "city",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "snowy city street with a transit or bus stop at night, lined by tall office buildings",
+    "season": "winter",
+    "source_key": "unsplash-6rLFNSw0Uuw",
+    "stage": "claude"
+  },
   "unsplash-6sHo3g8PtUk": {
     "alt": "A man seen from behind in a black jiu-jitsu gi with an 'Island Grappling Academy' patch and tan belt, standing with hands on hips in a training gym facing a wall with a matching logo.",
     "categories": [
@@ -4784,6 +5308,25 @@
     "source_key": "unsplash-8FshqIxvoUY",
     "stage": "claude"
   },
+  "unsplash-8HMqm-ZLM9g": {
+    "alt": "A smartphone propped on a dark desk shows a smiling woman with blonde hair and an arm tattoo, beside a backlit keyboard, a white mouse, and a monitor displaying a Portuguese-language task app.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "home office desk",
+    "season": "any",
+    "source_key": "unsplash-8HMqm-ZLM9g",
+    "stage": "claude"
+  },
   "unsplash-8Jw2WhafOOg": {
     "alt": "Four people gather around a white table covered in papers, material swatches, and a laptop while reviewing documents together in a bright room with a window behind them.",
     "categories": [
@@ -4946,6 +5489,25 @@
     "source_key": "unsplash-91qu67CK_u4",
     "stage": "claude"
   },
+  "unsplash-96jKVh-sFt4": {
+    "alt": "A holiday market stall displays rows of wooden nutcracker figures and hanging plush angel and Santa ornaments with bells, suggesting a winter Christmas market.",
+    "categories": [
+      "culture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Christmas market stall selling nutcrackers and ornaments",
+    "season": "winter",
+    "source_key": "unsplash-96jKVh-sFt4",
+    "stage": "claude"
+  },
   "unsplash-9EHi6JX0Vmg": {
     "alt": "A horse-drawn carriage moves through a tree-lined street with autumn foliage, morning mist, and a distant church spire, with a dog and a few pedestrians nearby.",
     "categories": [
@@ -5086,6 +5648,25 @@
     "source_key": "unsplash-Ah_RahZlpoc",
     "stage": "claude"
   },
+  "unsplash-B11QUuM5fvI": {
+    "alt": "Three men sit around a modern office conference table with papers and a calculator, talking in a bright room with large windows overlooking trees and buildings.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office meeting room",
+    "season": "any",
+    "source_key": "unsplash-B11QUuM5fvI",
+    "stage": "claude"
+  },
   "unsplash-BBs1EFivtWs": {
     "alt": "A hazy sunset view over a dense, low-rise city with scattered towers and a mountain range along the horizon, photographed from a high floor of a building.",
     "categories": [
@@ -5186,6 +5767,25 @@
     "source_key": "unsplash-Bgd_03zqF9Q",
     "stage": "claude"
   },
+  "unsplash-CQTbmzuat5c": {
+    "alt": "Two men sit at a laptop in a glass-walled office meeting room, one smiling while looking at a phone, with no visible location clues.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-CQTbmzuat5c",
+    "stage": "claude"
+  },
   "unsplash-CRMjqDZwxS4": {
     "alt": "The illuminated Palacio de Comunicaciones and the Cibeles fountain in Madrid's Plaza de Cibeles glow at night while cars pass on the wet street.",
     "categories": [
@@ -5204,6 +5804,26 @@
     "place": "Plaza de Cibeles, Palacio de Comunicaciones",
     "season": "winter",
     "source_key": "unsplash-CRMjqDZwxS4",
+    "stage": "claude"
+  },
+  "unsplash-CbtUCSJx_rc": {
+    "alt": "Five people react with surprise and excitement around a white table in a dark room, with loose handwritten papers flying through the air and a laptop, notebooks, and a passport on the table.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-CbtUCSJx_rc",
     "stage": "claude"
   },
   "unsplash-Cn5GH_tfHtY": {
@@ -5403,6 +6023,27 @@
     "source_key": "unsplash-EPdKKb-hflg",
     "stage": "claude"
   },
+  "unsplash-EROY47mrCWo": {
+    "alt": "People in winter coats and hats gather at a festive night-time market food stall decorated with evergreen garland, string lights, and a glowing 'fries' sign, while steam drifts through the air.",
+    "categories": [
+      "people",
+      "food",
+      "events",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor winter market food stall with a neon 'fries' sign",
+    "season": "winter",
+    "source_key": "unsplash-EROY47mrCWo",
+    "stage": "claude"
+  },
   "unsplash-EnjeBJ1VsGs": {
     "alt": "A woman with headphones works on a laptop while sitting on a green sofa in a modern glass-walled office lounge, with an open notebook beside her and a 'Extreme Ownership' wall graphic behind her.",
     "categories": [
@@ -5459,6 +6100,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-EtyBBUByPSQ",
+    "stage": "claude"
+  },
+  "unsplash-F32jPy9SMaw": {
+    "alt": "A white spiral-bound desk calendar showing the year 2021 stands on a polished wooden table in front of a softly blurred window and curtain.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-F32jPy9SMaw",
     "stage": "claude"
   },
   "unsplash-FYFKBiWLq88": {
@@ -5928,6 +6587,24 @@
     "source_key": "unsplash-L0MTvo-s5TU",
     "stage": "claude"
   },
+  "unsplash-LyMYrYBeB2Y": {
+    "alt": "Wooden Scrabble tiles spell 'HAPPY NEW YEAR' on a white background, decorated with iridescent streamers.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-LyMYrYBeB2Y",
+    "stage": "claude"
+  },
   "unsplash-M72axPSgg-w": {
     "alt": "A quiet, narrow street in a Spanish-style old town lined with balconied buildings, air conditioners, and a painted '20' speed limit marking on the asphalt.",
     "categories": [
@@ -6186,6 +6863,25 @@
     "source_key": "unsplash-ObTfaF2hngw",
     "stage": "claude"
   },
+  "unsplash-OpkZfKoYHFE": {
+    "alt": "Three people walk along a snowy, lamp-lit promenade at night while snow falls and city lights glow in the background.",
+    "categories": [
+      "city",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "snow-covered pedestrian promenade or bridge with ornate street lamps and railings at night",
+    "season": "winter",
+    "source_key": "unsplash-OpkZfKoYHFE",
+    "stage": "claude"
+  },
   "unsplash-P8gLaJ-PZL0": {
     "alt": "Crowded wooden bookshelves filled with worn paperback and hardcover books, with titles such as works by Salinger and Anita Shreve visible on the spines.",
     "categories": [
@@ -6220,6 +6916,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-P9IfvqUJgaI",
+    "stage": "claude"
+  },
+  "unsplash-PLncNBoO4fE": {
+    "alt": "Two women work in an indoor office: one types on a black laptop at a wooden table while the other writes on a whiteboard behind her.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room",
+    "season": "any",
+    "source_key": "unsplash-PLncNBoO4fE",
     "stage": "claude"
   },
   "unsplash-PevwwnpXoBY": {
@@ -6382,6 +7098,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-RBGIWOZJVU0",
+    "stage": "claude"
+  },
+  "unsplash-RFDwXVSVFOw": {
+    "alt": "Overhead photo of torn paper cards on a dark wooden table, with the handwritten words 'New Year Resolutions' above two blank dotted lists and a white pen lying across them.",
+    "categories": [
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-RFDwXVSVFOw",
     "stage": "claude"
   },
   "unsplash-ReYnnUhN0DA": {
@@ -6955,6 +7689,25 @@
     "source_key": "unsplash-Y5bvRlcCx8k",
     "stage": "claude"
   },
+  "unsplash-YWT1_3yWC9c": {
+    "alt": "Three people gather around a wooden table in an office meeting room, looking at a wall-mounted screen that shows a Portuguese-language point-of-sale software website.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room with a wood-slat wall and wall-mounted TV showing a Portuguese-language software website",
+    "season": "any",
+    "source_key": "unsplash-YWT1_3yWC9c",
+    "stage": "claude"
+  },
   "unsplash-Yg8ekivZNE8": {
     "alt": "A rows of black-draped tables and chairs in an event room, with water glasses on coasters, a water bottle, and a name card with a pen in the foreground.",
     "categories": [
@@ -7250,6 +8003,43 @@
     "source_key": "unsplash-_ZojfXxQ0vw",
     "stage": "claude"
   },
+  "unsplash-_eApKH0CFIs": {
+    "alt": "A Christmas tree decorated with lace snowflakes, straw ornaments, and glass baubles stands beside a wooden nativity stable with small figurines in a warmly lit holiday display.",
+    "categories": [
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Indoor holiday shop display with a decorated Christmas tree, straw and lace ornaments, and a wooden nativity scene",
+    "season": "winter",
+    "source_key": "unsplash-_eApKH0CFIs",
+    "stage": "claude"
+  },
+  "unsplash-_iSW2i7IboA": {
+    "alt": "A cream fountain pen rests above two torn-edge paper cards on a dark wooden table, one reading 'New Year Resolutions' in handwriting and the other blank with three bullet dots.",
+    "categories": [
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-_iSW2i7IboA",
+    "stage": "claude"
+  },
   "unsplash-_rkniCPkjoY": {
     "alt": "A hand writes with a gold pen in a French-language monthly goal-planner notebook on a wooden desk beside a keyboard, mouse, and mug, with soft sunlight falling across the page.",
     "categories": [
@@ -7408,6 +8198,28 @@
     "source_key": "unsplash-bBoJ2hDWCOY",
     "stage": "claude"
   },
+  "unsplash-bHoF3RP_isc": {
+    "alt": "A lit wooden Christmas market stall at night, hung with ornaments, bells, and string lights, with baskets of decorations on the counter.",
+    "categories": [
+      "culture",
+      "events",
+      "city",
+      "attractions",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Christmas market stall with festive ornaments and lights (sign appears to read 'Jarmark ... Polskie')",
+    "season": "winter",
+    "source_key": "unsplash-bHoF3RP_isc",
+    "stage": "claude"
+  },
   "unsplash-bM2nm41YaeA": {
     "alt": "A hand rests on a laptop trackpad while the laptop sits on a cozy blanket, showing an Instagram profile page, with a potted plant and a white mug beside it.",
     "categories": [
@@ -7508,6 +8320,25 @@
     "source_key": "unsplash-cPzbndGAcZU",
     "stage": "claude"
   },
+  "unsplash-cbOgtT3iLtM": {
+    "alt": "Pedestrians walk along a snow-covered sidewalk on a historic European-style street at night, with glowing lanterns, parked cars, and falling snow.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "snowy old-town street at night with historic stone-facade buildings and a no-parking sign",
+    "season": "winter",
+    "source_key": "unsplash-cbOgtT3iLtM",
+    "stage": "claude"
+  },
   "unsplash-ckB5dHbCsCM": {
     "alt": "A dimly lit indoor stage event with blue LED lighting, an audience in silhouette, and a long reflecting water channel leading to the performers.",
     "categories": [
@@ -7546,6 +8377,29 @@
     "place": "Gran Vía at Plaza del Callao, with the Edificio Carrión (Schweppes sign) and the Callao building",
     "season": "summer",
     "source_key": "unsplash-cuRXNM_YgWE",
+    "stage": "claude"
+  },
+  "unsplash-d0sB-mg46Cw": {
+    "alt": "Shoppers browse wooden Christmas market stalls strung with fairy lights and heart-shaped decorations on a wet brick plaza in the evening.",
+    "categories": [
+      "people",
+      "culture",
+      "events",
+      "city",
+      "attractions",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor Christmas market with wooden stalls and string lights",
+    "season": "winter",
+    "source_key": "unsplash-d0sB-mg46Cw",
     "stage": "claude"
   },
   "unsplash-d5vpK2XFF5E": {
@@ -7890,6 +8744,25 @@
     "source_key": "unsplash-iiaUVel-cJE",
     "stage": "claude"
   },
+  "unsplash-iqXRrkovFVs": {
+    "alt": "Three men sit around a dark conference table in a modern office, with papers, a laptop, a calculator, and a phone, while one man speaks and the others listen beside large windows.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office meeting room with large windows overlooking trees and a building",
+    "season": "any",
+    "source_key": "unsplash-iqXRrkovFVs",
+    "stage": "claude"
+  },
   "unsplash-ix8nCJflKhk": {
     "alt": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background.",
     "categories": [
@@ -7930,6 +8803,25 @@
     "place": "indoor martial arts gym (Brazilian jiu-jitsu class)",
     "season": "any",
     "source_key": "unsplash-jBMKWfKWJ1w",
+    "stage": "claude"
+  },
+  "unsplash-jIVeQ3TxQ-U": {
+    "alt": "A black ornate street clock stands on a snowy sidewalk at night during heavy snowfall, with illuminated glass towers on the left and a columned stone building on the right.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "snowy city street at night with an ornate black street clock on a pedestal, glass office towers, and a classical stone building",
+    "season": "winter",
+    "source_key": "unsplash-jIVeQ3TxQ-U",
     "stage": "claude"
   },
   "unsplash-k5Rltk9X1-U": {
@@ -8108,6 +9000,27 @@
     "place": "Gran Vía",
     "season": "any",
     "source_key": "unsplash-mZg0f7xA0Vo",
+    "stage": "claude"
+  },
+  "unsplash-mexeVPlTB6k": {
+    "alt": "A rose gold pen rests on a white surface beside a pale pink yearly planner showing the months September through December 2019.",
+    "categories": [
+      "work",
+      "study",
+      "writing",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-mexeVPlTB6k",
     "stage": "claude"
   },
   "unsplash-mgoEI5XcZ8A": {
@@ -8437,6 +9350,24 @@
     "source_key": "unsplash-qgzr0k-VYQE",
     "stage": "claude"
   },
+  "unsplash-r8oTxcb0VFY": {
+    "alt": "A frosted glass office partition labeled 'Meeting' in bold black letters, with a blurred view of a bright room and a table beyond.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "office meeting room with frosted glass partition",
+    "season": "any",
+    "source_key": "unsplash-r8oTxcb0VFY",
+    "stage": "claude"
+  },
   "unsplash-rCtHzprYjwI": {
     "alt": "A market bar counter in Spain displays wine glasses, a Tio Pepe sherry bottle, and Champagne with handwritten chalk signs for Albariño, Godello, Cava and Atún.",
     "categories": [
@@ -8698,6 +9629,25 @@
     "source_key": "unsplash-tKnt5O4q-f8",
     "stage": "claude"
   },
+  "unsplash-tVm6pFQ0jho": {
+    "alt": "A lone pedestrian walks down a snowy, narrow urban alley between tall stone buildings lit by a warm street lamp as snow falls.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "narrow snow-covered alley between tall stone office buildings",
+    "season": "winter",
+    "source_key": "unsplash-tVm6pFQ0jho",
+    "stage": "claude"
+  },
   "unsplash-tzPTO1RLwHE": {
     "alt": "A low-angle view of an ornate, cream-colored Beaux-Arts building with a clock and Mexican flags on a city street under a partly cloudy sky, with a ZARA storefront at street level.",
     "categories": [
@@ -8881,6 +9831,26 @@
     "source_key": "unsplash-vg8Fh3kaYXA",
     "stage": "claude"
   },
+  "unsplash-vjj-fsa3k-Y": {
+    "alt": "A black-and-white photo of a glass door labeled 'B MEETING ROOM' with braille beneath, showing reflections of ceiling lights, windows, and faint figures in an indoor office corridor.",
+    "categories": [
+      "work",
+      "architecture",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office or building interior with a glass-walled meeting room door",
+    "season": "any",
+    "source_key": "unsplash-vjj-fsa3k-Y",
+    "stage": "claude"
+  },
   "unsplash-vlKawQ22Jxw": {
     "alt": "A black-and-white photo of the Bell Street Burritos storefront, with a lit OPEN sign, a striped awning, and a happy hour chalkboard on the sidewalk under dappled tree shade.",
     "categories": [
@@ -8998,6 +9968,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-wS73LE0GnKs",
+    "stage": "claude"
+  },
+  "unsplash-waNAJOI7Jz8": {
+    "alt": "Flat-lay desk scene with a January 2018 wall calendar held by wooden clothespins, a eucalyptus sprig, paper clips, and crumpled kraft paper on a white surface.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-waNAJOI7Jz8",
     "stage": "claude"
   },
   "unsplash-wcMysLw5ROM": {
@@ -9121,6 +10109,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-yK5f4NpE-Rs",
+    "stage": "claude"
+  },
+  "unsplash-yU799eeHUVY": {
+    "alt": "Snow falls on a quiet park at night, with glowing street lamps, snow-covered benches, and a brick wall in front of historic gabled townhouses.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "snow-covered park with benches and lamps beside a brick wall and historic gabled buildings",
+    "season": "winter",
+    "source_key": "unsplash-yU799eeHUVY",
     "stage": "claude"
   },
   "unsplash-yeYGZZBl65U": {
@@ -9358,6 +10365,54 @@
     "source_key": "wikimedia-110684050",
     "stage": "claude"
   },
+  "wikimedia-111777169": {
+    "alt": "A lit-up Christmas market stall numbered 7, selling heart-shaped gingerbread and sweets, with two people passing by a large illuminated stone building at night.",
+    "categories": [
+      "food",
+      "culture",
+      "city",
+      "architecture",
+      "events",
+      "attractions",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Illuminated Christmas market stall with heart-shaped gingerbread and sweets, in front of a neoclassical building",
+    "season": "winter",
+    "source_key": "wikimedia-111777169",
+    "stage": "claude"
+  },
+  "wikimedia-111777342": {
+    "alt": "Visitors browse brightly lit wooden stalls decorated with Christmas lights and garland at a nighttime winter market in front of a grand neoclassical museum building.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "attractions",
+      "events",
+      "nightlife"
+    ],
+    "city": "Vienna",
+    "confidence": 0.75,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Christmas market in front of the Naturhistorisches Museum, Vienna",
+    "season": "winter",
+    "source_key": "wikimedia-111777342",
+    "stage": "claude"
+  },
   "wikimedia-111984642": {
     "alt": "An audience sits in rows in a bright, green-lit industrial hall with exposed green trusses while two speakers in green sit on a small stage at left.",
     "categories": [
@@ -9455,6 +10510,137 @@
     "place": "unknown",
     "season": "autumn",
     "source_key": "wikimedia-112303868",
+    "stage": "claude"
+  },
+  "wikimedia-112573853": {
+    "alt": "Elizabeth Tower (Big Ben) in London is lit up at night, with its clock faces glowing through red-tinted smoke and sparks from fireworks.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "events",
+      "nightlife"
+    ],
+    "city": "London",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Elizabeth Tower (Big Ben), Palace of Westminster",
+    "season": "any",
+    "source_key": "wikimedia-112573853",
+    "stage": "claude"
+  },
+  "wikimedia-112594496": {
+    "alt": "A large crowd holds up phones to film white fireworks bursting over bare winter trees and a lit street lamp at night.",
+    "categories": [
+      "events",
+      "people",
+      "city",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor public fireworks celebration at night with a large crowd, near a lamp post and bare trees",
+    "season": "winter",
+    "source_key": "wikimedia-112594496",
+    "stage": "claude"
+  },
+  "wikimedia-112594510": {
+    "alt": "A crowd holding up phones watches colorful New Year's fireworks burst behind bare winter trees and an ornate street lamp, with a Union Jack-patterned sleeve visible in the foreground.",
+    "categories": [
+      "city",
+      "events",
+      "nightlife",
+      "people"
+    ],
+    "city": "London",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "wikimedia-112594510",
+    "stage": "claude"
+  },
+  "wikimedia-112594544": {
+    "alt": "Crowds filming New Year's Eve fireworks over London, with the illuminated London Eye visible behind bare trees and a lamp post, and a Union Jack hat in the foreground.",
+    "categories": [
+      "people",
+      "city",
+      "events",
+      "attractions",
+      "architecture",
+      "nightlife"
+    ],
+    "city": "London",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "South Bank near the London Eye, with fireworks over the Thames",
+    "season": "winter",
+    "source_key": "wikimedia-112594544",
+    "stage": "claude"
+  },
+  "wikimedia-112594556": {
+    "alt": "Fireworks light up the night sky behind the illuminated London Eye, with a lit Victorian-style lamppost, bare winter trees, and a crowd holding up phones in the foreground.",
+    "categories": [
+      "city",
+      "events",
+      "attractions",
+      "people",
+      "nightlife"
+    ],
+    "city": "London",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "London Eye area, Thames riverside, during a fireworks display",
+    "season": "winter",
+    "source_key": "wikimedia-112594556",
+    "stage": "claude"
+  },
+  "wikimedia-112594582": {
+    "alt": "Crowds holding up phones watch fireworks burst over the illuminated London Eye beside a lit street lamp and bare winter trees at night.",
+    "categories": [
+      "city",
+      "events",
+      "attractions",
+      "people",
+      "architecture"
+    ],
+    "city": "London",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "London Eye and South Bank area, with fireworks over the Thames",
+    "season": "winter",
+    "source_key": "wikimedia-112594582",
     "stage": "claude"
   },
   "wikimedia-112963110": {
@@ -9854,6 +11040,27 @@
     "source_key": "wikimedia-127656578",
     "stage": "claude"
   },
+  "wikimedia-128639471": {
+    "alt": "A ferry docked beside a snowy quay on a partly frozen river, with ice floes drifting across the water at dusk.",
+    "categories": [
+      "city",
+      "nature",
+      "sunset",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "riverside ferry dock with floating ice floes at dusk",
+    "season": "winter",
+    "source_key": "wikimedia-128639471",
+    "stage": "claude"
+  },
   "wikimedia-12997853": {
     "alt": "Pedestrians stroll and diners sit outside under a canopy on a stone-built street, with a La Tasca Spanish tapas restaurant sign and hanging flower baskets.",
     "categories": [
@@ -9934,6 +11141,45 @@
     "source_key": "wikimedia-132208201",
     "stage": "claude"
   },
+  "wikimedia-132497093": {
+    "alt": "A group of eight smiling people posing outdoors on grass in front of a white wall covered with green ivy, with one man holding a black award-style item bearing a red logo.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "spring",
+    "source_key": "wikimedia-132497093",
+    "stage": "claude"
+  },
+  "wikimedia-132497162": {
+    "alt": "A group of people works on laptops in an indoor workshop while a presenter stands beside a flipchart of sticky notes and a projected video call.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room with projector, flipchart and orange Wikipedia-themed banner",
+    "season": "any",
+    "source_key": "wikimedia-132497162",
+    "stage": "claude"
+  },
   "wikimedia-132640697": {
     "alt": "A black-and-white photo of an ornate stone building facade with a sculpted female figure, cherubs, mythical creatures, and a numbered oval plaque reading 1.",
     "categories": [
@@ -9952,6 +11198,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-132640697",
+    "stage": "claude"
+  },
+  "wikimedia-132644651": {
+    "alt": "A woman with a bag walks through a covered flower market lined with rows of potted pink, magenta and white bougainvillea under green tarps.",
+    "categories": [
+      "nature",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "covered outdoor flower market with potted bougainvillea",
+    "season": "spring",
+    "source_key": "wikimedia-132644651",
     "stage": "claude"
   },
   "wikimedia-132796017": {
@@ -10160,6 +11425,28 @@
     "place": "indoor conference room",
     "season": "any",
     "source_key": "wikimedia-141914721",
+    "stage": "claude"
+  },
+  "wikimedia-142383528": {
+    "alt": "A crowd gathers at night in a brick-paved plaza decorated with lit Christmas trees, near a Taim Mediterranean Kitchen storefront and modern glass buildings.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "events",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor holiday plaza with a Taim Mediterranean Kitchen storefront and modern glass buildings",
+    "season": "winter",
+    "source_key": "wikimedia-142383528",
     "stage": "claude"
   },
   "wikimedia-144251952": {
@@ -10379,6 +11666,26 @@
     "source_key": "wikimedia-14797510",
     "stage": "claude"
   },
+  "wikimedia-149941274": {
+    "alt": "Two people stand on a stage in front of AHL-branded backdrops and a Team Business Meetings banner from Chicago, IL, while one of them holds an award and a third person in a suit stands at the right edge.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL Team Business Meetings event stage backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149941274",
+    "stage": "claude"
+  },
   "wikimedia-149941400": {
     "alt": "Three people pose in front of an American Hockey League backdrop at an awards event, with the middle woman holding a certificate for Most Unique Social Media Content.",
     "categories": [
@@ -10396,6 +11703,25 @@
     "place": "indoor event with American Hockey League (AHL) step-and-repeat backdrop",
     "season": "any",
     "source_key": "wikimedia-149941400",
+    "stage": "claude"
+  },
+  "wikimedia-149941405": {
+    "alt": "Three people pose in front of an AHL backdrop, and the man in the middle holds a certificate for 'Most Immersive Game Operating Experience' at an event with a Chicago, IL banner.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "American Hockey League (AHL) awards event backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149941405",
     "stage": "claude"
   },
   "wikimedia-149941413": {
@@ -10455,6 +11781,25 @@
     "source_key": "wikimedia-149941470",
     "stage": "claude"
   },
+  "wikimedia-149941479": {
+    "alt": "Three people pose at an American Hockey League event in front of a blue AHL logo backdrop, with a Chicago, IL banner beside them, one man holding a wooden award plaque.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "American Hockey League event backdrop, Chicago, IL",
+    "season": "any",
+    "source_key": "wikimedia-149941479",
+    "stage": "claude"
+  },
   "wikimedia-149941510": {
     "alt": "Four people pose in front of an American Hockey League backdrop at an awards event, two of them holding wooden award plaques.",
     "categories": [
@@ -10492,6 +11837,46 @@
     "place": "Team Business Meetings event stage with AHL backdrops (Chicago, IL)",
     "season": "any",
     "source_key": "wikimedia-149941552",
+    "stage": "claude"
+  },
+  "wikimedia-149941556": {
+    "alt": "A group of nine people stands on an indoor stage holding certificates and an award in front of AHL-branded backdrops and 'Team Business Meetings, Chicago, IL' banners.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor event stage at a Team Business Meetings event (AHL/VictoryLive banners)",
+    "season": "any",
+    "source_key": "wikimedia-149941556",
+    "stage": "claude"
+  },
+  "wikimedia-149941646": {
+    "alt": "Three people pose in front of an American Hockey League backdrop at the AHL Annual Meetings in Chicago, holding glass award trophies, with a Chicago Wolves player banner beside them.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL Annual Meetings event backdrop, Chicago, IL, USA",
+    "season": "any",
+    "source_key": "wikimedia-149941646",
     "stage": "claude"
   },
   "wikimedia-149941668": {
@@ -10532,6 +11917,26 @@
     "place": "Chicago skyline with Lake Michigan shoreline, overlaid with a Team Business Meetings graphic badge",
     "season": "any",
     "source_key": "wikimedia-149941703",
+    "stage": "claude"
+  },
+  "wikimedia-149975091": {
+    "alt": "Five women in dark business attire, wearing event lanyards and badges, pose together in front of an AHL (American Hockey League) branded backdrop at an indoor event.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor event with an AHL (American Hockey League) step-and-repeat backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149975091",
     "stage": "claude"
   },
   "wikimedia-149975249": {
@@ -10947,6 +12352,26 @@
     "source_key": "wikimedia-179178454",
     "stage": "claude"
   },
+  "wikimedia-179931343": {
+    "alt": "A snowstorm blankets an urban plaza with domed clear seating pods, wooden kiosks, brick buildings, and high-rise towers, while a pedestrian walks along a snowy path.",
+    "categories": [
+      "city",
+      "architecture",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.75,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor plaza with snow-covered clear dome seating pods, wooden kiosks, and high-rise towers",
+    "season": "winter",
+    "source_key": "wikimedia-179931343",
+    "stage": "claude"
+  },
   "wikimedia-18085018": {
     "alt": "Looking up at an ornate Art Nouveau wrought-iron lamppost with frosted glass globes against a clear blue sky, with a bare tree and a brick building at the edge of the frame.",
     "categories": [
@@ -10966,6 +12391,24 @@
     "place": "Palau Güell lamppost, Carrer Nou de la Rambla",
     "season": "any",
     "source_key": "wikimedia-18085018",
+    "stage": "claude"
+  },
+  "wikimedia-182266328": {
+    "alt": "A nighttime satellite-style view from above shows a brightly lit town along a winding river, surrounded by dark fields and roads.",
+    "categories": [
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "night aerial view of a lit town beside a winding river, with dark farmland around it",
+    "season": "any",
+    "source_key": "wikimedia-182266328",
     "stage": "claude"
   },
   "wikimedia-18441267": {
@@ -12156,6 +13599,25 @@
     "source_key": "wikimedia-23400788",
     "stage": "claude"
   },
+  "wikimedia-24767986": {
+    "alt": "A snowy evening street in Montreal, with traffic on an elevated highway under lamplight and French-language road signs, and pedestrians walking past a gas station.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "Montreal",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Elevated highway approach with French road signs (Rue d'Iberville, Rue St-Hubert, Av. Papineau) and an Esso station, Quebec",
+    "season": "winter",
+    "source_key": "wikimedia-24767986",
+    "stage": "claude"
+  },
   "wikimedia-24935139": {
     "alt": "A red-brick building facade with white-framed windows, wooden shutters, wrought-iron balconies, and stone corbels, resembling the Plaza Mayor in Madrid.",
     "categories": [
@@ -12314,6 +13776,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-30894178",
+    "stage": "claude"
+  },
+  "wikimedia-30925325": {
+    "alt": "A snowy city boulevard at night, lined with European-style buildings and decorated with glowing snowflake light arches and cone-shaped light displays for the winter holidays.",
+    "categories": [
+      "city",
+      "architecture",
+      "events",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "illuminated winter street with snowflake light arches",
+    "season": "winter",
+    "source_key": "wikimedia-30925325",
     "stage": "claude"
   },
   "wikimedia-31117234": {
@@ -12620,6 +14103,27 @@
     "place": "outdoor sports track with tents and a parade, likely a public community event",
     "season": "summer",
     "source_key": "wikimedia-48946587",
+    "stage": "claude"
+  },
+  "wikimedia-48946668": {
+    "alt": "A group in matching striped shirts marches along a red running track past red-and-white event tents, flags, and banners at an outdoor community event.",
+    "categories": [
+      "people",
+      "culture",
+      "events",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor sports track with event tents",
+    "season": "summer",
+    "source_key": "wikimedia-48946668",
     "stage": "claude"
   },
   "wikimedia-48947105": {
@@ -13306,6 +14810,29 @@
     "source_key": "wikimedia-75202378",
     "stage": "claude"
   },
+  "wikimedia-75205290": {
+    "alt": "Evening Christmas market with illuminated wooden stalls, a decorated tree, and shoppers walking across a cobblestone square beside a Gothic cathedral.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "events",
+      "attractions"
+    ],
+    "city": "Münster",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Christmas market in a cobblestone square beside a Gothic cathedral",
+    "season": "winter",
+    "source_key": "wikimedia-75205290",
+    "stage": "claude"
+  },
   "wikimedia-7805036": {
     "alt": "Seville Cathedral and the illuminated Giralda bell tower glow against a deep blue dusk sky over a lit plaza with a street lamp and small groups of people.",
     "categories": [
@@ -13522,6 +15049,26 @@
     "source_key": "wikimedia-80673414",
     "stage": "claude"
   },
+  "wikimedia-82649599": {
+    "alt": "A snowy night street scene with glowing neon signs, tall illuminated buildings, a dark SUV with headlights on, and pedestrians walking under street lamps.",
+    "categories": [
+      "city",
+      "architecture",
+      "nightlife"
+    ],
+    "city": "New York (likely)",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Times Square area, Midtown Manhattan (likely)",
+    "season": "winter",
+    "source_key": "wikimedia-82649599",
+    "stage": "claude"
+  },
   "wikimedia-84428168": {
     "alt": "An infographic titled 'What to Expect at a Job Interview at a Teaching School' that outlines application materials, phone and campus interviews, teaching demos, and follow-up steps, with flat icons and no real photographs.",
     "categories": [
@@ -13599,6 +15146,27 @@
     "place": "Palace of Fine Arts",
     "season": "any",
     "source_key": "wikimedia-86894660",
+    "stage": "claude"
+  },
+  "wikimedia-86905697": {
+    "alt": "A illuminated wooden Christmas market stall at night, decorated with tinsel, string lights, and a star sign with Traditional Chinese text, selling plush toys and holiday decorations while a pedestrian passes on the left.",
+    "categories": [
+      "events",
+      "culture",
+      "attractions",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Christmas market stall with Traditional Chinese signage",
+    "season": "winter",
+    "source_key": "wikimedia-86905697",
     "stage": "claude"
   },
   "wikimedia-87152650": {
@@ -13855,6 +15423,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-95629789",
+    "stage": "claude"
+  },
+  "wikimedia-96717047": {
+    "alt": "A man in a dark suit shakes hands with a purple-haired woman in a red jacket and gold medal at an indoor reception, with other medalists and a uniformed officer nearby.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor formal reception room with a man in a dark suit greeting athletes wearing red jackets and gold medals",
+    "season": "any",
+    "source_key": "wikimedia-96717047",
     "stage": "claude"
   },
   "wikimedia-97404539": {
