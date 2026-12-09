@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-10T19:00:00+00:00",
   "slides": [
     {
-      "body": "Four steps for difficult conversations in HR and people teams.",
-      "headline": "Feedback that lands, in English",
-      "role": "cover"
+      "headline": "Feedback that lands, in English"
     },
     {
-      "body": "Not: “You're rude.” Try: “You interrupted Ana twice today, so she stopped sharing her ideas.”",
-      "headline": "Describe the behaviour. Name the impact.",
-      "role": "body"
+      "headline": "Describe the behaviour. Name the impact."
     },
     {
-      "body": "“How did that meeting feel from your side?” Then listen fully before you respond.",
-      "headline": "Ask for their view",
-      "role": "body"
+      "headline": "Ask for their view"
     },
     {
-      "body": "“What could we try next week?” Close with: “So you'll share the agenda by Friday. I'll check in Monday.”",
-      "headline": "Agree one clear action",
-      "role": "body"
+      "headline": "Agree one clear action"
     },
     {
-      "body": "Our Days & Futures: premium Business English for HR and people teams.",
-      "headline": "Practise it with your real cases",
-      "role": "cta"
+      "headline": "Practise it with your real cases"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "sec_hr_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
