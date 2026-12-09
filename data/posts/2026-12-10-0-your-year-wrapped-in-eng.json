@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-10T14:30:00+00:00",
   "slides": [
     {
-      "body": "Four sentence starters to talk about your year with colleagues or friends.",
-      "headline": "Your year 'Wrapped', in English",
-      "role": "cover"
+      "headline": "Your year 'Wrapped', in English"
     },
     {
-      "body": "'My biggest win this year was launching our new team.' 'I'm proud that I spoke up in meetings.'",
-      "headline": "Start with the wins",
-      "role": "body"
+      "headline": "Start with the wins"
     },
     {
-      "body": "'Looking back, I'd do it differently.' To name a regret: 'I'd have asked for help sooner.'",
-      "headline": "Look back honestly",
-      "role": "body"
+      "headline": "Look back honestly"
     },
     {
-      "body": "'Next year I want to lead more calls.' Sound more natural at work: 'I'm aiming to…' or 'I'd like to…'",
-      "headline": "Aim forward",
-      "role": "body"
+      "headline": "Aim forward"
     },
     {
-      "body": "Practise your own story in a class built around your work.",
-      "headline": "Tell your year in English",
-      "role": "cta"
+      "headline": "Tell your year in English"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "tr_wrapped",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
