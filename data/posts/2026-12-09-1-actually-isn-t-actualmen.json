@@ -23,32 +23,22 @@
   "scheduled_for": "2026-12-09T19:00:00+00:00",
   "slides": [
     {
-      "body": "One small false friend can change what you mean at work.",
-      "headline": "Actually isn't 'actualmente'",
-      "role": "cover"
+      "headline": "Actually isn't 'actualmente'"
     },
     {
-      "body": "You meant 'right now'. But this sounds like you're correcting someone or sharing a surprise.",
-      "headline": "Before: \"Actually, I work in sales.\"",
-      "role": "body"
+      "headline": "Before: \"Actually, I work in sales.\""
     },
     {
-      "body": "Currently means right now, the same as actualmente. Use it for your present job, project or situation.",
-      "headline": "After: \"I currently work in sales.\"",
-      "role": "body"
+      "headline": "After: \"I currently work in sales.\""
     },
     {
-      "body": "Could you say 'right now'? Use currently. Could you say 'in fact'? Use actually: \"Actually, the deadline moved.\"",
-      "headline": "Quick test before you speak",
-      "role": "body"
+      "headline": "Quick test before you speak"
     },
     {
-      "body": "We can work on the words you actually use in meetings, emails and calls.",
-      "headline": "Make your English sound like you",
-      "role": "cta"
+      "headline": "Make your English sound like you"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_actually",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
