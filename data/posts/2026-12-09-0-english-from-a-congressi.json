@@ -9,16 +9,7 @@
   "id": "2026-12-09-0-english-from-a-congressi",
   "kind": "reel",
   "live_topic": {
-    "id": "news_556a7988fb",
-    "live": "news",
-    "points": [
-      "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair."
-    ],
-    "source": {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
-    },
-    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says"
+    "id": "news_556a7988fb"
   },
   "location_id": null,
   "location_name": "Santa Catalina, Palma",
@@ -35,27 +26,19 @@
   "scheduled_for": "2026-12-09T14:30:00+00:00",
   "slides": [
     {
-      "body": "Nvidia's top lawyer answered questions from US lawmakers last week. Here is the language behind the story.",
-      "headline": "Learn the English of a hearing",
-      "role": "cover"
+      "headline": "Learn the English of a hearing"
     },
     {
-      "body": "Testify: give formal evidence (\"He will testify\"). Lawmaker: a person who writes laws. Hearing: a formal meeting to ask questions.",
-      "headline": "Three words from this news",
-      "role": "body"
+      "headline": "Three words from this news"
     },
     {
-      "body": "Passive: \"He was questioned.\" Active: \"Lawmakers questioned him.\" Use the passive when the person affected matters more than who acted.",
-      "headline": "Grammar: the passive in news",
-      "role": "body"
+      "headline": "Grammar: the passive in news"
     },
     {
-      "body": "Practical business English for work, one story at a time.",
-      "headline": "Learn English from real news",
-      "role": "cta"
+      "headline": "Learn English from real news"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "news_556a7988fb",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
