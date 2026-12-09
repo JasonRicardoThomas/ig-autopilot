@@ -23,27 +23,19 @@
   "scheduled_for": "2026-12-10T01:00:00+00:00",
   "slides": [
     {
-      "body": "Four simple moves for your next networking event in Mexico City.",
-      "headline": "Introduce yourself in English, clearly",
-      "role": "cover"
+      "headline": "Introduce yourself in English, clearly"
     },
     {
-      "body": "“I’m Ana Ruiz. I lead logistics at a retailer, and last year I made our deliveries more reliable.”",
-      "headline": "Name, role, one clear result",
-      "role": "body"
+      "headline": "Name, role, one clear result"
     },
     {
-      "body": "Ask “What brings you here today?” Offer a useful link or intro. Swap contacts, then message within a day.",
-      "headline": "Ask, offer, then follow up",
-      "role": "body"
+      "headline": "Ask, offer, then follow up"
     },
     {
-      "body": "Build it in a 1-to-1 class shaped around your role and your industry.",
-      "headline": "Practise your introduction with us",
-      "role": "cta"
+      "headline": "Practise your introduction with us"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "cl_intro",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
