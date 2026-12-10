@@ -1,0 +1,57 @@
+{
+  "alt_text": "A woman with long dark hair and glasses sits barefoot on a woven rug, typing on a laptop beside stacked books, a mug, and an open book in a plant-filled room with a wicker chair. in Lomas de Chapultepec, Mexico City. Text on the image: 'Since' or 'for'? Never mix them up",
+  "attempts": 0,
+  "caption": "Introducing yourself in a meeting? You will probably talk about how long you have been doing something. That is where 'since' and 'for' get swapped. The quick rule: For + a period of time: for two years, for six months.\nSince + a starting point: since 2021, since June. So instead of \"I work here since two years\", say \"I've worked here for two years\" or \"I've worked here since 2021.\" Notice the verb too: English uses the present perfect (I've worked), not the present simple, because the situation started in the past and is still true now. It is a common slip because Spanish uses 'desde' for both ideas. English asks you to choose: a length of time, or a moment it began.\n\n#learnenglish #businessenglish #aprenderingles #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-11-0-since-or-for-never-mix-t/cover.jpg",
+  "created": "2026-12-10T01:49:54.978540+00:00",
+  "date": "2026-12-11",
+  "headline": "'Since' or 'for'? Never mix them up",
+  "id": "2026-12-11-0-since-or-for-never-mix-t",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Lomas de Chapultepec, Mexico City",
+  "media": [
+    "posts/2026-12-11-0-since-or-for-never-mix-t/reel.mp4",
+    "posts/2026-12-11-0-since-or-for-never-mix-t/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-5647840",
+  "photo_credit": "dandarnell / Pixabay",
+  "pillar": "high_impact",
+  "place": "lomas_chapultepec_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-11T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "One small word that changes how polished your English sounds at work.",
+      "headline": "'Since' or 'for'? Never mix them up",
+      "role": "cover"
+    },
+    {
+      "body": "Before: \"I work here since two years.\" After: \"I've worked here for two years.\" A period of time takes 'for', with the present perfect.",
+      "headline": "The mistake, and the fix",
+      "role": "body"
+    },
+    {
+      "body": "\"I've worked here for six months.\" \"I've worked here since June.\" For + a period. Since + a starting point.",
+      "headline": "For = how long. Since = from when.",
+      "role": "body"
+    },
+    {
+      "body": "Spanish uses 'desde' for both. English splits them. Ask yourself: is it a length of time (for) or a start date (since)?",
+      "headline": "Why Spanish speakers mix them up",
+      "role": "body"
+    },
+    {
+      "body": "Practical English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Sound sharper in every meeting",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "hi_since_for",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
