@@ -1070,6 +1070,23 @@
       "url": "https://pixabay.com/get/gb74dd977661bd0dc026fcaac70df2ed7ce53a42d0fe6a219f0e280cc553f2edb047407bdc8c85447e99a7661872bddcf12d7066d4275ac7b7f8b50b04653e239_1280.jpg",
       "verified": true
     },
+    "pixabay-3996541": {
+      "alt": "A blank black-framed poster mockup leans against a grey wall on a white shelf, beside a small pot of pink flowers and a silver skull figurine.",
+      "attribution_required": false,
+      "categories": [],
+      "city": null,
+      "country": null,
+      "credit": "RaniRamli / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3996541",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gd8f5e0cb014f6db487506f5af51425c27781f12ddb09b16487bfa57ec781bbf729d9efd70efad589006247b2817af46f9ec8dd786e6fbebd861bb5da968f306c_1280.jpg",
+      "verified": true
+    },
     "pixabay-3997041": {
       "alt": "The gilded winged Angel of Independence statue, holding a laurel wreath aloft, stands atop its ornate stone column against a clear blue sky in Mexico City.",
       "attribution_required": false,
@@ -1090,6 +1107,27 @@
       "place": "Angel of Independence monument (Ángel de la Independencia)",
       "season": "any",
       "url": "https://pixabay.com/get/geffcdb730e94928909855596094058444af5196cb26cf29a605401b67374ff60eb8b2ebd990a3fdfeea9f393aa365b35cb3afadacaeba67c3dfb7cea1dd9d8ff_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4087628": {
+      "alt": "A person in a fuzzy pink sweater types on a silver laptop beside a cup of tea on a wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "olisa655 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4087628",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g87dda1174df5254c6e2f92e0ab7857c085c020c982a358467cccd77fad29788855e4892f58486da28c7d9748f5c0e6c872177dcc8d380e9edd97d4905a432249_1280.jpg",
       "verified": true
     },
     "pixabay-4222025": {
@@ -1129,6 +1167,46 @@
       "place": "indoor reading nook with built-in shelves beside a sash window",
       "season": "any",
       "url": "https://pixabay.com/get/g5e088611572193d6707b7ed8bf573efdc8981b35af94c49e1c894cd23a325ae1c36d55922ed2d962b20911f45feb4fcf4f0289f5176c799fada7e81d2bf62d3d_1280.jpg",
+      "verified": true
+    },
+    "pixabay-427514": {
+      "alt": "A woman in a grey pinstriped suit holds up a blank white board, with her face hidden behind it, against a background that has been removed and shows rendering artifacts.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "jarmoluk / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-427514",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g8a2aa121fbc47cccd22870884b73124621b4e17985b7c331fc298951a3ea6f7cc4fbddfd76a5ba9b3f48b8d97efea1c729e769cd2a8fbed17a2f84b783ee7d5b_1280.png",
+      "verified": true
+    },
+    "pixabay-4279429": {
+      "alt": "A smiling man in a dark suit and vest talks on a phone beside a window with horizontal blinds, in a black-and-white, sepia-toned indoor photo.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "InstagramFOTOGRAFIN / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4279429",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gd7dc011fb2191a9d644ef1e1777fdbbde48ca2bf6c17a7837b78003ae2b4d7bcb08d34154ea1727ca6d7c6e6ce1c6d3fda3b2dfb0e604f1356fa785f277f5257_1280.jpg",
       "verified": true
     },
     "pixabay-4332989": {
@@ -1172,6 +1250,26 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gdc5cdc2aba52a7b425e3d8d46c8c84950ea375266b97a5d4eb4edc81596dc06df479c21fd45ad6ccbf846498221d5c2e645f82e45b688cdeae6b623d73f34497_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4568761": {
+      "alt": "Studio portrait of a man in a black suit, white shirt, and rectangular glasses, resting his hand near his chin against a dark backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "elsimage / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4568761",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gb7f6ec9638d61c892a90f00041f34be64a6a6fa6d63fa657a28822e7381a89868ac8748005f7fd8d8db2a5cd950d565a799bd9a231624ba3e8dc696e13a249f1_1280.jpg",
       "verified": true
     },
     "pixabay-4595904": {
@@ -1239,6 +1337,25 @@
       "place": "library reading room",
       "season": "any",
       "url": "https://pixabay.com/get/g961520946c2a925f71e4203ca3f87b4cd666b91983aa089320da01ddf43c546cfd7e2ab1ebf9517a8ddc57c379e80c0df95d7d1a47153980246ae308655d5c6f_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4862622": {
+      "alt": "Milk being poured into a glass mug of iced coffee on a white wooden table scattered with coffee beans.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a_blsv / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4862622",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gb2efb26a56e32614d0bfe78bc6f93f6a30e1f419c22b9a37e46e4a72cfcbd4ce74072ab1a8870481dca783bb0c1294946e330083bbdb49f4dfc9571c2e03e4f9_1280.jpg",
       "verified": true
     },
     "pixabay-5252373": {
@@ -1341,6 +1458,29 @@
       "url": "https://pixabay.com/get/g484a06452bd67a3ea6d10bda336c271d1ee4f00720d7715fb0f8574cd4a0ff182f5b5e316e169e4a73e96fcecd311e15f55258ab35668e415cd2c62545728eaf_1280.jpg",
       "verified": true
     },
+    "pixabay-5647840": {
+      "alt": "A woman with long dark hair and glasses sits barefoot on a woven rug, typing on a laptop beside stacked books, a mug, and an open book in a plant-filled room with a wicker chair.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "dandarnell / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5647840",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "winter",
+      "url": "https://pixabay.com/get/gf97e0369044a57eb4ba8d772a56b8062f566b9e74a0d8a45d4c30582478e23b7bbafc6a8eaed87a054a128ebe36e683e8bdb067b98e5172248979373eb6e9717_1280.jpg",
+      "verified": true
+    },
     "pixabay-5737040": {
       "alt": "The Plaza de España in Seville, Spain, with its brick Renaissance Revival palace, decorative blue-and-white tiled bench along the canal, lantern-lit walkways, and a Spanish flag flying under a clear blue sky.",
       "attribution_required": false,
@@ -1382,6 +1522,25 @@
       "place": "indoor event or exhibition space",
       "season": "any",
       "url": "https://pixabay.com/get/gedbf302988e8c8b5f46ad8d0d52811f25950191075f35bf419ee09d75a745589b7ca47a16ca300114ccfda2b67ee8d6bc985d3973547ff9652050f3b2c62192a_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6487114": {
+      "alt": "Three turquoise cups with white interiors hold freshly ground coffee on a white surface.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ClaroCafe / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6487114",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g1a18db5a6a5d9c88c5a395881ae853b913d0ad5a80a3471fe596abddc1b4178891c945fd77ea1852297587c3ec43e99c63945bf894d2023325364803fd90104b_1280.jpg",
       "verified": true
     },
     "pixabay-6657322": {
@@ -1442,6 +1601,45 @@
       "place": "conference room with leather chairs",
       "season": "any",
       "url": "https://pixabay.com/get/g06e4f9780379dddb23605f78bff389c8c296542327a2f5f5a5aa970f4f7b9fb9066c77943e84dea8cd4da11e3cf29775c37c36c97be66762862e0e3278602c04_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6756397": {
+      "alt": "A row of cream leather executive chairs with dark wooden armrests lines the edge of a conference table in a plain, white-walled meeting room.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Mariakray / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6756397",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "conference room with leather chairs",
+      "season": "any",
+      "url": "https://pixabay.com/get/gc9d49f209a31e2625edf406e4a26b029c6332f044864790f1c283f466a45816aa5029e27d3f3fb9cfdaab9bd49c28f6e15c8fb1ed823dc65c2ee750a156cacab_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6795487": {
+      "alt": "A smiling woman in a dark blazer and grey collared shirt extends her hand toward the camera for a handshake against a plain white background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Mariakray / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6795487",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g1e559bf565f6d236e567ac6e52b545084cfb1f8e8d17ad11577ecc6af36747c9c2059c3750370623ee0d8669699ed941ebcd8964f1c6f27f549c61b57d14c2e3_1280.jpg",
       "verified": true
     },
     "pixabay-6915819": {
@@ -1704,6 +1902,45 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb840a8ff2a75cfdaf68f02eb57b28295836ea7b6081dcc38717b08e01a477b3fa671dfa6ed69836d4e3eb16e0693d34f78823d04b1adbabd1407ea55ca3e2ff6_1280.jpg",
+      "verified": true
+    },
+    "pixabay-942990": {
+      "alt": "A woman with long highlighted hair and pearl jewelry works on a silver laptop at a white desk in a modern office with frosted glass partitions and a red chair.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "shooterple / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-942990",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "office with glass partitions",
+      "season": "any",
+      "url": "https://pixabay.com/get/g731681c238805dad5b5f21ab8cffb755faf4b10d148f462911bc62073eb3b3da03e037f2edb48540dbbcb0156eceade5f5f1da4d3515967ac5faa933f96dc12a_1280.jpg",
+      "verified": true
+    },
+    "pixabay-9550534": {
+      "alt": "A black-and-white photo of a stainless steel espresso machine with a steam wand and a white ceramic cup sitting on its drip tray.",
+      "attribution_required": false,
+      "categories": [
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Tho-Ge / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-9550534",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gad5b9af278b350fc76c808fa56972f0fd4a514925e23d117e7724cd7cea56c3cef6f00a1d67ac8aad3da441fc6fc22f7cc78efbbba95226eda84dff982bdb7d0_1280.jpg",
       "verified": true
     },
     "pixabay-9618421": {
@@ -2204,6 +2441,26 @@
       "url": "https://images.unsplash.com/photo-1638189906269-c37fdb5a9351?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d2hpdGVib2FyZCUyMG1lZXRpbmd8ZW58MHwxfHx8MTc5NjMwMzAzNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-IeJob0BKmcs": {
+      "alt": "Two people sit on a grey cushioned bench in a cafe, one holding a cup of coffee, with a smartphone and coffee saucers with spoons on a wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Dmitriy Frantsev / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-IeJob0BKmcs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1646301476262-f3e6aac4caee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fGNvbGxlYWd1ZXMlMjB0YWxraW5nJTIwY29mZmVlfGVufDB8MXx8fDE3OTY4NjUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-IsPzIjkpm2U": {
       "alt": "A young man wearing a red and white Santa hat and wireless earbud works intently at a desk beside a laptop, with a colleague blurred in the background.",
       "attribution_required": false,
@@ -2291,6 +2548,27 @@
       "url": "https://images.unsplash.com/photo-1658096719610-93a52614c495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-MDiEMk1m3rc": {
+      "alt": "Two people sit and talk at a wooden table in a brick-walled cafe, one holding a coffee cup and the other gesturing with a beer, with a pointed-arch building visible through the large teal-framed window.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "architecture"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Toa Heftiba / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-MDiEMk1m3rc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "cafe interior with a view of a Gothic-style building",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1544739313-7c0f6d3c8aae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5Njg2NTExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-MELoPfq2yAs": {
       "alt": "A bowl of filled pasta with sliced mushrooms in a dark broth, served beside bread and an orange spritz on a wooden table.",
       "attribution_required": false,
@@ -2330,6 +2608,46 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1581668181500-08c6a6e006f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Oy2kgWg0k_w": {
+      "alt": "A man with eyes closed holds a corded telephone receiver to his ear in a dimly lit indoor space, wearing a brown jacket over a white tank top.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Lennart Rothe / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Oy2kgWg0k_w",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1753955671132-aca4a555a20b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5Njg2NTMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-P6hueeKfmQE": {
+      "alt": "A bright corner workspace with a wooden desk, a tan leather chair, potted plants, and an exposed Edison bulb beneath two tall sash windows.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Annie Spratt / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-P6hueeKfmQE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1653463174260-8e974b584704?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5Njg2NTM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-QsusPXj3f54": {
@@ -2419,6 +2737,23 @@
       "place": "Plaza Mayor (equestrian statue of Philip III)",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1677498727774-e4f66003d1c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Tp5svZDZO68": {
+      "alt": "A bright, minimalist interior with a trailing pothos plant on a white wall, a small wooden drop-leaf table holding a wire birdcage decor piece, framed prints, and green-painted wooden floorboards.",
+      "attribution_required": false,
+      "categories": [],
+      "city": null,
+      "country": null,
+      "credit": "Annie Spratt / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Tp5svZDZO68",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1653463174308-518cff322388?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5Njg2NTM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Ux2le0HiXwE": {
@@ -2612,6 +2947,26 @@
       "url": "https://images.unsplash.com/photo-1652733057507-72efb67d1370?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8U2V2aWxsZSUyMGNhdGhlZHJhbHxlbnwwfDF8fHwxNzk2NTgzNzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ZlnDr_5FgHQ": {
+      "alt": "A man in a yellow hoodie and dark cap sits at a desk with computer monitors in a dimly lit room, looking toward a window with blinds and trees outside.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Jed Villejo / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ZlnDr_5FgHQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1574296485283-05828992d106?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5Njg2NTMwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-ZoOSU1TB63U": {
       "alt": "Four people in a bright office gather near a teal abstract painting, with a seated woman holding a tablet in the foreground beside a water bottle.",
       "attribution_required": false,
@@ -2673,6 +3028,28 @@
       "url": "https://images.unsplash.com/photo-1538579116329-4cef888fb2fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-aBU2Kc2WzrM": {
+      "alt": "A man in a dark denim jacket and sweater takes a phone call at a wooden table in a cafe, with books and a pen beside him and white subway tile behind.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sincerely Media / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-aBU2Kc2WzrM",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "cafe interior",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1663743629963-6301379e8824?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fG1hbiUyMG9uJTIwcGhvbmUlMjBjYWxsJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTY4NjUzMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-alw-CwGFmwQ": {
       "alt": "Two men in business attire look at a smartphone together in a bright modern meeting room with large windows and a long wooden conference table.",
       "attribution_required": false,
@@ -2712,6 +3089,29 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1610413654418-1de3451b82bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-bZfu7Tmtu90": {
+      "alt": "A woman with her hair in a bun, wearing a light blue shirt, writes in a notebook beside an open laptop at a wooden counter on a covered outdoor cafe terrace with string lights and plants.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing",
+        "cafe",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-bZfu7Tmtu90",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "outdoor cafe terrace with string lights, plants and a wooden counter",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1765648636118-6d1eaaeb669f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk2ODY1MjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-d5vpK2XFF5E": {
@@ -3047,6 +3447,26 @@
       "url": "https://images.unsplash.com/photo-1628301764660-af899e6151bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8TWV4aWNvJTIwQ2l0eSUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk2NTgzNzc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-scZgf1cBPps": {
+      "alt": "A bearded man sits at a desk with a laptop and phone while a colleague leans over him in a dim office behind a glass wall with yellow sticky notes.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Mushvig Niftaliyev / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-scZgf1cBPps",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "modern office interior with glass wall",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1713892955826-aefb1cba4969?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8aGFuZHNoYWtlJTIwYnVzaW5lc3N8ZW58MHwxfHx8MTc5Njg2NTIwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-sm-u0yXfRG0": {
       "alt": "The Giralda bell tower of Seville Cathedral rises above orange trees and neighboring buildings, framed by a stone archway under a blue sky.",
       "attribution_required": false,
@@ -3067,6 +3487,45 @@
       "place": "Giralda bell tower of Seville Cathedral, viewed through an arch near the Patio de los Naranjos",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1568152226419-07dc16521544?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8U2V2aWxsZSUyMGNhdGhlZHJhbHxlbnwwfDF8fHwxNzk2NTgzNzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-stDv7Zl-Ti4": {
+      "alt": "Two people sit across a white table holding mugs of coffee, one person's hand resting gently on the other's wrist, with a grey sweater sleeve in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Priscilla Du Preez 🇨🇦 / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-stDv7Zl-Ti4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1604881990250-df44abbb264e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTJ8fGNvbGxlYWd1ZXMlMjB0YWxraW5nJTIwY29mZmVlfGVufDB8MXx8fDE3OTY4NjUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-tLFMwPINCbw": {
+      "alt": "A bright, minimalist interior with a rustic wooden table, a brown leather chair, small potted plants, white built-in shelves with decor, and green painted floorboards.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Annie Spratt / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-tLFMwPINCbw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1653463174218-ab3a7533e588?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5Njg2NTM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ute2XAFQU2I": {
@@ -3158,6 +3617,26 @@
       "url": "https://images.unsplash.com/photo-1571081334408-45c7a65ffc23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-vthdhlR0vu0": {
+      "alt": "A woman in a red patterned dress and glasses works on a laptop at a white glass table in a bright, modern living room with a white sofa and abstract wall art.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Aleksei Zhivilov / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-vthdhlR0vu0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1743865319702-f01078a80822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTY4NjUyNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-wKtu9VLr5JM": {
       "alt": "A smiling woman with curly hair and glasses, wearing a blue long-sleeved top and a heart pendant necklace, sits at a round white table in a bright room while talking with someone across from her.",
       "attribution_required": false,
@@ -3198,6 +3677,27 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1587135991058-8816b028691f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTYzMDI4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-yBiwm6243kI": {
+      "alt": "A bright, plant-filled room with a small wooden desk and brown leather chair by a tall sash window, a wooden dining table in the foreground, and a brick building visible outside.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Annie Spratt / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-yBiwm6243kI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "indoor room with a wooden desk and dining table by sash windows, with houseplants",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1653463174226-76848e041450?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fGNvd29ya2luZyUyMHNwYWNlJTIwcGVvcGxlfGVufDB8MXx8fDE3OTY4NjUzNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "wikimedia-100898012": {
@@ -3522,6 +4022,47 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Young_woman_studying_at_home_with_a_laptop_and_breakfast_on_the_table.jpg/1920px-Young_woman_studying_at_home_with_a_laptop_and_breakfast_on_the_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-186777185": {
+      "alt": "A person in a white blazer types on a silver laptop at a white desk beside a cup of coffee, a pair of handcuffs, a notebook, and a pen, with no visible location clues.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186777185",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Professional_woman_working_at_her_desk_with_a_laptop%2C_coffee%2C_and_handcuffs_in_an_office_setting.jpg/1920px-Professional_woman_working_at_her_desk_with_a_laptop%2C_coffee%2C_and_handcuffs_in_an_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-186777199": {
+      "alt": "A woman in a white blazer with a wristwatch sips coffee from a white cup beside a open laptop on a white table in a softly lit room.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186777199",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor room with a laptop and coffee on a white table",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Professional_woman_working_on_a_laptop_while_enjoying_coffee_in_a_modern_office_setting.jpg/1920px-Professional_woman_working_on_a_laptop_while_enjoying_coffee_in_a_modern_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-189825795": {
       "alt": "A smiling woman with curly blonde hair in a grey blazer holds a white mug while working on a laptop at a wooden desk with a notebook, croissant, pastry, and stacked books near a window.",
       "attribution_required": true,
@@ -3607,6 +4148,29 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Woman_working_on_laptop_indoors_in_a_modern_office.jpg/1920px-Woman_working_on_laptop_indoors_in_a_modern_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-193756505": {
+      "alt": "A woman with curly hair holds a mug and types on a laptop at a dining table beside a notebook, books, and a vase of red tulips.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-193756505",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Woman_works_on_laptop_while_holding_cup_of_coffee_in_cozy_home_office.jpg/1920px-Woman_works_on_laptop_while_holding_cup_of_coffee_in_cozy_home_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-194137060": {
       "alt": "A woman with curly hair holds her glasses and a pen while working on a laptop at a wooden desk beside a yellow book, a glass of water, and a vase of red tulips.",
       "attribution_required": true,
@@ -3670,6 +4234,47 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg/1920px-Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-198256649": {
+      "alt": "A woman with long blonde hair in a striped blue shirt gestures while seated at a wooden desk with a laptop, tablet, and desk lamp in a dim home office.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-198256649",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Woman_sits_at_desk_working_on_laptop_in_home_office.jpg/1920px-Woman_sits_at_desk_working_on_laptop_in_home_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-200124880": {
+      "alt": "A woman in a pinstripe suit types on a silver laptop at a wooden table while holding a smartphone, with eyeglasses hanging around her neck.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-200124880",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Middle-aged_woman_working_on_laptop_while_holding_smartphone_at_a_wooden_table.jpg/1920px-Middle-aged_woman_working_on_laptop_while_holding_smartphone_at_a_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-200472104": {
