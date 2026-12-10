@@ -1,8 +1,9 @@
 {
   "alt_text": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background. in Rúa do Franco, Santiago de Compostela. Text on the image: English for the office holiday party",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "The office holiday party is one of the few moments when your English is judged less on grammar and more on warmth. Whether your celebration is in Santiago de Compostela, Madrid or Mexico City, a few simple phrases can make the evening easier. Start with an open question like “How's your December been?” or “Any plans for the break?” Keep toasts short and sincere: “Cheers to a great year!” And when it's time to go, “I'm going to head off” is polite, natural and needs no long explanation. Small talk is a real professional skill. Practise it aloud, and this Christmas the gift is a little more confidence in every conversation.\n\n#trending #englishvocabulary #learnenglish #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-08-1-english-for-the-office-h/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-1-english-for-the-office-h/cover.jpg",
   "created": "2026-12-06T19:34:22.074065+00:00",
   "date": "2026-12-08",
   "headline": "English for the office holiday party",
@@ -14,11 +15,16 @@
     "posts/2026-12-08-1-english-for-the-office-h/reel.mp4",
     "posts/2026-12-08-1-english-for-the-office-h/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-1-english-for-the-office-h/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-1-english-for-the-office-h/cover.jpg"
+  ],
   "moment": "posadas",
   "photo": "unsplash-ix8nCJflKhk",
   "photo_credit": "Mark de Jong / Unsplash",
   "pillar": "trending",
   "place": "rua_franco_santiago",
+  "published_at": "2026-12-10T11:29:42.322376+00:00",
   "region": "galicia",
   "scheduled_for": "2026-12-08T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Confident conversation is the best gift"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_office_party",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
