@@ -1,0 +1,57 @@
+{
+  "alt_text": "Several people sit at wooden tables in a warmly lit café lined with bookshelves, reading, writing, and using their phones. in Triana, Seville. Text on the image: 'Depends of' or 'depends on'?",
+  "attempts": 0,
+  "caption": "\"It depends of the budget\" is one of the most common slips we hear in meetings, and it almost always comes from Spanish: \"depende de\" quietly becomes \"depends of\". The fix is small. In English it's \"depends on\". The same goes for two other useful verbs: \"rely on\" (\"We're relying on your input\") and \"count on\" (\"We're counting on your team to confirm\"). Prepositions rarely follow logic, so translating them one by one doesn't work. A better habit is to store the verb and its preposition as a single chunk: depend on, rely on, count on. Next time you write \"it depends...\", pause on that second word. It's a tiny detail, but it's the kind that makes your English sound polished and natural in front of clients and colleagues.\n\n#learnenglish #businessenglish #englishtips #sevilla #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-12-1-depends-of-or-depends-on/cover.jpg",
+  "created": "2026-12-11T04:51:22.173656+00:00",
+  "date": "2026-12-12",
+  "headline": "'Depends of' or 'depends on'?",
+  "id": "2026-12-12-1-depends-of-or-depends-on",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Triana, Seville",
+  "media": [
+    "posts/2026-12-12-1-depends-of-or-depends-on/reel.mp4",
+    "posts/2026-12-12-1-depends-of-or-depends-on/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-5LvC-QX0OOc",
+  "photo_credit": "Hümâ H. Yardım / Unsplash",
+  "pillar": "high_impact",
+  "place": "triana_seville",
+  "region": "seville",
+  "scheduled_for": "2026-12-12T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "One small preposition that makes your English sound more professional.",
+      "headline": "'Depends of' or 'depends on'?",
+      "role": "cover"
+    },
+    {
+      "body": "Before: It depends of the budget.\nAfter: It depends on the budget.",
+      "headline": "The fix",
+      "role": "body"
+    },
+    {
+      "body": "We're relying on your input. Can we count on you for Friday? Same preposition, same idea of support.",
+      "headline": "Depend, rely, count: all take 'on'",
+      "role": "body"
+    },
+    {
+      "body": "In Spanish, 'depende de' pulls 'of' into your English. Don't translate the preposition: learn it together with the verb.",
+      "headline": "Learn the verb with its preposition",
+      "role": "body"
+    },
+    {
+      "body": "Write it correctly once: 'It depends on the timeline.' Soon it will feel automatic.",
+      "headline": "Save this for your next email",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "hi_depend",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

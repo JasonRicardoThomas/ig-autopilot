@@ -1,0 +1,64 @@
+{
+  "alt_text": "Overhead view of students studying and working on laptops at white desks among bookshelves and concrete columns in a library reading room. in Centro Histórico, Mexico City. Text on the image: Learn business English from an airport",
+  "attempts": 0,
+  "caption": "Business news is full of useful English. This week, an airport story gives us a short lesson. Three words to know:\n- Announce: to say something officially. 'The company announced a new office.'\n- Invest: to put money into something to help it grow. 'They invest in training.'\n- Chief executive: the most senior manager in a company. 'The chief executive spoke to the team.' Grammar point: headlines often use the present simple for news that just happened ('Airport announces plan'). In a full sentence, switch to the present perfect or the past: 'The airport has announced a plan.' Try reading one headline today and rewriting it as a full sentence. Story: BBC News\n\n#englishvocabulary #aprenderingles #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-12-0-learn-business-english-f/cover.jpg",
+  "created": "2026-12-11T04:50:50.810843+00:00",
+  "date": "2026-12-12",
+  "headline": "Learn business English from an airport",
+  "id": "2026-12-12-0-learn-business-english-f",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_49266c3e46",
+    "live": "news",
+    "points": [
+      "The airport's chief executive says this is the largest investment in Gatwick's history."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Gatwick Airport announces £7bn investment"
+  },
+  "location_id": null,
+  "location_name": "Centro Histórico, Mexico City",
+  "media": [
+    "posts/2026-12-12-0-learn-business-english-f/reel.mp4",
+    "posts/2026-12-12-0-learn-business-english-f/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-yEB_tCgb-gk",
+  "photo_credit": "Yuliia Kucherenko / Unsplash",
+  "pillar": "news_english",
+  "place": "centro_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-12T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Gatwick's chief executive says this is the biggest investment the airport has ever made. Let's learn the language.",
+      "headline": "Business English from an airport story",
+      "role": "cover"
+    },
+    {
+      "body": "Announce: say officially. Invest: put money in. Chief executive: top manager. Example: 'The CEO announced a new plan.'",
+      "headline": "Three useful words from the news",
+      "role": "body"
+    },
+    {
+      "body": "Headlines use present simple for recent news: 'Airport announces plan.' Then use present perfect: 'It has announced a plan.'",
+      "headline": "Grammar: headlines and present simple",
+      "role": "body"
+    },
+    {
+      "body": "Premium English teaching and Business English consulting for professionals in Mexico City, Madrid and Seville.",
+      "headline": "English that fits your real work",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_49266c3e46",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
