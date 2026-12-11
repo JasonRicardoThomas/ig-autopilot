@@ -1,6 +1,6 @@
 {
   "alt_text": "The golden winged Angel of Independence statue rises atop a tall dark stone column against a bright blue sky with sunlight and clouds, with sculptural figures at its base. in Santa Fe, Mexico City. Text on the image: Talk about numbers like a pro",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Numbers rarely speak for themselves. The verb, the adjective and the time frame you choose tell your colleagues what the figures mean. \"Revenue rose by 12%\" tells us how much it changed. \"Revenue rose to 12 million\" tells us where it ended up. \"Costs remained flat\" and \"a slight dip in Q3\" show that size and direction need their own words. And \"year-on-year growth of 8%\" tells your listener exactly what you are comparing against. These are small choices, but in a results meeting they separate a clear report from a confusing one. Try rewriting one sentence from your last report using these patterns, then read it aloud.\n\n#englishforprofessionals #learnenglishonline #englishforwork #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-06T19:34:52.745178+00:00",
   "date": "2026-12-08",
@@ -16,11 +16,19 @@
     "posts/2026-12-08-2-talk-about-numbers-like/slide_4.jpg",
     "posts/2026-12-08-2-talk-about-numbers-like/slide_5.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-2-talk-about-numbers-like/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-2-talk-about-numbers-like/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-2-talk-about-numbers-like/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-2-talk-about-numbers-like/slide_4.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-08-2-talk-about-numbers-like/slide_5.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-3786995",
   "photo_credit": "mochilazocultural / Pixabay",
   "pillar": "business_english",
   "place": "santa_fe_cdmx",
+  "published_at": "2026-12-11T04:42:02.965804+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-09T01:00:00+00:00",
   "slides": [
@@ -40,7 +48,7 @@
       "headline": "Practise with your own reports"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "be_numbers",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
