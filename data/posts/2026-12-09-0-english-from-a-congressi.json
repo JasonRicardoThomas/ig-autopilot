@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with long blonde hair rests her chin on her hand while looking at a laptop on a wooden table, with a bright window and a potted plant behind her. in Santa Catalina, Palma. Text on the image: English from a congressional hearing",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A hearing is a great source of formal English. This week's story: a company's top lawyer answered questions from US lawmakers. Three words to keep:\n• testify: to give formal evidence. \"She will testify next week.\"\n• lawmaker: a person who helps make laws. \"Lawmakers asked for more detail.\"\n• hearing: a formal meeting where people answer questions. \"The hearing lasted two hours.\" Grammar point: the passive. \"The lawyer was questioned\" puts the focus on the person affected. The active version, \"Lawmakers questioned the lawyer,\" puts the focus on who acted. Headlines often choose the passive for this reason. Story: BBC News\n\n#aprenderingles #learnenglish #newsenglish #mallorca #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-09-0-english-from-a-congressi/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-0-english-from-a-congressi/cover.jpg",
   "created": "2026-12-08T00:52:13.990731+00:00",
   "date": "2026-12-09",
   "headline": "English from a congressional hearing",
@@ -17,11 +18,16 @@
     "posts/2026-12-09-0-english-from-a-congressi/reel.mp4",
     "posts/2026-12-09-0-english-from-a-congressi/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-0-english-from-a-congressi/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-0-english-from-a-congressi/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10413146",
   "photo_credit": "56493045 / Pixabay",
   "pillar": "news_english",
   "place": "santa_catalina_palma",
+  "published_at": "2026-12-11T21:30:51.315724+00:00",
   "region": "mallorca",
   "scheduled_for": "2026-12-09T14:30:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Learn English from real news"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_556a7988fb",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
