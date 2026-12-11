@@ -115,7 +115,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="autopilot")
     sub = ap.add_subparsers(dest="cmd", required=True)
     d = sub.add_parser("draft"); d.add_argument("--days", type=int, default=2); d.add_argument("--no-render", action="store_true")
-    r = sub.add_parser("redo"); r.add_argument("--no-render", action="store_true")
+    r = sub.add_parser("redo"); r.add_argument("--no-render", action="store_true"); r.add_argument("--only", choices=["all", "rejected", "pending"], default="all")
     x = sub.add_parser("reset"); x.add_argument("--wipe-index", action="store_true")
     pb = sub.add_parser("publish"); pb.add_argument("--dry-run", action="store_true"); pb.add_argument("--now", action="store_true", help="ignore scheduled times (drain the queue)"); pb.add_argument("--gap", type=int, default=None, help="minimum minutes since the last post")
     sub.add_parser("index"); sub.add_parser("locations"); sub.add_parser("refresh-token")
@@ -129,7 +129,7 @@ def main(argv=None):
     if a.cmd == "draft":
         print(json.dumps(pipeline.draft(a.days, render=not a.no_render)))
     elif a.cmd == "redo":
-        print(json.dumps(pipeline.redo_unapproved(render=not a.no_render)))
+        print(json.dumps(pipeline.redo_unapproved(render=not a.no_render, statuses=("pending", "rejected") if a.only == "all" else (a.only,))))
     elif a.cmd == "reset":
         pipeline.reset_everything(a.wipe_index); print("reset done")
     elif a.cmd == "publish":

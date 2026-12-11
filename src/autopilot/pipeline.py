@@ -148,13 +148,13 @@ def _redo_plan(p):
             "n_slides": n, "place": place, "topic": topic}
 
 
-def redo_unapproved(render=True, client=None):
-    """Rebuild every pending or rejected post; approved and published posts are never touched."""
+def redo_unapproved(render=True, client=None, statuses=("pending", "rejected")):
+    """Rebuild pending and/or rejected posts; approved and published posts are never touched."""
     used = photos.load_used()
     index = photos.load_index()
     redone = []
     for p in load_posts():
-        if p["status"] not in ("pending", "rejected"):
+        if p["status"] not in statuses or p["status"] not in ("pending", "rejected"):
             continue
         photos.release_post(used, p["id"])
         day = dt.date.fromisoformat(p["date"])

@@ -1,5 +1,8 @@
 name: Redo unapproved posts
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      only: {description: "Which posts to rebuild: all, rejected or pending", default: "all"}
 concurrency: {group: autopilot-data, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
@@ -18,5 +21,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pip install -e . 2>/dev/null || echo "PYTHONPATH=src" >> $GITHUB_ENV
       - run: pip install -r requirements-render.txt && playwright install --with-deps chromium && sudo apt-get install -y ffmpeg
-      - run: PYTHONPATH=src python -m autopilot redo
+      - run: PYTHONPATH=src python -m autopilot redo --only ${{ inputs.only || 'all' }}
       - run: ./scripts/commit.sh "redo unapproved posts"
