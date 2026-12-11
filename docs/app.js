@@ -11,9 +11,11 @@ async function load(){
   posts.sort((a,b)=>a.scheduled_for.localeCompare(b.scheduled_for));
   const n=posts.filter(p=>p.status=="pending").length;$("#status").textContent=n+" waiting for review";render();
 }
+// Sort keys at every level without dropping nested fields (a key-list replacer would drop them).
+const sortKeys=v=>Array.isArray(v)?v.map(sortKeys):(v&&typeof v=="object")?Object.keys(v).sort().reduce((o,k)=>(o[k]=sortKeys(v[k]),o),{}):v;
 async function save(p,changes,msg){
   const {_sha,_file,...clean}=p;Object.assign(clean,changes);
-  const body=JSON.stringify(clean,Object.keys(clean).sort(),2)+"\n";
+  const body=JSON.stringify(sortKeys(clean),null,2)+"\n";
   const res=await api(`contents/data/posts/${_file}`,{method:"PUT",body:JSON.stringify({message:msg+" "+p.id,content:enc(body),sha:_sha,branch:"main"})});
   Object.assign(p,changes,{_sha:res.content.sha});render();
 }

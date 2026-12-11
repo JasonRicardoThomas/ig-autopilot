@@ -2,9 +2,9 @@
   "timezone": "America/Mexico_City",
   "posts_per_day": 3,
   "mix": {
-    "reel": 0.8,
+    "reel": 0.85,
     "carousel": 0.15,
-    "single": 0.05
+    "single": 0
   },
   "moments_per_week": 2,
   "moment_weekdays": [

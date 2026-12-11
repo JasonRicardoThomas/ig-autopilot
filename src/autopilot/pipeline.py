@@ -140,9 +140,12 @@ def _redo_plan(p):
         locs = cfg("locations")
         place = next((k for k in places if (locs.get(k) or {}).get("name") and
                       (p.get("location_name") or "").startswith(locs[k]["name"])), places[0])
+    kind, n = p["kind"], p.get("n_slides") or len(p["slides"])
+    if not settings()["mix"].get(kind):  # a format that's switched off (e.g. single images) is rebuilt as a reel
+        kind, n = "reel", max(n, min(settings()["reel_frames"]))
     return {"slot": int(p["id"].split("-")[3]) if p["id"].count("-") > 3 else 0, "scheduled_for": p["scheduled_for"],
-            "kind": p["kind"], "pillar": p["pillar"], "region": p["region"], "moment": p["moment"], "moment_approx": False,
-            "n_slides": p.get("n_slides") or len(p["slides"]), "place": place, "topic": topic}
+            "kind": kind, "pillar": p["pillar"], "region": p["region"], "moment": p["moment"], "moment_approx": False,
+            "n_slides": n, "place": place, "topic": topic}
 
 
 def redo_unapproved(render=True, client=None):
