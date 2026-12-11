@@ -1,0 +1,64 @@
+{
+  "alt_text": "A woman with her hair in a bun, wearing a light blue shirt, writes in a notebook beside an open laptop at a wooden counter on a covered outdoor cafe terrace with string lights and plants. in Barri Gòtic, Barcelona. Text on the image: English from the news: talks called off",
+  "attempts": 0,
+  "caption": "Talks to combine Tesla and SpaceX have ended without a deal. Good news for your English, too. Three useful words:\n• call off = cancel (\"They called off the meeting.\")\n• merger = two companies becoming one (\"The merger needs approval.\")\n• talks = formal discussions (\"Talks continue this week.\") Grammar: headlines and first lines often use the present perfect for recent news (\"have called off\"). Then the details move to the past simple (\"The manager announced it yesterday.\"). Try it: choose one headline today and underline the verb tense. Story: BBC News\n\n#learnenglish #aprenderingles #englishvocabulary #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-10-2-english-from-the-news-ta/cover.jpg",
+  "created": "2026-12-11T01:15:15.752044+00:00",
+  "date": "2026-12-10",
+  "headline": "English from the news: talks called off",
+  "id": "2026-12-10-2-english-from-the-news-ta",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_01549ef386",
+    "live": "news",
+    "points": [
+      "A combination of the two companies would have marked one of the largest mergers in history."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger"
+  },
+  "location_id": null,
+  "location_name": "Barri Gòtic, Barcelona",
+  "media": [
+    "posts/2026-12-10-2-english-from-the-news-ta/reel.mp4",
+    "posts/2026-12-10-2-english-from-the-news-ta/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-bZfu7Tmtu90",
+  "photo_credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+  "pillar": "news_english",
+  "place": "gothic_barcelona",
+  "region": "barcelona",
+  "scheduled_for": "2026-12-11T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Talks to join Tesla and SpaceX have ended without an agreement. Here is the English behind that news.",
+      "headline": "Two giant companies, no deal",
+      "role": "cover"
+    },
+    {
+      "body": "Call off: cancel. 'They called off the meeting.' Merger: two firms becoming one. Talks: formal discussions. 'Talks continue.'",
+      "headline": "Three useful words from this news",
+      "role": "body"
+    },
+    {
+      "body": "News opens with present perfect: 'The firms have called off talks.' Details use past simple: 'The manager announced it yesterday.'",
+      "headline": "Grammar: present perfect for news",
+      "role": "body"
+    },
+    {
+      "body": "Business English for professionals, built around the work you actually do.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_01549ef386",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
