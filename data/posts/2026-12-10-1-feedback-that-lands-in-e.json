@@ -1,8 +1,9 @@
 {
   "alt_text": "The gilded winged Angel of Independence statue, holding a laurel wreath aloft, stands atop its ornate stone column against a clear blue sky in Mexico City. in Paseo de la Reforma, Mexico City. Text on the image: Feedback that lands, in English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Good feedback is hard in any language. In a second language, it's easy to sound either too soft or too harsh. This structure keeps your message clear and respectful: describe the behaviour, not the person; name the impact; ask for their view; agree one action. Useful phrases:\n• “I noticed that…”\n• “The impact was…”\n• “How do you see it?”\n• “What would help next time?” Small language point: feedback is uncountable in English. Say “some feedback” or “a piece of feedback”, never “a feedback” or “feedbacks”. Try rehearsing the four steps aloud before your next one-to-one. It makes the real conversation much calmer.\n\n#professionalenglish #corporatetraining #businessenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-10-1-feedback-that-lands-in-e/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-1-feedback-that-lands-in-e/cover.jpg",
   "created": "2026-12-08T22:42:11.402661+00:00",
   "date": "2026-12-10",
   "headline": "Feedback that lands, in English",
@@ -14,11 +15,16 @@
     "posts/2026-12-10-1-feedback-that-lands-in-e/reel.mp4",
     "posts/2026-12-10-1-feedback-that-lands-in-e/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-1-feedback-that-lands-in-e/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-1-feedback-that-lands-in-e/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-3997041",
   "photo_credit": "agustinbg / Pixabay",
   "pillar": "sectors",
   "place": "reforma_cdmx",
+  "published_at": "2026-12-12T05:05:10.316915+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-10T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Practise it with your real cases"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "sec_hr_2",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
