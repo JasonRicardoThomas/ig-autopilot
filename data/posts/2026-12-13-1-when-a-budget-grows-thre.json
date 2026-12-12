@@ -1,0 +1,84 @@
+{
+  "alt_text": "A woman in a light blue embroidered blouse sits at a wooden table, writing with a pencil in a spiral notebook beside a phone, with soft daylight from a window behind her. in Lomas de Chapultepec, Mexico City. Text on the image: When a budget grows threefold",
+  "attempts": 0,
+  "caption": "A tech contract in the UK health service is now expected to cost far more than first planned. It's a good moment to learn the English of budgets. Three useful words: estimate (a careful guess of a future cost), contract (a formal agreement to provide goods or services) and over budget (spending more than planned). Grammar point: use 'times as much as' to compare amounts. For example: 'The final cost was three times as much as our estimate.' With two, you can say 'twice as much as'. Try one sentence about a project of your own. Story: BBC News\n\n#newsenglish #englishgrammar #englishvocabulary #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg",
+  "created": "2026-12-12T01:28:35.990271+00:00",
+  "date": "2026-12-13",
+  "headline": "When a budget grows threefold",
+  "id": "2026-12-13-1-when-a-budget-grows-thre",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_a79877a86c",
+    "live": "news",
+    "points": [
+      "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "NHS contract with Palantir to cost three times original estimate"
+  },
+  "location_id": null,
+  "location_name": "Lomas de Chapultepec, Mexico City",
+  "media": [
+    "posts/2026-12-13-1-when-a-budget-grows-thre/reel.mp4",
+    "posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-5480508",
+  "photo_credit": "thiemobrand / Pixabay",
+  "pillar": "news_english",
+  "place": "lomas_chapultepec_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-13T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "This week's news gives us useful English for costs, contracts and plans.",
+      "headline": "When a budget grows threefold",
+      "role": "cover"
+    },
+    {
+      "body": "The UK's health service planned to pay £163m for a tech contract over five years. It now expects £570m.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "A careful guess of a future cost. Example: The first estimate was lower than the final bill.",
+      "headline": "Word 1: estimate",
+      "role": "body"
+    },
+    {
+      "body": "A formal agreement to provide goods or services. Example: The company signed a five-year contract.",
+      "headline": "Word 2: contract",
+      "role": "body"
+    },
+    {
+      "body": "Spending more than planned. Example: The project went over budget in its second year.",
+      "headline": "Phrase 3: over budget",
+      "role": "body"
+    },
+    {
+      "body": "Use 'times as much as' to compare amounts. Example: The new plan costs twice as much as the old one.",
+      "headline": "Grammar: three times as much as",
+      "role": "body"
+    },
+    {
+      "body": "Try: 'The final cost was three times as much as our estimate.' Then swap in your own project.",
+      "headline": "Use it at work",
+      "role": "body"
+    },
+    {
+      "body": "Practical Business English for professionals in Mexico City, one story at a time.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_a79877a86c",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
