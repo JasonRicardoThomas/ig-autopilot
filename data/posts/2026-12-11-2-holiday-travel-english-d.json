@@ -1,6 +1,6 @@
 {
   "alt_text": "Visitors stroll across Madrid's Plaza Mayor past its equestrian statue and red-brick arcaded buildings, reflected in a puddle under a cloudy blue sky. in Guggenheim Museum Bilbao. Text on the image: Holiday travel English: delays and changes",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Holiday travel rarely goes exactly to plan. A delay, a gate change or a missed connection can happen anywhere, whether you're leaving from Bilbao, connecting through Madrid or flying home to Mexico City. The good news is that you don't need long sentences to sort it out. You need a few clear, polite phrases you can say without thinking. Save these four for your next trip: 'My flight's been delayed.' 'Which gate are we boarding from?' 'Can I change to an earlier flight?' 'Is there a later connection?' Short, calm and natural usually works best at the desk. Safe travels.\n\n#englishvocabulary #aprenderingles #businessenglish #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-10T01:50:56.005170+00:00",
   "date": "2026-12-11",
@@ -16,11 +16,19 @@
     "posts/2026-12-11-2-holiday-travel-english-d/slide_4.jpg",
     "posts/2026-12-11-2-holiday-travel-english-d/slide_5.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-2-holiday-travel-english-d/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-2-holiday-travel-english-d/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-2-holiday-travel-english-d/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-2-holiday-travel-english-d/slide_4.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-2-holiday-travel-english-d/slide_5.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-vP8GtqpgjjU",
   "photo_credit": "Matt Dany / Unsplash",
   "pillar": "trending",
   "place": "guggenheim_bilbao",
+  "published_at": "2026-12-12T10:14:07.600430+00:00",
   "region": "basque_country",
   "scheduled_for": "2026-12-12T01:00:00+00:00",
   "slides": [
@@ -50,7 +58,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_travel",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
