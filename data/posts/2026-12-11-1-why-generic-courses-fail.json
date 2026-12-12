@@ -1,8 +1,9 @@
 {
   "alt_text": "An equestrian bronze statue on a stone pedestal behind iron railings stands in Madrid's Plaza Mayor, surrounded by red-brick buildings with slate roofs and tourists under a clear blue sky. in Palacio de la Magdalena, Santander. Text on the image: Why generic courses fail corporate teams",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "At the end of the year, many companies in Santander, Madrid and beyond plan training for the months ahead. Here is what we see when a generic course doesn't deliver. 1. It teaches topics nobody uses. Describing your hobbies is fine, but your team needs to say \"Could you confirm the delivery date by Friday?\" without hesitating. 2. It has no link to daily tasks. If the lesson isn't about the calls, meetings and reports your people handle, it stays in the classroom. 3. It gives no feedback on real emails. Correcting the messages your team actually sends is where the fastest improvement happens. 4. It never measures progress. Without a starting point and regular checkpoints, nobody knows what has changed. Confident conversation is the best gift a team can receive this season, and it starts with training that looks like their real work.\n\n#professionaldevelopment #languagetraining #corporatetraining #cantabria #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-11-1-why-generic-courses-fail/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-1-why-generic-courses-fail/cover.jpg",
   "created": "2026-12-10T01:50:27.823425+00:00",
   "date": "2026-12-11",
   "headline": "Why generic courses fail corporate teams",
@@ -14,11 +15,16 @@
     "posts/2026-12-11-1-why-generic-courses-fail/reel.mp4",
     "posts/2026-12-11-1-why-generic-courses-fail/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-1-why-generic-courses-fail/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-11-1-why-generic-courses-fail/cover.jpg"
+  ],
   "moment": "posadas",
   "photo": "pixabay-4595904",
   "photo_credit": "kawauso1227 / Pixabay",
   "pillar": "consulting",
   "place": "magdalena_santander",
+  "published_at": "2026-12-12T08:57:02.660149+00:00",
   "region": "cantabria",
   "scheduled_for": "2026-12-11T19:00:00+00:00",
   "slides": [
@@ -43,7 +49,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "co_generic",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
