@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with her hair in a bun, wearing a light blue shirt, writes in a notebook beside an open laptop at a wooden counter on a covered outdoor cafe terrace with string lights and plants. in Barri Gòtic, Barcelona. Text on the image: English from the news: talks called off",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Talks to combine Tesla and SpaceX have ended without a deal. Good news for your English, too. Three useful words:\n• call off = cancel (\"They called off the meeting.\")\n• merger = two companies becoming one (\"The merger needs approval.\")\n• talks = formal discussions (\"Talks continue this week.\") Grammar: headlines and first lines often use the present perfect for recent news (\"have called off\"). Then the details move to the past simple (\"The manager announced it yesterday.\"). Try it: choose one headline today and underline the verb tense. Story: BBC News\n\n#learnenglish #aprenderingles #englishvocabulary #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-10-2-english-from-the-news-ta/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-2-english-from-the-news-ta/cover.jpg",
   "created": "2026-12-11T01:15:15.752044+00:00",
   "date": "2026-12-10",
   "headline": "English from the news: talks called off",
@@ -26,11 +27,16 @@
     "posts/2026-12-10-2-english-from-the-news-ta/reel.mp4",
     "posts/2026-12-10-2-english-from-the-news-ta/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-2-english-from-the-news-ta/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-2-english-from-the-news-ta/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-bZfu7Tmtu90",
   "photo_credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
   "pillar": "news_english",
   "place": "gothic_barcelona",
+  "published_at": "2026-12-12T06:22:51.908882+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-11T01:00:00+00:00",
   "slides": [
@@ -55,7 +61,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_01549ef386",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
