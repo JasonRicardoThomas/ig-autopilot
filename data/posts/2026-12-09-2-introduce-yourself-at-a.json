@@ -1,8 +1,9 @@
 {
   "alt_text": "A narrow cobblestone street in San Miguel de Allende, Mexico, lined with colorful colonial buildings and framed by the pink spires of the Parroquia church. in Centro Histórico, Mexico City. Text on the image: Introduce yourself at a Mexico City networking event",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A good introduction at a networking event is short, specific and easy to answer. Try this structure: 1. Name, role, one clear result. “I’m Ana Ruiz. I lead logistics at a retailer, and I helped us deliver more reliably.” Choose a result, not a job description. 2. Ask one open question. “What brings you here today?” or “What are you working on at the moment?” Open questions start real conversations. 3. Offer something useful. “I can send you that article” or “I know someone who works on that.” Being helpful is more memorable than being impressive. 4. Exchange contacts, then follow up. Send a short message the next day: “Great to meet you at the event. Here is the link I mentioned.” Say it aloud a few times before you go. Your first sentence will feel much easier.\n\n#internationalbusiness #englishspeaking #networking #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-09-2-introduce-yourself-at-a/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-2-introduce-yourself-at-a/cover.jpg",
   "created": "2026-12-08T00:53:12.323450+00:00",
   "date": "2026-12-09",
   "headline": "Introduce yourself at a Mexico City networking event",
@@ -14,11 +15,16 @@
     "posts/2026-12-09-2-introduce-yourself-at-a/reel.mp4",
     "posts/2026-12-09-2-introduce-yourself-at-a/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-2-introduce-yourself-at-a/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-2-introduce-yourself-at-a/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-Ux2le0HiXwE",
   "photo_credit": "Miranda Garside / Unsplash",
   "pillar": "city_life",
   "place": "centro_cdmx",
+  "published_at": "2026-12-12T02:30:56.214585+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-10T01:00:00+00:00",
   "slides": [
@@ -35,7 +41,7 @@
       "headline": "Practise your introduction with us"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "cl_intro",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
