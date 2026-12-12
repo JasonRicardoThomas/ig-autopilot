@@ -223,6 +223,28 @@
       "url": "https://pixabay.com/get/g8e0824ff4da1d6edc694237afd74a535699a38d7464b350bd931a21267cdb2878b0b36abf702eb35e15ebb9eaef52c20896ac3a022f1c802b8c84fe0cb0afeda_1280.jpg",
       "verified": true
     },
+    "pixabay-1055083": {
+      "alt": "A young woman with long reddish-brown hair and bangs looks down while holding a blue ballpoint pen and an embossed leather journal against her chest, in front of a dark background with a red patterned curtain.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "writing",
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "luxstorm / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1055083",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g73a266cc14289f10bbb0733c6f2f0a0edc79c07b3a600fbc9e70d4f452cc10165130883b237f32d8e488e0129e4138215eb1e240d70edc4162ab71f65097916e_1280.jpg",
+      "verified": true
+    },
     "pixabay-10570500": {
       "alt": "A woman in a purple blazer gestures mid-conversation with a man across a black desk in a modern glass-walled office, with a black water bottle, a notebook, a pen, and a small succulent nearby.",
       "attribution_required": false,
@@ -649,6 +671,25 @@
       "url": "https://pixabay.com/get/g4b2202d2c418bae21610e669a6b8a4ea159d93a738b26522a48f5ddfddf5af515d84b12c8d51ed1b54c2cbddf436bf82a6e3f6bdd8d4ff347f17f9c081b7fbb5_1280.jpg",
       "verified": true
     },
+    "pixabay-2442565": {
+      "alt": "A black-and-white studio portrait of an older man with curly graying hair and a full beard, resting his hand against his cheek and smiling slightly against a plain gray background.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Leroy_Skalstad / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2442565",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g41e40214a41206aea28ef541b4fb0c77e1d1dd219ff59ce2834115e6f3af8d1b60d9e79a05b80f4345a08a5ebb08d51e9b4b70ac3ae3273acc16d921581f9f21_1280.jpg",
+      "verified": true
+    },
     "pixabay-2538563": {
       "alt": "A blank lined spiral notebook lies on a wooden table beside a pile of roasted coffee beans.",
       "attribution_required": false,
@@ -937,6 +978,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gdada19e14d49ddc33524140f3e87d8957e4155c8772d3b4e7bdbaf6a99e8e864bd0356ce307944264741c59f88b52fc291183638347e65ec4e8280371df4d159_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3529977": {
+      "alt": "Flat-lay of a desk with a rose-gold wristwatch on a pink strap, two pens, a lined notepad, and a pink notebook with an elastic band on a white surface.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JessBaileyDesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3529977",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g4edc7de2e6da733df99316028de404e0ca1b78f5dddb466c8c69d515154e4b9150c82aa7c82790e397518e9583c1627d87f63f5ad4e81dce39ec65457ed6b937_1280.jpg",
       "verified": true
     },
     "pixabay-3529981": {
@@ -1909,6 +1972,44 @@
       "url": "https://pixabay.com/get/gaa0232646d30c80696dce276f6f56f48849d932132130ba94d6e4ca664215138f07309173f2c46df80ac8ad5793e07cb982182730e7361d365a52cb58a801bc2_1280.jpg",
       "verified": true
     },
+    "pixabay-7895953": {
+      "alt": "A smiling woman with long wavy blonde hair, wearing a pale mint-green textured blouse, rests her chin on her hand against a plain light-gray studio backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "jump1987 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7895953",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g1292e690104b9a20476c0cb4b0512036a5fa761e017e1f72d87064696a8deef586ab2a67e9e182678e67596381674319667c36ffff0ede42ea7a4ccbf8bf611e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-791185": {
+      "alt": "Top-down view of a person in gray jeans and a teal shirt, with bare feet up, typing on a silver laptop while sitting on a light-colored couch.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "kaboompics / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-791185",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g9aadbecf129fa9320e585847a2f51e51e6cd493e36c29f54d02bdc111219405ef4a31c9600397924e18287d279ecc24ff3eeb5342d1073f61cdc840fd963e038_1280.jpg",
+      "verified": true
+    },
     "pixabay-791942": {
       "alt": "Several people sit at tables in a dimly lit cafe with whitewashed brick walls, industrial pendant lights, and a large arched window with a grid of panes.",
       "attribution_required": false,
@@ -1969,6 +2070,27 @@
       "url": "https://pixabay.com/get/g9572d508da395f500c5585e42882dbcaeef9465532f6a5662998fae8ec09f8bb2dcef863ab401d04e4bcc8b9db976708b4ebda6c4a7be7345006f0dcac6d5a8e_1280.jpg",
       "verified": true
     },
+    "pixabay-8246779": {
+      "alt": "A woven fedora, a green leather journal with anchor and ship-wheel charms, a quill pen, and a fallen maple leaf are arranged on autumn grass.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "writing",
+        "nature"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sunriseforever / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8246779",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "autumn",
+      "url": "https://pixabay.com/get/gb58275c6871dc1bc1ee8a34c3bccbfc4c9f46169ea3d8b0044724b72cce3b2717aab5ead7fac99fd8b9596fa584603a550da56cc94be1de1f208b85163da4a6a_1280.jpg",
+      "verified": true
+    },
     "pixabay-8342636": {
       "alt": "A cup of black coffee on a blue-and-white patterned saucer, surrounded by roasted coffee beans on a white plate.",
       "attribution_required": false,
@@ -2025,6 +2147,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gf49a3d6720cf91be829f2b5f5e9fa6610529855aa46d1b32c5c50c780c73ec36e12c52fdd0ff31b641e5847e07294fa5f3f9b135801764f8c46f3b83d5513cc4_1280.jpg",
+      "verified": true
+    },
+    "pixabay-9108350": {
+      "alt": "A green velvet wingback armchair with matching ottoman, an orange cushion, a round side table with a decanter, and a dark bookshelf of hardcover books in a bright, plant-lined room.",
+      "attribution_required": false,
+      "categories": [
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "23555986 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-9108350",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g9b16a6abc45430b04b41b05185546182bc1dcac38bee560d33e31036377c51ed8d4d8e2b7489853b18eea4b73ce355c2d6a4fac1a506bf5eb7d4e6ef3acccc3e_1280.jpg",
       "verified": true
     },
     "pixabay-942990": {
@@ -2355,6 +2496,28 @@
       "url": "https://images.unsplash.com/photo-1765005204227-bf58bcdd4449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTY5NjE1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-8KTTE5274EQ": {
+      "alt": "A blank white spiral-bound notebook and a silver mechanical pencil rest on a light wooden table beside a trailing green plant on a wooden floor.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-8KTTE5274EQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1654124803453-5bb8819e1524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTcwNDc1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-8L7mOETNgHA": {
       "alt": "The stepped Maya pyramid El Castillo at Chichén Itzá stands under a pale blue sky, with agave plants in the grassy foreground.",
       "attribution_required": false,
@@ -2543,6 +2706,28 @@
       "place": "Plaza de Cibeles, Palacio de Comunicaciones",
       "season": "winter",
       "url": "https://images.unsplash.com/photo-1578305698944-874fa44d04c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8TWFkcmlkJTIwYXJjaGl0ZWN0dXJlfGVufDB8MXx8fDE3OTY1ODM2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-ChsnZBAX6wA": {
+      "alt": "A spiral-bound notebook with a black pen lies on a wooden table, with soft sunlight falling across a plain white wall behind it.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ChsnZBAX6wA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1642543492366-a92039433543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTcwNDc1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Cnm1FgMIUHA": {
@@ -2941,6 +3126,28 @@
       "url": "https://images.unsplash.com/photo-1653463174308-518cff322388?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5Njg2NTM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-UaMCMWxms1I": {
+      "alt": "A silver mechanical pencil rests on a grey notebook with a snap-button leather strap, set against a black textured leather surface.",
+      "attribution_required": false,
+      "categories": [
+        "study",
+        "writing",
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Anna Evans / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-UaMCMWxms1I",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1722927731527-a6cd21b33b27?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTJ8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3MDQ3NTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-Ux2le0HiXwE": {
       "alt": "A narrow cobblestone street in San Miguel de Allende, Mexico, lined with colorful colonial buildings and framed by the pink spires of the Parroquia church.",
       "attribution_required": false,
@@ -3070,6 +3277,27 @@
       "url": "https://images.unsplash.com/photo-1554325139-bbd006cd3e5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8b3BlbiUyMGJvb2slMjBkZXNrfGVufDB8MXx8fDE3OTQ4OTc2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-WRms1rE8hFk": {
+      "alt": "A blank spiral notebook, a pen, scattered coffee beans, and a small jar sit on burlap beside a dark glass bottle decorated with dried white flowers and twine.",
+      "attribution_required": false,
+      "categories": [
+        "writing",
+        "study",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "sonia jahandari / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-WRms1rE8hFk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1582881777997-75ae36eefbae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTcwNDc1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-WkGgzJ6D7X4": {
       "alt": "A man in a navy double-breasted suit and striped tie takes a phone call while walking through an indoor space lit by woven pendant lamps, with a tree-silhouette mural behind him.",
       "attribution_required": false,
@@ -3088,6 +3316,26 @@
       "place": "indoor restaurant or hotel lounge with woven pendant lamps and a tree-silhouette wall mural",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1763739530599-44d1f6369a32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-XRJq8gwyWl0": {
+      "alt": "A sunlit cafe window seat with a glass of coffee and a stack of books on a dark ledge, with marble-topped tables and wooden chairs in the foreground and leafy trees and hedges visible outside.",
+      "attribution_required": false,
+      "categories": [
+        "cafe",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Todd Jiang / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-XRJq8gwyWl0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "cafe interior with window seating",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1758609054061-5576a5e4e373?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fHJlYWRpbmclMjBjb2ZmZWUlMjBjYWZlfGVufDB8MXx8fDE3OTcwNDc1Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Y5bvRlcCx8k": {
@@ -3359,6 +3607,28 @@
       "url": "https://images.unsplash.com/photo-1765648636118-6d1eaaeb669f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk2ODY1MjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-cPWb8IPMcmY": {
+      "alt": "An open notebook, a latte with leaf-pattern foam, and eyeglasses rest on a wooden folding chair in sunlight, with steps and bollards visible behind a wall.",
+      "attribution_required": false,
+      "categories": [
+        "cafe",
+        "writing",
+        "books",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Jojo Yuen (sharemyfoodd) / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-cPWb8IPMcmY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1594201504622-dceb80974ee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8cmVhZGluZyUyMGNvZmZlZSUyMGNhZmV8ZW58MHwxfHx8MTc5NzA0NzUzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-d5vpK2XFF5E": {
       "alt": "Ornate cream-stone Beaux-Arts facade of the Palacio de Cibeles in Madrid under a bright blue sky, with a Spanish flag flying from the roofline.",
       "attribution_required": false,
@@ -3461,6 +3731,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1719498861257-44589f1d6b73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Y2xhc3Nyb29tJTIwdGVhY2hlcnxlbnwwfDF8fHwxNzk0ODk3NjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-eBo-8_0i5ic": {
+      "alt": "A blank white spiral notebook with a pencil resting on its page against a dark wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "writing",
+        "study",
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-eBo-8_0i5ic",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1598620616337-cb8f766489bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3MDQ3NTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ix8nCJflKhk": {
@@ -3967,6 +4259,27 @@
       "url": "https://images.unsplash.com/photo-1587135991058-8816b028691f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTYzMDI4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-y61uwVCKu9I": {
+      "alt": "A wooden writing desk with a cane-seat chair, a blue book, and a folding fan sits in front of yellow floral wallpaper, with a hutch holding books and decorative porcelain and a yellow Chinese-style plate on display.",
+      "attribution_required": false,
+      "categories": [
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Holly Landkammer / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-y61uwVCKu9I",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1686110064958-cfc21bab6441?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fG9wZW4lMjBib29rJTIwZGVza3xlbnwwfDF8fHwxNzk3MDQ3NDQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-yBiwm6243kI": {
       "alt": "A bright, plant-filled room with a small wooden desk and brown leather chair by a tall sash window, a wooden dining table in the foreground, and a brick building visible outside.",
       "attribution_required": false,
@@ -4413,6 +4726,29 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Young_woman_studying_at_home_with_a_laptop_and_breakfast_on_the_table.jpg/1920px-Young_woman_studying_at_home_with_a_laptop_and_breakfast_on_the_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-186624327": {
+      "alt": "Overhead view of a person with a wristwatch writing with a pen in an open lined notebook beside a laptop, a potted plant, and a silver pencil case on a light desk.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186624327",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg/1920px-Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-186777185": {
       "alt": "A person in a white blazer types on a silver laptop at a white desk beside a cup of coffee, a pair of handcuffs, a notebook, and a pen, with no visible location clues.",
       "attribution_required": true,
@@ -4584,6 +4920,28 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Woman_works_on_laptop_while_holding_cup_of_coffee_in_cozy_home_office.jpg/1920px-Woman_works_on_laptop_while_holding_cup_of_coffee_in_cozy_home_office.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-194107436": {
+      "alt": "A person in a white shirt and dark trousers sits in a dark green upholstered armchair, writing with a pen in an open notebook with yellow edges and a yellow sticky note.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-194107436",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Person_writes_notes_in_a_notebook_while_sitting_in_armchair.jpg/1920px-Person_writes_notes_in_a_notebook_while_sitting_in_armchair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-194137060": {
       "alt": "A woman with curly hair holds her glasses and a pen while working on a laptop at a wooden desk beside a yellow book, a glass of water, and a vase of red tulips.",
       "attribution_required": true,
@@ -4605,6 +4963,27 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Woman_reading_and_working_on_laptop_at_home.jpg/1920px-Woman_reading_and_working_on_laptop_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-195684000": {
+      "alt": "A woman in a grey blazer and denim skirt sits on a chair beside a white-sheeted bed, writing with a pink pen in a ring-bound notebook.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-195684000",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor bedroom or hotel-style room",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Woman_writes_in_a_notebook_while_sitting_on_a_chair.jpg/1920px-Woman_writes_in_a_notebook_while_sitting_on_a_chair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-196345357": {
@@ -4708,6 +5087,28 @@
       "place": "indoor consultation or home office with a laptop",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Middle-aged_female_doctor_talking_to_a_patient_during_a_video_consultation_at_home_in_a_cozy_setting.jpg/1920px-Middle-aged_female_doctor_talking_to_a_patient_during_a_video_consultation_at_home_in_a_cozy_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-202379715": {
+      "alt": "A woman with glasses and a hair bun, wearing a pink and green floral dress, writes in a spiral notebook while seated in a black leather chair against a plain white wall.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:DERDAKI_ILIAS\" title=\"User:DERDAKI ILI / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-202379715",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Wikimedia_Morocco_Mini-Hackathon_2026_day_2_-_Woman_writing_in_notebook_while_seated_in_office_chair_-_0070.jpg/1920px-Wikimedia_Morocco_Mini-Hackathon_2026_day_2_-_Woman_writing_in_notebook_while_seated_in_office_chair_-_0070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-203639749": {
