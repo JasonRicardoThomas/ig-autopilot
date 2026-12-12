@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman in a light blue embroidered blouse sits at a wooden table, writing with a pencil in a spiral notebook beside a phone, with soft daylight from a window behind her. in Lomas de Chapultepec, Mexico City. Text on the image: When a budget grows threefold",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A tech contract in the UK health service is now expected to cost far more than first planned. It's a good moment to learn the English of budgets. Three useful words: estimate (a careful guess of a future cost), contract (a formal agreement to provide goods or services) and over budget (spending more than planned). Grammar point: use 'times as much as' to compare amounts. For example: 'The final cost was three times as much as our estimate.' With two, you can say 'twice as much as'. Try one sentence about a project of your own. Story: BBC News\n\n#newsenglish #englishgrammar #englishvocabulary #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg",
   "created": "2026-12-12T01:28:35.990271+00:00",
   "date": "2026-12-13",
   "headline": "When a budget grows threefold",
@@ -26,11 +27,16 @@
     "posts/2026-12-13-1-when-a-budget-grows-thre/reel.mp4",
     "posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-13-1-when-a-budget-grows-thre/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-13-1-when-a-budget-grows-thre/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-5480508",
   "photo_credit": "thiemobrand / Pixabay",
   "pillar": "news_english",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-12T19:15:37.832220+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-13T19:00:00+00:00",
   "slides": [
@@ -75,7 +81,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_a79877a86c",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
