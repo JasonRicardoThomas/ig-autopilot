@@ -1,8 +1,9 @@
 {
   "alt_text": "The Plaza Mayor in Madrid, with its arcaded red-brick facades, twin spires, and the bronze equestrian statue of Philip III under a clear blue sky. in Barrio de Salamanca, Madrid. Text on the image: Your year 'Wrapped', in English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Everyone is looking back on their year right now, and it's a great excuse to practise English. Year-end chats with colleagues, clients or friends almost always follow the same pattern: what went well, what you'd change, and what comes next. A few details worth knowing:\n• After 'I'm proud that I…', use the past simple: 'I'm proud that I finished the audit.'\n• 'I'd do it differently' is about the present. 'I'd have done it differently' looks back at a specific moment.\n• 'I want to' is fine, but 'I'm aiming to' and 'I'd like to' sound more polished in a work setting. Try writing one sentence for each starter. You've just built your own year in review, in English.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Kadellar\" title=\"User:Kadellar\"Carlos  / Wikimedia Commons (CC BY-SA 3.0)\n\n#aprenderingles #businessenglish #learnenglish #madrid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-10-0-your-year-wrapped-in-eng/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-0-your-year-wrapped-in-eng/cover.jpg",
   "created": "2026-12-08T22:41:38.174492+00:00",
   "date": "2026-12-10",
   "headline": "Your year 'Wrapped', in English",
@@ -14,11 +15,16 @@
     "posts/2026-12-10-0-your-year-wrapped-in-eng/reel.mp4",
     "posts/2026-12-10-0-your-year-wrapped-in-eng/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-0-your-year-wrapped-in-eng/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-10-0-your-year-wrapped-in-eng/cover.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-28533195",
   "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Kadellar\" title=\"User:Kadellar\"Carlos  / Wikimedia Commons (CC BY-SA 3.0)",
   "pillar": "trending",
   "place": "salamanca_madrid",
+  "published_at": "2026-12-12T03:48:01.072227+00:00",
   "region": "madrid",
   "scheduled_for": "2026-12-10T14:30:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Tell your year in English"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_wrapped",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
