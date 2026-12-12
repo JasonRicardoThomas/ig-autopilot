@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman in a purple blazer gestures mid-conversation with a man across a black desk in a modern glass-walled office, with a black water bottle, a notebook, a pen, and a small succulent nearby. in Museo Nacional de Escultura, Valladolid. Text on the image: Actually isn't 'actualmente'",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Spanish speakers often say \"actually\" when they mean actualmente. It's one of the most common false friends in professional English, and it can make a simple sentence sound odd. Actually means in fact or really. We use it to correct something or add information that may be unexpected: \"Actually, the deadline moved.\" Currently means right now: \"I currently work in sales.\" A quick test before you speak: if you could replace the word with \"right now\", say currently. If you could replace it with \"in fact\", say actually. It's a small change, but it makes your introductions, updates and status reports clearer and more natural.\n\n#businessenglish #englishforwork #englishtips #valladolid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg",
   "created": "2026-12-08T00:52:45.056488+00:00",
   "date": "2026-12-09",
   "headline": "Actually isn't 'actualmente'",
@@ -14,11 +15,16 @@
     "posts/2026-12-09-1-actually-isn-t-actualmen/reel.mp4",
     "posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-1-actually-isn-t-actualmen/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-09-1-actually-isn-t-actualmen/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10570500",
   "photo_credit": "Sdbtyyy / Pixabay",
   "pillar": "high_impact",
   "place": "escultura_valladolid",
+  "published_at": "2026-12-12T01:13:50.610672+00:00",
   "region": "valladolid",
   "scheduled_for": "2026-12-09T19:00:00+00:00",
   "slides": [
@@ -38,7 +44,7 @@
       "headline": "Make your English sound like you"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_actually",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
