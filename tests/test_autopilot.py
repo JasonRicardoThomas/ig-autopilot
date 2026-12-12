@@ -254,4 +254,13 @@ def test_reels_last_thirty_seconds():
     for n in (4, 5):
         s = reels.seconds_per_frame(n, fade=0.5, total=30)
         assert abs(s * n - 0.5 * (n - 1) - 30) < 0.05
-    assert reels.clip_command("c.mp4", "card.jpg", "o.mp4", audio="a.mp3")[3] == "27.0"
+    assert reels.clip_command("c.mp4", "card.jpg", "o.mp4", audio="a.mp3")[3] == str(reels.reel_seconds() - 3.0)
+
+
+def test_reels_monetization_length():
+    from autopilot import reels
+    from autopilot.util import settings
+    total = reels.reel_seconds()
+    assert 77 <= total <= 88  # 77s+ for monetization, under 89s so it stays in the Reels tab
+    for n in settings()["reel_frames"]:
+        assert abs(reels.seconds_per_frame(n) * n - 0.5 * (n - 1) - total) < 0.05

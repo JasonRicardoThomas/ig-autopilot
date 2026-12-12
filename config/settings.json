@@ -42,12 +42,13 @@
     6
   ],
   "reel_frames": [
-    4,
-    5
+    7,
+    8,
+    9
   ],
   "caption_max_chars": 2200,
   "clip_reject_below": 0.0,
-  "reel_seconds": 30,
+  "reel_seconds": 80,
   "drain_gap_minutes": 77,
   "photo_queries_per_run": 12
 }

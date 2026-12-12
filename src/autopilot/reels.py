@@ -68,7 +68,56 @@ def seconds_per_frame(n, fade=0.5, total=None):
     return round((total + fade * max(n - 1, 0)) / max(n, 1), 2)
 
 
+def duration(path):
+    """Length of an audio/video file in seconds (0 if it can't be read)."""
+    try:
+        r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                           capture_output=True, text=True, check=True)
+        return float(r.stdout.strip() or 0)
+    except Exception:
+        return 0.0
+
+
+def audio_bed(total, out, rng=None, directory=None, crossfade=4.0):
+    """One music track long enough for the whole reel. Short tracks are joined to other random tracks with a
+    smooth crossfade, so a long reel never jumps back to the start of a song."""
+    rng = rng or random.Random()
+    tracks = sorted(f for f in Path(directory or AUDIO_DIR).glob("*") if f.suffix.lower() in AUDIO_EXT)
+    if not tracks:
+        return None
+    rng.shuffle(tracks)
+    chosen, length = [], 0.0
+    for t in tracks:
+        d = duration(t)
+        if d <= crossfade * 2:
+            continue
+        chosen.append(t)
+        length += d - (crossfade if len(chosen) > 1 else 0)
+        if length >= total + 1:
+            break
+    if not chosen:
+        return None
+    if len(chosen) == 1:
+        return chosen[0]
+    cmd = ["ffmpeg", "-y"]
+    for t in chosen:
+        cmd += ["-i", str(t)]
+    parts, last = [], "0:a"
+    for i in range(1, len(chosen)):
+        parts.append(f"[{last}][{i}:a]acrossfade=d={crossfade}:c1=tri:c2=tri[a{i}]")
+        last = f"a{i}"
+    cmd += ["-filter_complex", ";".join(parts), "-map", f"[{last}]", "-c:a", "libmp3lame", "-b:a", "160k", str(out)]
+    subprocess.run(cmd, check=True, capture_output=True)
+    return Path(out)
+
+
 def build_reel(images, out, **kw):
+    if not kw.get("audio"):
+        n, each, fade = len(images), kw.get("seconds_each", 3.0), kw.get("fade", 0.5)
+        total = each * n - fade * (n - 1)
+        bed = audio_bed(total, Path(out).with_name("music_bed.mp3"), rng=kw.get("rng"))
+        if bed:
+            kw["audio"] = bed
     cmd = build_command(images, out, **kw)
     subprocess.run(cmd, check=True, capture_output=True)
     return Path(out)
