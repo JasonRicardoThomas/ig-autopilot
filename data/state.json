@@ -1,8 +1,8 @@
 {
   "last_published": "2026-12-12T20:32:43.026532+00:00",
   "mix_debt": {
-    "carousel": 0.7000000000000004,
-    "reel": -0.2999999999999965,
+    "carousel": 0.1500000000000004,
+    "reel": 0.25000000000000355,
     "single": -0.4
   },
   "moment_posts": {
@@ -22,34 +22,35 @@
     "news_49266c3e46": "Gatwick Airport announces £7bn investment",
     "news_4cb0092f5b": "Why people see totally different social media comments",
     "news_556a7988fb": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+    "news_67f25311cd": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
     "news_72d697f951": "Should I fix my energy bill? Four things to consider as prices soar",
     "news_8366bafb9d": "US stocks fall further as fears over AI intensify",
     "news_a79877a86c": "NHS contract with Palantir to cost three times original estimate",
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": -0.17788461538461559,
-    "city_life": -0.130608974358974,
-    "consulting": -0.047275641025640636,
-    "english_tips": 0.1314102564102567,
-    "high_impact": -0.3333333333333338,
-    "level_test": -0.3092948717948715,
-    "news_english": -0.3333333333333338,
-    "resources": 0.1314102564102568,
-    "sectors": 0.4374999999999997,
-    "trending": 0.49999999999999933,
-    "writing": 0.1314102564102567
+    "business_english": 0.0721153846153844,
+    "city_life": -0.04727564102564068,
+    "consulting": 0.11939102564102602,
+    "english_tips": 0.21474358974359004,
+    "high_impact": 0.3333333333333328,
+    "level_test": -0.1426282051282048,
+    "news_english": -0.6666666666666672,
+    "resources": 0.21474358974359015,
+    "sectors": -0.3125000000000003,
+    "trending": -7.216449660063518e-16,
+    "writing": 0.21474358974359004
   },
   "region_debt": {
-    "barcelona": -0.3600000000000003,
-    "basque_country": 0.19999999999999998,
-    "cantabria": 0.040000000000000535,
-    "galicia": -0.23999999999999944,
-    "madrid": 0.09999999999999977,
-    "mallorca": 0.32000000000000006,
-    "mexico_city": -0.040000000000000424,
-    "seville": -0.3399999999999991,
-    "valladolid": 0.32
+    "barcelona": -3.3306690738754696e-16,
+    "basque_country": 0.5,
+    "cantabria": 0.25000000000000056,
+    "galicia": 5.828670879282072e-16,
+    "madrid": 0.24999999999999978,
+    "mallorca": -0.49999999999999994,
+    "mexico_city": 0.24999999999999956,
+    "seville": -0.24999999999999903,
+    "valladolid": -0.5
   },
   "topic_used": {
     "be_disagree": "2026-11-27",
@@ -83,6 +84,7 @@
     "re_free_plans": "2026-11-24",
     "re_news_class": "2026-11-29",
     "re_warmups": "2026-12-05",
+    "sec_csuite_1": "2026-12-14",
     "sec_csuite_2": "2026-11-22",
     "sec_fashion_1": "2026-11-26",
     "sec_fashion_2": "2026-11-29",
@@ -95,6 +97,7 @@
     "tr_ai_work": "2026-12-02",
     "tr_cyber_monday": "2026-12-05",
     "tr_office_party": "2026-12-08",
+    "tr_resolutions": "2026-12-14",
     "tr_travel": "2026-12-11",
     "tr_wrapped": "2026-12-10",
     "tr_year_review": "2026-12-03",

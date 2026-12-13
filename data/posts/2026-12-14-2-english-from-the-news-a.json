@@ -1,0 +1,79 @@
+{
+  "alt_text": "A woman with glasses and a hair bun, wearing a pink and green floral dress, writes in a spiral notebook while seated in a black leather chair against a plain white wall. in Campo Grande, Valladolid. Text on the image: English from the news: a jet and a job",
+  "attempts": 0,
+  "caption": "A supermarket chain bought a private jet shortly before its boss was given a government role focused on the cost of living. It's a useful story for learning how business news is written. Three phrases:\n• cost of living: what everyday life costs (food, rent, energy)\n• tsar: an informal title for someone leading government work on one issue\n• shortly before: a short time earlier than another event Grammar: news often uses the passive voice to focus on what happened, not who did it. \"He was made director.\" Form: was/were + past participle. Story: BBC News\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:DERDAKI_ILIAS\" title=\"User:DERDAKI ILI / Wikimedia Commons (CC BY-SA 4.0)\n\n#englishvocabulary #aprenderingles #learnenglish #valladolid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-14-2-english-from-the-news-a/cover.jpg",
+  "created": "2026-12-13T03:24:56.270801+00:00",
+  "date": "2026-12-14",
+  "headline": "English from the news: a jet and a job",
+  "id": "2026-12-14-2-english-from-the-news-a",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_67f25311cd",
+    "live": "news",
+    "points": [
+      "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion"
+  },
+  "location_id": null,
+  "location_name": "Campo Grande, Valladolid",
+  "media": [
+    "posts/2026-12-14-2-english-from-the-news-a/reel.mp4",
+    "posts/2026-12-14-2-english-from-the-news-a/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "wikimedia-202379715",
+  "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:DERDAKI_ILIAS\" title=\"User:DERDAKI ILI / Wikimedia Commons (CC BY-SA 4.0)",
+  "pillar": "news_english",
+  "place": "campo_grande_valladolid",
+  "region": "valladolid",
+  "scheduled_for": "2026-12-15T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Three phrases and one grammar point from a business story in this week's news.",
+      "headline": "A jet, a job and useful English",
+      "role": "cover"
+    },
+    {
+      "body": "A supermarket chain bought a private jet shortly before its boss was given a new government role on living costs.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: what everyday life costs, such as food, rent and energy. Example: The cost of living is often discussed in politics.",
+      "headline": "Phrase 1: cost of living",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: an informal title for a person leading government work on one issue. Example: She became the government's housing tsar.",
+      "headline": "Phrase 2: tsar",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: a short time earlier than another event. Example: The CEO resigned shortly before the results were published.",
+      "headline": "Phrase 3: shortly before",
+      "role": "body"
+    },
+    {
+      "body": "Focus on the result, not the person. \"She was made director.\" \"The report was published.\" Form: was/were + past participle.",
+      "headline": "Grammar: the passive voice",
+      "role": "body"
+    },
+    {
+      "body": "Business English built around the stories your work actually touches.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_67f25311cd",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
