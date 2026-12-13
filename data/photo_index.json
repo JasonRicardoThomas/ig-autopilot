@@ -1,5 +1,26 @@
 {
   "photos": {
+    "pixabay-10096664": {
+      "alt": "A smiling woman in glasses and a beige blazer writes in a notebook at a bright office desk beside a laptop, a phone, and printed charts.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ipsglobal / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10096664",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g3db5ddb0d8a0e8ddaca14ad450a6bdde4180eeed645de2e7c6a79071e860377aadec9964d10e33a214ad8109f15a7b6ccd88c8d44d4950639636d00d36a8ef7d_1280.png",
+      "verified": true
+    },
     "pixabay-10174566": {
       "alt": "A smiling woman with curly hair in a dark blazer gestures while speaking with a bespectacled man holding a tablet in a bright office with binders, plants, and a city view through the window.",
       "attribution_required": false,
@@ -385,6 +406,27 @@
       "url": "https://pixabay.com/get/g1023b061d70f08752a59ea2991c2d71d4e96d4542b5ffc2cb02fd68325965abe142fa16bf1aad5b23eaecc188e1138edc322d5fc7f4e177fbd95f26b7008ace9_1280.jpg",
       "verified": true
     },
+    "pixabay-1486358": {
+      "alt": "A blank white sheet of paper, a silver pen, and a open laptop sit on a wooden desk beside a wooden pen holder containing scissors and pens.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "markusspiske / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1486358",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gdeddee66bf399a8584d0d66b970619271e79d265ee1dbfc57f20cd72a0ae399d24f19aff0a87e94f7487644c69171292c82b06df57277c677b4e3013524b5a6c_1280.jpg",
+      "verified": true
+    },
     "pixabay-1511782": {
       "alt": "The Giralda bell tower and Gothic facade of Seville Cathedral rise above orange trees under a clear blue sky.",
       "attribution_required": false,
@@ -709,6 +751,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb922a4e574b251596d90ad69e5e35bbb9e62e05fe4de0803d346207401ed357967cc86c854d1e5bf172a1287893173e0ae89942a2a647a383f57c78b590925fb_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2541953": {
+      "alt": "Overhead view of a latte with heart-shaped foam art on a wooden table, surrounded by scattered roasted coffee beans and a lined notebook.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Engin_Akyurt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2541953",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g725aa77197a2adbc8a333b57d085ac208d4d4906a0e0d37b87451ab979a470a92dc5108a76165c599763359429a032c1fda60de47a54fa7d0a8de00f8890d6b0_1280.jpg",
       "verified": true
     },
     "pixabay-2569404": {
@@ -1355,6 +1419,27 @@
       "url": "https://pixabay.com/get/g68b019793af57665744759b61666e169ff5a5185af86931374ca124bb7c183583721164486116eef4618db7a72cc27a6343deae5d75746e6aee83d63414f792e_1280.jpg",
       "verified": true
     },
+    "pixabay-4347519": {
+      "alt": "A bouquet of pink peonies in a glass vase sits on a windowsill beside a moka pot, a cup of milky coffee, a croissant on a small plate, and a spiral notebook with a pen.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "nad_dyagileva / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4347519",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "spring",
+      "url": "https://pixabay.com/get/gf44b01edd345b53840c1eda5b17d760fbe768cda4973e84a3c32f47f19af055572d94e651cf0bc43faca40db973798db8d5b667bba7ddcdddbe9f765b953eb7e_1280.jpg",
+      "verified": true
+    },
     "pixabay-4398727": {
       "alt": "A black-and-white photo of a young man in glasses, a dark suit, and a white shirt seated indoors, holding a small bottle, with a blurred person photographing in the background.",
       "attribution_required": false,
@@ -1498,6 +1583,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gee1d6f3bde48282c77d94146dc06af86ab875546b8143ea17053e98efca4fb7d32a3c4b9e88b51e4de70b5907c076b76bff0200f50d494540e50c59e528a3d26_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5321356": {
+      "alt": "A woman in a black short-sleeved dress holds up a blank white sign that covers her face, against a plain grey studio backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "outsideclick / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5321356",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "studio",
+      "season": "any",
+      "url": "https://pixabay.com/get/gd4dae8bf675b6153f0dc33719f583f4d73e891e460016ee1507db983bbba63a0fec716549e0db0791c0c40df9b3187544d2aafab86c9328c3a6a81e6e4445895_1280.jpg",
       "verified": true
     },
     "pixabay-5321358": {
@@ -1646,6 +1750,27 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://pixabay.com/get/gcd2d62b106fc03704186c68f45c152f31926582b6065ca6533de6af3e4e2c45763f1648a1c88680a6a018b30b01528a8164c01462acbc6175c6d28a2b07fcf4b_1280.jpg",
+      "verified": true
+    },
+    "pixabay-617277": {
+      "alt": "A silver laptop, a blank sheet of paper, and a pen rest on a wooden desk, with a wooden pen holder of pens and scissors in the background.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "markusspiske / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-617277",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g64b71daedb4d5df1852df00760832970e86284793e2b63ce6e78a837bd3e1e8c4a774fc466d0b469f37ecf34371a663d536fda8c8ebc859be12cf2f5143710d5_1280.jpg",
       "verified": true
     },
     "pixabay-6221021": {
@@ -2149,6 +2274,25 @@
       "url": "https://pixabay.com/get/gf49a3d6720cf91be829f2b5f5e9fa6610529855aa46d1b32c5c50c780c73ec36e12c52fdd0ff31b641e5847e07294fa5f3f9b135801764f8c46f3b83d5513cc4_1280.jpg",
       "verified": true
     },
+    "pixabay-8564036": {
+      "alt": "A woman in a mint-green sports bra and leggings kneels on a studio floor, stretching a resistance band overhead against a dark gray backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "innamykytas / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8564036",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "indoor studio with dark backdrop",
+      "season": "any",
+      "url": "https://pixabay.com/get/g4f853fec0b553156235b65043dbe47d3c48c6a6415e817b8768a600a6857927d228dadaacad140f2196b524924936a283fc543b584f8326ec525a751b5b13edf_1280.jpg",
+      "verified": true
+    },
     "pixabay-9108350": {
       "alt": "A green velvet wingback armchair with matching ottoman, an orange cushion, a round side table with a decanter, and a dark bookshelf of hardcover books in a bright, plant-lined room.",
       "attribution_required": false,
@@ -2166,6 +2310,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g9b16a6abc45430b04b41b05185546182bc1dcac38bee560d33e31036377c51ed8d4d8e2b7489853b18eea4b73ce355c2d6a4fac1a506bf5eb7d4e6ef3acccc3e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-929846": {
+      "alt": "A smiling woman with short blonde hair in a light tank top and black pants stretches sideways on a blue yoga mat in a bright indoor room with a cream block wall and a wooden floor.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "SaraJobling / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-929846",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "indoor gym or yoga studio with a blue mat on a wooden floor",
+      "season": "any",
+      "url": "https://pixabay.com/get/g409d7f4241efccf853b6fb8037527a620a7fe1a349001b022e535bf194a9013be01f20e707ebb4db32d2f8de02881dcc097e032f4b30503ebbdd03ca01141eac_1280.jpg",
       "verified": true
     },
     "pixabay-942990": {
@@ -2285,6 +2448,25 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1702557284144-65456839581c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-01hQvBUC7rI": {
+      "alt": "A tidy home desk setup with a monitor showing an aerial mountain-and-cloud landscape, a keyboard, mouse, phone on a stand, headphones, a cup of tea, and a vase of pink tulips against a colorful ambient-lit wall.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Linus Mimietz / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-01hQvBUC7rI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1614624533048-a9c2f9cb5a96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5NzEyOTA2OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-03wFmOPaTMA": {
@@ -2407,6 +2589,25 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1604881991405-b273c7a4386a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-4xKZZCRAGP8": {
+      "alt": "Men in white gis practice a grappling move on a black mat in a bright studio, while others watch from the sidelines beneath framed photographs.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Nathan Dumlao / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-4xKZZCRAGP8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1599677099981-0e9471924224?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8dHJhaW5pbmclMjB3b3Jrc2hvcCUyMGFkdWx0c3xlbnwwfDF8fHwxNzk3MTI4OTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-5I263mnTkPc": {
@@ -2811,6 +3012,26 @@
       "url": "https://images.unsplash.com/photo-1638189906269-c37fdb5a9351?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d2hpdGVib2FyZCUyMG1lZXRpbmd8ZW58MHwxfHx8MTc5NjMwMzAzNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-GkWP64truqg": {
+      "alt": "A person with a blue braided hairstyle, seen from behind, faces a seated audience in an indoor hall lit by string lights.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Ben Moreland / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-GkWP64truqg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor auditorium or event hall with string lights and rows of seated audience",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1564522365984-c08ed1f78893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8Y2xhc3Nyb29tJTIwdGVhY2hlcnxlbnwwfDF8fHwxNzk3MTI4OTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-IeJob0BKmcs": {
       "alt": "Two people sit on a grey cushioned bench in a cafe, one holding a cup of coffee, with a smartphone and coffee saucers with spoons on a wooden table.",
       "attribution_required": false,
@@ -3107,6 +3328,27 @@
       "place": "Plaza Mayor (equestrian statue of Philip III)",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1677498727774-e4f66003d1c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-SmYcPgbZakk": {
+      "alt": "An empty green chalkboard mounted on a red brick wall, with a yellow sponge eraser and a few pieces of chalk on the wooden ledge.",
+      "attribution_required": false,
+      "categories": [
+        "classroom",
+        "study",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ESMA // 에스마 / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-SmYcPgbZakk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "classroom with a chalkboard on a red brick wall",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1678221895477-5eb594f6aa4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fGNsYXNzcm9vbSUyMHRlYWNoZXJ8ZW58MHwxfHx8MTc5NzEyODkxNXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Tp5svZDZO68": {
@@ -3755,6 +3997,27 @@
       "url": "https://images.unsplash.com/photo-1598620616337-cb8f766489bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3MDQ3NTk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ecAwCgxcOU8": {
+      "alt": "A silver laptop, a latte with a heart-shaped foam design, and black-rimmed glasses rest on a wooden tray over white bedsheets.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sincerely Media / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ecAwCgxcOU8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1602409202922-63b07e8dc61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk3MTI5MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-ix8nCJflKhk": {
       "alt": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background.",
       "attribution_required": false,
@@ -3843,6 +4106,27 @@
       "place": null,
       "season": "autumn",
       "url": "https://images.unsplash.com/photo-1676383046356-2f798ffa1491?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8UmVmb3JtYSUyME1leGljbyUyMENpdHl8ZW58MHwxfHx8MTc5NjQ5NzIyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-lYpzjpGuy6o": {
+      "alt": "A young man with glasses and a white hoodie sits at a wooden desk in a classroom, looking to the side, while a student stands near the chalkboards in the background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "classroom",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Maccy / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-lYpzjpGuy6o",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "classroom",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1574132190990-cfd62178bb1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y2xhc3Nyb29tJTIwdGVhY2hlcnxlbnwwfDF8fHwxNzk3MTI4OTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-mTIer0UVf2k": {
@@ -4660,6 +4944,26 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Professional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg/1920px-Professional_woman_working_at_desk_with_laptop_and_documents_in_bright_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-186338713": {
+      "alt": "A person's hands rest beside a breakfast of a croissant, a chocolate sprinkle donut on a pink plate, orange juice, and a latte on a white desk next to an open laptop.",
+      "attribution_required": true,
+      "categories": [
+        "food",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\"S / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186338713",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Enjoying_a_delightful_breakfast_at_home_with_pastry%2C_coffee%2C_and_juice.jpg/1920px-Enjoying_a_delightful_breakfast_at_home_with_pastry%2C_coffee%2C_and_juice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-186338718": {
       "alt": "A hand reaches for a glass of orange juice beside a latte, a chocolate-glazed donut, and a croissant on a pink plate, next to a laptop on a light desk with a small succulent.",
       "attribution_required": true,
@@ -4811,6 +5115,27 @@
       "place": "indoor home or office workspace",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Elderly_woman_sitting_at_her_office_table_and_holding_a_cup_of_coffee_while_working_on_her_laptop._Croissant_and_a_donut_on_the_trays_next_to_her.jpg/1920px-Elderly_woman_sitting_at_her_office_table_and_holding_a_cup_of_coffee_while_working_on_her_laptop._Croissant_and_a_donut_on_the_trays_next_to_her.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-190586222": {
+      "alt": "A smiling woman in a pale green dress and matching cardigan stands in a school computer lab with beige monitors and towers on wooden rolling tables.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "classroom",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Hkeely\" title=\"User:Hkeely\"Harrison Ke / Wikimedia Commons (CC BY 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-190586222",
+      "license": "CC BY 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor computer lab with beige cinder-block walls, CRT monitors, and wooden rolling tables",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/A_public_high_school_teacher_in_a_classroom_in_the_United_States_05.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-192387490": {
@@ -5307,6 +5632,25 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Trascoro%2C_Catedral_de_Sevilla%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_109-111_HDR.JPG/1920px-Trascoro%2C_Catedral_de_Sevilla%2C_Sevilla%2C_Espa%C3%B1a%2C_2015-12-06%2C_DD_109-111_HDR.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-46711880": {
+      "alt": "A person in a dark room aims a handgun at a projected screen showing blurred targets, likely a shooting simulator.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Shane T. McCoy / Wikimedia Commons (Public domain)",
+      "generic_ok": true,
+      "id": "wikimedia-46711880",
+      "license": "Public domain",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor firearms training simulator room with a projected screen",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pair_of_hands_belonging_to_law_enforcement_explorer_aim_a_training_weapon.jpg/1920px-Pair_of_hands_belonging_to_law_enforcement_explorer_aim_a_training_weapon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-46856942": {
       "alt": "Two pedestrians walk past the ornate Gothic portal and bronze doors of Seville Cathedral, with a black iron railing and a street lamp in the foreground.",
       "attribution_required": true,
@@ -5390,6 +5734,26 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1920px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-66417424": {
+      "alt": "An empty U-shaped meeting room with white tables, blue upholstered chairs, wood-paneled walls, a wall clock, and a whiteboard.",
+      "attribution_required": true,
+      "categories": [
+        "work",
+        "classroom"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Asturio_Cantabrio\" title=\"User:Asturio / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-66417424",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nukata_Center_training_room_ac.jpg/1920px-Nukata_Center_training_room_ac.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-74504797": {
