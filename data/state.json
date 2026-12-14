@@ -1,20 +1,21 @@
 {
   "last_published": "2026-12-12T20:32:43.026532+00:00",
   "mix_debt": {
-    "carousel": 0.1500000000000004,
-    "reel": 0.25000000000000355,
+    "carousel": 0.6000000000000004,
+    "reel": -0.1999999999999964,
     "single": -0.4
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
     "fil_guadalajara:2026-11-28": 2,
-    "posadas:2026-12-16": 2
+    "posadas:2026-12-16": 3
   },
   "moment_week": {
     "2026-W47": 1,
     "2026-W48": 2,
     "2026-W49": 2,
-    "2026-W50": 2
+    "2026-W50": 2,
+    "2026-W51": 1
   },
   "news_used": {
     "news_01549ef386": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -29,31 +30,31 @@
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": 0.0721153846153844,
-    "city_life": -0.04727564102564068,
-    "consulting": 0.11939102564102602,
-    "english_tips": 0.21474358974359004,
-    "high_impact": 0.3333333333333328,
-    "level_test": -0.1426282051282048,
-    "news_english": -0.6666666666666672,
-    "resources": 0.21474358974359015,
-    "sectors": -0.3125000000000003,
-    "trending": -7.216449660063518e-16,
-    "writing": 0.21474358974359004
+    "business_english": -0.6778846153846156,
+    "city_life": 0.03605769230769265,
+    "consulting": 0.2860576923076927,
+    "english_tips": 0.2980769230769234,
+    "high_impact": -5.551115123125783e-16,
+    "level_test": 0.02403846153846187,
+    "news_english": -5.551115123125783e-16,
+    "resources": 0.2980769230769235,
+    "sectors": -0.06250000000000032,
+    "trending": -0.5000000000000008,
+    "writing": 0.2980769230769234
   },
   "region_debt": {
-    "barcelona": -3.3306690738754696e-16,
-    "basque_country": 0.5,
-    "cantabria": 0.25000000000000056,
-    "galicia": 5.828670879282072e-16,
-    "madrid": 0.24999999999999978,
-    "mallorca": -0.49999999999999994,
-    "mexico_city": 0.24999999999999956,
-    "seville": -0.24999999999999903,
-    "valladolid": -0.5
+    "barcelona": 0.35999999999999965,
+    "basque_country": -0.20000000000000004,
+    "cantabria": 0.4600000000000006,
+    "galicia": 0.2400000000000006,
+    "madrid": 0.39999999999999974,
+    "mallorca": -0.31999999999999995,
+    "mexico_city": -0.4600000000000005,
+    "seville": -0.15999999999999903,
+    "valladolid": -0.32
   },
   "topic_used": {
-    "be_disagree": "2026-11-27",
+    "be_disagree": "2026-12-15",
     "be_email_openers": "2026-12-12",
     "be_interrupt": "2026-11-28",
     "be_negotiate": "2026-12-03",
@@ -75,6 +76,7 @@
     "hi_followup": "2026-12-08",
     "hi_i_agree": "2026-12-04",
     "hi_make_do": "2026-12-01",
+    "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
     "hi_since_for": "2026-12-11",
     "hi_soften": "2026-12-13",
@@ -96,6 +98,7 @@
     "sec_sales_2": "2026-12-02",
     "tr_ai_work": "2026-12-02",
     "tr_cyber_monday": "2026-12-05",
+    "tr_gifts": "2026-12-15",
     "tr_office_party": "2026-12-08",
     "tr_resolutions": "2026-12-14",
     "tr_travel": "2026-12-11",
