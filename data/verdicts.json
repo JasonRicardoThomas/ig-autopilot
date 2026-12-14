@@ -147,6 +147,26 @@
     "source_key": "pixabay-101632",
     "stage": "claude"
   },
+  "pixabay-10171039": {
+    "alt": "A man in a dark suit pulls a silver rolling suitcase through a sunlit, glass-walled modern terminal hall.",
+    "categories": [
+      "people",
+      "architecture",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern glass-walled terminal or atrium interior",
+    "season": "any",
+    "source_key": "pixabay-10171039",
+    "stage": "claude"
+  },
   "pixabay-10174566": {
     "alt": "A smiling woman with curly hair in a dark blazer gestures while speaking with a bespectacled man holding a tablet in a bright office with binders, plants, and a city view through the window.",
     "categories": [
@@ -700,6 +720,24 @@
     "source_key": "pixabay-10593890",
     "stage": "claude"
   },
+  "pixabay-1160262": {
+    "alt": "A man sits alone on a bench in an airport terminal, gazing through a large window at a parked twin-engine aircraft in warm, low-angle sunlight.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "airport terminal gate area",
+    "season": "any",
+    "source_key": "pixabay-1160262",
+    "stage": "claude"
+  },
   "pixabay-1177707": {
     "alt": "A teacher in a khaki shirt and sarong points to a chalkboard covered in non-Latin script while two students at wooden desks listen in a simple classroom.",
     "categories": [
@@ -876,6 +914,44 @@
     "source_key": "pixabay-143247",
     "stage": "claude"
   },
+  "pixabay-143248": {
+    "alt": "Rows of teal upholstered auditorium seats with black metal frames face empty across a speckled concrete floor in a plain, unmarked hall.",
+    "categories": [
+      "classroom",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "empty auditorium or lecture hall seating",
+    "season": "any",
+    "source_key": "pixabay-143248",
+    "stage": "claude"
+  },
+  "pixabay-143251": {
+    "alt": "Rows of light wooden stacking chairs with metal legs fill an indoor space with a concrete floor, set up as if for a lecture or event.",
+    "categories": [
+      "classroom",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor seating area with rows of light wooden stacking chairs on a concrete floor",
+    "season": "any",
+    "source_key": "pixabay-143251",
+    "stage": "claude"
+  },
   "pixabay-1486358": {
     "alt": "A blank white sheet of paper, a silver pen, and a open laptop sit on a wooden desk beside a wooden pen holder containing scissors and pens.",
     "categories": [
@@ -953,6 +1029,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-1596210",
+    "stage": "claude"
+  },
+  "pixabay-1606629": {
+    "alt": "A smiling older man with gray hair in a striped seersucker blazer and pink shirt stands on a stage holding a microphone, with a blurred red backdrop and audience behind him.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1606629",
     "stage": "claude"
   },
   "pixabay-172648": {
@@ -1260,6 +1355,42 @@
     "source_key": "pixabay-19156",
     "stage": "claude"
   },
+  "pixabay-2000601": {
+    "alt": "A seafood pizza with shrimp, black olives, capers, and fresh arugula on a melted cheese base, photographed from above on a white wooden table.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2000601",
+    "stage": "claude"
+  },
+  "pixabay-2000602": {
+    "alt": "A seafood pizza with shrimp, capers, black olives, and arugula on a wooden board, with a slice on a white plate and a printed menu in Cyrillic beneath it.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2000602",
+    "stage": "claude"
+  },
   "pixabay-2044036": {
     "alt": "A sesame-seed burger with lettuce, red onion, bacon, pickles, and cheese, topped with black olives on a pick, served on parchment on a red plate beside a milkshake with striped straws and a glass of cola.",
     "categories": [
@@ -1334,6 +1465,25 @@
     "source_key": "pixabay-2148790",
     "stage": "claude"
   },
+  "pixabay-2164187": {
+    "alt": "A bald man in a navy blazer speaks into a microphone at an indoor event, with red boxing gloves on the table in front of him and a red curtain behind him.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2164187",
+    "stage": "claude"
+  },
   "pixabay-2166061": {
     "alt": "A woman with dark-framed glasses peers over them while holding a Russian-language chemistry textbook against a tufted beige wall.",
     "categories": [
@@ -1352,6 +1502,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-2166061",
+    "stage": "claude"
+  },
+  "pixabay-2178868": {
+    "alt": "A woman in a rust-colored felt hat and denim jacket with a Coach backpack looks out over downtown Chicago toward the Wrigley Building clock tower and tall glass skyscrapers under an overcast sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Chicago",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Wrigley Building clock tower and Tribune Tower, with Trump International Hotel & Tower in the background, viewed from a bridge over the Chicago River",
+    "season": "any",
+    "source_key": "pixabay-2178868",
     "stage": "claude"
   },
   "pixabay-218581": {
@@ -2113,6 +2284,25 @@
     "source_key": "pixabay-3025558",
     "stage": "claude"
   },
+  "pixabay-3070613": {
+    "alt": "A woman in a grey cardigan and a 'LETTUCE EAT' tee holds a white plate of kale salad topped with avocado slices, cucumber, edamame, almonds, carrot shreds, and glass noodles.",
+    "categories": [
+      "food",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3070613",
+    "stage": "claude"
+  },
   "pixabay-3082623": {
     "alt": "A flat-lay desk scene with rose gold paper clips and pushpins in glass jars, a rose gold pen, a white stylus, a white tablet, and a marble-covered journal.",
     "categories": [
@@ -2437,6 +2627,26 @@
     "source_key": "pixabay-3544950",
     "stage": "claude"
   },
+  "pixabay-3598951": {
+    "alt": "A quiet cobbled London street lined with historic brick and stone buildings, with the glass spire of The Shard rising in the background under a pale evening sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "London",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Cobbled side street with The Shard visible in the background",
+    "season": "any",
+    "source_key": "pixabay-3598951",
+    "stage": "claude"
+  },
   "pixabay-3646684": {
     "alt": "The illuminated glass-and-iron Palacio de Cristal in Madrid's Retiro Park is reflected in the lake at dusk, with small groups of people on the front steps.",
     "categories": [
@@ -2458,6 +2668,24 @@
     "place": "Palacio de Cristal, Parque del Retiro",
     "season": "any",
     "source_key": "pixabay-3646684",
+    "stage": "claude"
+  },
+  "pixabay-3676810": {
+    "alt": "A grilled T-bone steak with grill marks, roasted potato, sautéed mixed vegetables, and bread on a wooden serving board, with a bowl of soft white cheese and a dish of sauce nearby.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3676810",
     "stage": "claude"
   },
   "pixabay-3678047": {
@@ -2578,6 +2806,24 @@
     "place": "library bookshelves",
     "season": "any",
     "source_key": "pixabay-378903",
+    "stage": "claude"
+  },
+  "pixabay-3819248": {
+    "alt": "A seared steak medallion with a brown sauce drizzle and a side salad of mixed greens and cherry tomatoes on a textured gray plate against a black background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3819248",
     "stage": "claude"
   },
   "pixabay-3846040": {
@@ -2773,6 +3019,47 @@
     "place": "Angel of Independence monument (Ángel de la Independencia)",
     "season": "any",
     "source_key": "pixabay-3997041",
+    "stage": "claude"
+  },
+  "pixabay-4020988": {
+    "alt": "A narrow cobblestone street in a historic town, lined with pink and orange colonial buildings with iron balconies and wall lamps, with a few distant pedestrians under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "narrow cobblestone street lined with pastel colonial buildings, wrought-iron balconies and wall lamps",
+    "season": "any",
+    "source_key": "pixabay-4020988",
+    "stage": "claude"
+  },
+  "pixabay-4020989": {
+    "alt": "Three people walk along a wet cobblestone street lined with pink and orange colonial buildings, wrought-iron balconies, a hanging street clock, and flowering planters.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "historic colonial-style cobblestone street with wrought-iron balconies, a wall clock, and potted plants",
+    "season": "any",
+    "source_key": "pixabay-4020989",
     "stage": "claude"
   },
   "pixabay-4040106": {
@@ -3150,6 +3437,27 @@
     "source_key": "pixabay-4357748",
     "stage": "claude"
   },
+  "pixabay-4373250": {
+    "alt": "A child walks down a steep, cobbled alley lined with pink, cream, and turquoise colonial buildings, with barred windows, wall lamps, and stone steps.",
+    "categories": [
+      "city",
+      "architecture",
+      "people",
+      "culture"
+    ],
+    "city": "Guanajuato",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "steep cobblestone callejón with colorful colonial facades",
+    "season": "any",
+    "source_key": "pixabay-4373250",
+    "stage": "claude"
+  },
   "pixabay-4398727": {
     "alt": "A black-and-white photo of a young man in glasses, a dark suit, and a white shirt seated indoors, holding a small bottle, with a blurred person photographing in the background.",
     "categories": [
@@ -3310,6 +3618,25 @@
     "source_key": "pixabay-4511613",
     "stage": "claude"
   },
+  "pixabay-4515218": {
+    "alt": "A blue microphone on a stand in the foreground faces a blurred event hall with round tables under white cloths, ceiling spotlights, and guests in the background.",
+    "categories": [
+      "events",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor banquet or event hall",
+    "season": "any",
+    "source_key": "pixabay-4515218",
+    "stage": "claude"
+  },
   "pixabay-4568761": {
     "alt": "Studio portrait of a man in a black suit, white shirt, and rectangular glasses, resting his hand near his chin against a dark backdrop.",
     "categories": [
@@ -3369,6 +3696,25 @@
     "place": "Historic red stepped-gable town hall with a clock tower and lantern, in a snowy old town (appears German, not Spanish or Mexican)",
     "season": "winter",
     "source_key": "pixabay-4651978",
+    "stage": "claude"
+  },
+  "pixabay-466135": {
+    "alt": "A black-and-white studio portrait of a woman in a white fedora with a black band, twirling spaghetti on a fork above a plate of pasta against a plain white background.",
+    "categories": [
+      "people",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-466135",
     "stage": "claude"
   },
   "pixabay-4707537": {
@@ -4389,6 +4735,26 @@
     "source_key": "pixabay-5906362",
     "stage": "claude"
   },
+  "pixabay-5911776": {
+    "alt": "A cobblestone street lined with ochre and red colonial-style buildings, with cars and pedestrians under a vivid orange and blue sunset.",
+    "categories": [
+      "city",
+      "architecture",
+      "sunset"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "cobblestone colonial-style street at sunset with ochre and red stucco buildings",
+    "season": "any",
+    "source_key": "pixabay-5911776",
+    "stage": "claude"
+  },
   "pixabay-5954251": {
     "alt": "A smiling young woman rests her chin on her hand at a wooden café table, with a magazine and a cappuccino in a white cup labeled 'The Coffee House'.",
     "categories": [
@@ -4615,6 +4981,26 @@
     "source_key": "pixabay-6487114",
     "stage": "claude"
   },
+  "pixabay-6546109": {
+    "alt": "A performer in a feathered Aztec-style headdress and skeleton body paint holds two skulls on a staff in front of palm trees and a street with parked cars.",
+    "categories": [
+      "people",
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor street scene with palm trees and parked cars",
+    "season": "any",
+    "source_key": "pixabay-6546109",
+    "stage": "claude"
+  },
   "pixabay-6573306": {
     "alt": "A young woman in a white short-sleeved school uniform with a plaid tie and pleated plaid skirt writes in a notebook with a blue pen against a blurred green outdoor background.",
     "categories": [
@@ -4832,6 +5218,26 @@
     "source_key": "pixabay-6886588",
     "stage": "claude"
   },
+  "pixabay-6889027": {
+    "alt": "A smiling man in a dark suit with a gold pocket square and brooch sits holding papers in a hall of audience members seated on folding chairs.",
+    "categories": [
+      "people",
+      "events",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor event hall with seated audience",
+    "season": "any",
+    "source_key": "pixabay-6889027",
+    "stage": "claude"
+  },
   "pixabay-6915819": {
     "alt": "Lit sparklers fizz in a champagne flute on a table scattered with gold star confetti, with warm string fairy lights glowing in the background.",
     "categories": [
@@ -4889,6 +5295,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-6981855",
+    "stage": "claude"
+  },
+  "pixabay-6989788": {
+    "alt": "A sunlit cobblestone street in a hillside town climbs past colorful colonial houses in yellow, pink, blue, and orange, with a tall pine tree and a red-flowering shrub beside the buildings.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Guanajuato",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "cobblestone hillside street lined with colorful colonial houses",
+    "season": "any",
+    "source_key": "pixabay-6989788",
     "stage": "claude"
   },
   "pixabay-7008737": {
@@ -5006,6 +5434,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-7082471",
+    "stage": "claude"
+  },
+  "pixabay-7166375": {
+    "alt": "Three people sit on a concrete ledge above a road at dusk, with blurred traffic and mid-rise apartment buildings behind them.",
+    "categories": [
+      "people",
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-7166375",
     "stage": "claude"
   },
   "pixabay-7171109": {
@@ -5526,6 +5974,46 @@
     "place": "city street with a pedicab (bicitaxi) and bollards beside a sidewalk, lined by multistory buildings",
     "season": "any",
     "source_key": "pixabay-7682172",
+    "stage": "claude"
+  },
+  "pixabay-7705265": {
+    "alt": "Blurred foreground silhouettes frame a dusk view of the River Thames, with boats on the water and the dome of St Paul's Cathedral rising above the London skyline.",
+    "categories": [
+      "city",
+      "architecture",
+      "sunset",
+      "attractions",
+      "nature"
+    ],
+    "city": "London",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "River Thames view at dusk, likely from Tower Bridge, with St Paul's Cathedral dome and a moored ship",
+    "season": "any",
+    "source_key": "pixabay-7705265",
+    "stage": "claude"
+  },
+  "pixabay-7721277": {
+    "alt": "A Ryanair Boeing 737 parked on an airport apron as the sun sets behind it, with an orange and dark blue sky.",
+    "categories": [
+      "sunset"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "airport apron at sunset",
+    "season": "any",
+    "source_key": "pixabay-7721277",
     "stage": "claude"
   },
   "pixabay-7722030": {
@@ -6336,6 +6824,25 @@
     "source_key": "pixabay-8676472",
     "stage": "claude"
   },
+  "pixabay-8687405": {
+    "alt": "A digital illustration of a boy with a backpack pulling a rolling suitcase across an airport apron at sunset, with planes taking off overhead.",
+    "categories": [
+      "people",
+      "sunset"
+    ],
+    "city": "unknown",
+    "confidence": 0.95,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": true,
+    "place": "airport tarmac at sunset",
+    "season": "any",
+    "source_key": "pixabay-8687405",
+    "stage": "claude"
+  },
   "pixabay-877834": {
     "alt": "A dark historic library with tall bookshelves on both sides and an ornate wrought-iron spiral staircase lit by a bright window behind it.",
     "categories": [
@@ -6621,6 +7128,26 @@
     "place": "home office desk setup",
     "season": "any",
     "source_key": "unsplash--8-2YWKt8Ag",
+    "stage": "claude"
+  },
+  "unsplash--D2AKjh1TQk": {
+    "alt": "A bearded man in a blue blazer and lanyard badge gestures while speaking at an indoor event beside a piece of silver industrial equipment, with a bright window behind him.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash--D2AKjh1TQk",
     "stage": "claude"
   },
   "unsplash--RJpWgOOhRM": {
@@ -7482,6 +8009,25 @@
     "source_key": "unsplash-7BFrHKycXg0",
     "stage": "claude"
   },
+  "unsplash-7CYo_0NNvnM": {
+    "alt": "Low-angle view of an ornate white townhouse facade with a carved arched balcony, stone reliefs, and tangled overhead power lines under a clear blue sky.",
+    "categories": [
+      "architecture",
+      "city"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "historic eclectic townhouse facade, possibly Colonia Roma or Condesa",
+    "season": "any",
+    "source_key": "unsplash-7CYo_0NNvnM",
+    "stage": "claude"
+  },
   "unsplash-7FSCdunB0oA": {
     "alt": "A woven basket of green leafy vegetables, each bundle wrapped in clear plastic, sits on a dark market stall beside plastic containers.",
     "categories": [
@@ -8081,6 +8627,24 @@
     "source_key": "unsplash-AT5vuPoi8vc",
     "stage": "claude"
   },
+  "unsplash-AU0qyjIWmFA": {
+    "alt": "An empty, blue-lit airport terminal with a striped floor leading toward gates D37 and D38, with the D36 sign visible on the left.",
+    "categories": [
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "empty airport terminal gate area with gate signs D36 and D37-D38",
+    "season": "any",
+    "source_key": "unsplash-AU0qyjIWmFA",
+    "stage": "claude"
+  },
   "unsplash-Ah_RahZlpoc": {
     "alt": "A green metal Lotería Nacional kiosk stands on a city sidewalk beside a planted red planter, with a white car, a man at its open door, and modern glass buildings behind the trees.",
     "categories": [
@@ -8516,6 +9080,22 @@
     "source_key": "unsplash-Dqirtk0whlM",
     "stage": "claude"
   },
+  "unsplash-EFfH1T4ALDc": {
+    "alt": "An empty, polished airport corridor with a hanging sign showing coffee, restroom, and baggage claim pictograms, a glass railing, and a blurred counter area in the distance.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "airport terminal corridor",
+    "season": "any",
+    "source_key": "unsplash-EFfH1T4ALDc",
+    "stage": "claude"
+  },
   "unsplash-EKdReqYrQPk": {
     "alt": "A busy sunlit street in Mexico City's historic center, with a red Metrobús heading toward Hidalgo, a ciclotaxi, a police car, and pedestrians beneath colorful colonial and modern buildings.",
     "categories": [
@@ -8732,6 +9312,26 @@
     "source_key": "unsplash-FnJBFiN5588",
     "stage": "claude"
   },
+  "unsplash-Fu8lex2wLzs": {
+    "alt": "A purple dusk sky frames silhouetted palm trees above a quiet street with car headlights glowing on the pavement.",
+    "categories": [
+      "city",
+      "nature",
+      "sunset"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "tree-lined street with palm trees at dusk",
+    "season": "any",
+    "source_key": "unsplash-Fu8lex2wLzs",
+    "stage": "claude"
+  },
   "unsplash-GCwrj5073FA": {
     "alt": "Overhead view of two people working at a round café table with a laptop, smartphones, coffee cups, and printed charts.",
     "categories": [
@@ -8850,6 +9450,27 @@
     "source_key": "unsplash-H9hF4Goq24o",
     "stage": "claude"
   },
+  "unsplash-HWMNxafJs5k": {
+    "alt": "Office workers in shirts sit under blue, red, and pink umbrellas at a sunny outdoor café terrace in front of a modern glass building.",
+    "categories": [
+      "people",
+      "cafe",
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.55,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor café plaza with colorful umbrellas beside a modern glass office building",
+    "season": "summer",
+    "source_key": "unsplash-HWMNxafJs5k",
+    "stage": "claude"
+  },
   "unsplash-Hx-4TbpsoIw": {
     "alt": "A top-down view of a wooden desk with a blank lined spiral notebook, a pen, an iPad, a laptop, AirPods with their case, and a small potted succulent.",
     "categories": [
@@ -8948,6 +9569,24 @@
     "place": "narrow old-town street with balconied buildings, a bocadillos café, and a green pharmacy cross",
     "season": "winter",
     "source_key": "unsplash-IgbGDAiGp6I",
+    "stage": "claude"
+  },
+  "unsplash-Ikf439frOLg": {
+    "alt": "An empty, polished airport terminal concourse with German-language signs for a travel agency, wayfinding arrows to restrooms and 'Reisewelt Travelworld', and a curved orange-trimmed travel desk on the left.",
+    "categories": [
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "airport terminal travel agency area (signs read 'Reisebüro im Flughafen' and 'Reisewelt Travelworld')",
+    "season": "any",
+    "source_key": "unsplash-Ikf439frOLg",
     "stage": "claude"
   },
   "unsplash-IrQZkyhdOow": {
@@ -9387,6 +10026,28 @@
     "source_key": "unsplash-MELoPfq2yAs",
     "stage": "claude"
   },
+  "unsplash-MjsDVATib4E": {
+    "alt": "A crowded pedestrian street lined with historic stone buildings, red awnings and umbrellas, with a Mexican flag and a clock tower visible in the distance under an overcast sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Madero Street (Calle Madero) pedestrian street, toward the historic clock tower",
+    "season": "winter",
+    "source_key": "unsplash-MjsDVATib4E",
+    "stage": "claude"
+  },
   "unsplash-MtHiQ8NCIoM": {
     "alt": "Two women talk and smile across a dark desk in a modern office, with a laptop and a black mug with partial lettering in the foreground.",
     "categories": [
@@ -9645,6 +10306,25 @@
     "place": "volcanic peak rising behind a town at dusk",
     "season": "any",
     "source_key": "unsplash-OM6JtCungUs",
+    "stage": "claude"
+  },
+  "unsplash-Ob2fRLA_cuM": {
+    "alt": "A person seen from behind in a black sweater raises a hand at an indoor gathering, with blurred greenery, colored lights, and other people in the background.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-Ob2fRLA_cuM",
     "stage": "claude"
   },
   "unsplash-ObTfaF2hngw": {
@@ -10180,6 +10860,25 @@
     "source_key": "unsplash-T74mVg__F_k",
     "stage": "claude"
   },
+  "unsplash-TJYqbIAYs-E": {
+    "alt": "A night view of a dense city with illuminated glass office towers behind low-rise apartment blocks, rooftop water tanks, and tree-lined streets in the foreground.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-TJYqbIAYs-E",
+    "stage": "claude"
+  },
   "unsplash-TjlvyeZNN5M": {
     "alt": "Aerial view of Madrid's Gran Vía with the curved Edificio Capitol, its Schweppes and Vodafone signs, and busy traffic and pedestrians on the boulevard below.",
     "categories": [
@@ -10398,6 +11097,26 @@
     "source_key": "unsplash-V4_wB6EywfE",
     "stage": "claude"
   },
+  "unsplash-V6FxcZQUelo": {
+    "alt": "Three men talk on a sunny outdoor café terrace with a glass railing, a closed parasol, clipped hedges, stone pines and a palm tree under a blue sky.",
+    "categories": [
+      "people",
+      "cafe",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor café terrace with a glass railing, clipped hedges, stone pines and a palm tree",
+    "season": "spring",
+    "source_key": "unsplash-V6FxcZQUelo",
+    "stage": "claude"
+  },
   "unsplash-VOLl-MR6xiQ": {
     "alt": "Three men talk around a dark conference table in a modern office with floor-to-ceiling windows, a laptop, a calculator, and loose papers on the table.",
     "categories": [
@@ -10534,6 +11253,44 @@
     "place": "narrow pedestrian street with stone buildings, wrought-iron balconies, string lights and ivy",
     "season": "spring",
     "source_key": "unsplash-VqB9DcTXm0Q",
+    "stage": "claude"
+  },
+  "unsplash-VqFJKn-Zzxo": {
+    "alt": "People walk across a plaza in front of the Soumaya Museum's curving, hexagonal metal facade, with a glass office tower behind it under a blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.9,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Soumaya Museum, Plaza Carso",
+    "season": "any",
+    "source_key": "unsplash-VqFJKn-Zzxo",
+    "stage": "claude"
+  },
+  "unsplash-VyyOC3xWlKY": {
+    "alt": "Empty airport gate waiting area with rows of seats facing a window onto the tarmac, where a white Delta pickup truck and an aircraft wing are visible under an overcast sky.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "airport gate waiting area overlooking the tarmac",
+    "season": "any",
+    "source_key": "unsplash-VyyOC3xWlKY",
     "stage": "claude"
   },
   "unsplash-W0pMGlPogow": {
@@ -10809,6 +11566,28 @@
     "source_key": "unsplash-Y5bvRlcCx8k",
     "stage": "claude"
   },
+  "unsplash-Y76XDPdDjTA": {
+    "alt": "A line of people waits outside Taquería El Torito, a street taco stand in a stone building under a Mexican flag and Spanish-language signage.",
+    "categories": [
+      "people",
+      "food",
+      "culture",
+      "city",
+      "architecture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.75,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Taquería El Torito street taqueria",
+    "season": "any",
+    "source_key": "unsplash-Y76XDPdDjTA",
+    "stage": "claude"
+  },
   "unsplash-YWT1_3yWC9c": {
     "alt": "Three people gather around a wooden table in an office meeting room, looking at a wall-mounted screen that shows a Portuguese-language point-of-sale software website.",
     "categories": [
@@ -10904,6 +11683,26 @@
     "place": "Edificio Metrópolis on Gran Vía",
     "season": "any",
     "source_key": "unsplash-YuH5zftcocA",
+    "stage": "claude"
+  },
+  "unsplash-Z22qMTTCYHs": {
+    "alt": "Evening view over a dense, low-rise cityscape of flat rooftops with water tanks, rising toward the tall spired Torre Latinoamericana under a hazy sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Torre Latinoamericana skyline view from rooftop",
+    "season": "any",
+    "source_key": "unsplash-Z22qMTTCYHs",
     "stage": "claude"
   },
   "unsplash-Z44qEGdwaIo": {
@@ -11145,6 +11944,26 @@
     "source_key": "unsplash-_2RUt_zsdsY",
     "stage": "claude"
   },
+  "unsplash-_7Xmz589Kh8": {
+    "alt": "A person in a pirate costume with a tricorn hat, dreadlocks, and a bottle walks through a busy, brightly lit street during what looks like a costume event.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-_7Xmz589Kh8",
+    "stage": "claude"
+  },
   "unsplash-_ZojfXxQ0vw": {
     "alt": "A group of coworkers meets around a white conference table in a bright office with a brick wall and arched window, while a man in a cap points to a framed map on the wall and a woman with a tablet listens.",
     "categories": [
@@ -11357,6 +12176,26 @@
     "place": "unknown",
     "season": "winter",
     "source_key": "unsplash-aoPTKjGo6u8",
+    "stage": "claude"
+  },
+  "unsplash-bA-KlAX-1nw": {
+    "alt": "A hazy summer view of a dense urban area with red-roofed apartment blocks, an elevated viaduct, a tall tower, and layered mountains under a blue sky with clouds.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "Monterrey",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Elevated view over the Monterrey metro area with the Sierra Madre mountains, an elevated rail viaduct, and a high-rise tower",
+    "season": "summer",
+    "source_key": "unsplash-bA-KlAX-1nw",
     "stage": "claude"
   },
   "unsplash-bBoJ2hDWCOY": {
@@ -12008,6 +12847,27 @@
     "source_key": "unsplash-g6ODyQLriDw",
     "stage": "claude"
   },
+  "unsplash-gEtD-fXUeb4": {
+    "alt": "Two pedestrians walk past an ornate early-20th-century building with a carved stone facade, green wrought-iron window grilles, and a large carved wooden door numbered 15.",
+    "categories": [
+      "city",
+      "architecture",
+      "people",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Historic center facade with carved stone, wrought-iron grilles, and a wooden double door numbered 15 (exact street unknown)",
+    "season": "any",
+    "source_key": "unsplash-gEtD-fXUeb4",
+    "stage": "claude"
+  },
   "unsplash-gFRe3IYSfRo": {
     "alt": "A dense crowd fills a historic colonial-style street in Mexico City's Centro, with the Torre Latinoamericana rising in the hazy distance under a late-afternoon sky.",
     "categories": [
@@ -12248,6 +13108,24 @@
     "source_key": "unsplash-jItz173ivmY",
     "stage": "claude"
   },
+  "unsplash-jXC5lki9ulQ": {
+    "alt": "A dim, tree-lined residential street with cars parked along the curb, a pedestrian sign on a pole, and a faint figure on the sidewalk in the distance.",
+    "categories": [
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "tree-lined residential street with parked cars and sidewalk planters",
+    "season": "any",
+    "source_key": "unsplash-jXC5lki9ulQ",
+    "stage": "claude"
+  },
   "unsplash-k5Rltk9X1-U": {
     "alt": "Two people in casual clothing look together at a silver Apple laptop in a plain indoor room with grey walls and a ceiling light.",
     "categories": [
@@ -12405,6 +13283,24 @@
     "source_key": "unsplash-lLtNLh7EkbE",
     "stage": "claude"
   },
+  "unsplash-lOe0QvadnI0": {
+    "alt": "Rows of tan upholstered chairs with black frames fill a large, empty event hall under purple-tinted lighting.",
+    "categories": [
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "conference or event hall with rows of upholstered seating",
+    "season": "any",
+    "source_key": "unsplash-lOe0QvadnI0",
+    "stage": "claude"
+  },
   "unsplash-lPAZ2mSA7zI": {
     "alt": "A black fountain pen with a gold nib rests on lined paper, ready to write.",
     "categories": [
@@ -12464,6 +13360,25 @@
     "place": "classroom",
     "season": "any",
     "source_key": "unsplash-lYpzjpGuy6o",
+    "stage": "claude"
+  },
+  "unsplash-m8TQz6FRrUk": {
+    "alt": "A man points out through a large airport terminal window at a white aircraft while a young girl watches beside the plane's nose, with a control tower in the background.",
+    "categories": [
+      "people",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "airport terminal observation area with a view of an aircraft and control tower",
+    "season": "any",
+    "source_key": "unsplash-m8TQz6FRrUk",
     "stage": "claude"
   },
   "unsplash-mTIer0UVf2k": {
@@ -12720,6 +13635,26 @@
     "source_key": "unsplash-nXKEBi2KRgQ",
     "stage": "claude"
   },
+  "unsplash-ndnMpU22VkM": {
+    "alt": "A man with glasses and a green plaid shirt and lanyard stands at an indoor industrial trade event beside a Hasel banner about explosion-proof automation equipment, with other attendees around him.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor industrial trade event with a Hasel exhibition banner",
+    "season": "any",
+    "source_key": "unsplash-ndnMpU22VkM",
+    "stage": "claude"
+  },
   "unsplash-nnXiJWBklMY": {
     "alt": "A sunny, rustic outdoor café with bright yellow walls, cacti, animal skulls, and Spanish menu signs advertising empanadas de carne and burritos de machaca.",
     "categories": [
@@ -12885,6 +13820,26 @@
     "source_key": "unsplash-oant2H2ywEo",
     "stage": "claude"
   },
+  "unsplash-oasaMXoC2dQ": {
+    "alt": "The facade of the Centro de Convenções Natal/RN convention center, with a glass curtain wall, a concrete support column, and overhead power lines under an overcast sky.",
+    "categories": [
+      "architecture",
+      "city",
+      "events"
+    ],
+    "city": "Natal",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Centro de Convenções de Natal (Centro de Convenções Natal/RN)",
+    "season": "any",
+    "source_key": "unsplash-oasaMXoC2dQ",
+    "stage": "claude"
+  },
   "unsplash-oiVSKGrb2ig": {
     "alt": "Floor-to-ceiling dark wooden bookshelves hold rare books and travel titles under signs reading 'Rare books' and 'Travel', with a patterned carpet in the foreground.",
     "categories": [
@@ -12901,6 +13856,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-oiVSKGrb2ig",
+    "stage": "claude"
+  },
+  "unsplash-p3TGpk3rblg": {
+    "alt": "A bright yellow Sambal food truck serving Asian-inspired dishes sits in sunlight in front of a red-and-white striped building with trees behind it.",
+    "categories": [
+      "food",
+      "city"
+    ],
+    "city": "Washington, DC (inferred from @SambalDC handle on truck)",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Sambal food truck parked in front of a red-and-white striped building",
+    "season": "summer",
+    "source_key": "unsplash-p3TGpk3rblg",
     "stage": "claude"
   },
   "unsplash-pIhopWfdrKI": {
@@ -12957,6 +13931,28 @@
     "place": "office workspace with hanging paper airplane decorations",
     "season": "any",
     "source_key": "unsplash-psXNymQI7Pk",
+    "stage": "claude"
+  },
+  "unsplash-q14SBTgdMz4": {
+    "alt": "A waitress in a white shirt and dark apron walks past the green-fronted Ali's Deli Cafe, with potted shrubs on the pavement and a blue 'End of bus lane' sign under a sunlit plane tree.",
+    "categories": [
+      "cafe",
+      "city",
+      "people",
+      "architecture",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Ali's Deli Cafe",
+    "season": "summer",
+    "source_key": "unsplash-q14SBTgdMz4",
     "stage": "claude"
   },
   "unsplash-qClXY2o7Tl8": {
@@ -13017,6 +14013,27 @@
     "place": "indoor cafe table with coffee and magazines",
     "season": "any",
     "source_key": "unsplash-qJs4Gp2RRAI",
+    "stage": "claude"
+  },
+  "unsplash-qSBPyN9BBsk": {
+    "alt": "A pink and dark-blue historic building with an ornate iron balcony, a 'REGIMIENTO' sign, and a Mexican flag under a clear blue sky.",
+    "categories": [
+      "architecture",
+      "city",
+      "culture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.75,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "historic building with 'REGIMIENTO' sign and Mexican flag",
+    "season": "any",
+    "source_key": "unsplash-qSBPyN9BBsk",
     "stage": "claude"
   },
   "unsplash-qV0uZSffBb4": {
@@ -13961,6 +14978,24 @@
     "source_key": "unsplash-waNAJOI7Jz8",
     "stage": "claude"
   },
+  "unsplash-waxmdwlA_mc": {
+    "alt": "A buffet counter under chrome heat lamps holds baked potatoes, shredded yellow cheese, and covered pans, with green plants in the foreground and a grid-framed window showing a blurred city outside.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "hotel or restaurant buffet with heat lamps",
+    "season": "any",
+    "source_key": "unsplash-waxmdwlA_mc",
+    "stage": "claude"
+  },
   "unsplash-wcMysLw5ROM": {
     "alt": "A hand writes with a fountain pen in a lined notebook with a red edge on a dimly lit desk, with a pen lying across the page and a blurred keyboard in the foreground.",
     "categories": [
@@ -14040,6 +15075,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-x7ZD34QEQyM",
+    "stage": "claude"
+  },
+  "unsplash-xPEnDaek7AA": {
+    "alt": "A silhouetted traveler pulls a rolling suitcase across a glossy terminal floor toward bright sunlight streaming through large glass windows beneath a grid ceiling.",
+    "categories": [
+      "people",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "airport terminal interior",
+    "season": "any",
+    "source_key": "unsplash-xPEnDaek7AA",
     "stage": "claude"
   },
   "unsplash-xmeRBPunJR8": {
@@ -14376,6 +15430,26 @@
     "source_key": "unsplash-zeZMi6Y4fZY",
     "stage": "claude"
   },
+  "unsplash-zoF6feStY7s": {
+    "alt": "A black-and-white street-side cafe with large umbrellas, metal chairs and tables, and a brick storefront with a chalkboard and a partly visible 'Little' sign.",
+    "categories": [
+      "cafe",
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor cafe with umbrellas and metal chairs, in front of a brick building with a corrugated awning",
+    "season": "summer",
+    "source_key": "unsplash-zoF6feStY7s",
+    "stage": "claude"
+  },
   "unsplash-zte_MS0BT04": {
     "alt": "A smiling woman with a sleek low bun, wearing a white short-sleeved button-up shirt and a black skirt, sits on a stool against a plain white studio backdrop.",
     "categories": [
@@ -14549,6 +15623,25 @@
     "place": "Almudena Cathedral and the Royal Palace area",
     "season": "summer",
     "source_key": "wikimedia-110684050",
+    "stage": "claude"
+  },
+  "wikimedia-111211621": {
+    "alt": "A modern glass-fronted civic building with a slanted wood-and-metal roof overhang, set across an empty concrete plaza with a light pole and trash bin.",
+    "categories": [
+      "architecture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "wikimedia-111211621",
     "stage": "claude"
   },
   "wikimedia-111777169": {
@@ -14965,6 +16058,24 @@
     "source_key": "wikimedia-112963110",
     "stage": "claude"
   },
+  "wikimedia-113893567": {
+    "alt": "A vintage beige printed card advertising the Rhodes Quaker Lunch at the Arcade Annex, promising the best food and nothing over ten cents.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.95,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "Rhodes Quaker Lunch, Arcade Annex (vintage printed advertisement card)",
+    "season": "any",
+    "source_key": "wikimedia-113893567",
+    "stage": "claude"
+  },
   "wikimedia-114596402": {
     "alt": "A bronze Pegasus statue stands on a stone pedestal in front of the tall glass-and-steel Torre Latinoamericana in Mexico City under an overcast sky.",
     "categories": [
@@ -15125,6 +16236,25 @@
     "source_key": "wikimedia-118485829",
     "stage": "claude"
   },
+  "wikimedia-119772702": {
+    "alt": "A green-capped brick windmill with white sails stands beside a red-brick house, with a 'VENTI-AMICA' sign and a parked blue van under a partly cloudy sky.",
+    "categories": [
+      "architecture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.75,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Venti Amica windmill, northern Germany (inferred from the sign and architecture)",
+    "season": "any",
+    "source_key": "wikimedia-119772702",
+    "stage": "claude"
+  },
   "wikimedia-120029450": {
     "alt": "A person wearing a plastic head covering, a surgical mask, and glasses works behind an orange tub of marinated meat and onions in plastic bags at an outdoor food stall.",
     "categories": [
@@ -15204,6 +16334,26 @@
     "place": "street food stall (guisados and taquería-style vendor) with handwritten menu",
     "season": "any",
     "source_key": "wikimedia-120030041",
+    "stage": "claude"
+  },
+  "wikimedia-120090615": {
+    "alt": "A group of smiling people posing indoors in front of Celtic Knot Conference 2022 and Yoruba Wikimedians User Group banners.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor event space with Celtic Knot Conference 2022 and Yoruba Wikimedians User Group banners",
+    "season": "any",
+    "source_key": "wikimedia-120090615",
     "stage": "claude"
   },
   "wikimedia-120210456": {
@@ -15305,6 +16455,44 @@
     "source_key": "wikimedia-123492589",
     "stage": "claude"
   },
+  "wikimedia-125845052": {
+    "alt": "Three men pose smiling in an airport gate waiting area, one eating a snack and another making a peace sign, with other travelers and aircraft visible through the windows behind them.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "airport gate waiting area",
+    "season": "any",
+    "source_key": "wikimedia-125845052",
+    "stage": "claude"
+  },
+  "wikimedia-12663293": {
+    "alt": "A white vintage two-seat sports car with a numbered rally badge (No. 52) drives past parked cars in an outdoor lot under an overcast sky.",
+    "categories": [
+      "events",
+      "people",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "parking lot with a vintage car rally entry",
+    "season": "summer",
+    "source_key": "wikimedia-12663293",
+    "stage": "claude"
+  },
   "wikimedia-126867621": {
     "alt": "A smiling man with gray hair and a gray beard, wearing glasses, a white coat, a red patterned tie, and a stethoscope, posed against a plain beige backdrop.",
     "categories": [
@@ -15322,6 +16510,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-126867621",
+    "stage": "claude"
+  },
+  "wikimedia-127347026": {
+    "alt": "Pedestrians walk along a busy cobblestone street in Mexico City's historic center, past a pink-and-white CDMX taxi, a black bus, and whitewashed colonial buildings with iron balconies.",
+    "categories": [
+      "people",
+      "city",
+      "architecture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.9,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Historic center street with cobblestones and colonial-style buildings",
+    "season": "any",
+    "source_key": "wikimedia-127347026",
     "stage": "claude"
   },
   "wikimedia-127367605": {
@@ -15764,6 +16972,26 @@
     "place": "Plaza Mayor",
     "season": "any",
     "source_key": "wikimedia-136809992",
+    "stage": "claude"
+  },
+  "wikimedia-137722399": {
+    "alt": "A residential street in bloom, with tall jacaranda trees covered in purple flowers, parked cars, a white house with wrought-iron railings, and a modern building on the right.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "residential street lined with blooming jacaranda trees, likely Colonia Condesa or Roma",
+    "season": "spring",
+    "source_key": "wikimedia-137722399",
     "stage": "claude"
   },
   "wikimedia-141417932": {
@@ -16619,6 +17847,46 @@
     "source_key": "wikimedia-155153900",
     "stage": "claude"
   },
+  "wikimedia-155777837": {
+    "alt": "Six men in suits, some wearing name badges, gather around a large terrain model on a table in a room with tall windows, black-and-white photo.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room with a terrain model table",
+    "season": "any",
+    "source_key": "wikimedia-155777837",
+    "stage": "claude"
+  },
+  "wikimedia-155777845": {
+    "alt": "Six men in suits with name badges gather around a large relief model of hilly terrain in a room with tall windows, one of them pointing at the model.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-155777845",
+    "stage": "claude"
+  },
   "wikimedia-156815875": {
     "alt": "Two business professionals in dark suits talk across a glass conference table in an indoor office, with a document and pen on the table and a framed painting on the wall.",
     "categories": [
@@ -16715,6 +17983,24 @@
     "source_key": "wikimedia-157181254",
     "stage": "claude"
   },
+  "wikimedia-15744649": {
+    "alt": "A bright red Amica Automatic microcar with its 'amica automatic' badge is parked on a brick-paved street in front of a red brick wall and a green door.",
+    "categories": [
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "street parking area with red brick wall, green door, and paved brick ground",
+    "season": "any",
+    "source_key": "wikimedia-15744649",
+    "stage": "claude"
+  },
   "wikimedia-157954885": {
     "alt": "A food truck selling tacos, burritos, and nachos sits under a lavender canopy beside a white stucco building with a green metal roof, with a silver pickup parked nearby and Spanish moss trees behind.",
     "categories": [
@@ -16732,6 +18018,26 @@
     "place": "roadside food truck taco stand under a canopy, with a white stucco building and green metal roof",
     "season": "any",
     "source_key": "wikimedia-157954885",
+    "stage": "claude"
+  },
+  "wikimedia-162974030": {
+    "alt": "A tree-lined Mexico City street with overhead power lines, parked cars, a pink taxi, a green colonial-style building, and a woman walking a dog past a shop with a purple awning.",
+    "categories": [
+      "city",
+      "architecture",
+      "people"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "residential-commercial street with a pink taxi, green colonial-style building, and Spanish signage",
+    "season": "any",
+    "source_key": "wikimedia-162974030",
     "stage": "claude"
   },
   "wikimedia-163459796": {
@@ -18319,6 +19625,22 @@
     "source_key": "wikimedia-199589433",
     "stage": "claude"
   },
+  "wikimedia-19989842": {
+    "alt": "Red United Airlines carpet and stanchions with a sign for Global Services, United First, 1K and United Business in an airport check-in area.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "United Airlines premium check-in area at an airport",
+    "season": "any",
+    "source_key": "wikimedia-19989842",
+    "stage": "claude"
+  },
   "wikimedia-200124880": {
     "alt": "A woman in a pinstripe suit types on a silver laptop at a wooden table while holding a smartphone, with eyeglasses hanging around her neck.",
     "categories": [
@@ -18392,6 +19714,24 @@
     "place": "unknown",
     "season": "summer",
     "source_key": "wikimedia-200755949",
+    "stage": "claude"
+  },
+  "wikimedia-200755950": {
+    "alt": "A pale blue butterfly with black-spotted wings rests on a pink red clover blossom against a soft green and brown blurred background.",
+    "categories": [
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "wikimedia-200755950",
     "stage": "claude"
   },
   "wikimedia-200755951": {
@@ -19011,6 +20351,38 @@
     "place": "Bar Willy, a tapas bar with a Cruzcampo beer sign, on a brick building with a dog in an upstairs window",
     "season": "any",
     "source_key": "wikimedia-27824669",
+    "stage": "claude"
+  },
+  "wikimedia-28474421": {
+    "alt": "An empty leather business-class airplane seat with a light-grey headrest cover and a small airline logo, next to a window and a fold-out tray table.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "airplane cabin, empty business-class leather seat",
+    "season": "any",
+    "source_key": "wikimedia-28474421",
+    "stage": "claude"
+  },
+  "wikimedia-28474422": {
+    "alt": "Empty black leather airline seats with grey headrest covers and armrest controls inside an aircraft cabin.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "airplane cabin with leather premium seats",
+    "season": "any",
+    "source_key": "wikimedia-28474422",
     "stage": "claude"
   },
   "wikimedia-28474430": {
@@ -20016,6 +21388,26 @@
     "source_key": "wikimedia-50396423",
     "stage": "claude"
   },
+  "wikimedia-50685618": {
+    "alt": "Three smiling people sit near Lenovo computer monitors displaying a Windows 7 desktop in an indoor lab or classroom with sunlight coming through the blinds.",
+    "categories": [
+      "people",
+      "study",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor computer lab or training room",
+    "season": "any",
+    "source_key": "wikimedia-50685618",
+    "stage": "claude"
+  },
   "wikimedia-51750335": {
     "alt": "The Palace of Fine Arts in San Francisco, with its domed rotunda and colonnades reflected in the still lagoon, with two ducks swimming in the foreground.",
     "categories": [
@@ -20093,6 +21485,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-56000938",
+    "stage": "claude"
+  },
+  "wikimedia-57230081": {
+    "alt": "A wide view over the green tree canopy of Chapultepec Park toward a modern skyline of glass towers under a clear blue sky, with the cable-suspended roof of a museum in the foreground.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Bosque de Chapultepec with the Reforma skyline and the Museo Nacional de Antropología roof",
+    "season": "any",
+    "source_key": "wikimedia-57230081",
     "stage": "claude"
   },
   "wikimedia-57309901": {
@@ -20208,6 +21621,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-61026137",
+    "stage": "claude"
+  },
+  "wikimedia-61206111": {
+    "alt": "Overcast rooftop view over Mexico City's historic center, with a tall spired tower, ornate colonial-style buildings, tiled facades, and Mexican flags.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "rooftop view over the Centro Histórico, with the Torre Latinoamericana and Mexican flags visible",
+    "season": "any",
+    "source_key": "wikimedia-61206111",
     "stage": "claude"
   },
   "wikimedia-61273562": {
@@ -20966,6 +22399,48 @@
     "source_key": "wikimedia-75082631",
     "stage": "claude"
   },
+  "wikimedia-75124241": {
+    "alt": "Aerial view of a dense Mexico City-style neighborhood with brick and concrete buildings, colorful murals, large event banners such as 'Dread Mar I' and 'José Madero', and street stalls under blue tarps.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "events",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "urban neighborhood with street murals and event banners (specific location unknown)",
+    "season": "any",
+    "source_key": "wikimedia-75124241",
+    "stage": "claude"
+  },
+  "wikimedia-75124245": {
+    "alt": "A hazy urban skyline of Mexico City seen above green trees, with several high-rise towers and a billboard on a mid-rise building under a pale sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "skyline view over trees and low-rise buildings, likely Mexico City",
+    "season": "spring",
+    "source_key": "wikimedia-75124245",
+    "stage": "claude"
+  },
   "wikimedia-75202367": {
     "alt": "A bright coworking space reception with a yellow scalloped desk, a WeWork check-in screen, a glowing pink 'VAN.' neon sign, and a city view through the windows, decorated with holiday garland.",
     "categories": [
@@ -21300,6 +22775,66 @@
     "source_key": "wikimedia-82649599",
     "stage": "claude"
   },
+  "wikimedia-82832252": {
+    "alt": "Five panelists sit on stage at a business conference titled 'Leading by Example,' with a moderator speaking into a microphone in front of a large screen listing the speakers and a World Travel & Tourism Council banner.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-82832252",
+    "stage": "claude"
+  },
+  "wikimedia-82832256": {
+    "alt": "Four people sit on a panel at a World Travel & Tourism Council event, and one speaker holds a microphone while speaking.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor conference panel stage with a World Travel & Tourism Council backdrop",
+    "season": "any",
+    "source_key": "wikimedia-82832256",
+    "stage": "claude"
+  },
+  "wikimedia-82832278": {
+    "alt": "Five panelists sit on a stage under a 'Leading by Example | Business' screen at a World Travel & Tourism Council event, with an audience in the foreground.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor conference stage with World Travel & Tourism Council branding",
+    "season": "any",
+    "source_key": "wikimedia-82832278",
+    "stage": "claude"
+  },
   "wikimedia-83713251": {
     "alt": "A line-drawing cartoon of a man in a suit on a video call with a woman on a monitor at a desk, with a sign reading 'Hardworking LOYAL Intelligent Team Player HIRE ME!' on the wall.",
     "categories": [
@@ -21455,6 +22990,22 @@
     "place": "Paseo de la Reforma",
     "season": "any",
     "source_key": "wikimedia-87411355",
+    "stage": "claude"
+  },
+  "wikimedia-87648053": {
+    "alt": "A red rounded-rectangle logo with the white word 'Amica' in bold sans-serif and 'for living' in white handwritten script below it.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.98,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": true,
+    "is_photograph": false,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-87648053",
     "stage": "claude"
   },
   "wikimedia-87994893": {
