@@ -1,0 +1,72 @@
+{
+  "alt_text": "Overhead view of a latte with heart-shaped foam art on a wooden table, surrounded by scattered roasted coffee beans and a lined notebook. in Paseo de la Reforma, Mexico City. Text on the image: Five minutes of English writing a day",
+  "attempts": 0,
+  "caption": "Writing in English gets easier when it stops being an event and becomes a habit. Five minutes is enough. Choose the same time and place each day, so you never have to negotiate with yourself. Decide on one prompt before you sit down, set a timer, and write until it rings. The most important rule is not to edit while you write. Drafting and correcting are different jobs, and doing both at once makes you hesitate. Fix nothing until the timer ends, or leave it for another day. Finally, keep a streak, not a standard. Some pages will be clumsy, and that is part of the process. What you are building is the reflex of putting your thoughts into English, which is what you rely on when an important email or report is due.\n\n#writingcommunity #creativewriting #amwriting #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-17-1-five-minutes-of-english/cover.jpg",
+  "created": "2026-12-15T09:03:07.327436+00:00",
+  "date": "2026-12-17",
+  "headline": "Five minutes of English writing a day",
+  "id": "2026-12-17-1-five-minutes-of-english",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Paseo de la Reforma, Mexico City",
+  "media": [
+    "posts/2026-12-17-1-five-minutes-of-english/reel.mp4",
+    "posts/2026-12-17-1-five-minutes-of-english/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-2541953",
+  "photo_credit": "Engin_Akyurt / Pixabay",
+  "pillar": "writing",
+  "place": "reforma_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-17T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "A small, steady habit for professionals who write in English at work.",
+      "headline": "Five minutes of English writing a day",
+      "role": "cover"
+    },
+    {
+      "body": "Link writing to something you already do: after your first coffee, at your desk, before the morning call.",
+      "headline": "Same time, same place",
+      "role": "body"
+    },
+    {
+      "body": "Pick the prompt the night before. Set a timer for five minutes. When it rings, stop, even mid-sentence.",
+      "headline": "One prompt, five minutes",
+      "role": "body"
+    },
+    {
+      "body": "Leave the typos. Don't delete. Draft first, judge later; fluency grows when you let each sentence reach its end.",
+      "headline": "Do not edit while you write",
+      "role": "body"
+    },
+    {
+      "body": "Count the days you showed up, not how polished the page was. A messy Tuesday still keeps the chain going.",
+      "headline": "Keep a streak, not a standard",
+      "role": "body"
+    },
+    {
+      "body": "Describe your commute across Mexico City. Explain your job to a ten-year-old. Summarise yesterday's best idea.",
+      "headline": "Three prompts for your week",
+      "role": "body"
+    },
+    {
+      "body": "Try: 'Today I want to…', 'The main issue is…', 'What surprised me was…'. One phrase can unlock a paragraph.",
+      "headline": "Starter phrases when you're stuck",
+      "role": "body"
+    },
+    {
+      "body": "Business English teaching and writing support for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Small pages add up",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "wr_habit",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

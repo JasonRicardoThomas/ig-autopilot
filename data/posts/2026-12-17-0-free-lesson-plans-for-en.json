@@ -1,0 +1,77 @@
+{
+  "alt_text": "A tall stack of antique leather-bound books and several larger volumes lying on a table, shown against a streaked multicolored background. in Barrio de Salamanca, Madrid. Text on the image: Free lesson plans for English teachers",
+  "attempts": 0,
+  "caption": "Good lessons start with good material, and good material takes time to find. That is why we build free lesson plans around real news and video, ready for you to teach. Each plan includes a student worksheet, slides and a teacher plan, and they cover levels from A2 to C1. One habit that makes a video lesson work better: before the first viewing, ask students only one simple gist question. Once they have the main idea, the second viewing can focus on detail, and they will be listening with a purpose rather than hoping to catch every word. New plans appear on the blog every week, for teachers in Madrid and wherever else you are teaching.\n\n#englishteacher #tefl #eslteacher #madrid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-17-0-free-lesson-plans-for-en/cover.jpg",
+  "created": "2026-12-15T09:02:02.719355+00:00",
+  "date": "2026-12-17",
+  "headline": "Free lesson plans for English teachers",
+  "id": "2026-12-17-0-free-lesson-plans-for-en",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Barrio de Salamanca, Madrid",
+  "media": [
+    "posts/2026-12-17-0-free-lesson-plans-for-en/reel.mp4",
+    "posts/2026-12-17-0-free-lesson-plans-for-en/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-3346785",
+  "photo_credit": "anaterate / Pixabay",
+  "pillar": "resources",
+  "place": "salamanca_madrid",
+  "region": "madrid",
+  "scheduled_for": "2026-12-17T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Real news and video, ready to teach. Levels A2 to C1.",
+      "headline": "Free lesson plans for English teachers",
+      "role": "cover"
+    },
+    {
+      "body": "Every plan is built around a current story or clip, so students work with English as it is actually used.",
+      "headline": "Start with real news and video",
+      "role": "body"
+    },
+    {
+      "body": "A student worksheet, slides for the classroom and a teacher plan. Everything you need sits in one place.",
+      "headline": "Three files in every plan",
+      "role": "body"
+    },
+    {
+      "body": "It takes you through the lesson stage by stage, from warm-up to speaking task, so you can adapt it with confidence.",
+      "headline": "The teacher plan guides you",
+      "role": "body"
+    },
+    {
+      "body": "Students get clear tasks to complete while they read and watch, then use the language themselves in discussion.",
+      "headline": "The worksheet keeps students working",
+      "role": "body"
+    },
+    {
+      "body": "The same real-world approach, adjusted for level: from elementary-plus learners to advanced professionals.",
+      "headline": "Levels A2 to C1",
+      "role": "body"
+    },
+    {
+      "body": "Give one simple question before the first viewing. Save the detailed questions for the second, when students feel more secure.",
+      "headline": "Teaching tip: gist first, detail second",
+      "role": "body"
+    },
+    {
+      "body": "Fresh plans are added to the blog weekly, so preparing your next lesson never starts from a blank page.",
+      "headline": "New plans every week",
+      "role": "body"
+    },
+    {
+      "body": "Free lesson plans for English teachers, with a new one on the blog every week.",
+      "headline": "Your next lesson, ready to teach",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "re_free_plans",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
