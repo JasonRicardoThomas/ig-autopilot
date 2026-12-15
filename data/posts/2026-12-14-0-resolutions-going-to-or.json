@@ -1,6 +1,6 @@
 {
   "alt_text": "Ornate grey stone facade of a historic building in Mexico City, with a carved eagle emblem above the entrance and elaborate bronze street lamps flanking the doorway. in Lomas de Chapultepec, Mexico City. Text on the image: Resolutions: 'going to' or 'will'?",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Every January, the same question comes up in meetings, group chats and coffee breaks: what are your resolutions? The grammar behind your answer matters more than you might think. Use 'going to' for plans you've already decided on: 'I'm going to study 20 minutes a day.'\nUse 'will' for promises and in-the-moment commitments: 'I'll reply faster.'\nUse 'I hope to…' for goals that depend partly on things outside your control. The most useful habit of all is to make the goal specific and small. 'I'll improve my English' sounds nice but is hard to measure. 'I'm going to read one article every morning' is clear, believable and easy to say out loud, whether you're talking to a colleague in Mexico City or a friend abroad.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Armineaghayan\" title=\"User:Armineaghay / Wikimedia Commons (CC BY-SA 4.0)\n\n#learnenglish #aprenderingles #englishvocabulary #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "created": "2026-12-13T03:23:41.711997+00:00",
   "date": "2026-12-14",
@@ -17,11 +17,20 @@
     "posts/2026-12-14-0-resolutions-going-to-or/slide_5.jpg",
     "posts/2026-12-14-0-resolutions-going-to-or/slide_6.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_1.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_2.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_3.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_4.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_5.jpg",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-14-0-resolutions-going-to-or/slide_6.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-42094251",
   "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Armineaghayan\" title=\"User:Armineaghay / Wikimedia Commons (CC BY-SA 4.0)",
   "pillar": "trending",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-15T04:07:13.602372+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-14T14:30:00+00:00",
   "slides": [
@@ -56,7 +65,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_resolutions",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
