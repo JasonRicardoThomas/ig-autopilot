@@ -22,7 +22,7 @@ so the queue is ranked by what already works on the site plus clear search inten
 - [x] What's Your IELTS Band? Free 10-question level check — published 7 Dec 2026
 - [x] Marketing English: the top 100 words and phrases (free list) — sector series — scheduled 9 Dec 2026, 09:00 Mexico City: https://livinwithme.net/2026/12/09/marketing-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=8990&action=edit)
 - [x] How to write a professional email in English: 12 templates you can copy — published 11 Dec 2026 (evening, Mexico City): https://livinwithme.net/2026/12/12/professional-email-in-english-templates/ (edit: https://livinwithme.net/wp-admin/post.php?post=9051&action=edit)
-- [ ] Cómo escribir un correo formal en inglés (con ejemplos) — Spanish, link /chat/es
+- [x] Cómo escribir un correo formal en inglés (con ejemplos) — Spanish, link /chat/es — scheduled 16 Dec 2026, 09:00 Mexico City: https://livinwithme.net/2026/12/16/correo-formal-en-ingles/ (edit: https://livinwithme.net/wp-admin/post.php?post=9150&action=edit)
 - [ ] IELTS band 6 vs 7: what actually changes in Writing and Speaking
 - [ ] IT and tech English: the top 100 words and phrases — sector series
 - [ ] English phrases for meetings: open, interrupt, disagree and close politely
