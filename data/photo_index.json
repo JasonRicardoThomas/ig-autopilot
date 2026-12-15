@@ -895,6 +895,27 @@
       "url": "https://pixabay.com/get/gf951e10bcd10880fd0a28ba60cb09c8103f373aa23693d56f3c103d89d4971327c1db667418f48858ff141335c0f849d64579074f714a98f8ca8f7ba3421f850_1280.jpg",
       "verified": true
     },
+    "pixabay-2709123": {
+      "alt": "An ornate cream-stone early 20th-century building with a clock tower, wrought-iron balconies, and columned bays under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "NakNakNak / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-2709123",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Gran Vía area, likely Edificio Carrión or nearby Beaux-Arts building",
+      "season": "any",
+      "url": "https://pixabay.com/get/g2a5a731034bb66c1d2ecae05408c58949e54ddb8c421ecb89f543ace4c840278f5daa3e3382c945b3f7f83df38ec01c41469d6233ef211d8b4e63153fe3afa4e_1280.jpg",
+      "verified": true
+    },
     "pixabay-2725655": {
       "alt": "An overhead view of a cup of espresso with crema beside a blank lined spiral notebook, surrounded by roasted coffee beans on a wooden table.",
       "attribution_required": false,
@@ -1189,6 +1210,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/ga9e67a7a7ab618d0f7c2478c4b6724873b8d8beabfc645d2509134a78a639a57db0349543479314c8216bd11d87c9c2b7cb4bc6cbf9b3bbeda7519c630dc3b3c_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3703247": {
+      "alt": "Low-angle view of the curving, hexagonal metal-tiled facade of the Museo Soumaya against a partly cloudy blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "naturemyhome / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3703247",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Museo Soumaya",
+      "season": "any",
+      "url": "https://pixabay.com/get/g7158ea1d93b8e8cb3c3abae05888805a1cddc2268aaf879c6b7cb2b62721ff31ecf22d7a9603f3aebef4c1ce968515bfb00361d241611504f09cfde5d133c5a4_1280.jpg",
       "verified": true
     },
     "pixabay-3733892": {
@@ -1621,6 +1663,29 @@
       "url": "https://pixabay.com/get/g54b6c32d5e59bc5e12227732afb663bec742a7c1667d2daab797ba963fcf490628c7b7f3efff62cef2be84751a58c82df1f7b1b5eb3fcbcd47671056580616e7_1280.jpg",
       "verified": true
     },
+    "pixabay-469321": {
+      "alt": "Aerial view of the white marble Palacio de Bellas Artes in Mexico City, with its domed copper-green roof and crowds of people walking through the landscaped gardens in front.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture",
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "rodro / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-469321",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Palacio de Bellas Artes",
+      "season": "any",
+      "url": "https://pixabay.com/get/g5e08cafd643abea5cef28b81414544e169be1a6f187b61b55148b8ef35cdd2974ded6ba845cec3a3056f3f3a843f2ee5ee0b7e9ba7b7e92544f15a9fd5c7647c_1280.jpg",
+      "verified": true
+    },
     "pixabay-4767757": {
       "alt": "The ornate brick-and-tile Plaza de España in Seville, Spain, with its tall central tower and arched bridge reflected in the still canal under a clear blue sky.",
       "attribution_required": false,
@@ -1740,6 +1805,29 @@
       "place": "plain white studio backdrop",
       "season": "any",
       "url": "https://pixabay.com/get/g47fbb678e9041b332ee151452b9a94fedaa631bade58610a080588e25d2552c20888ab01b1a6800d8ad318853ee17e495889f9da089e3b1fd07bde28558d13f9_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5350109": {
+      "alt": "Visitors stroll across the brick-paved Plaza de España in Seville, past its ornate Renaissance Revival tower and arcaded buildings with tiled benches along the edge.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "mariuszwojteczek / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-5350109",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "winter",
+      "url": "https://pixabay.com/get/gdfb927721eccf4002009e6e038246af35a8651e2de896d9c999c36eced65ab80ae6457e002cfef31a98acd78377ed5d5b4db8e9e1bae75c78b2590f98b3948b5_1280.jpg",
       "verified": true
     },
     "pixabay-5352231": {
@@ -2174,6 +2262,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g3cdd36c24128d2c265b7683c14729473a071aa6a220a125c26fb2dcba2e3c3b69b0caacbd37bbb66f511594e710c145e5e134f94d44068603b44cb2631b8cebf_1280.jpg",
+      "verified": true
+    },
+    "pixabay-7484893": {
+      "alt": "A domed, ornate red-brick and white-stone corner building with wrought-iron balconies and a traffic light stands beside the tall Edificio Metrópolis tower under a clear blue sky in Madrid.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "maryannandco / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-7484893",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Gran Vía area, with the Edificio Metrópolis visible on the left",
+      "season": "winter",
+      "url": "https://pixabay.com/get/gdc39a033fb3e7c1bfdab28d32733d2653b009a4fd5e26dbef3a7b041eebb4a5895502e1e342ee285ebb5fc30cb381f895685b996ae46d9a16bda01c122212ef4_1280.jpg",
       "verified": true
     },
     "pixabay-7564970": {
@@ -2859,6 +2968,29 @@
       "url": "https://images.unsplash.com/photo-1765005204227-bf58bcdd4449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTY5NjE1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-8KMMnxNV9WY": {
+      "alt": "A cobblestone street lined with brightly painted colonial buildings, street lamps, and bare trees, with a blue mountain rising under a partly cloudy sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature",
+        "people"
+      ],
+      "city": "Oaxaca",
+      "country": "Mexico",
+      "credit": "Sergio Mena Ferreira / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-8KMMnxNV9WY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "colonial cobblestone street with colorful facades and a mountain backdrop",
+      "season": "spring",
+      "url": "https://images.unsplash.com/photo-1650474690093-bb1cf2507e9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8Q295b2FjYW4lMjBNZXhpY298ZW58MHwxfHx8MTc5NzMyMjA4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-8KTTE5274EQ": {
       "alt": "A blank white spiral-bound notebook and a silver mechanical pencil rest on a light wooden table beside a trailing green plant on a wooden floor.",
       "attribution_required": false,
@@ -3361,6 +3493,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1581668181500-08c6a6e006f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-OYRn1L7RgJk": {
+      "alt": "Low-angle view of the Monumento a la Revolución in Mexico City, showing its stone arch, copper-clad dome, and sculpted figures against a pale blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Axel García / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-OYRn1L7RgJk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Monumento a la Revolución",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1632854955233-c4173ab5f2f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTczMjIwMjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Ob2fRLA_cuM": {
@@ -4242,6 +4396,26 @@
       "url": "https://images.unsplash.com/photo-1602409202922-63b07e8dc61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk3MTI5MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-hF9TAvD6VRY": {
+      "alt": "An empty, sunny street in a small Spanish town lined with white and red-trimmed houses, wrought-iron balconies, and a red no-entry sign under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture"
+      ],
+      "city": null,
+      "country": "Spain",
+      "credit": "Harry Shelton / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-hF9TAvD6VRY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "residential street in a small Andalusian-style town with whitewashed and painted houses, wrought-iron balconies, and terracotta roof tiles",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1737290261061-456d54ad73b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8U2V2aWxsZSUyMHN0cmVldHxlbnwwfDF8fHwxNzk3MzIyMjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-ix8nCJflKhk": {
       "alt": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background.",
       "attribution_required": false,
@@ -5017,6 +5191,25 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Condesa_Mexico_City_neighborhood_main_street_jacaranda_flowering.jpg/1920px-Condesa_Mexico_City_neighborhood_main_street_jacaranda_flowering.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-141864780": {
+      "alt": "Potted plants, including large white-potted dracaena and pampas grass, are displayed on wooden platforms and round metal shelves inside a bright store with a tiled floor.",
+      "attribution_required": true,
+      "categories": [
+        "nature"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Keizers\" title=\"User:Keizers\"Keizers/a / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-141864780",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor plant display in a department store or shopping mall",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Houseplants_at_Liverpool_Polanco%2C_Mexico_City_plant_department.jpg/1920px-Houseplants_at_Liverpool_Polanco%2C_Mexico_City_plant_department.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-147139638": {
       "alt": "Vintage black-and-white studio photograph of three women in dark dresses supporting a nude woman who arches backward in a dramatic pose against a plain backdrop.",
       "attribution_required": false,
@@ -5740,6 +5933,29 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Wikimedia_Morocco_Mini-Hackathon_2026_day_2_-_Woman_writing_in_notebook_while_seated_in_office_chair_-_0070.jpg/1920px-Wikimedia_Morocco_Mini-Hackathon_2026_day_2_-_Woman_writing_in_notebook_while_seated_in_office_chair_-_0070.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-203562997": {
+      "alt": "People walk and cycle along a sunny riverside promenade beside a large brown sculpture, with the Guadalquivir River and a concrete bridge in the background.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature",
+        "people"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:%D0%92%D0%B2%D0%BB%D0%B0%D1%81%D0%B5%D / Wikimedia Commons (CC BY 4.0)",
+      "generic_ok": false,
+      "id": "wikimedia-203562997",
+      "license": "CC BY 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "Guadalquivir riverside promenade (Paseo de Cristóbal Colón area)",
+      "season": "summer",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Monument_to_the_Tolerance_in_Seville._Spain.jpg/1920px-Monument_to_the_Tolerance_in_Seville._Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-203639749": {
       "alt": "Two men in navy blazers talk with an older woman in glasses and a floral blouse in a bright indoor office with pink storage bins, while other people stand in the background.",
       "attribution_required": true,
@@ -5783,6 +5999,27 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Felipe_III_-_Plaza_Mayor_de_Madrid_-_01.jpg/1920px-Felipe_III_-_Plaza_Mayor_de_Madrid_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-22962702": {
+      "alt": "A bronze statue of Mercury stands atop an ornate stone fountain basin in a pool, with rustic grotto-style stonework and painted frescoes behind it in the Alcázar gardens of Seville.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Jebulon\" title=\"User:Jebulon\"Jebulon/a / Wikimedia Commons (CC0)",
+      "generic_ok": false,
+      "id": "wikimedia-22962702",
+      "license": "CC0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "Gardens of the Real Alcázar of Seville (Mercury fountain with grotto-style stonework and frescoes)",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Statue_Mercure_gardens_Alcazar_Seville_Spain.jpg/1920px-Statue_Mercure_gardens_Alcazar_Seville_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-22980217": {
       "alt": "The Torre del Oro, a 13th-century riverside watchtower in Seville, rises above flowering shrubs and palm trees under a clear blue sky, with a Spanish flag flying from its top.",
       "attribution_required": false,
@@ -5824,6 +6061,28 @@
       "place": "Plaza Mayor facade",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Windows_at_Plaza_Mayor_-_Madrid_%282%29.JPG/1920px-Windows_at_Plaza_Mayor_-_Madrid_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-27824654": {
+      "alt": "A narrow whitewashed street in an Andalusian-style town, lined with wrought-iron lanterns, flower-covered balconies, and yellow-trimmed walls under a clear blue sky.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": null,
+      "country": "Spain",
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Adam63\" title=\"User:Adam63\"Adam Jones, / Wikimedia Commons (CC BY-SA 3.0)",
+      "generic_ok": false,
+      "id": "wikimedia-27824654",
+      "license": "CC BY-SA 3.0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "narrow whitewashed street with wrought-iron lanterns and balconies, Andalusian style",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Street_Scene_-_Seville_-_Spain_-_02.jpg/1920px-Street_Scene_-_Seville_-_Spain_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-28533195": {
@@ -5891,6 +6150,29 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/1920px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-46391480": {
+      "alt": "A horse-drawn carriage and pedestrians pass the ornate red-and-cream Baroque facade of the Palacio Arzobispal in Seville's Plaza Virgen de los Reyes, beside an elaborate iron street lamp.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture",
+        "people"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "a href=\"//commons.wikimedia.org/wiki/User:Berthold_Werner\" title=\"User:Berthold  / Wikimedia Commons (CC BY-SA 3.0)",
+      "generic_ok": false,
+      "id": "wikimedia-46391480",
+      "license": "CC BY-SA 3.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "Palacio Arzobispal, Plaza Virgen de los Reyes",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Spain_Andalusia_Seville_BW_2015-10-23_12-58-32.jpg/1920px-Spain_Andalusia_Seville_BW_2015-10-23_12-58-32.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-46525196": {
@@ -6208,6 +6490,28 @@
       "place": "Salón de Embajadores, Real Alcázar of Seville",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alc%C3%A1zar_Seville_April_2019-11.jpg/1920px-Alc%C3%A1zar_Seville_April_2019-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-83582946": {
+      "alt": "A shaded cobblestone street lined with mature trees, parked cars, and colorful colonial-style buildings with people walking on the sidewalk.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture",
+        "nature",
+        "people"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "a href=\"//commons.wikimedia.org/w/index.php?title=User:Luciernaga3&amp;action=ed / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": false,
+      "id": "wikimedia-83582946",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "cobblestone tree-lined residential street, possibly Coyoacán",
+      "season": "spring",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Avenida_Francisco_Sosa.jpg/1920px-Avenida_Francisco_Sosa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-87994894": {
