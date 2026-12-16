@@ -106,6 +106,26 @@
     "source_key": "pixabay-10117989",
     "stage": "claude"
   },
+  "pixabay-10117990": {
+    "alt": "The facade of the Copacabana Palace hotel in Rio de Janeiro, with its name in large letters and a Brazilian flag on the roof, under a clear blue sky in warm evening light.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Rio de Janeiro",
+    "confidence": 0.95,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Copacabana Palace hotel",
+    "season": "any",
+    "source_key": "pixabay-10117990",
+    "stage": "claude"
+  },
   "pixabay-10162440": {
     "alt": "A smiling female teacher in a green cardigan points to a chalkboard with E=mc² and 2+2=4, holding a clipboard and books while a student sits in the foreground.",
     "categories": [
@@ -874,6 +894,48 @@
     "place": "blacksmith workshop with a forge",
     "season": "any",
     "source_key": "pixabay-1405850",
+    "stage": "claude"
+  },
+  "pixabay-1406603": {
+    "alt": "A sunny view of the brick Renaissance Revival tower and arcaded buildings of Plaza de España in Seville, reflected in the canal in front of the white balustrade.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Seville",
+    "season": "any",
+    "source_key": "pixabay-1406603",
+    "stage": "claude"
+  },
+  "pixabay-1406607": {
+    "alt": "Ornate brick Renaissance Revival buildings with blue and white azulejo tile trim, arched colonnades, and a Spanish flag at Plaza de España in Seville.",
+    "categories": [
+      "architecture",
+      "city",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-1406607",
     "stage": "claude"
   },
   "pixabay-1416607": {
@@ -1887,6 +1949,26 @@
     "source_key": "pixabay-2541953",
     "stage": "claude"
   },
+  "pixabay-2549404": {
+    "alt": "A white marble statue of the sea god Neptune, crowned and bearded, holds a trident and stands on a sea creature beside a fountain, with leafy green trees behind it under bright sunlight.",
+    "categories": [
+      "attractions",
+      "culture",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "pixabay-2549404",
+    "stage": "claude"
+  },
   "pixabay-2559707": {
     "alt": "Overhead flat lay of a white desk with a person typing on a striped laptop, a coffee cup, pink flowers, a marble notebook, a candle, a muffin in a paper bag, and an open notebook with a pen.",
     "categories": [
@@ -2286,6 +2368,25 @@
     "source_key": "pixabay-2809947",
     "stage": "claude"
   },
+  "pixabay-2900559": {
+    "alt": "A sunlit, narrow cobbled street in an old Spanish town lined with ochre buildings, wrought-iron lamps, and shuttered windows, with a small vintage white car parked at the end.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "Palma de Mallorca",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "narrow old-town street with ochre buildings, wrought-iron street lamps, and a small white vintage car",
+    "season": "summer",
+    "source_key": "pixabay-2900559",
+    "stage": "claude"
+  },
   "pixabay-2937206": {
     "alt": "A smiling woman with dark hair in a rust-colored sweater holds a white cup while looking at a laptop on a wooden table near a bright window.",
     "categories": [
@@ -2385,6 +2486,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-3025558",
+    "stage": "claude"
+  },
+  "pixabay-3028512": {
+    "alt": "The illuminated Egyptian Temple of Debod at dusk, mirrored in a still reflecting pool with bare trees on either side.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "nature",
+      "sunset"
+    ],
+    "city": "Madrid",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Temple of Debod",
+    "season": "winter",
+    "source_key": "pixabay-3028512",
     "stage": "claude"
   },
   "pixabay-3036620": {
@@ -2565,6 +2688,27 @@
     "source_key": "pixabay-3230025",
     "stage": "claude"
   },
+  "pixabay-3278048": {
+    "alt": "A view along the tiled walkway of Seville's Plaza de España, with ornate blue-and-white azulejo urns, a brick Renaissance Revival tower, and a Spanish flag above the plaza's arcades.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "pixabay-3278048",
+    "stage": "claude"
+  },
   "pixabay-3278050": {
     "alt": "The central tower and fountain of Seville's Plaza de España, a brick Renaissance Revival landmark under a cloudy sky.",
     "categories": [
@@ -2584,6 +2728,27 @@
     "place": "Plaza de España, Seville",
     "season": "winter",
     "source_key": "pixabay-3278050",
+    "stage": "claude"
+  },
+  "pixabay-3278055": {
+    "alt": "Visitors stroll across the brick-paved main square of Seville's Plaza de España, with its ornate Renaissance Revival palace, tiled alcove benches, and canal bridge under a partly cloudy sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "winter",
+    "source_key": "pixabay-3278055",
     "stage": "claude"
   },
   "pixabay-3331380": {
@@ -2772,6 +2937,27 @@
     "source_key": "pixabay-3544950",
     "stage": "claude"
   },
+  "pixabay-3593420": {
+    "alt": "A red and orange sunset sky over a Madrid cityscape, with a large baroque church dome rising above red-roofed apartment buildings and bare winter trees in the foreground.",
+    "categories": [
+      "city",
+      "architecture",
+      "sunset",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "possibly Basílica de San Francisco el Grande area, viewed from elevation",
+    "season": "winter",
+    "source_key": "pixabay-3593420",
+    "stage": "claude"
+  },
   "pixabay-3598951": {
     "alt": "A quiet cobbled London street lined with historic brick and stone buildings, with the glass spire of The Shard rising in the background under a pale evening sky.",
     "categories": [
@@ -2869,6 +3055,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-3678419",
+    "stage": "claude"
+  },
+  "pixabay-3691455": {
+    "alt": "The Cervantes monument in Madrid's Plaza de España, with bronze Don Quixote and Sancho Panza statues at its base and the Edificio España towering behind it under a dramatic sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Monument to Miguel de Cervantes with Don Quixote and Sancho Panza statues, Edificio España behind",
+    "season": "any",
+    "source_key": "pixabay-3691455",
     "stage": "claude"
   },
   "pixabay-3703247": {
@@ -2991,6 +3198,27 @@
     "source_key": "pixabay-3819248",
     "stage": "claude"
   },
+  "pixabay-3842150": {
+    "alt": "An upside-down reflection in water of an ornate Neo-Mudéjar palace with twin towers, tiled roofs, ornamental lampposts and a fountain under a cloudy blue sky.",
+    "categories": [
+      "architecture",
+      "city",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de América, Parque de María Luisa (likely)",
+    "season": "any",
+    "source_key": "pixabay-3842150",
+    "stage": "claude"
+  },
   "pixabay-3846040": {
     "alt": "A tall, concrete brutalist apartment tower with stacked balconies and rooftop planters rises above a street-level row of shops and parked cars under a clear blue sky.",
     "categories": [
@@ -3008,6 +3236,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-3846040",
+    "stage": "claude"
+  },
+  "pixabay-385105": {
+    "alt": "A sunlit stone statue of Cybele on a chariot drawn by two carved lions, with an ornate white building under a clear blue sky at the Cibeles Fountain in Madrid.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Fuente de Cibeles (Cibeles Fountain), Plaza de Cibeles",
+    "season": "any",
+    "source_key": "pixabay-385105",
     "stage": "claude"
   },
   "pixabay-386712": {
@@ -3460,6 +3709,25 @@
     "source_key": "pixabay-4279429",
     "stage": "claude"
   },
+  "pixabay-4292254": {
+    "alt": "A happy golden retriever with its tongue out stands among green plants and white flowers, with a modern office building and a curved concrete structure behind it.",
+    "categories": [
+      "nature",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4292254",
+    "stage": "claude"
+  },
   "pixabay-4329901": {
     "alt": "A shirtless man with tattoos balances in a standing yoga pose on a wooden deck in front of a white building with dark wooden beams and a partial 'TRE.' sign.",
     "categories": [
@@ -3499,6 +3767,27 @@
     "place": "Plaza de España",
     "season": "any",
     "source_key": "pixabay-4332989",
+    "stage": "claude"
+  },
+  "pixabay-4343174": {
+    "alt": "The colorful onion domes and red brick towers of Saint Basil's Cathedral rise against a cloudy sky in Red Square, Moscow.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture"
+    ],
+    "city": "Moscow",
+    "confidence": 0.95,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Saint Basil's Cathedral, Red Square",
+    "season": "any",
+    "source_key": "pixabay-4343174",
     "stage": "claude"
   },
   "pixabay-4343659": {
@@ -4254,6 +4543,26 @@
     "source_key": "pixabay-4941331",
     "stage": "claude"
   },
+  "pixabay-4980890": {
+    "alt": "The illuminated Giralda bell tower of Seville Cathedral stands against a dark night sky with a full moon hanging to its left.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Giralda tower, Seville Cathedral",
+    "season": "any",
+    "source_key": "pixabay-4980890",
+    "stage": "claude"
+  },
   "pixabay-4982934": {
     "alt": "The Torre Latinoamericana skyscraper rises above the rooftops and trees of Mexico City under a cloudy sky.",
     "categories": [
@@ -4293,6 +4602,26 @@
     "place": "Monumento a la Revolución",
     "season": "any",
     "source_key": "pixabay-4985791",
+    "stage": "claude"
+  },
+  "pixabay-5027756": {
+    "alt": "Small figures walk along a sunlit path between rows of tall, smooth-trunked palm trees under a clear blue sky.",
+    "categories": [
+      "nature",
+      "attractions",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "tree-lined palm avenue in a tropical garden or park (no identifying signs visible)",
+    "season": "any",
+    "source_key": "pixabay-5027756",
     "stage": "claude"
   },
   "pixabay-5049293": {
@@ -4625,6 +4954,27 @@
     "source_key": "pixabay-5374622",
     "stage": "claude"
   },
+  "pixabay-539397": {
+    "alt": "Bronze statues of Don Quixote on horseback and Sancho Panza on a donkey stand on a stone monument in Madrid's Plaza de España, with a modern building behind them.",
+    "categories": [
+      "architecture",
+      "culture",
+      "city",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Monument to Cervantes (bronze statues of Don Quixote and Sancho Panza)",
+    "season": "any",
+    "source_key": "pixabay-539397",
+    "stage": "claude"
+  },
   "pixabay-5433224": {
     "alt": "A teal polka-dot spiral notebook with blank lined pages, a pink and a blue pen, and a small green artificial plant on a wooden desk.",
     "categories": [
@@ -4684,6 +5034,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-5480508",
+    "stage": "claude"
+  },
+  "pixabay-549822": {
+    "alt": "Bronze statues of Don Quixote on horseback and Sancho Panza on a donkey stand before a marble monument to Miguel de Cervantes, who sits above them holding a book, in Madrid's Plaza de España.",
+    "categories": [
+      "architecture",
+      "culture",
+      "city",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Monument to Cervantes",
+    "season": "any",
+    "source_key": "pixabay-549822",
     "stage": "claude"
   },
   "pixabay-5523630": {
@@ -4840,6 +5211,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-5705180",
+    "stage": "claude"
+  },
+  "pixabay-5736078": {
+    "alt": "A wet, overcast London street with left-hand traffic, a red double-decker bus and black taxi, and the dome of St Paul's Cathedral at the end of the road.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people"
+    ],
+    "city": "London",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "City of London street facing St Paul's Cathedral",
+    "season": "autumn",
+    "source_key": "pixabay-5736078",
     "stage": "claude"
   },
   "pixabay-5737040": {
@@ -5426,6 +5818,27 @@
     "source_key": "pixabay-681208",
     "stage": "claude"
   },
+  "pixabay-6871954": {
+    "alt": "Illuminated neoclassical cathedral dome and a tall glass-like spire glowing against an orange and purple sunset over a city skyline.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "sunset"
+    ],
+    "city": "Saint Petersburg",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "St. Isaac's Cathedral (likely)",
+    "season": "any",
+    "source_key": "pixabay-6871954",
+    "stage": "claude"
+  },
   "pixabay-6879624": {
     "alt": "A large painted wooden nutcracker soldier stands inside a red-and-white striped sentry-box booth decorated with evergreen garland and lights, likely at a winter Christmas market.",
     "categories": [
@@ -5765,6 +6178,26 @@
     "place": "Gran Vía",
     "season": "any",
     "source_key": "pixabay-7171109",
+    "stage": "claude"
+  },
+  "pixabay-7214283": {
+    "alt": "Aerial view of Madrid's Puerta de Toledo, a stone triumphal arch topped with a bronze chariot sculpture, with a wide tree-lined avenue and dense city blocks stretching into the distance.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Puerta de Toledo",
+    "season": "spring",
+    "source_key": "pixabay-7214283",
     "stage": "claude"
   },
   "pixabay-7222290": {
@@ -6406,6 +6839,26 @@
     "source_key": "pixabay-7724476",
     "stage": "claude"
   },
+  "pixabay-7747563": {
+    "alt": "Low-angle view of the curving, hexagonal-tiled facade of the Museo Soumaya beside a tall dark glass tower under a grey overcast sky in Mexico City.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Museo Soumaya (Plaza Carso), with a dark glass tower beside it",
+    "season": "any",
+    "source_key": "pixabay-7747563",
+    "stage": "claude"
+  },
   "pixabay-7787701": {
     "alt": "An elderly woman with white curly hair and glasses writes with a pink-flowered pen beside an open book on a wooden table covered with a lace doily.",
     "categories": [
@@ -6851,6 +7304,26 @@
     "source_key": "pixabay-8342636",
     "stage": "claude"
   },
+  "pixabay-8342978": {
+    "alt": "A photo of the white marble Venus de Milo statue, shown without arms and draped at the hips, standing against a dark stone wall in a museum.",
+    "categories": [
+      "culture",
+      "attractions",
+      "architecture"
+    ],
+    "city": "Paris",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Louvre Museum (Venus de Milo statue)",
+    "season": "any",
+    "source_key": "pixabay-8342978",
+    "stage": "claude"
+  },
   "pixabay-8344944": {
     "alt": "A smiling woman in a straw sun hat, striped shirt, and beige overalls, wearing pink headphones and holding a branch of pink crape myrtle flowers in a green garden.",
     "categories": [
@@ -7005,6 +7478,27 @@
     "place": "unknown",
     "season": "winter",
     "source_key": "pixabay-8437004",
+    "stage": "claude"
+  },
+  "pixabay-8447100": {
+    "alt": "Golden-domed St. Isaac's Cathedral glows in low warm light beside a yellow facade and a granite Neva embankment with traffic and a pedestrian on the street.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "sunset"
+    ],
+    "city": "Saint Petersburg",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "St. Isaac's Cathedral and the Neva embankment",
+    "season": "winter",
+    "source_key": "pixabay-8447100",
     "stage": "claude"
   },
   "pixabay-8457773": {
@@ -7462,6 +7956,26 @@
     "place": "Giralda bell tower of Seville Cathedral, viewed from a cobbled street lined with orange trees",
     "season": "any",
     "source_key": "pixabay-974242",
+    "stage": "claude"
+  },
+  "pixabay-9787080": {
+    "alt": "Interior of a Gothic cathedral with tall stone columns, ribbed vaulted ceilings, stained-glass windows, and an ornate gold altar in the choir.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Gothic cathedral interior with a gold altar and stained-glass windows (location not identifiable from visible evidence)",
+    "season": "any",
+    "source_key": "pixabay-9787080",
     "stage": "claude"
   },
   "pixabay-9828083": {
@@ -7933,6 +8447,28 @@
     "source_key": "unsplash-2HvavRLZjYM",
     "stage": "claude"
   },
+  "unsplash-2I0HkIyHHwk": {
+    "alt": "Crowds of visitors gather in Madrid's Plaza Mayor beneath the painted facade and clock tower of the Casa de la Panadería on a clear winter day.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (Casa de la Panadería)",
+    "season": "winter",
+    "source_key": "unsplash-2I0HkIyHHwk",
+    "stage": "claude"
+  },
   "unsplash-2OvN5TyZVNg": {
     "alt": "A large, star-topped Christmas tree glows above red-and-white striped market stall awnings in front of an illuminated historic cream-colored building at night.",
     "categories": [
@@ -8386,6 +8922,27 @@
     "place": "Plaza Mayor",
     "season": "summer",
     "source_key": "unsplash-5yYa4YSdy-g",
+    "stage": "claude"
+  },
+  "unsplash-6OW3drsmVGM": {
+    "alt": "Low-angle view of La Giralda, the former minaret turned bell tower of Seville Cathedral, with its brick lattice patterns and Renaissance belfry under a clear blue sky, framed by orange trees and a horse-drawn carriage at the street level.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "La Giralda, Seville Cathedral bell tower",
+    "season": "any",
+    "source_key": "unsplash-6OW3drsmVGM",
     "stage": "claude"
   },
   "unsplash-6ZpITFRMVFk": {
@@ -8867,6 +9424,27 @@
     "source_key": "unsplash-8rE_9eGgArU",
     "stage": "claude"
   },
+  "unsplash-8rgdwPG2hWw": {
+    "alt": "A long tiled arcade with ornate brick and stone columns and a painted wooden ceiling overlooks the Plaza de España in Seville, with a Spanish flag visible in the distance.",
+    "categories": [
+      "architecture",
+      "city",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "unsplash-8rgdwPG2hWw",
+    "stage": "claude"
+  },
   "unsplash-8yVzy_DL_eY": {
     "alt": "An empty restaurant dining room with set tables, carafes and glasses, green leather banquette seating, patterned armchairs, and warm pendant lights.",
     "categories": [
@@ -8984,6 +9562,27 @@
     "place": "unknown",
     "season": "autumn",
     "source_key": "unsplash-9EHi6JX0Vmg",
+    "stage": "claude"
+  },
+  "unsplash-9G83gl101r8": {
+    "alt": "A golden-hour sunset view over Madrid's rooftops, with the ornate domed corner tower of the Metrópolis building in the foreground.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "sunset"
+    ],
+    "city": "Madrid",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Edificio Metrópolis, Gran Vía, viewed from above at sunset",
+    "season": "any",
+    "source_key": "unsplash-9G83gl101r8",
     "stage": "claude"
   },
   "unsplash-9O_Wm037Fh8": {
@@ -9363,6 +9962,28 @@
     "source_key": "unsplash-Bgd_03zqF9Q",
     "stage": "claude"
   },
+  "unsplash-C8uR8vG4A8k": {
+    "alt": "Pedestrians walk past the golden stone Gothic exterior of Seville Cathedral, with its ornate pinnacles and black street lamps, beside tram tracks on a sunny day.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "people"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Seville Cathedral (Catedral de Santa María de la Sede), exterior along the street with tram tracks",
+    "season": "summer",
+    "source_key": "unsplash-C8uR8vG4A8k",
+    "stage": "claude"
+  },
   "unsplash-CQTbmzuat5c": {
     "alt": "Two men sit at a laptop in a glass-walled office meeting room, one smiling while looking at a phone, with no visible location clues.",
     "categories": [
@@ -9656,6 +10277,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-Dqirtk0whlM",
+    "stage": "claude"
+  },
+  "unsplash-E2ZYSsavEVo": {
+    "alt": "An ornate baroque stone facade with a bell niche and carved details, draped with green, white, and red Mexican flags and tricolor balcony banners.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions",
+      "events"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Baroque stone building facade with Mexican tricolor banners and balcony flags, likely in the historic center",
+    "season": "any",
+    "source_key": "unsplash-E2ZYSsavEVo",
     "stage": "claude"
   },
   "unsplash-EFfH1T4ALDc": {
@@ -10027,6 +10670,27 @@
     "source_key": "unsplash-Go8pYLUhGg0",
     "stage": "claude"
   },
+  "unsplash-GrTc978Pcc8": {
+    "alt": "Overcast view over the ornate Gothic pinnacles of Seville Cathedral, a domed Renaissance-style building, and a courtyard of green orange trees.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.75,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Seville Cathedral area, with orange trees in a courtyard and Gothic pinnacles",
+    "season": "any",
+    "source_key": "unsplash-GrTc978Pcc8",
+    "stage": "claude"
+  },
   "unsplash-GvEK_mHiH4g": {
     "alt": "Close-up of hands with manicured nails typing on a laptop showing a 'Thanks for subscribing!' pop-up that suggests creators to follow.",
     "categories": [
@@ -10085,6 +10749,29 @@
     "place": "outdoor café plaza with colorful umbrellas beside a modern glass office building",
     "season": "summer",
     "source_key": "unsplash-HWMNxafJs5k",
+    "stage": "claude"
+  },
+  "unsplash-He8cECjEwQg": {
+    "alt": "A colonial stone palace facade with arched balconies and a Mexican flag, decorated with large colorful letter-shaped installations and pedestrians gathered at the trees below.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "events",
+      "people"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio Nacional, Zócalo area (likely)",
+    "season": "any",
+    "source_key": "unsplash-He8cECjEwQg",
     "stage": "claude"
   },
   "unsplash-Hx-4TbpsoIw": {
@@ -10242,6 +10929,28 @@
     "place": "office or open-plan workspace",
     "season": "winter",
     "source_key": "unsplash-IsPzIjkpm2U",
+    "stage": "claude"
+  },
+  "unsplash-IzH57aoHXrU": {
+    "alt": "The white marble facade of the Palacio de Bellas Artes in Mexico City, with its inscribed name, sculptures, and columns under a clear blue sky, with a few people walking and sitting in the plaza.",
+    "categories": [
+      "architecture",
+      "city",
+      "attractions",
+      "culture",
+      "people"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.95,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio de Bellas Artes",
+    "season": "any",
+    "source_key": "unsplash-IzH57aoHXrU",
     "stage": "claude"
   },
   "unsplash-IzYRPhdu3xc": {
@@ -10468,6 +11177,26 @@
     "source_key": "unsplash-KHQJf0Gq3RA",
     "stage": "claude"
   },
+  "unsplash-KKLNWkrKns4": {
+    "alt": "Looking up at ornate Gothic star-patterned stone vaulting with intricate tracery in a warmly lit cathedral interior.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Seville Cathedral (probable; Late Gothic star-vaulted ceiling)",
+    "season": "any",
+    "source_key": "unsplash-KKLNWkrKns4",
+    "stage": "claude"
+  },
   "unsplash-KRzGB1Dd19Q": {
     "alt": "The bronze Oso y Madroño statue, inscribed 'MADRID 1967 - 2017', stands in Madrid's Puerta del Sol under a clear blue sky, flanked by cream-colored Spanish apartment buildings with wrought-iron balconies and pedestrians on the street.",
     "categories": [
@@ -10587,6 +11316,27 @@
     "place": "Plaza de España",
     "season": "any",
     "source_key": "unsplash-L0MTvo-s5TU",
+    "stage": "claude"
+  },
+  "unsplash-LjcPG3QMxzs": {
+    "alt": "A white Seville tram passes the ornate Gothic spires of the Seville Cathedral on a sunny street, where tourists stroll and a woman pulls a suitcase past a row of potted plants.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Seville Cathedral (Catedral de Sevilla) with the Metrocentro tram on Avenida de la Constitución",
+    "season": "summer",
+    "source_key": "unsplash-LjcPG3QMxzs",
     "stage": "claude"
   },
   "unsplash-LnAkDr1R3BI": {
@@ -10826,6 +11576,50 @@
     "source_key": "unsplash-NADWlDYmvlw",
     "stage": "claude"
   },
+  "unsplash-NAEOuHmX2DM": {
+    "alt": "Overcast view of Madrid's Plaza Mayor, with red-brick arcaded buildings, slate spires, a Spanish flag on a balcony, and closed umbrellas over empty café terraces.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "cafe"
+    ],
+    "city": "Madrid",
+    "confidence": 0.92,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "unsplash-NAEOuHmX2DM",
+    "stage": "claude"
+  },
+  "unsplash-NEF-bqsYqEc": {
+    "alt": "People stroll across the marble plaza toward the white neoclassical Palacio de Bellas Artes, with its copper-domed roof under an overcast evening sky.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture",
+      "people"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.95,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio de Bellas Artes",
+    "season": "any",
+    "source_key": "unsplash-NEF-bqsYqEc",
+    "stage": "claude"
+  },
   "unsplash-NKMfW4y8GZg": {
     "alt": "A sunny, empty cobblestone street in a Spanish old town lined with cream-colored buildings, wrought-iron balconies, outdoor cafe tables and an AVANTDENT clinic sign.",
     "categories": [
@@ -11028,6 +11822,26 @@
     "source_key": "unsplash-ObTfaF2hngw",
     "stage": "claude"
   },
+  "unsplash-OmdyUJvY0mQ": {
+    "alt": "The domed Metropolis Building in Madrid, with its green copper dome, gilded details, sculpted figures, and winged statue under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Edificio Metrópolis, corner of Calle de Alcalá and Gran Vía",
+    "season": "any",
+    "source_key": "unsplash-OmdyUJvY0mQ",
+    "stage": "claude"
+  },
   "unsplash-OpkZfKoYHFE": {
     "alt": "Three people walk along a snowy, lamp-lit promenade at night while snow falls and city lights glow in the background.",
     "categories": [
@@ -11045,6 +11859,28 @@
     "place": "snow-covered pedestrian promenade or bridge with ornate street lamps and railings at night",
     "season": "winter",
     "source_key": "unsplash-OpkZfKoYHFE",
+    "stage": "claude"
+  },
+  "unsplash-OwJAhGlpCCA": {
+    "alt": "Aerial view of the Palacio de Bellas Artes in Mexico City, with its white marble facade and colorful domed roof, surrounded by a plaza where people walk among green gardens and streetlamps.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.95,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio de Bellas Artes",
+    "season": "spring",
+    "source_key": "unsplash-OwJAhGlpCCA",
     "stage": "claude"
   },
   "unsplash-Oy2kgWg0k_w": {
@@ -11219,6 +12055,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-PnAz7q5PN9o",
+    "stage": "claude"
+  },
+  "unsplash-Q9viFriYTWI": {
+    "alt": "A brick Neo-Mudéjar tower with a columned lantern and spire rises above autumn plane trees under a clear blue sky.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "nature",
+      "city"
+    ],
+    "city": "Seville",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España, Parque de María Luisa (probable)",
+    "season": "autumn",
+    "source_key": "unsplash-Q9viFriYTWI",
     "stage": "claude"
   },
   "unsplash-QCSbDOsWfEw": {
@@ -11422,6 +12279,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-RFDwXVSVFOw",
+    "stage": "claude"
+  },
+  "unsplash-RRxtmarNX2s": {
+    "alt": "The golden Art Nouveau dome of the Palacio de Bellas Artes in Mexico City, topped with a bronze eagle sculpture under a cloudy sky, with the building's name carved above the entrance.",
+    "categories": [
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.97,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Palacio de Bellas Artes",
+    "season": "any",
+    "source_key": "unsplash-RRxtmarNX2s",
     "stage": "claude"
   },
   "unsplash-Ra6G7ubJ4dY": {
@@ -12365,6 +13243,26 @@
     "source_key": "unsplash-Y76XDPdDjTA",
     "stage": "claude"
   },
+  "unsplash-YOdCC7hb6Sg": {
+    "alt": "A narrow residential street lined with cream and tan stucco townhouses, wrought-iron balconies, flower boxes, arched windows, and tangled overhead power lines, with parked cars and a large tree overhead.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "residential street with colonial-revival townhouses, possibly Colonia Condesa or Roma",
+    "season": "any",
+    "source_key": "unsplash-YOdCC7hb6Sg",
+    "stage": "claude"
+  },
   "unsplash-YWT1_3yWC9c": {
     "alt": "Three people gather around a wooden table in an office meeting room, looking at a wall-mounted screen that shows a Portuguese-language point-of-sale software website.",
     "categories": [
@@ -12836,6 +13734,26 @@
     "source_key": "unsplash-_ubRB7WvPe8",
     "stage": "claude"
   },
+  "unsplash-a8Aok6HtxjM": {
+    "alt": "Sunlit Plaza Mayor in Madrid under a clear blue sky, showing the ornate Casa de la Panadería facade with its tower and weathervane beside red-brick arcaded buildings draped with Spanish flags.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (Casa de la Panadería facade and tower)",
+    "season": "any",
+    "source_key": "unsplash-a8Aok6HtxjM",
+    "stage": "claude"
+  },
   "unsplash-aBU2Kc2WzrM": {
     "alt": "A man in a dark denim jacket and sweater takes a phone call at a wooden table in a cafe, with books and a pen beside him and white subway tile behind.",
     "categories": [
@@ -13138,6 +14056,28 @@
     "source_key": "unsplash-bgt3VPnbYBU",
     "stage": "claude"
   },
+  "unsplash-bisHfPwf1sM": {
+    "alt": "Pedestrians walk across the cobbled Plaza Mayor in Madrid, passing under a stone arch of the red-facaded square toward a baroque church tower in the background.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.88,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "unsplash-bisHfPwf1sM",
+    "stage": "claude"
+  },
   "unsplash-bviR09mlwoU": {
     "alt": "Aerial view of the Metropolis Building's gilded, dark-domed corner tower and winged sculpture above Madrid's rooftops, with Spanish flags visible on the street below.",
     "categories": [
@@ -13298,6 +14238,28 @@
     "place": "Gran Vía at Plaza del Callao, with the Edificio Carrión (Schweppes sign) and the Callao building",
     "season": "summer",
     "source_key": "unsplash-cuRXNM_YgWE",
+    "stage": "claude"
+  },
+  "unsplash-cvNcc7t8tBc": {
+    "alt": "A bronze eagle sculpture on a stone pedestal stands in a plaza in front of the domed Palacio de Bellas Artes in Mexico City, with pedestrians walking under a cloudy sky.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.95,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Palacio de Bellas Artes",
+    "season": "any",
+    "source_key": "unsplash-cvNcc7t8tBc",
     "stage": "claude"
   },
   "unsplash-d0sB-mg46Cw": {
@@ -13462,6 +14424,27 @@
     "source_key": "unsplash-ddwbTn5HDdQ",
     "stage": "claude"
   },
+  "unsplash-dixzGY57wK4": {
+    "alt": "Warm-lit view of the Giralda bell tower of Seville Cathedral rising above old brick walls and a street sign reading Miguel Mañara.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Giralda tower of Seville Cathedral, with Moorish-style walls and the Calle Miguel Mañara street sign",
+    "season": "any",
+    "source_key": "unsplash-dixzGY57wK4",
+    "stage": "claude"
+  },
   "unsplash-drqX1LMg660": {
     "alt": "A large crowd of attendees with lanyards queues in a bright indoor corridor beside a registration table with printed papers at an event.",
     "categories": [
@@ -13500,6 +14483,28 @@
     "place": "Seville Cathedral (Catedral de Santa María de la Sede), exterior Gothic facade",
     "season": "summer",
     "source_key": "unsplash-dyfnwOHc71Y",
+    "stage": "claude"
+  },
+  "unsplash-e3bFLWViJSM": {
+    "alt": "A cobbled street in central Madrid lined with cream and yellow historic buildings, with the domed Almudena Cathedral rising in the background under a blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Historic street in central Madrid with the dome of Almudena Cathedral visible in the background",
+    "season": "any",
+    "source_key": "unsplash-e3bFLWViJSM",
     "stage": "claude"
   },
   "unsplash-e5j8v-a35GY": {
@@ -13684,6 +14689,28 @@
     "source_key": "unsplash-fRxvx7SsAs8",
     "stage": "claude"
   },
+  "unsplash-ffkzerqk03Y": {
+    "alt": "Visitors stroll across the plaza in front of Madrid's Almudena Cathedral, with its grey stone facade, dome, and twin bell towers under a partly cloudy sky, while bare winter trees line the square.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Almudena Cathedral and Plaza de la Armería, beside the Royal Palace",
+    "season": "winter",
+    "source_key": "unsplash-ffkzerqk03Y",
+    "stage": "claude"
+  },
   "unsplash-g6ODyQLriDw": {
     "alt": "Sunset view over Madrid's rooftops and Gran Vía, with the illuminated golden dome of the Metrópolis building in the foreground and traffic on the street below.",
     "categories": [
@@ -13825,6 +14852,26 @@
     "source_key": "unsplash-hF9TAvD6VRY",
     "stage": "claude"
   },
+  "unsplash-hjrbxmVuSis": {
+    "alt": "Looking up at an ochre stone arch and balconied facades of a narrow passage that opens onto a red-fronted building in a Madrid plaza, under an overcast sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.8,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Arched passage near Plaza Mayor, Madrid",
+    "season": "any",
+    "source_key": "unsplash-hjrbxmVuSis",
+    "stage": "claude"
+  },
   "unsplash-i-dkCweUPbE": {
     "alt": "A colorful table set with taco fixings, including tortillas, chips, guacamole, grilled shrimp and fish, sautéed peppers, avocado, lime, and a canned beer with a lime-garnished glass.",
     "categories": [
@@ -13926,6 +14973,27 @@
     "place": "Giralda bell tower, Seville Cathedral area",
     "season": "summer",
     "source_key": "unsplash-ix8nCJflKhk",
+    "stage": "claude"
+  },
+  "unsplash-j2NlBPQOm1o": {
+    "alt": "Black-and-white photo looking up at the ornate Giralda bell tower in Seville, topped by the bronze Giraldillo weathervane figure, with the inscription 'PROVERBIA 18' carved on its upper section under an overcast sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Giralda tower, Seville Cathedral",
+    "season": "any",
+    "source_key": "unsplash-j2NlBPQOm1o",
     "stage": "claude"
   },
   "unsplash-jBMKWfKWJ1w": {
@@ -14060,6 +15128,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-kBbbwF_6S9g",
+    "stage": "claude"
+  },
+  "unsplash-kGkGReJ6yUc": {
+    "alt": "The Plaza de España in Seville, Spain, with its ornate brick Renaissance Revival building, blue-and-white tiled balustrade along the canal, and blooming oleander trees under a partly cloudy sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "summer",
+    "source_key": "unsplash-kGkGReJ6yUc",
     "stage": "claude"
   },
   "unsplash-kNTu4tGXlEA": {
@@ -14277,6 +15367,47 @@
     "place": "classroom",
     "season": "any",
     "source_key": "unsplash-lYpzjpGuy6o",
+    "stage": "claude"
+  },
+  "unsplash-lmOd8zwxOJk": {
+    "alt": "The ornate red-fronted spire and clock tower of the Casa de la Panadería on Madrid's Plaza Mayor, under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Casa de la Panadería, Plaza Mayor",
+    "season": "any",
+    "source_key": "unsplash-lmOd8zwxOJk",
+    "stage": "claude"
+  },
+  "unsplash-lyHHnUNp5yQ": {
+    "alt": "The Giralda bell tower of Seville Cathedral rises above orange trees and an ornate street lamp under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Giralda tower of Seville Cathedral, seen from the Patio de los Naranjos area",
+    "season": "any",
+    "source_key": "unsplash-lyHHnUNp5yQ",
     "stage": "claude"
   },
   "unsplash-m8TQz6FRrUk": {
@@ -15364,6 +16495,27 @@
     "source_key": "unsplash-sq_LPZXcKoo",
     "stage": "claude"
   },
+  "unsplash-srV_PLKVgsg": {
+    "alt": "Ornate Gothic cathedral facade with pinnacles and carved stonework under a clear blue sky, with a bronze statue holding a shield and palm frond on a sphere in the foreground.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "culture",
+      "city"
+    ],
+    "city": "Seville",
+    "confidence": 0.8,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Seville Cathedral, Gothic facade with a bronze statue on a sphere",
+    "season": "any",
+    "source_key": "unsplash-srV_PLKVgsg",
+    "stage": "claude"
+  },
   "unsplash-stDv7Zl-Ti4": {
     "alt": "Two people sit across a white table holding mugs of coffee, one person's hand resting gently on the other's wrist, with a grey sweater sleeve in the foreground.",
     "categories": [
@@ -16111,6 +17263,27 @@
     "source_key": "unsplash-y6bzzqPoiH8",
     "stage": "claude"
   },
+  "unsplash-yBg7Kg7xrlw": {
+    "alt": "The dome and carved stone facade of the Palacio de Bellas Artes in Mexico City, with its 'PALACIO DE BELLAS ARTES' inscription and a dark bronze statue on top, under a pale sky.",
+    "categories": [
+      "city",
+      "culture",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.95,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Palacio de Bellas Artes",
+    "season": "any",
+    "source_key": "unsplash-yBg7Kg7xrlw",
+    "stage": "claude"
+  },
   "unsplash-yBiwm6243kI": {
     "alt": "A bright, plant-filled room with a small wooden desk and brown leather chair by a tall sash window, a wooden dining table in the foreground, and a brick building visible outside.",
     "categories": [
@@ -16506,6 +17679,50 @@
     "place": "Mercado N. 89 (Coyoacán), a market building with a CDMX logo and 'Ciudad de México' sign",
     "season": "any",
     "source_key": "wikimedia-103707611",
+    "stage": "claude"
+  },
+  "wikimedia-104483849": {
+    "alt": "Visitors walk across the stone square of Madrid's Plaza Mayor in front of the frescoed Casa de la Panadería, with its arcades, clock tower, and red-awninged shopfront under an overcast sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (Casa de la Panadería)",
+    "season": "any",
+    "source_key": "wikimedia-104483849",
+    "stage": "claude"
+  },
+  "wikimedia-104483885": {
+    "alt": "A group of tourists stands in the stone-paved Plaza Mayor in Madrid, in front of the frescoed Casa de la Panadería with its arched arcades and clock tower under an overcast sky.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (Casa de la Panadería)",
+    "season": "any",
+    "source_key": "wikimedia-104483885",
     "stage": "claude"
   },
   "wikimedia-105061660": {
@@ -17476,6 +18693,28 @@
     "source_key": "wikimedia-123492589",
     "stage": "claude"
   },
+  "wikimedia-125781772": {
+    "alt": "Pedestrians stroll across the cobbled Plaza Mayor in Madrid at blue hour, past arcaded, frescoed buildings lit by warm lamps under twin spired towers.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor (Casa de la Panadería)",
+    "season": "any",
+    "source_key": "wikimedia-125781772",
+    "stage": "claude"
+  },
   "wikimedia-125845052": {
     "alt": "Three men pose smiling in an airport gate waiting area, one eating a snack and another making a peace sign, with other travelers and aircraft visible through the windows behind them.",
     "categories": [
@@ -18342,6 +19581,27 @@
     "source_key": "wikimedia-145113272",
     "stage": "claude"
   },
+  "wikimedia-145649049": {
+    "alt": "A sunny afternoon view of Plaza de Santo Domingo in Madrid, with a cream café umbrella, a white FREENOW taxi, and pale stone apartment buildings under a blue sky with a single cloud.",
+    "categories": [
+      "city",
+      "architecture",
+      "cafe",
+      "attractions"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de Santo Domingo",
+    "season": "spring",
+    "source_key": "wikimedia-145649049",
+    "stage": "claude"
+  },
   "wikimedia-147139638": {
     "alt": "Vintage black-and-white studio photograph of three women in dark dresses supporting a nude woman who arches backward in a dramatic pose against a plain backdrop.",
     "categories": [
@@ -18500,6 +19760,28 @@
     "place": "Historic center street with an ornate colonial-style stone building (exact building unidentified)",
     "season": "any",
     "source_key": "wikimedia-14797510",
+    "stage": "claude"
+  },
+  "wikimedia-148732056": {
+    "alt": "Visitors stroll across the ornate brick and tilework facade of Seville's Plaza de España, with a Spanish flag flying above the central tower and lampposts lining the stairs and bridges.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "wikimedia-148732056",
     "stage": "claude"
   },
   "wikimedia-149941274": {
@@ -19127,6 +20409,26 @@
     "source_key": "wikimedia-15744649",
     "stage": "claude"
   },
+  "wikimedia-157841577": {
+    "alt": "A blue-tinted photo of a tiered residential building with many balconies and air conditioning units, framed by bare winter tree branches, with a round sign at the bottom right.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "wikimedia-157841577",
+    "stage": "claude"
+  },
   "wikimedia-157954885": {
     "alt": "A food truck selling tacos, burritos, and nachos sits under a lavender canopy beside a white stucco building with a green metal roof, with a silver pickup parked nearby and Spanish moss trees behind.",
     "categories": [
@@ -19242,6 +20544,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-169558606",
+    "stage": "claude"
+  },
+  "wikimedia-169887619": {
+    "alt": "A tall brick tower with white columns and ornate tiled details rises against a clear blue sky at Plaza de España in Seville, Spain.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city"
+    ],
+    "city": "Seville",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Plaza de España",
+    "season": "summer",
+    "source_key": "wikimedia-169887619",
     "stage": "claude"
   },
   "wikimedia-17014470": {
@@ -21001,6 +22323,28 @@
     "source_key": "wikimedia-201257724",
     "stage": "claude"
   },
+  "wikimedia-201792298": {
+    "alt": "Cream-colored umbrellas and white chairs fill a sunlit arcaded plaza, with pigeons on the paving and balconied buildings with shuttered windows behind.",
+    "categories": [
+      "city",
+      "architecture",
+      "cafe",
+      "attractions",
+      "people"
+    ],
+    "city": "Madrid",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "summer",
+    "source_key": "wikimedia-201792298",
+    "stage": "claude"
+  },
   "wikimedia-201792299": {
     "alt": "Two people kneel on a sunny street drawing chalk designs and Spanish text, 'Para seguir estudiando, una moneda, gracias,' while passersby watch and coins sit on the pavement.",
     "categories": [
@@ -21361,6 +22705,27 @@
     "source_key": "wikimedia-21698034",
     "stage": "claude"
   },
+  "wikimedia-22008634": {
+    "alt": "A carved stone coat of arms with flanking figures decorates the ornate, pinnacled exterior of a historic cathedral under a clear blue sky.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Seville Cathedral exterior (carved heraldic coat of arms on the Gothic stonework)",
+    "season": "summer",
+    "source_key": "wikimedia-22008634",
+    "stage": "claude"
+  },
   "wikimedia-22008824": {
     "alt": "A bronze allegorical statue holding a cross and shield stands on a sphere in front of an ornate Gothic cathedral portal.",
     "categories": [
@@ -21381,6 +22746,46 @@
     "source_key": "wikimedia-22008824",
     "stage": "claude"
   },
+  "wikimedia-22008984": {
+    "alt": "Golden sandstone cathedral exterior with ornate stone pinnacles, a balustrade and a domed lantern under a clear blue sky, with a palm tree at left.",
+    "categories": [
+      "architecture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Renaissance cathedral exterior with ornate pinnacles, balustrade and lantern dome, possibly Jaén Cathedral",
+    "season": "summer",
+    "source_key": "wikimedia-22008984",
+    "stage": "claude"
+  },
+  "wikimedia-22043666": {
+    "alt": "A richly dressed statue of the Virgin Mary holding the Christ child sits under a silver and gold canopy, surrounded by white lilies and tall candles in an ornate church interior.",
+    "categories": [
+      "culture",
+      "architecture",
+      "attractions",
+      "events"
+    ],
+    "city": "Seville",
+    "confidence": 0.55,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Cathedral interior, likely the Virgen de los Reyes throne (unverified)",
+    "season": "any",
+    "source_key": "wikimedia-22043666",
+    "stage": "claude"
+  },
   "wikimedia-22058136": {
     "alt": "A photographed 19th-century painted Chinese export folding fan, with a crowded courtyard scene on the leaf and gold-decorated black lacquer sticks, displayed on a wooden stand against a black background.",
     "categories": [
@@ -21397,6 +22802,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-22058136",
+    "stage": "claude"
+  },
+  "wikimedia-22818465": {
+    "alt": "A cream-yellow neoclassical city building with arched windows, white shutters, and wrought-iron balconies under a clear blue sky, with a small blue street sign on the corner.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.75,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-22818465",
     "stage": "claude"
   },
   "wikimedia-22962702": {
@@ -21579,6 +23003,26 @@
     "place": "street market with colonial-style buildings (caption reads 'Mexico Street Market')",
     "season": "any",
     "source_key": "wikimedia-259145",
+    "stage": "claude"
+  },
+  "wikimedia-27806467": {
+    "alt": "Looking up at an early-20th-century corner building with a grey domed turret, brick and cream walls, and ornate wrought-iron balconies, framed by green tree branches under a blue sky with clouds.",
+    "categories": [
+      "city",
+      "architecture",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Corner building with a domed turret, brick and cream facade, and wrought-iron balconies with ornate stone brackets, seen against a partly cloudy sky",
+    "season": "any",
+    "source_key": "wikimedia-27806467",
     "stage": "claude"
   },
   "wikimedia-27824654": {
@@ -22354,6 +23798,25 @@
     "source_key": "wikimedia-45282376",
     "stage": "claude"
   },
+  "wikimedia-46132257": {
+    "alt": "A pedestrian in light clothing walks past a tall glass-fronted office tower with horizontal fins, beside a concrete block wall, a metal fence, and mid-rise buildings under a partly cloudy sky.",
+    "categories": [
+      "architecture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-46132257",
+    "stage": "claude"
+  },
   "wikimedia-46280880": {
     "alt": "A bronze statue of a standing Renaissance-style figure on a grey granite pedestal with a plaque, set in a tree-lined plaza behind a wrought-iron railing and a blue-and-white curb typical of Andalusian towns.",
     "categories": [
@@ -22436,6 +23899,28 @@
     "place": "Seville Cathedral (Catedral de Santa María de la Sede), interior view of the coro and trascoro",
     "season": "any",
     "source_key": "wikimedia-46585819",
+    "stage": "claude"
+  },
+  "wikimedia-46636250": {
+    "alt": "A horse-drawn carriage with a white horse crosses the tiled plaza in front of the brick Renaissance Revival arcades of Seville's Plaza de España, with a pedestrian and red roses in the foreground.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "wikimedia-46636250",
     "stage": "claude"
   },
   "wikimedia-46707226": {
@@ -23570,6 +25055,26 @@
     "source_key": "wikimedia-64887137",
     "stage": "claude"
   },
+  "wikimedia-65036744": {
+    "alt": "A matador in an embroidered turquoise and gold suit performs with a red cape and sword in a bullring, with a bloodied hand visible on the cape.",
+    "categories": [
+      "people",
+      "culture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "bullring (plaza de toros) with sand arena and red barrier",
+    "season": "any",
+    "source_key": "wikimedia-65036744",
+    "stage": "claude"
+  },
   "wikimedia-65859008": {
     "alt": "A hand-colored etching of a narrow cobbled Seville street leading to the Giralda tower, with a woman, a donkey, and other figures in the foreground.",
     "categories": [
@@ -23653,6 +25158,25 @@
     "source_key": "wikimedia-67119713",
     "stage": "claude"
   },
+  "wikimedia-67271300": {
+    "alt": "A multicolored modernist apartment building with stacked orange, blue, yellow, and red balcony panels sits on a tree-lined street with parked cars and fallen autumn leaves.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "colorful residential apartment block on a street with parked cars",
+    "season": "autumn",
+    "source_key": "wikimedia-67271300",
+    "stage": "claude"
+  },
   "wikimedia-67299261": {
     "alt": "Two men in dark suits shake hands in front of a blue backdrop with Bulgarian text, a 'BG' logo, and an EU presidency banner.",
     "categories": [
@@ -23671,6 +25195,29 @@
     "place": "event backdrop with Bulgarian text and an 'eu2...' (EU presidency) logo",
     "season": "any",
     "source_key": "wikimedia-67299261",
+    "stage": "claude"
+  },
+  "wikimedia-71412858": {
+    "alt": "Pedestrians cross the cobblestone Plaza Mayor in Madrid at dusk, under the illuminated red-brick arcaded buildings and a central equestrian statue, with closed umbrellas over outdoor café tables on the left.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "attractions",
+      "cafe",
+      "sunset"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "winter",
+    "source_key": "wikimedia-71412858",
     "stage": "claude"
   },
   "wikimedia-71438785": {
@@ -24210,6 +25757,69 @@
     "source_key": "wikimedia-80673750",
     "stage": "claude"
   },
+  "wikimedia-81466506": {
+    "alt": "Visitors stroll across the tiled plaza in front of the ornate Renaissance Revival tower and arcaded buildings of Seville's Plaza de España, with a fountain and canal bridge in view under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.95,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "any",
+    "source_key": "wikimedia-81466506",
+    "stage": "claude"
+  },
+  "wikimedia-81486274": {
+    "alt": "A richly carved Gothic stone portal with pointed arches, tracery, and statues at Seville Cathedral, with two people standing at the right edge of the square.",
+    "categories": [
+      "architecture",
+      "attractions",
+      "city",
+      "culture"
+    ],
+    "city": "Seville",
+    "confidence": 0.75,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Seville Cathedral, Gothic side portal (likely Puerta de San Cristóbal)",
+    "season": "winter",
+    "source_key": "wikimedia-81486274",
+    "stage": "claude"
+  },
+  "wikimedia-81486275": {
+    "alt": "A close-up of a pointed Gothic stone portal with ornate foliage carvings and a relief scene of carved figures, including a kneeling man and a seated woman with a child, above a city skyline.",
+    "categories": [
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Gothic stone portal with a carved relief tympanum, possibly a European cathedral; not confidently identified",
+    "season": "any",
+    "source_key": "wikimedia-81486275",
+    "stage": "claude"
+  },
   "wikimedia-82649599": {
     "alt": "A snowy night street scene with glowing neon signs, tall illuminated buildings, a dark SUV with headlights on, and pedestrians walking under street lamps.",
     "categories": [
@@ -24388,6 +25998,29 @@
     "source_key": "wikimedia-84428168",
     "stage": "claude"
   },
+  "wikimedia-84495606": {
+    "alt": "A sunny view of Seville's Plaza de España, with its tall brick tower, blue-and-white tiled bridge, and ornate black lampposts under a clear blue sky.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "culture",
+      "people",
+      "nature"
+    ],
+    "city": "Seville",
+    "confidence": 0.93,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza de España",
+    "season": "spring",
+    "source_key": "wikimedia-84495606",
+    "stage": "claude"
+  },
   "wikimedia-86285385": {
     "alt": "Hazy aerial view of glass office towers and low-rise buildings in a dense urban district, with the BBVA logo visible on one tower.",
     "categories": [
@@ -24504,6 +26137,28 @@
     "place": "Paseo de la Reforma",
     "season": "any",
     "source_key": "wikimedia-87411355",
+    "stage": "claude"
+  },
+  "wikimedia-87506808": {
+    "alt": "Crowds of people walk and sit in Madrid's Plaza Mayor, framed by red-brick arcaded buildings, a central equestrian statue, and a Spanish flag on the ornate facade.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people",
+      "culture"
+    ],
+    "city": "Madrid",
+    "confidence": 0.9,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Plaza Mayor",
+    "season": "any",
+    "source_key": "wikimedia-87506808",
     "stage": "claude"
   },
   "wikimedia-87648053": {
