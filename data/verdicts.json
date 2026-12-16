@@ -483,6 +483,25 @@
     "source_key": "pixabay-10377109",
     "stage": "claude"
   },
+  "pixabay-10386437": {
+    "alt": "A smiling man in a dark suit sits at a light wood desk working on a laptop while a smiling woman in a navy dress leans over to look at the screen, in a bright, minimalist office with large windows and a potted plant.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern office interior",
+    "season": "any",
+    "source_key": "pixabay-10386437",
+    "stage": "claude"
+  },
   "pixabay-10413146": {
     "alt": "A woman with long blonde hair rests her chin on her hand while looking at a laptop on a wooden table, with a bright window and a potted plant behind her.",
     "categories": [
@@ -538,6 +557,25 @@
     "place": "stage performance in a venue with a stone wall",
     "season": "any",
     "source_key": "pixabay-1046485",
+    "stage": "claude"
+  },
+  "pixabay-1047608": {
+    "alt": "A smiling young child in a cream fur coat and green knitted mittens holds a red polka-dot mug of steaming hot chocolate topped with marshmallows against a blurred green background.",
+    "categories": [
+      "people",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-1047608",
     "stage": "claude"
   },
   "pixabay-10486917": {
@@ -1364,6 +1402,24 @@
     "source_key": "pixabay-187928",
     "stage": "claude"
   },
+  "pixabay-1887237": {
+    "alt": "A glass bottle, glass of milk, and glass pitcher of milk stand beside a white bowl of cornflakes topped with red cherries and a mint leaf on a blue wooden table against a blue background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1887237",
+    "stage": "claude"
+  },
   "pixabay-1894757": {
     "alt": "A smiling boy in a sleeveless navy shirt and earphones watches a tablet while sitting on a white wrought-iron bench with a floral cushion in front of a brick wall.",
     "categories": [
@@ -1419,6 +1475,24 @@
     "source_key": "pixabay-1898093",
     "stage": "claude"
   },
+  "pixabay-1898196": {
+    "alt": "A wooden crate of fresh, dew-covered purple and red plums with green leaves, with a halved plum on a rustic wooden table beside a blue-patterned cloth.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "pixabay-1898196",
+    "stage": "claude"
+  },
   "pixabay-19148": {
     "alt": "A short-haired woman with red lipstick wears a black top and a white polka-dot blouse while talking on a mobile phone against a plain white background.",
     "categories": [
@@ -1456,6 +1530,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-19156",
+    "stage": "claude"
+  },
+  "pixabay-1967463": {
+    "alt": "Overhead view of sautéed shrimp with garlic and chopped green herbs in a light orange sauce, served on a white scalloped-rim plate over a pink cloth.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1967463",
     "stage": "claude"
   },
   "pixabay-2000601": {
@@ -1512,6 +1604,24 @@
     "source_key": "pixabay-2044036",
     "stage": "claude"
   },
+  "pixabay-2044037": {
+    "alt": "A wooden bucket of red-and-green apples tied with twine sits on a rustic wooden table beside a partly peeled apple and a small knife.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "autumn",
+    "source_key": "pixabay-2044037",
+    "stage": "claude"
+  },
   "pixabay-2114512": {
     "alt": "A woman with her hair in a low ponytail performs a standing balance yoga pose in a red tank top and black capri leggings against a plain white studio background.",
     "categories": [
@@ -1547,6 +1657,24 @@
     "place": "unknown",
     "season": "summer",
     "source_key": "pixabay-212191",
+    "stage": "claude"
+  },
+  "pixabay-2139844": {
+    "alt": "A stack of pancakes topped with a pat of butter and honey being poured over them, with frozen blackberries and a pear on a white tablecloth.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2139844",
     "stage": "claude"
   },
   "pixabay-2148790": {
@@ -1732,6 +1860,27 @@
     "place": "Stone arcade passage with a narrow street beyond, likely near Plaza Mayor or Calle Mayor",
     "season": "any",
     "source_key": "pixabay-2257848",
+    "stage": "claude"
+  },
+  "pixabay-2291039": {
+    "alt": "A cat sits on a wicker chair at an outdoor cafe terrace while a man and a young boy sit nearby under green trees, with parked motorbikes and a van in the background.",
+    "categories": [
+      "people",
+      "cafe",
+      "city",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor cafe terrace with wicker chairs under trees",
+    "season": "summer",
+    "source_key": "pixabay-2291039",
     "stage": "claude"
   },
   "pixabay-230351": {
@@ -1947,6 +2096,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-2541953",
+    "stage": "claude"
+  },
+  "pixabay-2548399": {
+    "alt": "Close-up of a man in a dark suit and patterned tie extending his right hand for a handshake, with no visible location clues.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2548399",
     "stage": "claude"
   },
   "pixabay-2549404": {
@@ -2588,6 +2756,24 @@
     "source_key": "pixabay-3086299",
     "stage": "claude"
   },
+  "pixabay-3123468": {
+    "alt": "Two handmade soap bars wrapped with a kraft paper band and twine rest on a dark textured surface beside a green leaf and volcanic rocks.",
+    "categories": [
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3123468",
+    "stage": "claude"
+  },
   "pixabay-314424": {
     "alt": "A bald man wearing a headset and white T-shirt sits with his arms crossed at a cluttered black desk with a laptop, wireless keyboard, notebooks, and a smartphone.",
     "categories": [
@@ -2751,6 +2937,24 @@
     "source_key": "pixabay-3278055",
     "stage": "claude"
   },
+  "pixabay-3304309": {
+    "alt": "A stacked display of brightly painted small wooden toy guitars in blue, red, green, pink, purple and cream, likely for sale at a market or souvenir stall.",
+    "categories": [
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-3304309",
+    "stage": "claude"
+  },
   "pixabay-3331380": {
     "alt": "A performer in an elaborate Aztec-style feathered headdress and costume stands in a plaza in front of a colonial-era cathedral, with other dancers and onlookers in the background.",
     "categories": [
@@ -2831,6 +3035,25 @@
     "place": "Giralda bell tower, Seville Cathedral",
     "season": "any",
     "source_key": "pixabay-3366455",
+    "stage": "claude"
+  },
+  "pixabay-3431119": {
+    "alt": "A galvanized metal bucket overflowing with ripe red strawberries and small white daisies, with more strawberries and daisies scattered on a weathered wooden table.",
+    "categories": [
+      "food",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "pixabay-3431119",
     "stage": "claude"
   },
   "pixabay-3485548": {
@@ -3574,6 +3797,26 @@
     "source_key": "pixabay-4140659",
     "stage": "claude"
   },
+  "pixabay-418189": {
+    "alt": "A close-up of a curved glass office tower with rows of lit windows showing desks, chairs, and office equipment inside.",
+    "categories": [
+      "architecture",
+      "city",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "curved glass office tower facade",
+    "season": "any",
+    "source_key": "pixabay-418189",
+    "stage": "claude"
+  },
   "pixabay-4222025": {
     "alt": "A steaming patterned mug, a pair of wire-rimmed glasses, and an open laptop sit on a white desk in a bright, softly lit workspace.",
     "categories": [
@@ -3669,6 +3912,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4233900",
+    "stage": "claude"
+  },
+  "pixabay-4233904": {
+    "alt": "An open weekly planner with handwritten June appointments lies beside a laptop, a gold wristwatch, a black notebook, and a white pen on a light desk.",
+    "categories": [
+      "work",
+      "writing",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "pixabay-4233904",
     "stage": "claude"
   },
   "pixabay-427514": {
@@ -4030,6 +4293,28 @@
     "place": "indoor studio with a chalkboard backdrop",
     "season": "any",
     "source_key": "pixabay-4508518",
+    "stage": "claude"
+  },
+  "pixabay-4510433": {
+    "alt": "Pedestrians and a man on a mint-green bicycle pass ornate, half-timbered historic buildings on a cobbled street in Frankfurt's old town, beneath a 'Markt' street sign.",
+    "categories": [
+      "people",
+      "city",
+      "architecture",
+      "culture",
+      "attractions"
+    ],
+    "city": "Frankfurt am Main",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Altstadt street near Römerberg, with a 'Markt' street sign and half-timbered historic buildings",
+    "season": "any",
+    "source_key": "pixabay-4510433",
     "stage": "claude"
   },
   "pixabay-4510974": {
@@ -4502,6 +4787,25 @@
     "place": "library book stacks interior",
     "season": "any",
     "source_key": "pixabay-488689",
+    "stage": "claude"
+  },
+  "pixabay-4941144": {
+    "alt": "Three colleagues gather around a desk to review a printed site plan marked with red and blue lines, with a laptop, mouse, and red pen nearby.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4941144",
     "stage": "claude"
   },
   "pixabay-4941172": {
@@ -5013,6 +5317,28 @@
     "place": "office boardroom overlooking railway tracks and city towers",
     "season": "any",
     "source_key": "pixabay-5453288",
+    "stage": "claude"
+  },
+  "pixabay-5480507": {
+    "alt": "A woman with shoulder-length hair in a light blue blouse gestures while talking at a wooden table beside a open notebook and an e-reader.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor room with a wooden table, notebook and e-reader",
+    "season": "any",
+    "source_key": "pixabay-5480507",
     "stage": "claude"
   },
   "pixabay-5480508": {
@@ -5583,6 +5909,27 @@
     "place": "indoor event or exhibition space",
     "season": "any",
     "source_key": "pixabay-6221021",
+    "stage": "claude"
+  },
+  "pixabay-6366171": {
+    "alt": "A street vendor in a conical hat pushes a bicycle with a green woven basket of pink lotus flowers and leafy greens along a busy, tree-lined street.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "narrow street with a vendor pushing a bicycle loaded with lotus flowers and greens",
+    "season": "any",
+    "source_key": "pixabay-6366171",
     "stage": "claude"
   },
   "pixabay-6398811": {
@@ -6740,6 +7087,24 @@
     "source_key": "pixabay-7654751",
     "stage": "claude"
   },
+  "pixabay-7661889": {
+    "alt": "Red berries on a branch covered in delicate white frost against a pale blue winter sky.",
+    "categories": [
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.95,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "pixabay-7661889",
+    "stage": "claude"
+  },
   "pixabay-7682172": {
     "alt": "A black-and-white street scene in a city center where a cyclist pulls a covered pedicab past pedestrians, bollards, and multistory buildings, with a vertical HOTEL sign visible.",
     "categories": [
@@ -7076,6 +7441,25 @@
     "source_key": "pixabay-7952871",
     "stage": "claude"
   },
+  "pixabay-805767": {
+    "alt": "A man in a dark pinstripe suit, white shirt, and patterned tie gestures while speaking at a glass table in a bright room with a white leather chair.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room, unidentified",
+    "season": "any",
+    "source_key": "pixabay-805767",
+    "stage": "claude"
+  },
   "pixabay-805769": {
     "alt": "A smiling man in a pinstriped navy suit, light blue shirt, and patterned tie sits with his hands clasped at a glass table in front of a tufted white chair.",
     "categories": [
@@ -7111,6 +7495,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-8076610",
+    "stage": "claude"
+  },
+  "pixabay-8076619": {
+    "alt": "A bartender's hand uses tweezers to place a red edible flower on a pale green frothy cocktail in a vintage coupe glass on a bar mat.",
+    "categories": [
+      "food",
+      "nightlife",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "cocktail bar",
+    "season": "any",
+    "source_key": "pixabay-8076619",
     "stage": "claude"
   },
   "pixabay-8097084": {
@@ -7206,6 +7610,24 @@
     "place": "unknown",
     "season": "winter",
     "source_key": "pixabay-8180044",
+    "stage": "claude"
+  },
+  "pixabay-820011": {
+    "alt": "A hand pours beer from a brown bottle into a pint glass on a wooden table against a dark background.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-820011",
     "stage": "claude"
   },
   "pixabay-8205187": {
@@ -7422,6 +7844,22 @@
     "source_key": "pixabay-8421840",
     "stage": "claude"
   },
+  "pixabay-8429699": {
+    "alt": "A stack of four pale handmade soap bars sits beside a folded white washcloth and a pale green ceramic pitcher against a dark background.",
+    "categories": [],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8429699",
+    "stage": "claude"
+  },
   "pixabay-8435755": {
     "alt": "A person sits cross-legged on a dark yoga mat on a sunlit herringbone wooden floor, with a cork block and a phone on a stand playing a meditation video nearby.",
     "categories": [
@@ -7478,6 +7916,25 @@
     "place": "unknown",
     "season": "winter",
     "source_key": "pixabay-8437004",
+    "stage": "claude"
+  },
+  "pixabay-8443152": {
+    "alt": "A hand garnishes an amber cocktail in a cut-crystal glass with an orange slice and rosemary, beside a crystal decanter and copper jigger on a marble bar top.",
+    "categories": [
+      "food",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-8443152",
     "stage": "claude"
   },
   "pixabay-8447100": {
@@ -7786,6 +8243,44 @@
     "source_key": "pixabay-9108350",
     "stage": "claude"
   },
+  "pixabay-9175030": {
+    "alt": "Aerial view of a city intersection squeezed between tall office towers, with a yellow taxi and a few cars crossing a sunlit junction and zebra crosswalks below.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "aerial view of a city intersection between high-rise office buildings",
+    "season": "any",
+    "source_key": "pixabay-9175030",
+    "stage": "claude"
+  },
+  "pixabay-9226515": {
+    "alt": "Looking up at several reflective glass skyscrapers with grid facades and a curved tower on the right, framed against an overcast sky.",
+    "categories": [
+      "city",
+      "architecture"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "modern glass office towers in a business district",
+    "season": "any",
+    "source_key": "pixabay-9226515",
+    "stage": "claude"
+  },
   "pixabay-925120": {
     "alt": "A desk scene with pink carnations in a turquoise glass vase, a glass jar of colorful items, and an open ring-bound planner with a smartphone resting on it.",
     "categories": [
@@ -7860,6 +8355,24 @@
     "place": "office interior with frosted glass partitions",
     "season": "any",
     "source_key": "pixabay-942995",
+    "stage": "claude"
+  },
+  "pixabay-945348": {
+    "alt": "An empty office workstation with a light wooden two-person desk, grey privacy dividers, black ergonomic chairs with teal accents, a beige patterned carpet, and recessed ceiling lights.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-945348",
     "stage": "claude"
   },
   "pixabay-9550534": {
@@ -8076,6 +8589,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash--D2AKjh1TQk",
+    "stage": "claude"
+  },
+  "unsplash--JrGbdbqrJw": {
+    "alt": "Two people are seen inside a colorful covered market eatery with papel picado banners, patterned tablecloths, bright wooden chairs, and a sign reading 'Lácteos'.",
+    "categories": [
+      "food",
+      "culture",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "covered market food hall with casual eateries",
+    "season": "any",
+    "source_key": "unsplash--JrGbdbqrJw",
     "stage": "claude"
   },
   "unsplash--RJpWgOOhRM": {
@@ -8406,6 +8939,24 @@
     "source_key": "unsplash-1l6UeCc9P9o",
     "stage": "claude"
   },
+  "unsplash-1zjpCGXzlfA": {
+    "alt": "Two beef tacos topped with diced tomato, avocado slices and cilantro, served with lime wedges on paper over a wooden counter.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-1zjpCGXzlfA",
+    "stage": "claude"
+  },
   "unsplash-2AP_-QWxE2A": {
     "alt": "A smiling woman in glasses and a mustard-yellow top sits on a dark couch working on a silver laptop, with a plain wall behind her.",
     "categories": [
@@ -8528,6 +9079,25 @@
     "source_key": "unsplash-2VfEr4aSpH8",
     "stage": "claude"
   },
+  "unsplash-2gizfhzPs44": {
+    "alt": "Colorful striped bags of seed-and-grain snack bars are piled on a bright woven textile at what looks like a market stall.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "market stall with packaged sweet snacks on a woven textile",
+    "season": "any",
+    "source_key": "unsplash-2gizfhzPs44",
+    "stage": "claude"
+  },
   "unsplash-2l9gPav_Ccs": {
     "alt": "A floor-to-ceiling wooden built-in bookshelf filled with colorful books, set beside a window with a view of green trees.",
     "categories": [
@@ -8567,6 +9137,25 @@
     "place": "Palacio de Bellas Artes",
     "season": "any",
     "source_key": "unsplash-2zDXbjtCpFc",
+    "stage": "claude"
+  },
+  "unsplash-2zetDxhG-X4": {
+    "alt": "Four smiling people gather around a conference table with a rock-shaped model, papers, a laptop, and a water glass in a bright office meeting room.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office meeting room",
+    "season": "any",
+    "source_key": "unsplash-2zetDxhG-X4",
     "stage": "claude"
   },
   "unsplash-3IJbPn9sL_w": {
@@ -8663,6 +9252,25 @@
     "place": "Hector's Deli",
     "season": "any",
     "source_key": "unsplash-4DXwdnWBPSE",
+    "stage": "claude"
+  },
+  "unsplash-4kuHMfXWiQA": {
+    "alt": "A man in rimless glasses, a black jacket with a yellow lining, and a steel watch talks with two colleagues in a bright, modern indoor space with glass walls.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-4kuHMfXWiQA",
     "stage": "claude"
   },
   "unsplash-4pVzINSi7Y8": {
@@ -8922,6 +9530,25 @@
     "place": "Plaza Mayor",
     "season": "summer",
     "source_key": "unsplash-5yYa4YSdy-g",
+    "stage": "claude"
+  },
+  "unsplash-68IsVWs0Ckc": {
+    "alt": "Four people sit around a light wooden table in a bright office meeting room, scattered with printed travel photos, while one man smiles and holds up a card.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room",
+    "season": "any",
+    "source_key": "unsplash-68IsVWs0Ckc",
     "stage": "claude"
   },
   "unsplash-6OW3drsmVGM": {
@@ -9962,6 +10589,26 @@
     "source_key": "unsplash-Bgd_03zqF9Q",
     "stage": "claude"
   },
+  "unsplash-BqAwcBMqWfg": {
+    "alt": "A black-and-white photo of a café interior with a large painted road bicycle on the wall, a pendant lamp, shelves of takeaway containers and pastries, and silhouetted customers in the foreground.",
+    "categories": [
+      "cafe",
+      "people",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "café interior with a painted bicycle mural",
+    "season": "any",
+    "source_key": "unsplash-BqAwcBMqWfg",
+    "stage": "claude"
+  },
   "unsplash-C8uR8vG4A8k": {
     "alt": "Pedestrians walk past the golden stone Gothic exterior of Seville Cathedral, with its ornate pinnacles and black street lamps, beside tram tracks on a sunny day.",
     "categories": [
@@ -10456,6 +11103,27 @@
     "source_key": "unsplash-EtyBBUByPSQ",
     "stage": "claude"
   },
+  "unsplash-Eu6mZ2zEO_s": {
+    "alt": "Film photo of Bar Puche, a Spanish tapas bar with a Coca-Cola sign and white parasols over outdoor tables, with people seated on a sunny street corner.",
+    "categories": [
+      "city",
+      "cafe",
+      "architecture",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Bar Puche (Café Puche Bar), a tapas bar with outdoor terrace seating on a street corner",
+    "season": "any",
+    "source_key": "unsplash-Eu6mZ2zEO_s",
+    "stage": "claude"
+  },
   "unsplash-F32jPy9SMaw": {
     "alt": "A white spiral-bound desk calendar showing the year 2021 stands on a polished wooden table in front of a softly blurred window and curtain.",
     "categories": [
@@ -10591,6 +11259,26 @@
     "source_key": "unsplash-Fu8lex2wLzs",
     "stage": "claude"
   },
+  "unsplash-G-cvEHhENh0": {
+    "alt": "Four people sit around a light wooden table in a bright meeting room, looking at printed travel-style photos spread across the surface while a laptop sits on a windowsill behind them.",
+    "categories": [
+      "people",
+      "work",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-G-cvEHhENh0",
+    "stage": "claude"
+  },
   "unsplash-GCwrj5073FA": {
     "alt": "Overhead view of two people working at a round café table with a laptop, smartphones, coffee cups, and printed charts.",
     "categories": [
@@ -10668,6 +11356,24 @@
     "place": "rural classroom with earthen walls and chalkboards, with Ge'ez-script writing on the board",
     "season": "any",
     "source_key": "unsplash-Go8pYLUhGg0",
+    "stage": "claude"
+  },
+  "unsplash-GpxDpxFg20k": {
+    "alt": "A desk corner decorated for Christmas, with a red-and-white ceramic gift-box jar, a candy cane, and a dark electronic device with a glowing blue dial in front of a red-lit wall.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-GpxDpxFg20k",
     "stage": "claude"
   },
   "unsplash-GrTc978Pcc8": {
@@ -11598,6 +12304,24 @@
     "source_key": "unsplash-NAEOuHmX2DM",
     "stage": "claude"
   },
+  "unsplash-NAetfh3a90c": {
+    "alt": "A black plastic crate full of fresh oranges with leaves sits in front of a market display of green limes.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "outdoor produce market stall with a black plastic crate of oranges and piles of green limes",
+    "season": "any",
+    "source_key": "unsplash-NAetfh3a90c",
+    "stage": "claude"
+  },
   "unsplash-NEF-bqsYqEc": {
     "alt": "People stroll across the marble plaza toward the white neoclassical Palacio de Bellas Artes, with its copper-domed roof under an overcast evening sky.",
     "categories": [
@@ -12057,6 +12781,24 @@
     "source_key": "unsplash-PnAz7q5PN9o",
     "stage": "claude"
   },
+  "unsplash-PzMsh0yGB1U": {
+    "alt": "A hand reaches for a vegetable pizza with jalapeños and olives next to a bottle of Mineragua sparkling water and a glass on a sunlit wooden table by a turquoise pool.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor wooden table beside a turquoise pool, with a bottle of Mineragua sparkling water and a pizza",
+    "season": "summer",
+    "source_key": "unsplash-PzMsh0yGB1U",
+    "stage": "claude"
+  },
   "unsplash-Q9viFriYTWI": {
     "alt": "A brick Neo-Mudéjar tower with a columned lantern and spire rises above autumn plane trees under a clear blue sky.",
     "categories": [
@@ -12116,6 +12858,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-QN7AroFKRE0",
+    "stage": "claude"
+  },
+  "unsplash-QYzXQl-2DS4": {
+    "alt": "Four people sit around a wooden table in a bright office, examining printed travel photos while a woman in a blue top speaks and holds one up.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor meeting room with no identifiable landmark",
+    "season": "any",
+    "source_key": "unsplash-QYzXQl-2DS4",
     "stage": "claude"
   },
   "unsplash-Qc7BB9E0lMc": {
@@ -12950,6 +13711,26 @@
     "source_key": "unsplash-W0pMGlPogow",
     "stage": "claude"
   },
+  "unsplash-W84sI8w0kA0": {
+    "alt": "Two smartly dressed men in dark suits sit at a glossy black table with a laptop, notebook, and phone in a bright café with indoor plants.",
+    "categories": [
+      "people",
+      "cafe",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "upscale cafe or restaurant interior",
+    "season": "any",
+    "source_key": "unsplash-W84sI8w0kA0",
+    "stage": "claude"
+  },
   "unsplash-WDg7DlQmfhg": {
     "alt": "An open blank notebook, a closed-screen laptop, and a glass of water sit on a light wooden desk in a bright room near a window.",
     "categories": [
@@ -13009,6 +13790,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-WRms1rE8hFk",
+    "stage": "claude"
+  },
+  "unsplash-WjrV1IH6ddU": {
+    "alt": "A craft desk with a spiral notebook, watercolor-style stickers of folded fabrics and a basket of bottles, scissors, washi tape, and a glue stick, with no visible location clues.",
+    "categories": [
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-WjrV1IH6ddU",
     "stage": "claude"
   },
   "unsplash-WkGgzJ6D7X4": {
@@ -13914,6 +14714,26 @@
     "source_key": "unsplash-bBoJ2hDWCOY",
     "stage": "claude"
   },
+  "unsplash-bCMpeLcfWPw": {
+    "alt": "Four people chat and smile at an indoor networking-style event beside a large glass wall, with a man in a dark jacket and yellow lanyard at the center.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-bCMpeLcfWPw",
+    "stage": "claude"
+  },
   "unsplash-bEaiJD210UQ": {
     "alt": "The Mexican flag, with its national coat of arms, flies beside purple flowers in a planter, with a city skyline and mountains behind it under a partly cloudy sky.",
     "categories": [
@@ -14465,6 +15285,25 @@
     "source_key": "unsplash-drqX1LMg660",
     "stage": "claude"
   },
+  "unsplash-dx5xmX1OuZs": {
+    "alt": "A dense crowd of pedestrians, many with backpacks, walks along a narrow street lined with stalls and trees as warm evening light fades.",
+    "categories": [
+      "people",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "crowded outdoor street with market-style stalls at dusk",
+    "season": "any",
+    "source_key": "unsplash-dx5xmX1OuZs",
+    "stage": "claude"
+  },
   "unsplash-dyfnwOHc71Y": {
     "alt": "Ornate Gothic stone facade of Seville Cathedral under a clear blue sky, framed by palm fronds.",
     "categories": [
@@ -14852,6 +15691,27 @@
     "source_key": "unsplash-hF9TAvD6VRY",
     "stage": "claude"
   },
+  "unsplash-hIBl6LCFhDc": {
+    "alt": "Shoppers browse a street stall hung with Mexico-branded jerseys and flag-colored souvenirs in front of an ornate white historic building.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Street market stalls selling Mexico merchandise in front of an ornate historic building",
+    "season": "any",
+    "source_key": "unsplash-hIBl6LCFhDc",
+    "stage": "claude"
+  },
   "unsplash-hjrbxmVuSis": {
     "alt": "Looking up at an ochre stone arch and balconied facades of a narrow passage that opens onto a red-fronted building in a Madrid plaza, under an overcast sky.",
     "categories": [
@@ -15013,6 +15873,26 @@
     "place": "indoor martial arts gym (Brazilian jiu-jitsu class)",
     "season": "any",
     "source_key": "unsplash-jBMKWfKWJ1w",
+    "stage": "claude"
+  },
+  "unsplash-jHc3lkZDL7k": {
+    "alt": "A curved, teal glass skyscraper towers over a large decorated Christmas tree with small windows and red-roofed village-style houses on a sunny day.",
+    "categories": [
+      "city",
+      "architecture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-jHc3lkZDL7k",
     "stage": "claude"
   },
   "unsplash-jIVeQ3TxQ-U": {
@@ -15193,6 +16073,24 @@
     "source_key": "unsplash-kStD24x9PFo",
     "stage": "claude"
   },
+  "unsplash-kdKaUUU_dvQ": {
+    "alt": "A dracaena houseplant with warm star-shaped fairy lights woven through its stems sits in a red pot on a table in front of a window at dusk.",
+    "categories": [
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "indoor room with a window, potted plant on a table",
+    "season": "any",
+    "source_key": "unsplash-kdKaUUU_dvQ",
+    "stage": "claude"
+  },
   "unsplash-kiB41446m8g": {
     "alt": "A person with a bracelet types on a MacBook Air showing a LinkedIn page for a Swello social media calendar, with a notebook, pens and a phone on the wooden desk beside them.",
     "categories": [
@@ -15211,6 +16109,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-kiB41446m8g",
+    "stage": "claude"
+  },
+  "unsplash-kr-FHgk3BRY": {
+    "alt": "A flat-lay desk arrangement with a linen-covered notebook, a gold pen, gold scissors, a black washi tape dispenser, gold paper clips in a wooden bowl, and a gift box tied with a red ribbon, scattered with small star confetti.",
+    "categories": [
+      "books",
+      "writing",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-kr-FHgk3BRY",
     "stage": "claude"
   },
   "unsplash-ksXr8TrRmvE": {
@@ -15369,6 +16287,24 @@
     "source_key": "unsplash-lYpzjpGuy6o",
     "stage": "claude"
   },
+  "unsplash-lhua6nSF-ns": {
+    "alt": "A hand holds a wooden face-shaped ornament with an engraved portrait of a man in glasses, in front of a blurred Christmas tree with warm string lights.",
+    "categories": [
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "winter",
+    "source_key": "unsplash-lhua6nSF-ns",
+    "stage": "claude"
+  },
   "unsplash-lmOd8zwxOJk": {
     "alt": "The ornate red-fronted spire and clock tower of the Casa de la Panadería on Madrid's Plaza Mayor, under a clear blue sky.",
     "categories": [
@@ -15447,6 +16383,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-mTIer0UVf2k",
+    "stage": "claude"
+  },
+  "unsplash-mV5WU6vAe1s": {
+    "alt": "A woman in a blue apron sips from a paper cup beside a market stall piled with potatoes, cucumbers, garlic, cabbages, and chiles, with embroidered textiles hanging overhead.",
+    "categories": [
+      "people",
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "open-air produce market stall with embroidered textiles and handwritten price signs",
+    "season": "any",
+    "source_key": "unsplash-mV5WU6vAe1s",
     "stage": "claude"
   },
   "unsplash-mVHzdcQHw5c": {
@@ -16456,6 +17412,27 @@
     "source_key": "unsplash-scZgf1cBPps",
     "stage": "claude"
   },
+  "unsplash-sf6oQuc8eXI": {
+    "alt": "Two people sit on sofas in a glass-walled lounge, one working on a laptop and one reading, with a reflection of a high-rise and cloudy sky in the black-and-white windows.",
+    "categories": [
+      "people",
+      "work",
+      "architecture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-sf6oQuc8eXI",
+    "stage": "claude"
+  },
   "unsplash-sm-u0yXfRG0": {
     "alt": "The Giralda bell tower of Seville Cathedral rises above orange trees and neighboring buildings, framed by a stone archway under a blue sky.",
     "categories": [
@@ -16475,6 +17452,26 @@
     "place": "Giralda bell tower of Seville Cathedral, viewed through an arch near the Patio de los Naranjos",
     "season": "any",
     "source_key": "unsplash-sm-u0yXfRG0",
+    "stage": "claude"
+  },
+  "unsplash-sq3ipI5SL3k": {
+    "alt": "A man in a light grey blazer gestures while speaking with another man in a dark suit beside a potted palm in a modern indoor hallway, with a blurred person in the foreground.",
+    "categories": [
+      "people",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-sq3ipI5SL3k",
     "stage": "claude"
   },
   "unsplash-sq_LPZXcKoo": {
@@ -16826,6 +17823,27 @@
     "source_key": "unsplash-v94mlgvsza4",
     "stage": "claude"
   },
+  "unsplash-v96ACiqj-B0": {
+    "alt": "Two women cook food on a large round griddle at a street food stall under a red-and-white striped awning, beside baskets of bread and cups of salsa, with a 'Centro Histórico' sign overhead.",
+    "categories": [
+      "people",
+      "food",
+      "culture",
+      "city"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "street food stall under a red-and-white awning, with a 'Centro Histórico' sign",
+    "season": "any",
+    "source_key": "unsplash-v96ACiqj-B0",
+    "stage": "claude"
+  },
   "unsplash-vGgaESc2M1Y": {
     "alt": "A open silver laptop, a white wireless mouse, a small potted succulent, a framed lake photo, and a 'Typography' magazine sit on a light wooden desk with a black chair pulled up to it.",
     "categories": [
@@ -17048,6 +18066,24 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-wKtu9VLr5JM",
+    "stage": "claude"
+  },
+  "unsplash-wPA-eJKB3v0": {
+    "alt": "Bundles of fresh cilantro, green onions, parsley, chard, and red leaf lettuce sit beside yellow squash blossoms in orange plastic crates at a market stall.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "produce market stall with bundles of herbs and greens in orange crates",
+    "season": "any",
+    "source_key": "unsplash-wPA-eJKB3v0",
     "stage": "claude"
   },
   "unsplash-wS73LE0GnKs": {
@@ -17407,6 +18443,27 @@
     "source_key": "unsplash-yU799eeHUVY",
     "stage": "claude"
   },
+  "unsplash-ycPf1P7OY1g": {
+    "alt": "A bright orange-and-white taquería storefront called Los Duros, with orange stools and round metal tables on the sidewalk under a red awning.",
+    "categories": [
+      "food",
+      "city",
+      "architecture",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Los Duros Taquería",
+    "season": "any",
+    "source_key": "unsplash-ycPf1P7OY1g",
+    "stage": "claude"
+  },
   "unsplash-yeYGZZBl65U": {
     "alt": "A dark carry-on suitcase stands in front of a large airport terminal window, looking out at aircraft on the tarmac under a partly cloudy sky.",
     "categories": [],
@@ -17499,6 +18556,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-yz4VF6x0W3M",
+    "stage": "claude"
+  },
+  "unsplash-z5N9buNp2Pg": {
+    "alt": "Three women sit around a long wooden conference table in a bright meeting room, watching a wall-mounted screen that shows a riddle about what you can hold in your left hand but never in your right.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "modern meeting room with a wall-mounted TV",
+    "season": "any",
+    "source_key": "unsplash-z5N9buNp2Pg",
     "stage": "claude"
   },
   "unsplash-z8DcWATjs1w": {
@@ -18533,6 +19609,26 @@
     "source_key": "wikimedia-120029451",
     "stage": "claude"
   },
+  "wikimedia-120029452": {
+    "alt": "A woman in a red sweater and apron works at a market fruit stall, using green electric juicers in front of displays of papayas, melons, oranges, apples, and pomegranates.",
+    "categories": [
+      "people",
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor fruit and juice market stall",
+    "season": "any",
+    "source_key": "wikimedia-120029452",
+    "stage": "claude"
+  },
   "wikimedia-120030039": {
     "alt": "A busy outdoor market stall displays trays of dried fruits, nuts, candies, and tamarind-style sweets, with vendors working behind the counter under a 'Sabormex' sign.",
     "categories": [
@@ -18854,6 +19950,27 @@
     "source_key": "wikimedia-127656578",
     "stage": "claude"
   },
+  "wikimedia-128288641": {
+    "alt": "A pedestrian walks past a black-and-white timber-framed medieval building at dusk, where a Spanish tapas bar occupies the ground floor.",
+    "categories": [
+      "city",
+      "architecture",
+      "attractions",
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Half-timbered medieval building with a Spanish tapas bar and restaurant at street level, apparently in England",
+    "season": "any",
+    "source_key": "wikimedia-128288641",
+    "stage": "claude"
+  },
   "wikimedia-128639471": {
     "alt": "A ferry docked beside a snowy quay on a partly frozen river, with ice floes drifting across the water at dusk.",
     "categories": [
@@ -19054,6 +20171,44 @@
     "source_key": "wikimedia-132497093",
     "stage": "claude"
   },
+  "wikimedia-132497153": {
+    "alt": "Several people work or wait in a small indoor room seen through a doorway, with a seated man in glasses at a desk chair and a bald man in a grey hoodie standing in the foreground.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-132497153",
+    "stage": "claude"
+  },
+  "wikimedia-132497156": {
+    "alt": "Two people work on laptops in a bright indoor space, with one man seated on an orange sofa and a woman beside him, near a flipchart and a small OPEN sign on a white door.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-132497156",
+    "stage": "claude"
+  },
   "wikimedia-132497162": {
     "alt": "A group of people works on laptops in an indoor workshop while a presenter stands beside a flipchart of sticky notes and a projected video call.",
     "categories": [
@@ -19252,6 +20407,44 @@
     "place": "residential street lined with blooming jacaranda trees, likely Colonia Condesa or Roma",
     "season": "spring",
     "source_key": "wikimedia-137722399",
+    "stage": "claude"
+  },
+  "wikimedia-139497747": {
+    "alt": "Plastic-lined bins at a market stall hold bulk cereals, puffed grains, and colorful oat rings, with a yellow scoop and a teal bowl on top.",
+    "categories": [
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "bulk food stall or market display with cereal bins",
+    "season": "any",
+    "source_key": "wikimedia-139497747",
+    "stage": "claude"
+  },
+  "wikimedia-139498065": {
+    "alt": "A market stall piled with garlic bulbs under handmade Spanish signs reading 'PURA CALIDAD' and '$7.50 CUARTO', with a blurred vendor in a blue cap in the background.",
+    "categories": [
+      "food",
+      "culture",
+      "city"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "open-air market stall selling garlic, with Spanish price signs in pesos",
+    "season": "any",
+    "source_key": "wikimedia-139498065",
     "stage": "claude"
   },
   "wikimedia-141417932": {
@@ -19469,6 +20662,26 @@
     "place": "outdoor holiday plaza with a Taim Mediterranean Kitchen storefront and modern glass buildings",
     "season": "winter",
     "source_key": "wikimedia-142383528",
+    "stage": "claude"
+  },
+  "wikimedia-14266534": {
+    "alt": "A decorated historic market house with a illuminated clock tower and Christmas lights glows on a cobbled street at night, with parked cars and lit shopfronts nearby.",
+    "categories": [
+      "city",
+      "architecture",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "small-town market house with clock cupola, lit for Christmas, on a night street",
+    "season": "winter",
+    "source_key": "wikimedia-14266534",
     "stage": "claude"
   },
   "wikimedia-144251952": {
@@ -19784,6 +20997,26 @@
     "source_key": "wikimedia-148732056",
     "stage": "claude"
   },
+  "wikimedia-149941255": {
+    "alt": "Eight people stand on a stage holding certificates in front of an AHL-branded backdrop at a Team Business Meetings event in Chicago, Illinois.",
+    "categories": [
+      "people",
+      "events",
+      "work"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "Team Business Meetings event stage with AHL backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149941255",
+    "stage": "claude"
+  },
   "wikimedia-149941274": {
     "alt": "Two people stand on a stage in front of AHL-branded backdrops and a Team Business Meetings banner from Chicago, IL, while one of them holds an award and a third person in a suit stands at the right edge.",
     "categories": [
@@ -19899,6 +21132,25 @@
     "source_key": "wikimedia-149941470",
     "stage": "claude"
   },
+  "wikimedia-149941478": {
+    "alt": "Three people pose in front of an AHL step-and-repeat backdrop and a Chicago, IL banner, with a man holding a wooden award plaque while an older man with a cane stands beside an older woman.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL (American Hockey League) event backdrop, indoor awards event",
+    "season": "any",
+    "source_key": "wikimedia-149941478",
+    "stage": "claude"
+  },
   "wikimedia-149941479": {
     "alt": "Three people pose at an American Hockey League event in front of a blue AHL logo backdrop, with a Chicago, IL banner beside them, one man holding a wooden award plaque.",
     "categories": [
@@ -19935,6 +21187,25 @@
     "place": "American Hockey League awards event backdrop (partial sign reads \"...ago, IL\")",
     "season": "any",
     "source_key": "wikimedia-149941510",
+    "stage": "claude"
+  },
+  "wikimedia-149941519": {
+    "alt": "Four people pose in front of an American Hockey League backdrop, two of them holding award plaques, at what appears to be an AHL awards event.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor event with American Hockey League (AHL) step-and-repeat backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149941519",
     "stage": "claude"
   },
   "wikimedia-149941552": {
@@ -19977,6 +21248,44 @@
     "source_key": "wikimedia-149941556",
     "stage": "claude"
   },
+  "wikimedia-149941575": {
+    "alt": "Two people pose in front of an AHL backdrop, holding framed certificates and a glass award, with banners reading 'Chicago, IL' and 'Victory Live' on the sides.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "American Hockey League (AHL) award event backdrop",
+    "season": "any",
+    "source_key": "wikimedia-149941575",
+    "stage": "claude"
+  },
+  "wikimedia-149941645": {
+    "alt": "Three people smile while holding awards in front of an American Hockey League backdrop, with a banner reading 'Meetings, Chicago, IL' beside them.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "Chicago",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL annual meetings event backdrop (American Hockey League branding)",
+    "season": "any",
+    "source_key": "wikimedia-149941645",
+    "stage": "claude"
+  },
   "wikimedia-149941646": {
     "alt": "Three people pose in front of an American Hockey League backdrop at the AHL Annual Meetings in Chicago, holding glass award trophies, with a Chicago Wolves player banner beside them.",
     "categories": [
@@ -20015,6 +21324,25 @@
     "place": "indoor awards stage at a Team Business Meetings event (AHL-branded backdrop)",
     "season": "any",
     "source_key": "wikimedia-149941668",
+    "stage": "claude"
+  },
+  "wikimedia-149941687": {
+    "alt": "Four smiling people pose in front of an American Hockey League (AHL) step-and-repeat backdrop, with one man wearing a Dallas Stars shirt.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "AHL event photo backdrop (location not identifiable)",
+    "season": "any",
+    "source_key": "wikimedia-149941687",
     "stage": "claude"
   },
   "wikimedia-149941703": {
@@ -20253,6 +21581,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-155153900",
+    "stage": "claude"
+  },
+  "wikimedia-155331017": {
+    "alt": "A tall Christmas tree with gold and blue decorations stands under an ornate ceiling in a formal, oval-shaped room with blue drapes, portraits, and a garland-draped fireplace.",
+    "categories": [
+      "architecture",
+      "culture",
+      "attractions",
+      "events"
+    ],
+    "city": "Washington, D.C.",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Blue Room, White House (interior with a decorated Christmas tree)",
+    "season": "winter",
+    "source_key": "wikimedia-155331017",
     "stage": "claude"
   },
   "wikimedia-155777837": {
@@ -21453,6 +22802,26 @@
     "source_key": "wikimedia-188463628",
     "stage": "claude"
   },
+  "wikimedia-18873464": {
+    "alt": "A glass display counter at a Spanish-style tapas bar shows plates of cured meat, tomatoes, shrimp, mushrooms, asparagus, olives, and tortilla, with skewered pintxos in front.",
+    "categories": [
+      "food",
+      "cafe",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "tapas bar counter with pintxos and tortilla display",
+    "season": "any",
+    "source_key": "wikimedia-18873464",
+    "stage": "claude"
+  },
   "wikimedia-189825795": {
     "alt": "A smiling woman with curly blonde hair in a grey blazer holds a white mug while working on a laptop at a wooden desk with a notebook, croissant, pastry, and stacked books near a window.",
     "categories": [
@@ -22113,6 +23482,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-199589433",
+    "stage": "claude"
+  },
+  "wikimedia-199671522": {
+    "alt": "Interior of the Oval Office at the White House, decorated with a Christmas tree, gold drapes, U.S. and military flags, a wooden desk, and framed portraits on the walls.",
+    "categories": [
+      "attractions",
+      "architecture",
+      "culture"
+    ],
+    "city": "Washington, D.C.",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Oval Office, White House",
+    "season": "winter",
+    "source_key": "wikimedia-199671522",
     "stage": "claude"
   },
   "wikimedia-19989842": {
@@ -23065,6 +24454,26 @@
     "place": "Bar Willy, a tapas bar with a Cruzcampo beer sign, on a brick building with a dog in an upstairs window",
     "season": "any",
     "source_key": "wikimedia-27824669",
+    "stage": "claude"
+  },
+  "wikimedia-27824679": {
+    "alt": "A crowd of well-dressed people chats and mingles on a city sidewalk beside a black lamp post and a tall wooden table at what looks like an outdoor evening event.",
+    "categories": [
+      "people",
+      "city",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.4,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor street crowd near a black lamp post and a high wooden table, possibly at a street event or reception",
+    "season": "summer",
+    "source_key": "wikimedia-27824679",
     "stage": "claude"
   },
   "wikimedia-28474421": {
@@ -24289,6 +25698,27 @@
     "source_key": "wikimedia-51750336",
     "stage": "claude"
   },
+  "wikimedia-52437172": {
+    "alt": "Two men in black shirts cook a large pan of chicken and potatoes under a plane tree in a courtyard, with an Australian flag hanging on the trunk and a third man watching.",
+    "categories": [
+      "people",
+      "food",
+      "culture",
+      "events"
+    ],
+    "city": "Madrid",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor courtyard with a sign reading 'Alquiler de mesas y sillas' (table and chair rental), phone number prefix 916",
+    "season": "summer",
+    "source_key": "wikimedia-52437172",
+    "stage": "claude"
+  },
   "wikimedia-54488605": {
     "alt": "A tree-lined Madrid street in autumn, with a cream Beaux-Arts building on the left, red-brick apartment blocks ahead, and parked cars along a road with crosswalks.",
     "categories": [
@@ -24440,6 +25870,27 @@
     "place": "Trees in front of a glass office building, with a street lamp on the left",
     "season": "any",
     "source_key": "wikimedia-59202975",
+    "stage": "claude"
+  },
+  "wikimedia-5990996": {
+    "alt": "A illuminated neoclassical stone building decorated with Christmas light garlands, large wreaths, and a glowing golden angel sculpture at night.",
+    "categories": [
+      "city",
+      "architecture",
+      "events",
+      "attractions"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "neoclassical stone building facade with Christmas light garlands, wreaths and a illuminated angel sculpture",
+    "season": "winter",
+    "source_key": "wikimedia-5990996",
     "stage": "claude"
   },
   "wikimedia-60284368": {
@@ -25116,6 +26567,25 @@
     "source_key": "wikimedia-66417424",
     "stage": "claude"
   },
+  "wikimedia-66481405": {
+    "alt": "Black-and-white vintage photo of a market stall in Mexico City, with rows of straw sombreros stacked on the walls and floor and several men posing among them.",
+    "categories": [
+      "people",
+      "culture"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.8,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "sombrero market stall",
+    "season": "any",
+    "source_key": "wikimedia-66481405",
+    "stage": "claude"
+  },
   "wikimedia-66622454": {
     "alt": "Red umbrellas shade an outdoor Muskcat Coffee terrace with bilingual English and Chinese signs, set in a plaza surrounded by modern high-rise buildings and green trees on a sunny day.",
     "categories": [
@@ -25135,6 +26605,28 @@
     "place": "Muskcat Coffee outdoor terrace with red umbrellas, Chinese signage, and a plaza",
     "season": "summer",
     "source_key": "wikimedia-66622454",
+    "stage": "claude"
+  },
+  "wikimedia-66803017": {
+    "alt": "A vintage black-and-white photo of a busy open-air market with canvas stalls and crowds in front of a domed colonial church, with a caption referring to a market in the City of Mexico.",
+    "categories": [
+      "people",
+      "culture",
+      "city",
+      "architecture",
+      "attractions"
+    ],
+    "city": "Mexico City",
+    "confidence": 0.85,
+    "country": "Mexico",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "open-air market with tents in front of a domed church, historical black-and-white photo",
+    "season": "any",
+    "source_key": "wikimedia-66803017",
     "stage": "claude"
   },
   "wikimedia-67119713": {
@@ -25543,6 +27035,25 @@
     "source_key": "wikimedia-7805068",
     "stage": "claude"
   },
+  "wikimedia-78060150": {
+    "alt": "A white plate of thinly sliced cured ham, likely jamón ibérico, piled over fried potatoes, with a fork and spoon on a dark table beside a glass of beer.",
+    "categories": [
+      "food",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "Spain",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-78060150",
+    "stage": "claude"
+  },
   "wikimedia-78060151": {
     "alt": "Breaded fried croquettes sit on a white plate beside a small dish of red sauce, with a basket of crusty bread and a bottle of water on a dark table.",
     "categories": [
@@ -25596,6 +27107,25 @@
     "place": "bar or restaurant table with a glass of Heineken beer and a plate of cured ham",
     "season": "any",
     "source_key": "wikimedia-78060156",
+    "stage": "claude"
+  },
+  "wikimedia-78060157": {
+    "alt": "A frothy glass of Heineken lager sits on a dark table beside a plate of cured meat and a basket of bread in an indoor bar or restaurant.",
+    "categories": [
+      "food",
+      "nightlife"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-78060157",
     "stage": "claude"
   },
   "wikimedia-78463645": {
@@ -25714,6 +27244,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "wikimedia-80174968",
+    "stage": "claude"
+  },
+  "wikimedia-80325821": {
+    "alt": "A black-and-white indoor photo of an older man in a dark suit holding a clear candy-like object on a stick, with a smiling man and a woman in lace behind him, in a room with a chandelier and table lamp.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "wikimedia-80325821",
     "stage": "claude"
   },
   "wikimedia-80673414": {
