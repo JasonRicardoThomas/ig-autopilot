@@ -1,8 +1,9 @@
 {
   "alt_text": "A smiling woman in glasses and a beige blazer writes in a notebook at a bright office desk beside a laptop, a phone, and printed charts. in Lomas de Chapultepec, Mexico City. Text on the image: Open a meeting like a native speaker",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "The first minute of a meeting shapes how everyone hears you. Many professionals open with something like \"Okay, so... we start now?\" It is clear, but it sounds hesitant and a little abrupt. Try this instead:\n\"Shall we get started? Thanks for making the time. The aim today is to agree next steps, and let's keep it to 30 minutes.\" Why it works: each sentence does one job. It signals the start, shows respect for people's time, states the purpose and sets a boundary. After \"The aim today is to\", use the base verb: agree, review, decide. Say \"make the time\", not \"do the time\". Save these four lines for your next call, in Mexico City or across the Atlantic.\n\n#englishtips #englishforwork #aprenderingles #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-15-0-open-a-meeting-like-a-na/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-0-open-a-meeting-like-a-na/cover.jpg",
   "created": "2026-12-14T02:43:49.960326+00:00",
   "date": "2026-12-15",
   "headline": "Open a meeting like a native speaker",
@@ -14,11 +15,16 @@
     "posts/2026-12-15-0-open-a-meeting-like-a-na/reel.mp4",
     "posts/2026-12-15-0-open-a-meeting-like-a-na/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-0-open-a-meeting-like-a-na/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-0-open-a-meeting-like-a-na/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10096664",
   "photo_credit": "ipsglobal / Pixabay",
   "pillar": "high_impact",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-16T20:55:07.092857+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-15T14:30:00+00:00",
   "slides": [
@@ -58,7 +64,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_meetings_open",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
