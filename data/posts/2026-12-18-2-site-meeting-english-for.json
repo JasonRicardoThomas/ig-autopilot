@@ -1,0 +1,77 @@
+{
+  "alt_text": "Looking up at an ornate Art Nouveau wrought-iron lamppost with frosted glass globes against a clear blue sky, with a bare tree and a brick building at the edge of the frame. in Passeig de Gràcia, Barcelona. Text on the image: Site-meeting English for railway projects",
+  "attempts": 0,
+  "caption": "On a railway project, a site meeting is where small wording choices matter most. 'Behind programme' or 'on schedule'? 'The barrier was open' or 'you left it open'? A possession window confirmed once, then read back, is a possession window nobody argues about later. This reel covers four moments you will meet in almost any project meeting in English: reporting progress against the schedule, flagging a safety issue without blame, confirming access or possession times, and agreeing actions with a named owner and a date. The phrases are short on purpose. Clear, calm and specific works as well in Barcelona as on any other site.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Selbymay\" title=\"User:Selbymay\"Selbyma / Wikimedia Commons (CC BY-SA 3.0)\n\n#professionalenglish #corporatetraining #englishforwork #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-18-2-site-meeting-english-for/cover.jpg",
+  "created": "2026-12-16T20:29:50.869104+00:00",
+  "date": "2026-12-18",
+  "headline": "Site-meeting English for railway projects",
+  "id": "2026-12-18-2-site-meeting-english-for",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Passeig de Gràcia, Barcelona",
+  "media": [
+    "posts/2026-12-18-2-site-meeting-english-for/reel.mp4",
+    "posts/2026-12-18-2-site-meeting-english-for/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "wikimedia-18085018",
+  "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Selbymay\" title=\"User:Selbymay\"Selbyma / Wikimedia Commons (CC BY-SA 3.0)",
+  "pillar": "sectors",
+  "place": "passeig_gracia_barcelona",
+  "region": "barcelona",
+  "scheduled_for": "2026-12-19T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Four moments, and the exact phrases to handle each one.",
+      "headline": "Site-meeting English for railway projects",
+      "role": "cover"
+    },
+    {
+      "body": "Say it plainly: 'We're two days behind programme on the east section' or 'We're on schedule for handover.'",
+      "headline": "Report progress against the schedule",
+      "role": "body"
+    },
+    {
+      "body": "'We're behind due to late delivery. To recover, we'll add a night shift.' Problem, reason, plan.",
+      "headline": "Add the cause, then the recovery",
+      "role": "body"
+    },
+    {
+      "body": "Start with what you see: 'I've noticed the walkway is partly blocked. I'd like to raise it before work starts.'",
+      "headline": "Flag a safety issue calmly",
+      "role": "body"
+    },
+    {
+      "body": "Describe the situation, not the person. 'The barrier was open' lands better than 'You left the barrier open.'",
+      "headline": "Keep blame out of it",
+      "role": "body"
+    },
+    {
+      "body": "'Can we confirm possession starts at 23:00 and ends at 05:00?' Give times in full and name the section.",
+      "headline": "Confirm a possession window",
+      "role": "body"
+    },
+    {
+      "body": "'Just to confirm: access from 23:00, handback by 05:00, Track 2 only.' Repeating aloud prevents misunderstandings.",
+      "headline": "Read it back to be sure",
+      "role": "body"
+    },
+    {
+      "body": "Close with names and dates: 'Marta will send the method statement by Friday. Luis will confirm the crane booking.'",
+      "headline": "Agree actions and owners aloud",
+      "role": "body"
+    },
+    {
+      "body": "Progress meetings, safety briefings, handovers: we build the language around your real projects.",
+      "headline": "Practise the English of your site",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "sec_rail_1",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "alt_text": "A woman with shoulder-length hair in a light blue blouse gestures while talking at a wooden table beside a open notebook and an e-reader. in Roma Norte, Mexico City. Text on the image: Learn English from a car finance headline",
+  "attempts": 0,
+  "caption": "Headlines pack a lot of English into a few words. This week's UK car finance story gives us three useful ones. Compensation: money paid to make up for a loss or harm.\nMis-sold: sold in a misleading or unsuitable way.\nTo axe: to cancel suddenly, a favourite of headline writers. The grammar point is the passive voice. When the action matters more than who did it, we say \"The scheme was axed\" or \"Payments have been delayed.\" We form it with be + past participle. Try it: change \"They delayed the payments\" into the passive. Answer: \"The payments were delayed.\" Story: BBC News\n\n#newsenglish #aprenderingles #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-18-0-learn-english-from-a-car/cover.jpg",
+  "created": "2026-12-16T20:28:31.590094+00:00",
+  "date": "2026-12-18",
+  "headline": "Learn English from a car finance headline",
+  "id": "2026-12-18-0-learn-english-from-a-car",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_3e51323a05",
+    "live": "news",
+    "points": [
+      "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed"
+  },
+  "location_id": null,
+  "location_name": "Roma Norte, Mexico City",
+  "media": [
+    "posts/2026-12-18-0-learn-english-from-a-car/reel.mp4",
+    "posts/2026-12-18-0-learn-english-from-a-car/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-5480507",
+  "photo_credit": "thiemobrand / Pixabay",
+  "pillar": "news_english",
+  "place": "roma_condesa_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-18T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Three useful words and one grammar point from this week's UK car finance news.",
+      "headline": "A scheme ends. Your English grows.",
+      "role": "cover"
+    },
+    {
+      "body": "A plan to compensate drivers for unfair car finance deals has been cancelled, so many payments may arrive later than expected.",
+      "headline": "The story in plain English",
+      "role": "body"
+    },
+    {
+      "body": "Money paid to make up for a loss or harm. \"Drivers may receive compensation for unfair agreements.\"",
+      "headline": "Word 1: compensation",
+      "role": "body"
+    },
+    {
+      "body": "Sold in a misleading or unsuitable way. \"The customer says the policy was mis-sold.\"",
+      "headline": "Word 2: mis-sold",
+      "role": "body"
+    },
+    {
+      "body": "To cancel suddenly. Very common in headlines. \"The company axed the project last week.\"",
+      "headline": "Word 3: to axe",
+      "role": "body"
+    },
+    {
+      "body": "Use it when the action matters more than who did it. \"The scheme was axed.\" \"Payments have been delayed.\"",
+      "headline": "Grammar: the passive voice",
+      "role": "body"
+    },
+    {
+      "body": "\"The company cancelled the event\" becomes \"The event was cancelled.\" Now try: \"They delayed the payments.\"",
+      "headline": "Your turn: make it passive",
+      "role": "body"
+    },
+    {
+      "body": "Business English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Practise English with real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_3e51323a05",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

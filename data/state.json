@@ -1,25 +1,26 @@
 {
   "last_published": "2026-12-16T11:53:50.297145+00:00",
   "mix_debt": {
-    "carousel": 0.5000000000000004,
-    "reel": -0.0999999999999962,
+    "carousel": -0.04999999999999952,
+    "reel": 0.45000000000000373,
     "single": -0.4
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
     "fil_guadalajara:2026-11-28": 2,
-    "posadas:2026-12-16": 3
+    "posadas:2026-12-16": 4
   },
   "moment_week": {
     "2026-W47": 1,
     "2026-W48": 2,
     "2026-W49": 2,
     "2026-W50": 2,
-    "2026-W51": 1
+    "2026-W51": 2
   },
   "news_used": {
     "news_01549ef386": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
     "news_1f475a1b7e": "When will Poundland shops close? Five key questions answered",
+    "news_3e51323a05": "Millions of drivers face possible payment delays after car finance compensation ",
     "news_49266c3e46": "Gatwick Airport announces £7bn investment",
     "news_4cb0092f5b": "Why people see totally different social media comments",
     "news_556a7988fb": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
@@ -31,28 +32,28 @@
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": -0.17788461538461564,
-    "city_life": 0.2027243589743593,
-    "consulting": -0.3806089743589739,
-    "english_tips": 0.46474358974359015,
-    "high_impact": 0.3333333333333327,
-    "level_test": 0.35737179487179516,
-    "news_english": 0.3333333333333327,
-    "resources": -0.5352564102564097,
-    "sectors": 0.4374999999999996,
-    "trending": -0.5000000000000009,
-    "writing": -0.5352564102564098
+    "business_english": 0.07211538461538435,
+    "city_life": 0.2860576923076927,
+    "consulting": -0.21394230769230718,
+    "english_tips": 0.5480769230769235,
+    "high_impact": -6.661338147750939e-16,
+    "level_test": 0.5240384615384619,
+    "news_english": -6.661338147750939e-16,
+    "resources": -0.4519230769230763,
+    "sectors": -0.31250000000000033,
+    "trending": -9.43689570931383e-16,
+    "writing": -0.4519230769230764
   },
   "region_debt": {
-    "barcelona": 0.07999999999999963,
-    "basque_country": 0.4,
-    "cantabria": -0.11999999999999938,
-    "galicia": -0.27999999999999947,
-    "madrid": -0.30000000000000027,
-    "mallorca": 0.040000000000000036,
-    "mexico_city": 0.11999999999999938,
-    "seville": 0.02000000000000096,
-    "valladolid": 0.03999999999999998
+    "barcelona": -0.5600000000000004,
+    "basque_country": -0.30000000000000004,
+    "cantabria": 0.09000000000000064,
+    "galicia": -0.03999999999999945,
+    "madrid": -0.1500000000000003,
+    "mallorca": 0.22000000000000003,
+    "mexico_city": 0.40999999999999936,
+    "seville": 0.11000000000000096,
+    "valladolid": 0.21999999999999997
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -79,6 +80,7 @@
     "hi_make_do": "2026-12-01",
     "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
+    "hi_please_find": "2026-12-18",
     "hi_since_for": "2026-12-11",
     "hi_soften": "2026-12-13",
     "hi_th": "2026-12-16",
@@ -95,6 +97,7 @@
     "sec_hr_1": "2026-11-24",
     "sec_hr_2": "2026-12-10",
     "sec_legal_2": "2026-11-28",
+    "sec_rail_1": "2026-12-18",
     "sec_retail_1": "2026-11-20",
     "sec_retail_2": "2026-12-06",
     "sec_sales_2": "2026-12-02",
