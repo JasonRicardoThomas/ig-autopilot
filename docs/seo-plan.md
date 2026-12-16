@@ -25,7 +25,7 @@ so the queue is ranked by what already works on the site plus clear search inten
 - [x] Cómo escribir un correo formal en inglés (con ejemplos) — Spanish, link /chat/es — published early on 16 Dec 2026 (Jason approved; emailed to subscribers + shared via Jetpack Social): https://livinwithme.net/2026/12/16/correo-formal-en-ingles/ (edit: https://livinwithme.net/wp-admin/post.php?post=9150&action=edit)
 - [ ] IELTS band 6 vs 7: what actually changes in Writing and Speaking
 - [ ] AI English: the top 100 words and phrases (free list) — sector series. Jason asked for this one for the 22 Dec run (16 Dec 2026). Same format as the Marketing and IT lists: 8 topic groups, Term | Meaning tables, a sample update, 3 Spanish-speaker mistakes, FAQ. Not covered by the 12 Dec C1 lesson plan on AI vocabulary and idioms, so don't skip it for that reason; link to that lesson and to the IT list.
-- [ ] IT and tech English: the top 100 words and phrases — sector series
+- [x] IT and tech English: the top 100 words and phrases — sector series — published 16 Dec 2026 (Jason approved; emailed to subscribers, Jetpack Social, Instagram carousel + story, Facebook): https://livinwithme.net/2026/12/16/it-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=9171&action=edit)
 - [ ] English phrases for meetings: open, interrupt, disagree and close politely
 - [ ] Falsos amigos en el inglés de trabajo: actually, assist, eventually y más — Spanish
 - [ ] Job interview in English: 15 common questions and strong sample answers
