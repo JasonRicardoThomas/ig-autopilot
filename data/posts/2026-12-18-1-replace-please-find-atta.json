@@ -56,7 +56,7 @@
       "role": "cta"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "hi_please_find",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
