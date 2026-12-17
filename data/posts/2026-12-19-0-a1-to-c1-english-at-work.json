@@ -58,7 +58,7 @@
       "role": "cta"
     }
   ],
-  "status": "pending",
+  "status": "approved",
   "topic_id": "lt_levels",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
