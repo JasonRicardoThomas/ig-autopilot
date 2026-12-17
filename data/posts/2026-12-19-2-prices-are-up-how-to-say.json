@@ -1,0 +1,84 @@
+{
+  "alt_text": "Two people sit on sofas in a glass-walled lounge, one working on a laptop and one reading, with a reflection of a high-rise and cloudy sky in the black-and-white windows. in Bosque de Chapultepec. Text on the image: Prices are up: how to say it in English",
+  "attempts": 0,
+  "caption": "News English, made simple. UK inflation rose in September, and higher petrol and diesel prices helped push it up. Three useful items: inflation (the rate at which prices rise), push up (make something increase), and petrol (British English for fuel; Americans say gas or gasoline). Grammar: reporters often introduce news with the present perfect (\"Inflation has risen\") and then give details in the past simple (\"It rose in September\"). Try writing two sentences of your own about a price change at your company or in your city, using both tenses. Story: BBC News\n\n#aprenderingles #newsenglish #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-19-2-prices-are-up-how-to-say/cover.jpg",
+  "created": "2026-12-17T17:24:44.161710+00:00",
+  "date": "2026-12-19",
+  "headline": "Prices are up: how to say it in English",
+  "id": "2026-12-19-2-prices-are-up-how-to-say",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_40bdd26225",
+    "live": "news",
+    "points": [
+      "UK inflation rose in September, pushed up by higher petrol and diesel prices."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "What is happening to UK prices?"
+  },
+  "location_id": null,
+  "location_name": "Bosque de Chapultepec",
+  "media": [
+    "posts/2026-12-19-2-prices-are-up-how-to-say/reel.mp4",
+    "posts/2026-12-19-2-prices-are-up-how-to-say/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-sf6oQuc8eXI",
+  "photo_credit": "Loveleen Cherub / Unsplash",
+  "pillar": "news_english",
+  "place": "chapultepec_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-20T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "Fuel costs just made the news. Learn the English reporters use to talk about it.",
+      "headline": "Why are UK prices rising?",
+      "role": "cover"
+    },
+    {
+      "body": "UK inflation went up in September. More expensive petrol and diesel helped push the overall rise.",
+      "headline": "The story in plain English",
+      "role": "body"
+    },
+    {
+      "body": "The speed at which prices rise over time. Example: \"Inflation rose last month.\"",
+      "headline": "Word 1: inflation",
+      "role": "body"
+    },
+    {
+      "body": "To make a number or price go higher. Example: \"Energy costs pushed up prices.\"",
+      "headline": "Phrase 2: to push up",
+      "role": "body"
+    },
+    {
+      "body": "British English for fuel in a car. American English says \"gas\" or \"gasoline\". Example: \"Petrol is dearer.\"",
+      "headline": "Word 3: petrol",
+      "role": "body"
+    },
+    {
+      "body": "Use it for recent news: \"Inflation has risen.\" Then use past simple for the detail: \"It rose in September.\"",
+      "headline": "Grammar: present perfect in news",
+      "role": "body"
+    },
+    {
+      "body": "\"Fuel prices ___ this month.\" Use the present perfect of \"rise\" to introduce the news. Answer: have risen.",
+      "headline": "Your turn: complete the sentence",
+      "role": "body"
+    },
+    {
+      "body": "Practical Business English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "English for real work life",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_40bdd26225",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

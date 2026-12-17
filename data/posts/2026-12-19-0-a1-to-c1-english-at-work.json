@@ -1,0 +1,67 @@
+{
+  "alt_text": "A group of people sits at tables arranged in a U-shape in a large, modern indoor hall with exposed steel trusses and stage lights while a presenter speaks at a podium beside a screen. in Paseo de la Reforma, Mexico City. Text on the image: A1 to C1: English at work",
+  "attempts": 0,
+  "caption": "Levels like B1 or C1 can feel abstract until you attach them to real work. A1 and A2 give you the basics: introductions, simple emails, small talk. B1 is where most meetings become manageable. B2 is where you can present with structure and negotiate. C1 is where you lead, handle nuance and adjust your tone to the room. Most professionals in Mexico City, Madrid or Seville are not aiming for 'perfect' English. They are aiming for the level their next responsibility needs. A useful first step is to write down the situations that make you hesitate: a call with a new client, a presentation, a tense negotiation. Those situations tell you more about your next level than any label.\n\n#learnenglish #englishlevel #cefr #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-19-0-a1-to-c1-english-at-work/cover.jpg",
+  "created": "2026-12-17T17:22:58.367398+00:00",
+  "date": "2026-12-19",
+  "headline": "A1 to C1: English at work",
+  "id": "2026-12-19-0-a1-to-c1-english-at-work",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Paseo de la Reforma, Mexico City",
+  "media": [
+    "posts/2026-12-19-0-a1-to-c1-english-at-work/reel.mp4",
+    "posts/2026-12-19-0-a1-to-c1-english-at-work/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-7502314",
+  "photo_credit": "AsiaCultureCenter / Pixabay",
+  "pillar": "level_test",
+  "place": "reforma_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-19T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "What each level actually lets you do in a meeting, an email or a negotiation.",
+      "headline": "A1 to C1: English at work",
+      "role": "cover"
+    },
+    {
+      "body": "A1: introduce yourself and use set phrases. A2: write simple emails and handle small talk with colleagues and visitors.",
+      "headline": "A1–A2: Getting started",
+      "role": "body"
+    },
+    {
+      "body": "You can follow the main points, give your opinion and ask for clarification. Fast or technical discussions still feel tiring.",
+      "headline": "B1: Most meetings become possible",
+      "role": "body"
+    },
+    {
+      "body": "You can present with structure, defend a position and negotiate terms. Your English stops being the thing people notice.",
+      "headline": "B2: Negotiate and present",
+      "role": "body"
+    },
+    {
+      "body": "You chair meetings, handle nuance and tone, and persuade people. You adapt your language to the audience without preparing every sentence.",
+      "headline": "C1: Lead in English",
+      "role": "body"
+    },
+    {
+      "body": "It depends on your role. List the situations you face each week, then see which level covers them.",
+      "headline": "Which level does your job need?",
+      "role": "body"
+    },
+    {
+      "body": "A level test shows where you are today and which situations to practise next.",
+      "headline": "Find your level",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "lt_levels",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
