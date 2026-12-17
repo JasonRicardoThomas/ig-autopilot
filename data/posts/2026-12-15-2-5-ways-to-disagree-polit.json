@@ -1,8 +1,9 @@
 {
   "alt_text": "A wide view over the green tree canopy of Chapultepec Park toward a modern skyline of glass towers under a clear blue sky, with the cable-suspended roof of a museum in the foreground. in Santa Fe, Mexico City. Text on the image: 5 ways to disagree politely in meetings",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Disagreeing in English is rarely about the word \"no\". It is about how you frame it. The five phrases in this reel move from gentle to firm, and each does a different job: acknowledging someone's idea, asking the room to widen its view, offering an alternative, pausing a decision until the data arrives, or softening the gap with one small word. Tone matters as much as vocabulary. A calm pace, a short pause before your reason, and a clear \"because…\" make any of these sound confident rather than confrontational. In international teams, polite disagreement is not weakness. It is often what keeps a good discussion moving and a decision well made. Which phrase would you reach for first?\n\n📷 a href=\"//commons.wikimedia.org/w/index.php?title=User:Johnnysast&amp;action=edi / Wikimedia Commons (CC BY-SA 4.0)\n\n#learnenglishonline #inglesdenegocios #englishforprofessionals #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-15-2-5-ways-to-disagree-polit/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-2-5-ways-to-disagree-polit/cover.jpg",
   "created": "2026-12-14T02:45:35.964007+00:00",
   "date": "2026-12-15",
   "headline": "5 ways to disagree politely in meetings",
@@ -14,11 +15,16 @@
     "posts/2026-12-15-2-5-ways-to-disagree-polit/reel.mp4",
     "posts/2026-12-15-2-5-ways-to-disagree-polit/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-2-5-ways-to-disagree-polit/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-15-2-5-ways-to-disagree-polit/cover.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-57230081",
   "photo_credit": "a href=\"//commons.wikimedia.org/w/index.php?title=User:Johnnysast&amp;action=edi / Wikimedia Commons (CC BY-SA 4.0)",
   "pillar": "business_english",
   "place": "santa_fe_cdmx",
+  "published_at": "2026-12-17T07:49:44.684056+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-16T01:00:00+00:00",
   "slides": [
@@ -58,7 +64,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "be_disagree",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
