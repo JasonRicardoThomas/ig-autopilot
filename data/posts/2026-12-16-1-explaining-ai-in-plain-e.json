@@ -1,8 +1,9 @@
 {
   "alt_text": "Sunlit narrow old-town street lined with stone buildings, wrought-iron balconies and ornate street lamps, with a few pedestrians walking along the cobbles. in Barri Gòtic, Barcelona. Text on the image: Explaining AI in plain English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A tech boss says his company can't fully explain how its AI models work, and he compared building them to growing a plant rather than designing a bridge. Good news for your English. Three useful phrases: \"to figure out\" (find an answer by thinking), \"inner workings\" (how something operates inside) and \"an analogy\" (a comparison that explains an idea). One grammar point: reporting verbs. Use \"say\" without a listener (He said it's unclear) and \"tell\" with one (He told reporters it's unclear). Try it: The director ___ the team the results were unclear. Story: BBC News\n\n#englishvocabulary #aprenderingles #englishgrammar #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-16-1-explaining-ai-in-plain-e/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-16-1-explaining-ai-in-plain-e/cover.jpg",
   "created": "2026-12-15T09:00:08.317964+00:00",
   "date": "2026-12-16",
   "headline": "Explaining AI in plain English",
@@ -26,11 +27,16 @@
     "posts/2026-12-16-1-explaining-ai-in-plain-e/reel.mp4",
     "posts/2026-12-16-1-explaining-ai-in-plain-e/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-16-1-explaining-ai-in-plain-e/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-16-1-explaining-ai-in-plain-e/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-218581",
   "photo_credit": "urformat / Pixabay",
   "pillar": "news_english",
   "place": "gothic_barcelona",
+  "published_at": "2026-12-17T19:24:52.156676+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-16T19:00:00+00:00",
   "slides": [
@@ -75,7 +81,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_8b234aed04",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
