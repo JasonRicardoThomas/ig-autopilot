@@ -1,8 +1,8 @@
 {
   "last_published": "2026-12-18T15:07:49.398433+00:00",
   "mix_debt": {
-    "carousel": 0.40000000000000047,
-    "reel": 3.9968028886505635e-15,
+    "carousel": -0.14999999999999947,
+    "reel": 0.5500000000000039,
     "single": -0.4
   },
   "moment_posts": {
@@ -33,33 +33,33 @@
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": 0.3221153846153843,
-    "city_life": 0.36939102564102605,
-    "consulting": -0.047275641025640525,
-    "english_tips": -0.36858974358974317,
-    "high_impact": 0.666666666666666,
-    "level_test": -0.30929487179487136,
-    "news_english": -0.33333333333333404,
-    "resources": -0.36858974358974295,
-    "sectors": -0.06250000000000037,
-    "trending": 0.499999999999999,
-    "writing": -0.36858974358974306
+    "business_english": -0.42788461538461575,
+    "city_life": 0.4527243589743594,
+    "consulting": 0.11939102564102613,
+    "english_tips": -0.2852564102564098,
+    "high_impact": 0.3333333333333326,
+    "level_test": -0.14262820512820468,
+    "news_english": 0.3333333333333326,
+    "resources": -0.2852564102564096,
+    "sectors": 0.1874999999999996,
+    "trending": -1.0824674490095276e-15,
+    "writing": -0.2852564102564097
   },
   "region_debt": {
-    "barcelona": -0.2000000000000004,
-    "basque_country": -2.7755575615628914e-17,
-    "cantabria": 0.30000000000000066,
-    "galicia": 0.20000000000000057,
-    "madrid": -2.914335439641036e-16,
-    "mallorca": -0.5999999999999999,
-    "mexico_city": -0.3000000000000006,
-    "seville": 0.20000000000000095,
-    "valladolid": 0.39999999999999997
+    "barcelona": 0.1599999999999996,
+    "basque_country": 0.3,
+    "cantabria": -0.4899999999999993,
+    "galicia": 0.4400000000000006,
+    "madrid": 0.14999999999999972,
+    "mallorca": -0.4199999999999998,
+    "mexico_city": -0.01000000000000062,
+    "seville": 0.2900000000000009,
+    "valladolid": -0.42000000000000004
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
     "be_email_openers": "2026-12-12",
-    "be_interrupt": "2026-11-28",
+    "be_interrupt": "2026-12-20",
     "be_negotiate": "2026-12-03",
     "be_numbers": "2026-12-08",
     "be_smalltalk": "2026-11-30",
@@ -78,7 +78,7 @@
     "hi_ending_calls": "2026-12-03",
     "hi_followup": "2026-12-08",
     "hi_i_agree": "2026-12-04",
-    "hi_make_do": "2026-12-01",
+    "hi_make_do": "2026-12-20",
     "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
     "hi_please_find": "2026-12-18",
@@ -107,6 +107,7 @@
     "tr_gifts": "2026-12-15",
     "tr_greetings": "2026-12-17",
     "tr_office_party": "2026-12-08",
+    "tr_out_of_office": "2026-12-20",
     "tr_resolutions": "2026-12-14",
     "tr_travel": "2026-12-11",
     "tr_wrapped": "2026-12-10",

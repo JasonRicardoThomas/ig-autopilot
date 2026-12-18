@@ -1,0 +1,72 @@
+{
+  "alt_text": "People stroll across the marble plaza toward the white neoclassical Palacio de Bellas Artes, with its copper-domed roof under an overcast evening sky. in Lomas de Chapultepec, Mexico City. Text on the image: The perfect holiday out-of-office",
+  "attempts": 0,
+  "caption": "An out-of-office message is one of the most-read pieces of writing you'll send all year, and it's only a few lines long. The formula is simple: when you're away, who to contact for urgent matters, and when you'll reply. Write the month as a word (5 January, not 5/1) so nobody misreads the date. Use \"on holiday\" or \"on vacation\", not \"in vacations\". And say \"I'll reply when I'm back\" rather than promising a speed you can't keep. Short, clear, friendly. Then close the laptop and enjoy the break.\n\n#aprenderingles #learnenglish #trending #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg",
+  "created": "2026-12-18T17:00:15.046543+00:00",
+  "date": "2026-12-20",
+  "headline": "The perfect holiday out-of-office",
+  "id": "2026-12-20-1-the-perfect-holiday-out",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Lomas de Chapultepec, Mexico City",
+  "media": [
+    "posts/2026-12-20-1-the-perfect-holiday-out/reel.mp4",
+    "posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-NEF-bqsYqEc",
+  "photo_credit": "Nitsuga Gomez / Unsplash",
+  "pillar": "trending",
+  "place": "lomas_chapultepec_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-20T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "Three short lines. Clear, friendly and easy to act on.",
+      "headline": "The perfect holiday out-of-office",
+      "role": "cover"
+    },
+    {
+      "body": "\"I'm away until 5 January.\" Write the month as a word, so 5/1 and 1/5 can't be confused.",
+      "headline": "Line 1: say when you're away",
+      "role": "body"
+    },
+    {
+      "body": "\"Until\" can leave people unsure about the last day. Add: \"I'll be back in the office on 5 January.\"",
+      "headline": "Make your return date unmistakable",
+      "role": "body"
+    },
+    {
+      "body": "\"For urgent matters, contact Ana Ruiz at ana@company.com.\" Give a name and a way to reach them, not just \"my colleague\".",
+      "headline": "Line 2: who to contact",
+      "role": "body"
+    },
+    {
+      "body": "\"I'll reply when I'm back.\" Simple and realistic. Avoid \"as soon as possible\" unless you can really deliver it.",
+      "headline": "Line 3: keep the promise honest",
+      "role": "body"
+    },
+    {
+      "body": "\"I'm in vacations\" → \"I'm on holiday\" (or \"on vacation\"). \"Back the 5th\" → \"Back on the 5th.\"",
+      "headline": "Two common slips to avoid",
+      "role": "body"
+    },
+    {
+      "body": "\"Hello, I'm away until 5 January. For urgent matters, contact Ana at ana@company.com. I'll reply when I'm back. Happy holidays!\"",
+      "headline": "Put it all together",
+      "role": "body"
+    },
+    {
+      "body": "Business English for professionals in Mexico City, Madrid and Seville.",
+      "headline": "English that works at work",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "tr_out_of_office",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
