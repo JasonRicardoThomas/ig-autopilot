@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with shoulder-length hair in a light blue blouse gestures while talking at a wooden table beside a open notebook and an e-reader. in Roma Norte, Mexico City. Text on the image: Learn English from a car finance headline",
-  "attempts": 1,
+  "attempts": 2,
   "caption": "Headlines pack a lot of English into a few words. This week's UK car finance story gives us three useful ones. Compensation: money paid to make up for a loss or harm.\nMis-sold: sold in a misleading or unsuitable way.\nTo axe: to cancel suddenly, a favourite of headline writers. The grammar point is the passive voice. When the action matters more than who did it, we say \"The scheme was axed\" or \"Payments have been delayed.\" We form it with be + past participle. Try it: change \"They delayed the payments\" into the passive. Answer: \"The payments were delayed.\" Story: BBC News\n\n#newsenglish #aprenderingles #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-18-0-learn-english-from-a-car/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-18-0-learn-english-from-a-car/cover.jpg",
   "created": "2026-12-16T20:28:31.590094+00:00",
   "date": "2026-12-18",
   "headline": "Learn English from a car finance headline",
@@ -27,11 +28,16 @@
     "posts/2026-12-18-0-learn-english-from-a-car/reel.mp4",
     "posts/2026-12-18-0-learn-english-from-a-car/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-18-0-learn-english-from-a-car/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-18-0-learn-english-from-a-car/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-5480507",
   "photo_credit": "thiemobrand / Pixabay",
   "pillar": "news_english",
   "place": "roma_condesa_cdmx",
+  "published_at": "2026-12-18T23:10:31.972661+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-18T14:30:00+00:00",
   "slides": [
@@ -76,7 +82,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_3e51323a05",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
