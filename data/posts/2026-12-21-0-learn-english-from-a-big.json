@@ -1,0 +1,84 @@
+{
+  "alt_text": "A woman with long hair in a grey turtleneck writes with a blue pen in a spiral notebook on a white desk, in a softly blurred indoor setting. in Praza do Obradoiro, Santiago de Compostela. Text on the image: Learn English from a big tech fine",
+  "attempts": 0,
+  "caption": "This week's news is full of useful English. Authorities fined a social media platform and told it to stop features that keep users scrolling. The company disagrees and plans to appeal. Three phrases to keep:\n• to fine: to make someone pay for breaking a rule\n• to appeal a decision: to ask for a ruling to be reviewed\n• to strongly disagree with: to say clearly that a decision is wrong Grammar: the passive. Headlines often put the receiver first: \"The company was fined.\" Add \"by\" only when the doer matters. Story: BBC News\n\n#newsenglish #aprenderingles #learnenglish #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-21-0-learn-english-from-a-big/cover.jpg",
+  "created": "2026-12-19T16:06:53.057524+00:00",
+  "date": "2026-12-21",
+  "headline": "Learn English from a big tech fine",
+  "id": "2026-12-21-0-learn-english-from-a-big",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_a8cde5b0fd",
+    "live": "news",
+    "points": [
+      "The social media platform said it strongly disagreed with the decision and would be appealing."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'"
+  },
+  "location_id": null,
+  "location_name": "Praza do Obradoiro, Santiago de Compostela",
+  "media": [
+    "posts/2026-12-21-0-learn-english-from-a-big/reel.mp4",
+    "posts/2026-12-21-0-learn-english-from-a-big/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-N9uOrBICcjY",
+  "photo_credit": "Marissa Grootes / Unsplash",
+  "pillar": "news_english",
+  "place": "obradoiro_santiago",
+  "region": "galicia",
+  "scheduled_for": "2026-12-21T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Three useful phrases and one grammar point from this week's news.",
+      "headline": "Learn English from a big tech fine",
+      "role": "cover"
+    },
+    {
+      "body": "Authorities fined a social media platform and told it to stop features that keep users scrolling. It plans to appeal.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: to make a person or company pay money for breaking a rule. Example: The council fined the shop.",
+      "headline": "To fine",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: to formally ask for a ruling to be reviewed. Example: The company will appeal the decision.",
+      "headline": "To appeal a decision",
+      "role": "body"
+    },
+    {
+      "body": "Meaning: to say clearly that you think a decision is wrong. Example: We strongly disagree with the findings.",
+      "headline": "To strongly disagree with",
+      "role": "body"
+    },
+    {
+      "body": "Put the receiver first: 'The company was fined.' Use 'by' only if the doer matters: 'fined by a regulator'.",
+      "headline": "Grammar: the passive voice",
+      "role": "body"
+    },
+    {
+      "body": "Active: Authorities fined the firm. Passive: The firm was fined. Try: Managers approved the budget. Answer: The budget was approved.",
+      "headline": "Your turn: make it passive",
+      "role": "body"
+    },
+    {
+      "body": "Premium English teaching and Business English consulting for professionals in Mexico City, Madrid and Seville.",
+      "headline": "English that fits your work",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_a8cde5b0fd",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

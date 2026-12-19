@@ -1,0 +1,77 @@
+{
+  "alt_text": "Visitors stroll across the plaza in front of Madrid's Almudena Cathedral, with its grey stone facade, dome, and twin bell towers under a partly cloudy sky, while bare winter trees line the square. in Guggenheim Museum Bilbao. Text on the image: A writing hour in a Bilbao café",
+  "attempts": 0,
+  "caption": "Some of the best English practice happens at a café table with a notebook. Choose a corner and set a timer for an hour. Then write one scene, one email and one page. The scene trains your descriptive vocabulary: present simple, concrete verbs, the details in front of you. The email is for the message you actually owe someone: point first, then one request and one deadline. The page is for fluency: keep the pen moving and fix nothing until later. Write by hand first and type afterwards, so your first edit is also your second look. And if you are stuck for a topic, write about the room you are in.\n\n#expatlife #internationalbusiness #workremote #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg",
+  "created": "2026-12-19T16:08:54.168005+00:00",
+  "date": "2026-12-21",
+  "headline": "A writing hour in a Bilbao café",
+  "id": "2026-12-21-2-a-writing-hour-in-a-bilb",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Guggenheim Museum Bilbao",
+  "media": [
+    "posts/2026-12-21-2-a-writing-hour-in-a-bilb/reel.mp4",
+    "posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-ffkzerqk03Y",
+  "photo_credit": "Matt Dany / Unsplash",
+  "pillar": "city_life",
+  "place": "guggenheim_bilbao",
+  "region": "basque_country",
+  "scheduled_for": "2026-12-22T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "One table, one hour, three kinds of English writing.",
+      "headline": "A writing hour in a Bilbao café",
+      "role": "cover"
+    },
+    {
+      "body": "Choose one table and a time limit. Sixty minutes, phone face down. A boundary makes writing easier to start.",
+      "headline": "Pick a corner. Set a timer.",
+      "role": "body"
+    },
+    {
+      "body": "Three short tasks, about twenty minutes each. Different kinds of English, the same quiet hour.",
+      "headline": "One scene, one email, one page",
+      "role": "body"
+    },
+    {
+      "body": "Use the present simple. 'A waiter balances three cups while the queue grows.' Concrete verbs beat clever adjectives.",
+      "headline": "The scene: write what you see",
+      "role": "body"
+    },
+    {
+      "body": "Open with the point: 'I'm writing to confirm Thursday's meeting.' Then one request, one deadline. Stop there.",
+      "headline": "The email: write one you owe",
+      "role": "body"
+    },
+    {
+      "body": "Write without correcting. If a word escapes you, write it in Spanish and carry on. Fix it later.",
+      "headline": "The page: keep the pen moving",
+      "role": "body"
+    },
+    {
+      "body": "Handwriting slows you down enough to choose your words. Type it up afterwards and edit once, with fresh eyes.",
+      "headline": "Notebook first, screen later",
+      "role": "body"
+    },
+    {
+      "body": "Counter, steam, clatter, queue, window table. Collect the nouns around you, then build sentences from them.",
+      "headline": "Write about the room you are in",
+      "role": "body"
+    },
+    {
+      "body": "One corner, one hour, three kinds of writing. Your English grows quietly from there.",
+      "headline": "Make it a weekly habit",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "cl_cafe",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

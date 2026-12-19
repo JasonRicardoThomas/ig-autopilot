@@ -1,8 +1,8 @@
 {
   "last_published": "2026-12-19T02:15:13.902861+00:00",
   "mix_debt": {
-    "carousel": -0.14999999999999947,
-    "reel": 0.5500000000000039,
+    "carousel": 0.3000000000000005,
+    "reel": 0.10000000000000409,
     "single": -0.4
   },
   "moment_posts": {
@@ -30,31 +30,32 @@
     "news_8366bafb9d": "US stocks fall further as fears over AI intensify",
     "news_8b234aed04": "Anthropic boss says 'we don't know how' AI models work",
     "news_a79877a86c": "NHS contract with Palantir to cost three times original estimate",
+    "news_a8cde5b0fd": "TikTok fined €1.9bn and told to stop 'addictive features'",
     "news_b43160d56f": "Wall Street to launch all-night share trading"
   },
   "pillar_debt": {
-    "business_english": -0.42788461538461575,
-    "city_life": 0.4527243589743594,
-    "consulting": 0.11939102564102613,
-    "english_tips": -0.2852564102564098,
-    "high_impact": 0.3333333333333326,
-    "level_test": -0.14262820512820468,
-    "news_english": 0.3333333333333326,
-    "resources": -0.2852564102564096,
-    "sectors": 0.1874999999999996,
-    "trending": -1.0824674490095276e-15,
-    "writing": -0.2852564102564097
+    "business_english": -0.1778846153846158,
+    "city_life": -0.46394230769230727,
+    "consulting": 0.2860576923076928,
+    "english_tips": -0.20192307692307643,
+    "high_impact": -7.771561172376096e-16,
+    "level_test": 0.02403846153846198,
+    "news_english": -7.771561172376096e-16,
+    "resources": -0.2019230769230762,
+    "sectors": 0.43749999999999956,
+    "trending": 0.4999999999999989,
+    "writing": -0.20192307692307632
   },
   "region_debt": {
-    "barcelona": 0.1599999999999996,
-    "basque_country": 0.3,
-    "cantabria": -0.4899999999999993,
-    "galicia": 0.4400000000000006,
-    "madrid": 0.14999999999999972,
-    "mallorca": -0.4199999999999998,
-    "mexico_city": -0.01000000000000062,
-    "seville": 0.2900000000000009,
-    "valladolid": -0.42000000000000004
+    "barcelona": 0.5199999999999996,
+    "basque_country": -0.4,
+    "cantabria": -0.2799999999999993,
+    "galicia": -0.3199999999999994,
+    "madrid": 0.2999999999999997,
+    "mallorca": -0.23999999999999982,
+    "mexico_city": 0.2799999999999994,
+    "seville": 0.380000000000001,
+    "valladolid": -0.24000000000000005
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -63,7 +64,7 @@
     "be_negotiate": "2026-12-03",
     "be_numbers": "2026-12-08",
     "be_smalltalk": "2026-11-30",
-    "cl_cafe": "2026-11-26",
+    "cl_cafe": "2026-12-21",
     "cl_intro": "2026-12-09",
     "cl_lunch": "2026-11-30",
     "co_curriculum": "2026-12-04",
@@ -75,7 +76,7 @@
     "et_used_to": "2026-11-29",
     "hi_actually": "2026-12-09",
     "hi_depend": "2026-12-12",
-    "hi_ending_calls": "2026-12-03",
+    "hi_ending_calls": "2026-12-21",
     "hi_followup": "2026-12-08",
     "hi_i_agree": "2026-12-04",
     "hi_make_do": "2026-12-20",
