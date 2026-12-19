@@ -21,6 +21,27 @@
       "url": "https://pixabay.com/get/g3db5ddb0d8a0e8ddaca14ad450a6bdde4180eeed645de2e7c6a79071e860377aadec9964d10e33a214ad8109f15a7b6ccd88c8d44d4950639636d00d36a8ef7d_1280.png",
       "verified": true
     },
+    "pixabay-10134852": {
+      "alt": "A black-and-white photo of a bearded older man in glasses and a tweed jacket reading a hardcover book under a desk lamp in front of bookshelves.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "erwinbosman / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10134852",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "indoor study or library with bookshelves",
+      "season": "any",
+      "url": "https://pixabay.com/get/gdb9578edf64ae51d8a811d9bc154e4bb0f6cda42a679bee1edcb1f6c3bb60eec8a185aacccf02c7d9e8eebdda957494607e3678d555c917e21c32523786835f8_1280.jpg",
+      "verified": true
+    },
     "pixabay-10162434": {
       "alt": "A smiling woman in a beige blazer works on a laptop at a wooden desk beside an open notebook, a phone, and potted plants, with a window and bookshelf in the background.",
       "attribution_required": false,
@@ -1038,6 +1059,29 @@
       "url": "https://pixabay.com/get/g48d6de6dedf01f4df6ce324257cdd0496ba60896e8a2f8269b5783fc235ec35ac6154a2e2184e04af12f57b0103b0103cf21b7302e4b2aecfa8a2307f6225f4d_1280.jpg",
       "verified": true
     },
+    "pixabay-2571161": {
+      "alt": "A black mug of coffee, a metal pen, and a pair of eyeglasses rest on an open lined notebook on a white marble surface.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing",
+        "books",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "StockSnap / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2571161",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gac45ee808af23d9a397e653a0f15f4bdb67f0589db58bca318e9d9504a8065f71eb4ed4488bdbfce0dfa4f2e80130ad33ebb0847d03c2503900a87ae40176ced_1280.jpg",
+      "verified": true
+    },
     "pixabay-2583442": {
       "alt": "A woman in a denim jacket sits at a window counter in a bright café, holding a white coffee cup while working on a laptop beside a teapot and a backpack.",
       "attribution_required": false,
@@ -1768,6 +1812,25 @@
       "url": "https://pixabay.com/get/g5f962d380a87954ddc89722a9ab0433467d7ae58e74afd28fda2bb18fde9a37305603f78cb519274746556fbc89255232141f4d8aedf33c51949ef64cffc0459_1280.jpg",
       "verified": true
     },
+    "pixabay-3854103": {
+      "alt": "A smiling bearded man with long gray hair, wearing orange robes and seated cross-legged against a plain peach studio backdrop, gesturing with one hand raised and pointing with the other.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "swamiananda / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3854103",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g7400b2160e9bab681cf88450a57cde37a72c2d9c6c7acc3263de397d73aaedb1566fba57c01671e7dc39fd351be1233f9a0a669f40d5a91400fdafdde1433fd0_1280.jpg",
+      "verified": true
+    },
     "pixabay-3888314": {
       "alt": "The central tower of Seville's Plaza de España rises above the canal, with its blue-and-white azulejo tiled balustrades and benches in the foreground and green trees lining the water.",
       "attribution_required": false,
@@ -2471,6 +2534,28 @@
       "url": "https://pixabay.com/get/g4aa473cdc07ca09f9789e4df8aa1b7d30274d22ff2a7d9a44da6cde31ee113e65eede3c5b81d409532ac5962971a25feffc177029825324393eb29db2fb70e21_1280.jpg",
       "verified": true
     },
+    "pixabay-5547066": {
+      "alt": "A close-up of a spiral-bound notebook with a pen resting on its cover, shot with a shallow depth of field against a warm, blurred background.",
+      "attribution_required": false,
+      "categories": [
+        "study",
+        "writing",
+        "books",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "gamagapix / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5547066",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g106c927362a26625a5b9a50ae2fc4c22cd4e8df26cd8f14ccf60b48d7b02de1b71fc7303f125c19cc48e9bae42ff29c1ccdd5903ee9459fbba603b3665670e3a_1280.jpg",
+      "verified": true
+    },
     "pixabay-5609003": {
       "alt": "A smiling young woman with shoulder-length reddish-blonde hair in a pink ribbed sweater holds notebooks, folders, and blue pens against a plain white studio background.",
       "attribution_required": false,
@@ -2596,6 +2681,28 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://pixabay.com/get/gcd2d62b106fc03704186c68f45c152f31926582b6065ca6533de6af3e4e2c45763f1648a1c88680a6a018b30b01528a8164c01462acbc6175c6d28a2b07fcf4b_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5954258": {
+      "alt": "A woman with shoulder-length brown hair in a light denim jacket reads a purple-covered magazine at a wooden table beside a white coffee cup in a softly lit cafe.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "study",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Lucfier / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5954258",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g6101db8064e4eb6e603dd773c24a30c97ecf6eebd45dec2410df962169c00cdd9bf97f8f856ab40984de5bf0506670b298e20080afb13dac41bc32b024c956be_1280.jpg",
       "verified": true
     },
     "pixabay-617277": {
@@ -3208,6 +3315,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g9572d508da395f500c5585e42882dbcaeef9465532f6a5662998fae8ec09f8bb2dcef863ab401d04e4bcc8b9db976708b4ebda6c4a7be7345006f0dcac6d5a8e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-8236497": {
+      "alt": "A man in a khaki t-shirt types on a silver laptop at a dark table, with a light blue sticky note and a phone nearby.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "u_forabl72pp / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8236497",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gfa3cecfa6e25ce30fa09803d31d477f0d5ffe0c0e1d9ad0e34e2e0acc36a8a012b513ce87617c8e535ea6bd26b59879a39b630d342d6b695169d974d9b0bff37_1280.jpg",
       "verified": true
     },
     "pixabay-8246779": {
@@ -4254,6 +4382,27 @@
       "url": "https://images.unsplash.com/photo-1642165004304-7d5514a88a13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5NjA4MjU5MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-DGNa4OkDnBM": {
+      "alt": "A close-up, shallow-focus photo of a dark metallic ballpoint pen resting on a dark desk surface, with a blurred background.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "michael podger / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-DGNa4OkDnBM",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1553101568-34bd00376c40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3Njk0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-DLuorYRjxJw": {
       "alt": "Two people sit across a white table by a window, one reading an open book and the other holding a mug of coffee, with a plate of muffins and a potted pothos plant nearby.",
       "attribution_required": false,
@@ -4396,6 +4545,27 @@
       "place": "Seville Cathedral area, with orange trees in a courtyard and Gothic pinnacles",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1653136946512-48b1a52677a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5NzM5Njk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-H-o28jg1mjw": {
+      "alt": "A black and gold fountain pen with its cap beside it rests on an open notebook with blank cream pages against a dark leather surface.",
+      "attribution_required": false,
+      "categories": [
+        "writing",
+        "study",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Tony Litvyak / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-H-o28jg1mjw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1764087957302-ef0756ed8e0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3Njk0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-IeJob0BKmcs": {
@@ -4608,6 +4778,29 @@
       "url": "https://images.unsplash.com/photo-1652742013549-d094c52b9866?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8Um9tYSUyME5vcnRlJTIwTWV4aWNvJTIwQ2l0eXxlbnwwfDF8fHwxNzk2NDk3MzAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-N9uOrBICcjY": {
+      "alt": "A woman with long hair in a grey turtleneck writes with a blue pen in a spiral notebook on a white desk, in a softly blurred indoor setting.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "writing",
+        "books",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Marissa Grootes / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-N9uOrBICcjY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1544655152-4dc3bc4df059?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fHBsYW5uZXIlMjBkZXNrfGVufDB8MXx8fDE3OTc2OTQ5MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-NEF-bqsYqEc": {
       "alt": "People stroll across the marble plaza toward the white neoclassical Palacio de Bellas Artes, with its copper-domed roof under an overcast evening sky.",
       "attribution_required": false,
@@ -4629,6 +4822,27 @@
       "place": "Palacio de Bellas Artes",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1693878019081-900dbaf4771e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTJ8fFBhbGFjaW8lMjBkZSUyMEJlbGxhcyUyMEFydGVzfGVufDB8MXx8fDE3OTczOTY5MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-NM7C5yiZZjI": {
+      "alt": "A smiling woman in a green wavy-pattern top sits at a paint-splattered table with two young children, who are looking at painted palettes in a bright indoor workshop.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "classroom",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Yegor Makarenko / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-NM7C5yiZZjI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor classroom or art workshop with wooden crate shelving",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1788882679829-fee300e8ae4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fGNsYXNzcm9vbSUyMHRlYWNoZXJ8ZW58MHwxfHx8MTc5NzY5NDk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-O4nTgxWr5Sc": {
@@ -6034,6 +6248,27 @@
       "url": "https://images.unsplash.com/photo-1643981816389-5a637f803b18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fGxpYnJhcnklMjBzdHVkeXxlbnwwfDF8fHwxNzk3NjExNzA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-mJIeUxk1QIk": {
+      "alt": "A latte with foam art, a slice of cheesecake topped with berry compote, a glass of water, and an e-reader on a wooden café table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Erick Chévez / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-mJIeUxk1QIk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1637944059070-25c2effc902e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fHJlYWRpbmclMjBjb2ZmZWUlMjBjYWZlfGVufDB8MXx8fDE3OTc2OTQ4MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-mTIer0UVf2k": {
       "alt": "A woman with wavy blonde hair, seen from behind, holds a ceramic cup of coffee while working on a laptop at a wooden table beside a small pastry on a white plate.",
       "attribution_required": false,
@@ -6424,6 +6659,27 @@
       "url": "https://images.unsplash.com/photo-1604881990250-df44abbb264e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTJ8fGNvbGxlYWd1ZXMlMjB0YWxraW5nJTIwY29mZmVlfGVufDB8MXx8fDE3OTY4NjUxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-sx0VVRZpj6s": {
+      "alt": "A brown notebook with white hand-drawn flowers tied with twine, a black gel pen, and spiral and dotted notebooks on a flat desk surface.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "pure julia / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-sx0VVRZpj6s",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1603188389888-7b80bd0a7e3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3Njk0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-tLFMwPINCbw": {
       "alt": "A bright, minimalist interior with a rustic wooden table, a brown leather chair, small potted plants, white built-in shelves with decor, and green painted floorboards.",
       "attribution_required": false,
@@ -6548,6 +6804,28 @@
       "place": "cafe interior",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1535688391459-479d308104f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8cmVhZGluZyUyMGNvZmZlZSUyMGNhZmV8ZW58MHwxfHx8MTc5NjE5OTkxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-viEzuL1ouDs": {
+      "alt": "A blue pen rests on a lined spiral notebook on a light wooden desk, with a blurred monitor in the background.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "writing",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Ryunosuke Kikuno / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-viEzuL1ouDs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1679119790850-161688b0417e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTV8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3Njk0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-vpgx4xHLtE4": {
