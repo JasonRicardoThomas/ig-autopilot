@@ -1,8 +1,9 @@
 {
   "alt_text": "People stroll across the marble plaza toward the white neoclassical Palacio de Bellas Artes, with its copper-domed roof under an overcast evening sky. in Lomas de Chapultepec, Mexico City. Text on the image: The perfect holiday out-of-office",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "An out-of-office message is one of the most-read pieces of writing you'll send all year, and it's only a few lines long. The formula is simple: when you're away, who to contact for urgent matters, and when you'll reply. Write the month as a word (5 January, not 5/1) so nobody misreads the date. Use \"on holiday\" or \"on vacation\", not \"in vacations\". And say \"I'll reply when I'm back\" rather than promising a speed you can't keep. Short, clear, friendly. Then close the laptop and enjoy the break.\n\n#aprenderingles #learnenglish #trending #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg",
   "created": "2026-12-18T17:00:15.046543+00:00",
   "date": "2026-12-20",
   "headline": "The perfect holiday out-of-office",
@@ -14,11 +15,16 @@
     "posts/2026-12-20-1-the-perfect-holiday-out/reel.mp4",
     "posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-1-the-perfect-holiday-out/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-1-the-perfect-holiday-out/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-NEF-bqsYqEc",
   "photo_credit": "Nitsuga Gomez / Unsplash",
   "pillar": "trending",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-20T19:52:52.667658+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-20T19:00:00+00:00",
   "slides": [
@@ -63,7 +69,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_out_of_office",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
