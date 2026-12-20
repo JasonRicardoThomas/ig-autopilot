@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with auburn hair in a purple top writes in a notebook at a wooden table in a library reading room, with bookshelves and a framed portrait on the wall behind her. in Catedral de Mallorca, Palma. Text on the image: Make or do? Stop mixing them up",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Make and do cause trouble for many Spanish speakers, and it makes sense why: in Spanish, one verb, hacer, covers both. English splits the job in two. A useful starting point: make often creates or produces something (a decision, progress, a mistake, an effort). Do often describes an activity or task (the work, research, your best, a favour). It isn't a perfect rule, and that's fine. These are collocations, so the most reliable method is to learn them as small chunks rather than as separate words. When you're unsure, ask yourself: am I creating something, or carrying out an activity? That question gets you to the right verb more often than you'd expect.\n\n#englishtips #learnenglish #aprenderingles #mallorca #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-19-1-make-or-do-stop-mixing-t/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-19-1-make-or-do-stop-mixing-t/cover.jpg",
   "created": "2026-12-17T17:23:55.356653+00:00",
   "date": "2026-12-19",
   "headline": "Make or do? Stop mixing them up",
@@ -14,11 +15,16 @@
     "posts/2026-12-19-1-make-or-do-stop-mixing-t/reel.mp4",
     "posts/2026-12-19-1-make-or-do-stop-mixing-t/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-19-1-make-or-do-stop-mixing-t/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-19-1-make-or-do-stop-mixing-t/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-476977",
   "photo_credit": "videorevive / Pixabay",
   "pillar": "english_tips",
   "place": "catedral_palma",
+  "published_at": "2026-12-20T00:02:01.884320+00:00",
   "region": "mallorca",
   "scheduled_for": "2026-12-19T19:00:00+00:00",
   "slides": [
@@ -58,7 +64,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "et_make_do",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
