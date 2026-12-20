@@ -1,0 +1,70 @@
+{
+  "alt_text": "Low-angle view of the curving, hexagonal metal-tiled facade of the Museo Soumaya against a partly cloudy blue sky. in Polanco, Mexico City. Text on the image: Read political headlines in English",
+  "attempts": 0,
+  "caption": "Political news is full of useful English. This week's story: a plan to replace the House of Lords with an indirectly elected senate, while Buckingham Palace asks for assurances about the details. Three words to take away: scrap (end completely), assurance (a promise that removes doubt) and concern (a worry, often \"raised\" or \"addressed\"). Grammar to notice: headlines often drop the verb 'is'. \"Old system to be replaced\" really means \"The old system is to be replaced\". It's a passive form for planned changes, and it keeps the focus on what changes, not who does it. Story: BBC News\n\n#newsenglish #learnenglish #aprenderingles #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "created": "2026-12-20T16:26:14.269466+00:00",
+  "date": "2026-12-22",
+  "headline": "Read political headlines in English",
+  "id": "2026-12-22-2-read-political-headlines",
+  "kind": "carousel",
+  "live_topic": {
+    "id": "news_62b8b2ab58",
+    "live": "news",
+    "points": [
+      "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details"
+  },
+  "location_id": null,
+  "location_name": "Polanco, Mexico City",
+  "media": [
+    "posts/2026-12-22-2-read-political-headlines/slide_1.jpg",
+    "posts/2026-12-22-2-read-political-headlines/slide_2.jpg",
+    "posts/2026-12-22-2-read-political-headlines/slide_3.jpg",
+    "posts/2026-12-22-2-read-political-headlines/slide_4.jpg",
+    "posts/2026-12-22-2-read-political-headlines/slide_5.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-3703247",
+  "photo_credit": "naturemyhome / Pixabay",
+  "pillar": "news_english",
+  "place": "polanco_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-23T01:00:00+00:00",
+  "slides": [
+    {
+      "body": "A plan to replace the UK's upper chamber is in the news. Here is the English behind the story.",
+      "headline": "Read political headlines in English",
+      "role": "cover"
+    },
+    {
+      "body": "The PM plans to replace the Lords with an indirectly elected senate. Buckingham Palace wants assurances about the details.",
+      "headline": "The story in plain English",
+      "role": "body"
+    },
+    {
+      "body": "Scrap: end it. \"They scrapped the plan.\" Assurance: a promise. \"We need assurances.\" Concern: a worry. \"She raised a concern.\"",
+      "headline": "Three words from the story",
+      "role": "body"
+    },
+    {
+      "body": "Headlines drop 'is': \"Old system to be replaced\" means \"The old system is to be replaced.\" It's a planned future passive.",
+      "headline": "Grammar: the passive in headlines",
+      "role": "body"
+    },
+    {
+      "body": "Premium English teaching and Business English consulting for professionals in Mexico City, Madrid and Seville.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_62b8b2ab58",
+  "warnings": [
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

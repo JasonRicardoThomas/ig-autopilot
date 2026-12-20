@@ -1,0 +1,77 @@
+{
+  "alt_text": "A smiling man in a dark suit sits at a light wood desk working on a laptop while a smiling woman in a navy dress leans over to look at the screen, in a bright, minimalist office with large windows and a potted plant. in Barri Gòtic, Barcelona. Text on the image: Explain a process in English, step by step",
+  "attempts": 0,
+  "caption": "Explaining a process is one of the most useful things you can do in English at work. It comes up in handovers, onboarding, supplier calls and team updates. The structure is simple. Put the steps in order with first, then, after that, finally. Name who owns each step, so responsibility is clear. Point out where delays happen and give one short reason. Then agree one improvement. The last step matters most. A process explanation that ends with one clear action moves a meeting forward. A long list of problems usually doesn't. Try it with a process you know well, such as order handling, invoicing or a delivery route. Say it aloud in four sentences, one for each part.\n\n#englishforwork #businessenglish #professionalenglish #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg",
+  "created": "2026-12-20T16:25:15.329626+00:00",
+  "date": "2026-12-22",
+  "headline": "Explain a process in English, step by step",
+  "id": "2026-12-22-1-explain-a-process-in-eng",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Barri Gòtic, Barcelona",
+  "media": [
+    "posts/2026-12-22-1-explain-a-process-in-eng/reel.mp4",
+    "posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-10386437",
+  "photo_credit": "erwinbosman / Pixabay",
+  "pillar": "sectors",
+  "place": "gothic_barcelona",
+  "region": "barcelona",
+  "scheduled_for": "2026-12-22T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "A simple four-part structure for operations meetings, handovers and updates.",
+      "headline": "Explain a process in English, step by step",
+      "role": "cover"
+    },
+    {
+      "body": "Use: first, then, after that, finally. These small words keep your listener oriented from the first step to the last.",
+      "headline": "Start with a clear sequence",
+      "role": "body"
+    },
+    {
+      "body": "First, we receive the order. Then, we check stock. After that, we book transport. Finally, we confirm delivery.",
+      "headline": "Example: the sequence",
+      "role": "body"
+    },
+    {
+      "body": "Say who does what: \"Finance approves the order. Then the warehouse team picks it.\" Active verbs make responsibility clear.",
+      "headline": "Name the owner of each step",
+      "role": "body"
+    },
+    {
+      "body": "Try: \"The delay happens between approval and dispatch.\" Or: \"This step is our bottleneck.\"",
+      "headline": "Show where delays happen",
+      "role": "body"
+    },
+    {
+      "body": "\"It takes longer because we wait for a signature.\" Because keeps the explanation factual, not critical.",
+      "headline": "Add one short reason",
+      "role": "body"
+    },
+    {
+      "body": "Close with one change: \"Let's start by sending approvals earlier in the day.\" One clear action beats a long list.",
+      "headline": "Agree one improvement",
+      "role": "body"
+    },
+    {
+      "body": "First, we receive the order. Finance approves it, but that is our bottleneck. One improvement: approve earlier.",
+      "headline": "Put it all together",
+      "role": "body"
+    },
+    {
+      "body": "Bring a real process from your week and turn it into clear English for your next meeting.",
+      "headline": "Practise with your own process",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "sec_ops_1",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
