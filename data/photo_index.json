@@ -674,6 +674,25 @@
       "url": "https://pixabay.com/get/ge318bc74122d3684ccedc2ae57483b8514090baf8a19c5066a489f7f19fdd9f81ba9c64f5f1e1c08c5d058cc807fee2fbc745dfcaf7ac5d7cd50fb4d2050fb41_1280.jpg",
       "verified": true
     },
+    "pixabay-1868632": {
+      "alt": "A shirtless, muscular man in gray shorts and sneakers holds a resistance band in a dimly lit concrete space, photographed from above.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Pexels / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1868632",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g64a81c937c9666fea382e6766850ca18cc7dd85138c4fff6a0a04ad14bd58afc9fcbe6bb3748379d5090b4e92930d880a684f3af1db1a3ed74b64f2608a7d44d_1280.jpg",
+      "verified": true
+    },
     "pixabay-187928": {
       "alt": "The ornate Baroque stone portal of the Palacio de San Telmo in Seville, with an iron cross, carved sculptures, and a red-walled facade under a clear blue sky.",
       "attribution_required": false,
@@ -975,6 +994,27 @@
       "url": "https://pixabay.com/get/g41e40214a41206aea28ef541b4fb0c77e1d1dd219ff59ce2834115e6f3af8d1b60d9e79a05b80f4345a08a5ebb08d51e9b4b70ac3ae3273acc16d921581f9f21_1280.jpg",
       "verified": true
     },
+    "pixabay-2538516": {
+      "alt": "Overhead view of a latte with heart-shaped foam on a wooden table, surrounded by scattered coffee beans and a blank lined notebook page.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Engin_Akyurt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2538516",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g82debf0f6f9046ae9ad27de2873f065808e6a740156f673def97a9281aa8593941630d8c4a51dcc465abad911b3b7e30ecab73791d69dbfb8aad532e27ab6c7e_1280.jpg",
+      "verified": true
+    },
     "pixabay-2538563": {
       "alt": "A blank lined spiral notebook lies on a wooden table beside a pile of roasted coffee beans.",
       "attribution_required": false,
@@ -994,6 +1034,49 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb922a4e574b251596d90ad69e5e35bbb9e62e05fe4de0803d346207401ed357967cc86c854d1e5bf172a1287893173e0ae89942a2a647a383f57c78b590925fb_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2541415": {
+      "alt": "A blank lined spiral notebook page is framed by roasted coffee beans scattered on a wooden surface.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "writing",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Engin_Akyurt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2541415",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g94cd70f68671bcc17dfea412006525853cc9f75a3acbfd38769bf118447c21acbb43376763286b5cad7141de77b14ed0b8b7433a18c93501ac7f160875d9855e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2541647": {
+      "alt": "Overhead view of a glass latte with heart-shaped latte art, surrounded by roasted coffee beans and a spiral notebook on a wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "writing",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Engin_Akyurt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2541647",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/ga4391467f8a11395d068ee4dbc85490c65093ad7ab7f997b098ac28bf20f55cfb2c801f8c1d22bdeea2ad6832bd1c7da0e8df6d64d039c9d21edacf0f96f0995_1280.jpg",
       "verified": true
     },
     "pixabay-2541953": {
@@ -1101,6 +1184,27 @@
       "place": "cafe interior by a window",
       "season": "any",
       "url": "https://pixabay.com/get/gb74ba9acb7063114d24c0532d56a19a4bfad2d41a8b896ebb66e2ba5300c38b455dd78bd6c12c6fe1a47a3e3360b37fa014813f164f5b93025422da8b09a8bf6_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2585648": {
+      "alt": "A woman with curly dark hair in a pink bomber jacket eats fries from a red basket at a window counter in a retro diner, with a glass of soda beside her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "food",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "StockSnap / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2585648",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "diner-style booth by a window",
+      "season": "any",
+      "url": "https://pixabay.com/get/ga0cc68e1eefd3240400a71394964b36de31745a215b93c87f541824b9e5d661d8cf7a7db1e4f5e285e6e540a3368e4cb4a0308bf8a16a54a9119b48e224a1fbc_1280.jpg",
       "verified": true
     },
     "pixabay-2604260": {
@@ -1308,6 +1412,27 @@
       "url": "https://pixabay.com/get/g986fbdce3593bbe1bf13ae7ae8696cb21672a39d3b618c13d4f21e391da49cc2ff437c7c7b2f00809385df46bc89c16527f3b8925aed1b882504a5e596085a1c_1280.jpg",
       "verified": true
     },
+    "pixabay-3047528": {
+      "alt": "A latte with a heart-shaped foam design sits on a white saucer beside an orange tablet case and a light blue stylus on a rustic wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Engin_Akyurt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3047528",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g060363ce08f23028b6602d1a094f480483652e34c50c2a3adc4df88ac9b410839afcbfd8f08fac3fe2f567a25b70663786f06cd4a9e46ed49755f2a2f417f8c8_1280.jpg",
+      "verified": true
+    },
     "pixabay-3086299": {
       "alt": "A smiling woman with short auburn hair and headphones sits barefoot on the floor against a black background, working on a laptop.",
       "attribution_required": false,
@@ -1512,6 +1637,25 @@
       "place": "Giralda bell tower, Seville Cathedral",
       "season": "any",
       "url": "https://pixabay.com/get/gf63231dd3146c03ac62b4ecacccdab96ba272a7e24d2fd0771f18bf4e72c3224e80d9649e142d844facb4e9c69f10e0804200ede518fa38f47e5f7116762201e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3409076": {
+      "alt": "Two fried eggs dusted with paprika sit on a slice of ham and bread on a wooden board, served with roasted potatoes, cherry tomatoes, and a blue-and-white stoneware pot of mustard.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "RitaE / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3409076",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gae352a10be74a8df90f55b02bd3e0760ca9f73b9743515b4100446e45b2ec07c0cb0ebcb1d9d421eab4d3ceebfcf812d0c369e3ac33fcfe101d4ec2c619d4b45_1280.jpg",
       "verified": true
     },
     "pixabay-3485548": {
@@ -1951,6 +2095,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g87dda1174df5254c6e2f92e0ab7857c085c020c982a358467cccd77fad29788855e4892f58486da28c7d9748f5c0e6c872177dcc8d380e9edd97d4905a432249_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4103332": {
+      "alt": "A bright home office corner with a blank framed poster on a white brick wall, a wooden desk holding an open notebook and a chrome desk lamp, and a folded blank card and two cups.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "RaniRamli / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4103332",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g66a7244c261f6572f01b125f82439ebf4dab71cce56070f4eabe8c069ea68c87c48e8f47d0aea3a2321884074fa2ad28e8931bbdbf8144952f1cbccc986f8290_1280.jpg",
       "verified": true
     },
     "pixabay-4222025": {
@@ -2467,6 +2633,26 @@
       "url": "https://pixabay.com/get/ga3e7fc494815adcc9e689e625084e8bf1cd9e04d9529990b34ca4e3314aad58d5560caae61455cb691cf749041a17e1534f2baa4014d4f565a0445a4aeb9dd41_1280.jpg",
       "verified": true
     },
+    "pixabay-5464534": {
+      "alt": "A latte with a spoon in a white bowl sits on a wooden desk in front of a white keyboard, suggesting a work break.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Legentheri / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5464534",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gd7911e4e973ef5be7fde9f098056a37d31b5319c02526d30489458c7458f3eeb677262920541e6327fe527f66566adc93e57c0485b7f688754024b9b9a3fb129_1280.jpg",
+      "verified": true
+    },
     "pixabay-5480507": {
       "alt": "A woman with shoulder-length hair in a light blue blouse gestures while talking at a wooden table beside a open notebook and an e-reader.",
       "attribution_required": false,
@@ -2764,6 +2950,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g1a18db5a6a5d9c88c5a395881ae853b913d0ad5a80a3471fe596abddc1b4178891c945fd77ea1852297587c3ec43e99c63945bf894d2023325364803fd90104b_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6657172": {
+      "alt": "A smiling woman in a pink butterfly-print leotard performs rhythmic gymnastics with a rainbow ribbon against a plain white studio backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sunriseforever / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6657172",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g58b5444d33cb0daf9493cdee8d860251a3b410c0b29ebfb992d552073209e72ee3e42683cb6e45c7eaab0d5ad958ac4ad73a27a18c01e911d32adf2802c9632e_1280.jpg",
       "verified": true
     },
     "pixabay-6657322": {
@@ -3934,6 +4139,25 @@
       "url": "https://images.unsplash.com/photo-1575220352017-e7e9536b1d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8bGlicmFyeSUyMHN0dWR5fGVufDB8MXx8fDE3OTY5NjE3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-5dVniW4b4Vc": {
+      "alt": "A silhouetted traveler sits in an airport waiting area beside a black rolling suitcase, with a reflective floor and large windows behind them.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Mario Scheibl / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-5dVniW4b4Vc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "airport departure lounge",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1629221093082-37c56bff8937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fGFpcnBvcnQlMjBidXNpbmVzcyUyMHRyYXZlbHxlbnwwfDF8fHwxNzk3NzgyMjg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-5yYa4YSdy-g": {
       "alt": "Evening view of Madrid's Plaza Mayor, with its red brick arcaded buildings, slate spires, and cobblestone square filled with people and outdoor café umbrellas.",
       "attribution_required": false,
@@ -4568,6 +4792,25 @@
       "url": "https://images.unsplash.com/photo-1764087957302-ef0756ed8e0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk3Njk0ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-HgsEfR5oMZg": {
+      "alt": "Empty rows of dark green airport gate seats face large windows lined with potted trees, with a few travelers sitting in the distance.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Spencer Marsh / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-HgsEfR5oMZg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "airport gate waiting area",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1655171096758-6546e17e89dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fGFpcnBvcnQlMjBidXNpbmVzcyUyMHRyYXZlbHxlbnwwfDF8fHwxNzk3NzgyMjg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-IeJob0BKmcs": {
       "alt": "Two people sit on a grey cushioned bench in a cafe, one holding a cup of coffee, with a smartphone and coffee saucers with spoons on a wooden table.",
       "attribution_required": false,
@@ -5053,6 +5296,26 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1647559709298-c0e3dcb47092?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTYzMDI4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-RfUud_85kG4": {
+      "alt": "A smiling man sits on a stool holding a microphone on a stage at an indoor event, with a large screen showing an audience behind him and a drum kit on the right.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Les Taylor / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-RfUud_85kG4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1772587001625-1bbcccb2f030?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fGNvbmZlcmVuY2UlMjBldmVudHxlbnwwfDF8fHwxNzk3NzgyMzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-RprZ49gV-c8": {
@@ -5697,6 +5960,28 @@
       "place": "outdoor cafe terrace with string lights, plants and a wooden counter",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1765648636118-6d1eaaeb669f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk2ODY1MjU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-btVTuAIhvk8": {
+      "alt": "A minimalist white desk with a laptop, smartphone, stacked notebooks in a metal holder, a white candle, a reed diffuser, and a round white lamp against a plain wall.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Dhony Koswara / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-btVTuAIhvk8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1752223638233-4c9545333f89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5Nzc4MjE5NXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-cPWb8IPMcmY": {
@@ -6738,6 +7023,25 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1661877854265-48a976379af4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fHN0dWRlbnQlMjBzdHVkeWluZyUyMGxhcHRvcHxlbnwwfDF8fHwxNzk3NjExNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-u11e_vf3LE0": {
+      "alt": "A white chair with chrome X-shaped legs sits on a stage in front of a purple and orange velvet backdrop lit by vertical light tubes, with dark chairs in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Wesley Tingey / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-u11e_vf3LE0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1764471444372-67c86977c167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fGNvbmZlcmVuY2UlMjBldmVudHxlbnwwfDF8fHwxNzk3NzgyMzM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ute2XAFQU2I": {
