@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman in a light blue blouse writes in a notebook beside an open laptop at a wooden counter on a plant-lined outdoor café terrace. in Plaza Mayor, Valladolid. Text on the image: Make or do? The Business English version",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "In Business English, make and do are rarely interchangeable, and the wrong one is often what makes a sentence sound slightly off in a meeting or an email. A quick guide: Make a decision, a call, a proposal, progress, money.\nDo business, research, your best, the numbers. A rule of thumb: make often creates a result, while do often describes an activity. But there are exceptions, so the most reliable method is to learn the whole phrase rather than the single verb. Save this for the next time you are writing a follow-up email or preparing for a negotiation. Which pair do you most often mix up?\n\n#englishforwork #learnenglish #aprenderingles #valladolid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-20-0-make-or-do-the-business/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-0-make-or-do-the-business/cover.jpg",
   "created": "2026-12-18T16:59:19.048112+00:00",
   "date": "2026-12-20",
   "headline": "Make or do? The Business English version",
@@ -14,11 +15,16 @@
     "posts/2026-12-20-0-make-or-do-the-business/reel.mp4",
     "posts/2026-12-20-0-make-or-do-the-business/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-0-make-or-do-the-business/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-20-0-make-or-do-the-business/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-vzad99H9WxA",
   "photo_credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
   "pillar": "high_impact",
   "place": "plaza_mayor_valladolid",
+  "published_at": "2026-12-20T15:51:49.112072+00:00",
   "region": "valladolid",
   "scheduled_for": "2026-12-20T14:30:00+00:00",
   "slides": [
@@ -63,7 +69,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_make_do",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
