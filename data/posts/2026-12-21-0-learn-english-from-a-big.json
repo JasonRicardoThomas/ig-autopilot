@@ -1,8 +1,9 @@
 {
   "alt_text": "A woman with long hair in a grey turtleneck writes with a blue pen in a spiral notebook on a white desk, in a softly blurred indoor setting. in Praza do Obradoiro, Santiago de Compostela. Text on the image: Learn English from a big tech fine",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "This week's news is full of useful English. Authorities fined a social media platform and told it to stop features that keep users scrolling. The company disagrees and plans to appeal. Three phrases to keep:\n• to fine: to make someone pay for breaking a rule\n• to appeal a decision: to ask for a ruling to be reviewed\n• to strongly disagree with: to say clearly that a decision is wrong Grammar: the passive. Headlines often put the receiver first: \"The company was fined.\" Add \"by\" only when the doer matters. Story: BBC News\n\n#newsenglish #aprenderingles #learnenglish #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-21-0-learn-english-from-a-big/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-0-learn-english-from-a-big/cover.jpg",
   "created": "2026-12-19T16:06:53.057524+00:00",
   "date": "2026-12-21",
   "headline": "Learn English from a big tech fine",
@@ -26,11 +27,16 @@
     "posts/2026-12-21-0-learn-english-from-a-big/reel.mp4",
     "posts/2026-12-21-0-learn-english-from-a-big/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-0-learn-english-from-a-big/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-0-learn-english-from-a-big/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-N9uOrBICcjY",
   "photo_credit": "Marissa Grootes / Unsplash",
   "pillar": "news_english",
   "place": "obradoiro_santiago",
+  "published_at": "2026-12-21T19:23:35.503478+00:00",
   "region": "galicia",
   "scheduled_for": "2026-12-21T14:30:00+00:00",
   "slides": [
@@ -75,7 +81,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "news_a8cde5b0fd",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
