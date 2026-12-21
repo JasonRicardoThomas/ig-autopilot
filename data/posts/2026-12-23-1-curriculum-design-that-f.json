@@ -1,0 +1,72 @@
+{
+  "alt_text": "Crowds of people walk and sit in Madrid's Plaza Mayor, framed by red-brick arcaded buildings, a central equestrian statue, and a Spanish flag on the ornate facade. in Barrio de Salamanca, Madrid. Text on the image: Curriculum design that fits the job",
+  "attempts": 0,
+  "caption": "A company English program often starts with a placement test and a coursebook. It works better when it starts with the job. First, list the tasks your people do in English: a weekly update, a supplier call, a proposal. Link each task to a level, so \"B2\" means something concrete in your company. Then build units with one repeatable shape, so any trained teacher can deliver them. Train the teachers on the method, not just the materials, so the program stays consistent across groups. Finally, review every quarter using real work samples, and adjust. A curriculum is a working document, not a finished product.\n\n📷 a href=\"//commons.wikimedia.org/wiki/User:Nemo\" title=\"User:Nemo\"Nemo/a / Wikimedia Commons (CC BY-SA 4.0)\n\n#businesscommunication #cursodeingles #professionaldevelopment #madrid #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-23-1-curriculum-design-that-f/cover.jpg",
+  "created": "2026-12-21T20:31:07.084523+00:00",
+  "date": "2026-12-23",
+  "headline": "Curriculum design that fits the job",
+  "id": "2026-12-23-1-curriculum-design-that-f",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Barrio de Salamanca, Madrid",
+  "media": [
+    "posts/2026-12-23-1-curriculum-design-that-f/reel.mp4",
+    "posts/2026-12-23-1-curriculum-design-that-f/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "wikimedia-87506808",
+  "photo_credit": "a href=\"//commons.wikimedia.org/wiki/User:Nemo\" title=\"User:Nemo\"Nemo/a / Wikimedia Commons (CC BY-SA 4.0)",
+  "pillar": "consulting",
+  "place": "salamanca_madrid",
+  "region": "madrid",
+  "scheduled_for": "2026-12-23T19:00:00+00:00",
+  "slides": [
+    {
+      "body": "How a company English program is built for teams in Madrid, in four practical steps.",
+      "headline": "Curriculum design that fits the job",
+      "role": "cover"
+    },
+    {
+      "body": "List what people actually do in English: run stand-ups, write proposals, handle client calls. Then link each task to a level.",
+      "headline": "Start with tasks, not levels",
+      "role": "body"
+    },
+    {
+      "body": "At B2, a project manager can explain a delay and negotiate a new deadline. Describe levels through work, not textbook units.",
+      "headline": "Define B2 by what people can do",
+      "role": "body"
+    },
+    {
+      "body": "Give every unit the same shape: one task, key language, a model text, a practice activity and a simple check.",
+      "headline": "Build units teachers can reuse",
+      "role": "body"
+    },
+    {
+      "body": "A good plan breaks down if each teacher reads it differently. Let teachers practise the units before they teach them.",
+      "headline": "Train teachers on the method",
+      "role": "body"
+    },
+    {
+      "body": "Share sample answers, feedback language and ways to adapt a unit for finance, legal, tech or operations.",
+      "headline": "Agree on what good looks like",
+      "role": "body"
+    },
+    {
+      "body": "Look at real work: emails, meeting notes, teacher observations. Keep what works and rewrite what doesn't.",
+      "headline": "Review results each quarter",
+      "role": "body"
+    },
+    {
+      "body": "Let's map your program to the work your people really do.",
+      "headline": "Planning English for your team?",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "co_curriculum",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
