@@ -1,8 +1,9 @@
 {
   "alt_text": "Visitors stroll across the plaza in front of Madrid's Almudena Cathedral, with its grey stone facade, dome, and twin bell towers under a partly cloudy sky, while bare winter trees line the square. in Guggenheim Museum Bilbao. Text on the image: A writing hour in a Bilbao café",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Some of the best English practice happens at a café table with a notebook. Choose a corner and set a timer for an hour. Then write one scene, one email and one page. The scene trains your descriptive vocabulary: present simple, concrete verbs, the details in front of you. The email is for the message you actually owe someone: point first, then one request and one deadline. The page is for fluency: keep the pen moving and fix nothing until later. Write by hand first and type afterwards, so your first edit is also your second look. And if you are stuck for a topic, write about the room you are in.\n\n#expatlife #internationalbusiness #workremote #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg",
   "created": "2026-12-19T16:08:54.168005+00:00",
   "date": "2026-12-21",
   "headline": "A writing hour in a Bilbao café",
@@ -14,11 +15,16 @@
     "posts/2026-12-21-2-a-writing-hour-in-a-bilb/reel.mp4",
     "posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-2-a-writing-hour-in-a-bilb/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-21-2-a-writing-hour-in-a-bilb/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-ffkzerqk03Y",
   "photo_credit": "Matt Dany / Unsplash",
   "pillar": "city_life",
   "place": "guggenheim_bilbao",
+  "published_at": "2026-12-22T08:02:15.149884+00:00",
   "region": "basque_country",
   "scheduled_for": "2026-12-22T01:00:00+00:00",
   "slides": [
@@ -68,7 +74,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "cl_cafe",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
