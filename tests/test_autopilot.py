@@ -93,7 +93,7 @@ def test_mix_is_roughly_80_15_5():
 
 
 def test_slot_times_are_three_per_day_in_utc():
-    slots, _ = planner.plan_day(dt.date(2026, 12, 1), {"mix_debt": {}, "pillar_debt": {}, "region_debt": {}, "topic_used": {}, "moment_posts": {}, "moment_week": {}})
+    slots, _ = planner.plan_day(dt.date(2026, 12, 1), {"mix_debt": {}, "pillar_debt": {}, "region_debt": {}, "topic_used": {}, "moment_posts": {}, "moment_week": {}}, count=3)
     assert len(slots) == 3 and all(s["scheduled_for"].endswith("+00:00") for s in slots)
 
 
