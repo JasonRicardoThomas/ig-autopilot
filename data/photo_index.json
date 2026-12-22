@@ -427,6 +427,28 @@
       "url": "https://pixabay.com/get/gf3e38bb63f11cbd26ee2f073f3538870498ea484393cbd9bd49f12e35599ab89ac15429321532434f2924f8f11ba49a65f4300d97513a4d21f23322a27ab74dc_1280.jpg",
       "verified": true
     },
+    "pixabay-1406601": {
+      "alt": "The central tower of Seville's Plaza de España rises above the tree-lined canal, with its reflection in the water and the tiled brick balustrade in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "MemoryCatcher / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-1406601",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España, Seville",
+      "season": "spring",
+      "url": "https://pixabay.com/get/gf6e565a669156b10752b58d5f460f2ce012b9f681e25c688546f27776e83687f0a7e7ed865c92f8c7ed7bae88d7a568645581352c7339cd85d70c41316a64e26_1280.jpg",
+      "verified": true
+    },
     "pixabay-1406603": {
       "alt": "A sunny view of the brick Renaissance Revival tower and arcaded buildings of Plaza de España in Seville, reflected in the canal in front of the white balustrade.",
       "attribution_required": false,
@@ -595,6 +617,28 @@
       "url": "https://pixabay.com/get/g317388b47acb82994a1eabfed8dc002c715099d0eac891894d5e74365e8721c4a0d4113eb01d5dd9e9e263c848c6c8e427fe03f9787add040a99bd88cdd8e85e_1280.jpg",
       "verified": true
     },
+    "pixabay-15244": {
+      "alt": "A red brick Renaissance Revival tower with white columns and ornate tilework rises against a bright blue sky at Plaza de España in Seville, framed by trees and an ornate street lamp.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "PublicDomainPictures / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-15244",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Plaza de España",
+      "season": "autumn",
+      "url": "https://pixabay.com/get/g4999c374f0ad356a63ac171b53355cf8475a5490d275218efde4085aea8032e5a8fec76cb8a697c561ded781f63ecf5a_1280.jpg",
+      "verified": true
+    },
     "pixabay-1596210": {
       "alt": "A woman with curly blonde hair, wearing a gray tweed blazer over a black top and a gold bird necklace, speaks into a handheld microphone at an indoor event with a blurred light background.",
       "attribution_required": false,
@@ -613,6 +657,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/ga945e840350567c2d39e7ecefe14fe19f33f5b37ccf7e730cea3fb52d994bddb783bdda003f08e9e7a2e398ece68a8ddeaddaac9857a4722e59c6c73ae31ff1f_1280.jpg",
+      "verified": true
+    },
+    "pixabay-183493": {
+      "alt": "An ornate gold-and-black street lamp frames a foggy view of the twin-towered Almudena Cathedral across an empty stone plaza, with a lone pedestrian walking by.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "CCPAPA / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-183493",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Almudena Cathedral seen from the Plaza de la Armería near the Royal Palace",
+      "season": "winter",
+      "url": "https://pixabay.com/get/g8ff08ca77ae75d70e7057eaaaf8b7f00f489e56aabb69e66fbdbdeff10559bf14e8ba516aad892924041a5ba4ec86cb1faa75026685f6a525e1e76c993935573_1280.jpg",
       "verified": true
     },
     "pixabay-1850268": {
@@ -1530,6 +1595,28 @@
       "url": "https://pixabay.com/get/g61abacd0228aeb67073e412570943948ac9b8bd4f8114567bae84c2acbd496f6906dab326b15e232c146cc3901a75d019ab6d8c4098cd7c8925a0fe41aa08de7_1280.jpg",
       "verified": true
     },
+    "pixabay-3230800": {
+      "alt": "A brick tower with white columns, arched openings, and blue-and-white tilework rises against a blue sky, showing the ornate Renaissance Revival style of Seville's Plaza de España.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "manerodenas / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3230800",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Plaza de España (tower with azulejo tilework and brick Renaissance Revival architecture)",
+      "season": "any",
+      "url": "https://pixabay.com/get/g0e9f1b11f455e8d2f25afbf6418c79cd4d65f192476dad0b734f543567b98df55c3645af6a4dc3eb0b63e4c298ae3205ea99934dd105a02bb46215b219c28ede_1280.jpg",
+      "verified": true
+    },
     "pixabay-3278048": {
       "alt": "A view along the tiled walkway of Seville's Plaza de España, with ornate blue-and-white azulejo urns, a brick Renaissance Revival tower, and a Spanish flag above the plaza's arcades.",
       "attribution_required": false,
@@ -1930,6 +2017,29 @@
       "place": "library bookshelves",
       "season": "any",
       "url": "https://pixabay.com/get/gcef711fc15436f00f4ea1c526f2c1a26252d85eb2904c56cdde17a11b1869fc64ccfa238c00404c5ebbd2c114feda0cb365c0ad89cf5b1a166e6f8af2b66330e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3792949": {
+      "alt": "The Royal Palace and Almudena Cathedral rise above a tree-lined rooftop skyline under a pink and purple sunset sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "sunset",
+        "nature"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "9624038 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3792949",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Royal Palace and Almudena Cathedral skyline",
+      "season": "any",
+      "url": "https://pixabay.com/get/g3d722bc7f99e10211a75c8570ffa6721642bd29e212a8ce40e10d98ea2121e16bc20aa5de2233492f43666160e54a5230d8346c1d98b52f4e62ca43a9d9be1c6_1280.jpg",
       "verified": true
     },
     "pixabay-3819248": {
@@ -2930,6 +3040,28 @@
       "url": "https://pixabay.com/get/g6101db8064e4eb6e603dd773c24a30c97ecf6eebd45dec2410df962169c00cdd9bf97f8f856ab40984de5bf0506670b298e20080afb13dac41bc32b024c956be_1280.jpg",
       "verified": true
     },
+    "pixabay-598569": {
+      "alt": "The tiled brick tower of Seville's Plaza de España rises above the canal, with rowboats moored along the water and azulejo-tiled lamp posts in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "GFXTemplate / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-598569",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://pixabay.com/get/gb8e130805219b8d81d0f3fb68793fb4b5c70c102d6f9b1ee3ed8cc66d89afdee1c071dc8a680dc142232ee663282f01b48088c225efb92b6735d034038ac42f1_1280.jpg",
+      "verified": true
+    },
     "pixabay-617277": {
       "alt": "A silver laptop, a blank sheet of paper, and a pen rest on a wooden desk, with a wooden pen holder of pens and scissors in the background.",
       "attribution_required": false,
@@ -3253,6 +3385,29 @@
       "url": "https://pixabay.com/get/gd0f7bb859b9ca55d8ad728d046694d503524584a6a192490a12bbc9cade02b3a50baa7ea7b43ee3d312bb3607022e1f87d47792e67be37b9ba0459dd1e320144_1280.jpg",
       "verified": true
     },
+    "pixabay-7171107": {
+      "alt": "Aerial view of the domed Royal Palace of Madrid, with its tree-lined gardens, walking paths, and the red-roofed city stretching into the distance.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature",
+        "culture"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "u_kmcmvbi9s3 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-7171107",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Palacio Real de Madrid (Royal Palace) and surrounding city, viewed from above",
+      "season": "spring",
+      "url": "https://pixabay.com/get/gb9fb3bd9e19bfc740517823316875906a25c53c67f0b7bc97430045b85fb08616bc6c9fdbd5f1838db27ce6eb1ff82fbf2e55ef284c6694a4cb5a94a67fd3cd0_1280.jpg",
+      "verified": true
+    },
     "pixabay-7238665": {
       "alt": "A person in a beige button-up shirt holds a bowl of ramen topped with halved soft-boiled eggs, spinach, sprouts, shredded vegetables, and nori, with chopsticks resting on the rim.",
       "attribution_required": false,
@@ -3313,6 +3468,29 @@
       "place": "Gran Vía area, with the Edificio Metrópolis visible on the left",
       "season": "winter",
       "url": "https://pixabay.com/get/gdc39a033fb3e7c1bfdab28d32733d2653b009a4fd5e26dbef3a7b041eebb4a5895502e1e342ee285ebb5fc30cb381f895685b996ae46d9a16bda01c122212ef4_1280.jpg",
+      "verified": true
+    },
+    "pixabay-7485634": {
+      "alt": "The central tower of Seville's Plaza de España rises above the brick arcades and canal bridges, framed by a stone colonnaded arch under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Makalu / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-7485634",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Plaza de España, Seville",
+      "season": "spring",
+      "url": "https://pixabay.com/get/g9cdbd40183cc0ccdd139a838b8b331ab298fa24a00df12e762aaaec70555a97fb1e2bba48d1c984fb434ae37e98912b8035e75cad905da6f39691b0761ba5ea9_1280.jpg",
       "verified": true
     },
     "pixabay-7502314": {
@@ -3663,6 +3841,26 @@
       "url": "https://pixabay.com/get/g44b381f728126d114f1ae1a5b8efdbf0f47949f46df70cbfc40df6b7187e99a1bc3ef97d1cf4baa65b5fdde267d952d721e8f18a38aace845f7ea61085568d8b_1280.jpg",
       "verified": true
     },
+    "pixabay-835824": {
+      "alt": "Two men in dark suits, one with glasses and a dotted black tie, stand close together against a blurred indoor background with no identifiable location.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "WikimediaImages / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-835824",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gd9900d496ace3b65ce3fbfdf5c92013d23d37aea872119bef1ee18f78fcd719715a3f1d0588fd3a6453c267f1aeba6acf626334cbb425eecfdd41a4055c6b505_1280.jpg",
+      "verified": true
+    },
     "pixabay-8398212": {
       "alt": "A smiling man in a white T-shirt and wireless headphones lies on a light wooden sofa with a laptop on his legs, making a hand gesture while working or video chatting in a bright, minimalist room.",
       "attribution_required": false,
@@ -3973,6 +4171,28 @@
       "url": "https://images.unsplash.com/photo-1702557284144-65456839581c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash--olVGAFBv_M": {
+      "alt": "A rearing bronze equestrian statue of a rider with a raised arm stands in front of a neoclassical stone palace with columns and arched windows under an overcast sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "culture",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Sergio Carrasco / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash--olVGAFBv_M",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "El Caballito (equestrian statue of Charles IV) in Plaza Tolsá, in front of the Palacio de Minería",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1669606313701-74754eb48e03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fE1leGljbyUyMENpdHklMjBhcmNoaXRlY3R1cmV8ZW58MHwxfHx8MTc5Nzk2MTc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-01hQvBUC7rI": {
       "alt": "A tidy home desk setup with a monitor showing an aerial mountain-and-cloud landscape, a keyboard, mouse, phone on a stand, headphones, a cup of tea, and a vase of pink tulips against a colorful ambient-lit wall.",
       "attribution_required": false,
@@ -4032,6 +4252,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1520714760316-984348992242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-0TtXL6EZLH4": {
+      "alt": "Looking up through green orange-tree leaves at the Giralda bell tower and the ornate Gothic facade of Seville Cathedral under a cloudy sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Alex / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-0TtXL6EZLH4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Seville Cathedral and the Giralda tower",
+      "season": "spring",
+      "url": "https://images.unsplash.com/photo-1721860983132-ab0eba30756c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTV8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5Nzk2MTcwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-19j818eW0s8": {
@@ -4197,6 +4439,51 @@
       "url": "https://images.unsplash.com/photo-1575220352017-e7e9536b1d37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8bGlicmFyeSUyMHN0dWR5fGVufDB8MXx8fDE3OTY5NjE3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-5VcOP7wVBcs": {
+      "alt": "A view through a colonnaded archway of Seville's Plaza de España, with its ornate brick tower, tiled bridge over the canal, and small figures strolling in the sunlit square.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Joan Oger / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-5VcOP7wVBcs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1559564477-9856d419970e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTV8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-5XYfnAztOzg": {
+      "alt": "A horse-drawn carriage with a white horse waits in front of the ornate Gothic facade of Seville Cathedral, with palm trees and street lamps along the square.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture",
+        "people"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "David Alvarez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-5XYfnAztOzg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Seville Cathedral exterior with a horse-drawn carriage and palm trees",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1582803474266-cbfe71af12a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5Nzk2MTcwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-5dVniW4b4Vc": {
       "alt": "A silhouetted traveler sits in an airport waiting area beside a black rolling suitcase, with a reflective floor and large windows behind them.",
       "attribution_required": false,
@@ -4323,6 +4610,28 @@
       "place": "indoor table by a window",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1604881991664-593b31b88488?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fGNvbGxlYWd1ZXMlMjB0YWxraW5nJTIwY29mZmVlfGVufDB8MXx8fDE3OTc1MjY5Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-819tzrQ2Mz0": {
+      "alt": "A framed view through brick arches and a white marble column of the ornate tower and tiled azulejo bridge at Plaza de España in Seville.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "culture",
+        "attractions"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Mathieu Stern / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-819tzrQ2Mz0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Plaza de España, Seville (tower and azulejo-tiled bridge)",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1575554176217-be5a6d2fdb07?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-8Cbk_IGBoQU": {
@@ -4517,6 +4826,27 @@
       "place": "Plaza de España",
       "season": "summer",
       "url": "https://images.unsplash.com/photo-1701010781532-629806b9839f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTY2ODg0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-A74fJnb6JMg": {
+      "alt": "Interior of Seville Cathedral showing a ribbed Gothic vault, stained-glass window, a large painting above the altar, and an ornate silver monstrance on a red-draped platform.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Nazrin Babashova / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-A74fJnb6JMg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Seville Cathedral (Catedral de Santa María de la Sede), main chapel with the silver custodia",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1653134641815-0ef93e74b7b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5Nzk2MTcwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-AT5vuPoi8vc": {
@@ -5589,6 +5919,27 @@
       "url": "https://images.unsplash.com/photo-1715463187727-7b1d6d60a6bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTY2ODg0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-VaCz0Vwb6D4": {
+      "alt": "Low-angle view of the ornate, domed Metropolis Building in Madrid, topped by a winged Victory sculpture against a pale sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Salvador Godoy / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-VaCz0Vwb6D4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Edificio Metrópolis on Gran Vía",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1608932304255-f60b22e63ba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk3OTYxNjA3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-Vd24YgaQ-hk": {
       "alt": "A woman with long blonde hair works at a computer desk in a modern open-plan office, with a blue block wall, potted plants, and a pink tumbler on the desk.",
       "attribution_required": false,
@@ -5627,6 +5978,29 @@
       "place": "indoor seating area with a potted plant and tiled floor",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1780733057883-1026b37024fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTJ8fGpvYiUyMGludGVydmlld3xlbnwwfDF8fHwxNzk2OTYxNTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-VgyJ3brCvdY": {
+      "alt": "The bright tiled tower of Seville's Plaza de España rises above a long reflecting canal, framed by ornate blue-and-yellow azulejo pillars and tree-lined walkways under a blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "ludovica / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-VgyJ3brCvdY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España (Tower with azulejo-tiled benches and canal)",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1571320450348-9711a14aecef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-WDg7DlQmfhg": {
@@ -5712,6 +6086,26 @@
       "url": "https://images.unsplash.com/photo-1758609054061-5576a5e4e373?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fHJlYWRpbmclMjBjb2ZmZWUlMjBjYWZlfGVufDB8MXx8fDE3OTcwNDc1Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-XRl4gyVE0rU": {
+      "alt": "Two men in vests and ties review something on a black laptop at a reflective black table in a modern indoor lounge with plants and a bar area.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Asal Mshk / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-XRl4gyVE0rU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1608377733504-bd735e07db57?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fGJ1c2luZXNzJTIwbWVldGluZyUyMHByb2Zlc3Npb25hbHN8ZW58MHwxfHx8MTc5Nzk2MTg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-XcMB7u8Q4Xw": {
       "alt": "A man in a dark blazer and teal face mask checks his watch while talking on his phone beside a wooden slatted screen and a potted plant, with a reflection visible on the glass floor.",
       "attribution_required": false,
@@ -5730,6 +6124,29 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1632287008713-261168779197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fG1hbiUyMG9uJTIwcGhvbmUlMjBjYWxsJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTc1MjcwNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-XrjTjJcOqs8": {
+      "alt": "Looking through a dark studded wooden archway at the Giralda bell tower of Seville Cathedral, with orange trees, horse-drawn carriages, and pedestrians in a sunlit plaza.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Sebastian Malecki / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-XrjTjJcOqs8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Giralda tower of Seville Cathedral, seen through a studded wooden archway",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1577552265486-77340f274091?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5Nzk2MTcwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Y5bvRlcCx8k": {
@@ -6170,6 +6587,50 @@
       "url": "https://images.unsplash.com/photo-1605362814200-8efc2d015560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk2NDEyNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-de_c2Z2zqJM": {
+      "alt": "A brick tower with a tiled dome, iron balcony railing, and ornate spire rises against a clear blue sky, in the style of Seville's Plaza de España.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Luís Cardoso / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-de_c2Z2zqJM",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1600786704871-7c6da7c02232?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-duL8ZKR4QD4": {
+      "alt": "Two people in hats stand silhouetted in a dark archway, looking out at the sunlit tiled courtyard and ornate brick-and-tile arches of Seville's Plaza de España.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Joan Oger / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-duL8ZKR4QD4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1560964598-388d27ee7beb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-dyfnwOHc71Y": {
       "alt": "Ornate Gothic stone facade of Seville Cathedral under a clear blue sky, framed by palm fronds.",
       "attribution_required": false,
@@ -6295,6 +6756,26 @@
       "place": "Almudena Cathedral and Plaza de la Armería, beside the Royal Palace",
       "season": "winter",
       "url": "https://images.unsplash.com/photo-1613147137835-c2b6eeaf490e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTF8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk3Mzk2ODYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-g-pGiwRNjs4": {
+      "alt": "Two well-dressed men in suits, one in a navy blazer and one in a plaid suit with a red tie, look at a smartphone together in an elegant interior with framed black-and-white photos and tall windows.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Praise Judah / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-g-pGiwRNjs4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1796396076305-b0a60721a626?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fGJ1c2luZXNzJTIwbWVldGluZyUyMHByb2Zlc3Npb25hbHN8ZW58MHwxfHx8MTc5Nzk2MTg5MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-gMOnV3WzfoI": {
@@ -7320,6 +7801,28 @@
       "url": "https://images.unsplash.com/photo-1573497620166-aef748c8c792?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-wS--SNVhnNY": {
+      "alt": "The equestrian bronze statue of Philip III stands on a stone pedestal in Madrid's Plaza Mayor, framed by red-brick buildings with slate spires under a partly cloudy sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Korng Sok / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-wS--SNVhnNY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza Mayor",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1656977064707-2bedd709d7e2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fE1hZHJpZCUyMHBsYXphJTIwbWF5b3J8ZW58MHwxfHx8MTc5Nzk2MTg0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-waxmdwlA_mc": {
       "alt": "A buffet counter under chrome heat lamps holds baked potatoes, shredded yellow cheese, and covered pans, with green plants in the foreground and a grid-framed window showing a blurred city outside.",
       "attribution_required": false,
@@ -7467,6 +7970,27 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1537002257-fef75f6473e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fG5vdGVzJTIwYW5kJTIwbGFwdG9wJTIwZGVza3xlbnwwfDF8fHwxNzk3NjExNjYyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-zk0ofHl1hT0": {
+      "alt": "Low-angle view of the curving facade of the Museo Soumaya, covered in shiny hexagonal tiles, rising against a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Denis Kovalev / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-zk0ofHl1hT0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Museo Soumaya, Plaza Carso",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1603307310069-ace811125e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fE1leGljbyUyMENpdHklMjBhcmNoaXRlY3R1cmV8ZW58MHwxfHx8MTc5Nzk2MTc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-zte_MS0BT04": {
