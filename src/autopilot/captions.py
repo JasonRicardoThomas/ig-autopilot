@@ -2,6 +2,7 @@
 import random
 import re
 
+from .credits import repair
 from .util import brand, cfg, settings
 
 HASHTAG_RE = re.compile(r"#\w+", re.UNICODE)
@@ -76,5 +77,5 @@ def build_alt_text(headline, photo=None, location_name=None):
 
 def credit_line_for(photo):
     if photo and photo.get("attribution_required") and photo.get("credit"):
-        return f"📷 {photo['credit']}"
+        return f"📷 {repair(photo['credit'], photo.get('id'))}"
     return None

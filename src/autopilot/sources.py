@@ -8,6 +8,7 @@ from pathlib import Path
 
 import requests
 
+from .credits import artist_name
 from .util import CACHE, ROOT, sha1  # noqa
 
 UA = {"User-Agent": "ig-autopilot/1.0 (https://livinwithme.net)"}
@@ -74,8 +75,7 @@ def search_wikimedia(query, n=10, page=1):
         lic = meta.get("LicenseShortName", {}).get("value", "").lower()
         if not any(lic.startswith(o) for o in OK_LICENSES) or "nd" in lic.split():
             continue
-        artist = meta.get("Artist", {}).get("value", "Unknown")
-        artist = "".join(ch for ch in artist if ch not in "<>")[:80]
+        artist = artist_name(meta.get("Artist", {}).get("value", ""))
         pd = lic.startswith(("cc0", "public domain", "pdm"))
         out.append({"id": f"wikimedia-{pg['pageid']}", "origin": "wikimedia", "url": info.get("thumburl") or info.get("url"),
                     "page": info.get("descriptionurl"), "credit": f"{artist} / Wikimedia Commons ({meta.get('LicenseShortName', {}).get('value', '')})",
