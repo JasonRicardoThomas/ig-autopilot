@@ -1,8 +1,9 @@
 {
   "alt_text": "Low-angle view of the Monumento a la Revolución in Mexico City, showing its stone arch, copper-clad dome, and sculpted figures against a pale blue sky. in Roma Norte, Mexico City. Text on the image: Talking about AI tools at work in English",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "AI tools have become a normal part of the workday, and the English around them is easier than it looks. Notice the pattern in these phrases: you say what the tool does for you, and where you still apply your own judgement. \"I use it to draft, not to decide\" does exactly that. So does \"We still double-check the output.\" Add a few precise words (prompt, draft, workflow, automate) and you can join the conversation in meetings, in emails or over lunch with colleagues. A small tip: \"saves me time on\" takes a noun, while \"saves me time\" can be followed directly by an -ing verb. Try writing one sentence about your own week.\n\n#aprenderingles #learnenglish #trending #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-22-0-talking-about-ai-tools-a/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-0-talking-about-ai-tools-a/cover.jpg",
   "created": "2026-12-20T16:24:14.188212+00:00",
   "date": "2026-12-22",
   "headline": "Talking about AI tools at work in English",
@@ -14,11 +15,16 @@
     "posts/2026-12-22-0-talking-about-ai-tools-a/reel.mp4",
     "posts/2026-12-22-0-talking-about-ai-tools-a/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-0-talking-about-ai-tools-a/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-0-talking-about-ai-tools-a/cover.jpg"
+  ],
   "moment": null,
   "photo": "unsplash-OYRn1L7RgJk",
   "photo_credit": "Axel García / Unsplash",
   "pillar": "trending",
   "place": "roma_condesa_cdmx",
+  "published_at": "2026-12-22T14:32:21.723015+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-22T14:30:00+00:00",
   "slides": [
@@ -68,7 +74,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_ai_work",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
