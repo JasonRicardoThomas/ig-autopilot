@@ -1,8 +1,9 @@
 {
   "alt_text": "A smiling man in a dark suit sits at a light wood desk working on a laptop while a smiling woman in a navy dress leans over to look at the screen, in a bright, minimalist office with large windows and a potted plant. in Barri Gòtic, Barcelona. Text on the image: Explain a process in English, step by step",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Explaining a process is one of the most useful things you can do in English at work. It comes up in handovers, onboarding, supplier calls and team updates. The structure is simple. Put the steps in order with first, then, after that, finally. Name who owns each step, so responsibility is clear. Point out where delays happen and give one short reason. Then agree one improvement. The last step matters most. A process explanation that ends with one clear action moves a meeting forward. A long list of problems usually doesn't. Try it with a process you know well, such as order handling, invoicing or a delivery route. Say it aloud in four sentences, one for each part.\n\n#englishforwork #businessenglish #professionalenglish #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg",
   "created": "2026-12-20T16:25:15.329626+00:00",
   "date": "2026-12-23",
   "headline": "Explain a process in English, step by step",
@@ -14,11 +15,16 @@
     "posts/2026-12-22-1-explain-a-process-in-eng/reel.mp4",
     "posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-1-explain-a-process-in-eng/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-1-explain-a-process-in-eng/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-10386437",
   "photo_credit": "erwinbosman / Pixabay",
   "pillar": "sectors",
   "place": "gothic_barcelona",
+  "published_at": "2026-12-23T14:32:12.128935+00:00",
   "region": "barcelona",
   "scheduled_for": "2026-12-23T14:30:00+00:00",
   "slides": [
@@ -68,7 +74,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "sec_ops_1",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
