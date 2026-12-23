@@ -1,8 +1,9 @@
 {
   "alt_text": "Animated text video: Which brain wrote your email?",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Which brain wrote your last email? 🧠✉️\n\nBe honest: which one do you write? Comment 1, 2 or 3 👇\n1. I send you the file\n2. I stay attentive to your comments (quedo atento)\n3. Waiting for your news\n\nSave this before you hit send 📌\n\n#businessenglish #inglesdenegocios #aprenderingles #emailsinenglish #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-22-8-which-brain-wrote-your-email/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-8-which-brain-wrote-your-email/cover.jpg",
   "created": "2026-12-22T09:43:03.053184+00:00",
   "date": "2026-12-22",
   "headline": "Which brain wrote your email?",
@@ -14,11 +15,16 @@
     "posts/2026-12-22-8-which-brain-wrote-your-email/reel.mp4",
     "posts/2026-12-22-8-which-brain-wrote-your-email/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-8-which-brain-wrote-your-email/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-22-8-which-brain-wrote-your-email/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "brain_series",
   "place": null,
+  "published_at": "2026-12-23T01:01:08.373814+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-23T01:00:00+00:00",
   "slides": [
@@ -28,7 +34,7 @@
       "role": "cover"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": null,
   "warnings": []
 }
