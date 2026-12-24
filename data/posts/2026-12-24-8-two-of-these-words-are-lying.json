@@ -1,8 +1,9 @@
 {
   "alt_text": "Animated text video: 2 of these words are lying to you",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "2 of these 3 words are lying to you 😳\n\nActually is not actualmente. It means en realidad.\nEventually is not eventualmente. It means al final.\n\nDid you know both? 🔥 = yes, 💀 = no 👇\nSave it for your next meeting 📌\n\n#falsefriends #businessenglish #aprenderingles #inglesdenegocios #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-24-8-two-of-these-words-are-lying/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-24-8-two-of-these-words-are-lying/cover.jpg",
   "created": "2026-12-22T09:43:03.053620+00:00",
   "date": "2026-12-24",
   "headline": "2 of these words are lying to you",
@@ -14,11 +15,16 @@
     "posts/2026-12-24-8-two-of-these-words-are-lying/reel.mp4",
     "posts/2026-12-24-8-two-of-these-words-are-lying/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-24-8-two-of-these-words-are-lying/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-24-8-two-of-these-words-are-lying/cover.jpg"
+  ],
   "moment": null,
   "photo": null,
   "photo_credit": null,
   "pillar": "brain_series",
   "place": null,
+  "published_at": "2026-12-24T19:01:18.533895+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-24T19:00:00+00:00",
   "slides": [
@@ -28,7 +34,7 @@
       "role": "cover"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": null,
   "warnings": []
 }
