@@ -16,7 +16,10 @@ so the queue is ranked by what already works on the site plus clear search inten
 - Link to: the Business English Level Test or the IELTS Level Check (whichever fits), one related older post, and WhatsApp (livinwithme.net/chat, or /chat/es for Spanish posts).
 - Written in Jason's warm, direct teacher voice; never name or hint at clients. No copied text from other sites.
 - Category: ESL Lessons (791722909) unless stated. Don't email subscribers (_jetpack_dont_email_post_to_subs true).
-- Featured image: navy #1F2A44 / gold #C9A227 card, 1200x630, with the title.
+- Images (Jason's decision, 23 Dec 2026): every post gets extra images, no stock photos.
+  - Featured image: navy #1F2A44 / gold #C9A227 card, 1200x630, with the title.
+  - 4–5 in-text images, 1200x675, same navy/gold style: each shows one section's key terms with short meanings, or a simple diagram of the post's main idea. Place each next to its section.
+  - Upload all with alt text. If direct upload fails, push the files to the ig-autopilot branch wp-uploads-tmp, add them with wpcom-media-create from the raw.githubusercontent.com URLs, then delete the files from that branch (keep the branch).
 
 ## Queue (take the first unchecked; 2 per week)
 - [x] What's Your IELTS Band? Free 10-question level check — published 7 Dec 2026
@@ -26,7 +29,7 @@ so the queue is ranked by what already works on the site plus clear search inten
 - [x] IELTS band 6 vs 7: what actually changes in Writing and Speaking — published 18 Dec 2026 (evening, Mexico City; Jason approved, 5 in-text images added; not emailed): https://livinwithme.net/2026/12/18/ielts-band-6-vs-7/ (edit: https://livinwithme.net/wp-admin/post.php?post=9222&action=edit)
 - [x] AI English: the top 100 words and phrases (free list) — sector series — scheduled 23 Dec 2026, 09:00 Mexico City (not emailed; links the 12 Dec C1 AI lesson and the IT list): https://livinwithme.net/2026/12/23/ai-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=9412&action=edit)
 - [x] IT and tech English: the top 100 words and phrases — sector series — published 16 Dec 2026 (Jason approved; emailed to subscribers, Jetpack Social, Instagram carousel + story, Facebook): https://livinwithme.net/2026/12/16/it-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=9171&action=edit)
-- [ ] English phrases for meetings: open, interrupt, disagree and close politely
+- [x] English phrases for meetings: open, interrupt, disagree and close politely — scheduled 26 Dec 2026, 09:00 Mexico City (not emailed; 5 in-text images; links the email templates post and the A1–A2 online meetings lesson): https://livinwithme.net/2026/12/26/english-phrases-for-meetings/ (edit: https://livinwithme.net/wp-admin/post.php?post=9548&action=edit)
 - [ ] Falsos amigos en el inglés de trabajo: actually, assist, eventually y más — Spanish
 - [ ] Job interview in English: 15 common questions and strong sample answers
 - [ ] Hospitality and tourism English: the top 100 words and phrases — sector series
