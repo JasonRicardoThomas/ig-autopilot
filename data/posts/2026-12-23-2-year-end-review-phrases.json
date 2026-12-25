@@ -1,8 +1,9 @@
 {
   "alt_text": "A low-angle view of colonial church architecture in Mexico City, with a tiled baroque dome and a red dome against a blue sky, above weathered volcanic-stone walls with blue morning glory vines. in Lomas de Chapultepec, Mexico City. Text on the image: Year-end review: phrases that show impact",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "A year-end review is really a short story: what you did, what changed, what you'll do next. In English, the verbs you choose carry a lot of the weight. 'I led' and 'I delivered' are direct and clear. 'This resulted in…' connects your work to a real outcome, and it takes a noun after it, not 'of'. 'One area to develop is…' shows self-awareness without apologising. 'Next year I'd like to take on…' signals ambition in a measured way. Try writing three sentences about your own year using these phrases, then say them out loud. Hearing yourself is half the work.\n\n📷 Ines Suarez R. / Wikimedia Commons (CC BY-SA 4.0)\n\n#englishvocabulary #aprenderingles #businessenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-23-2-year-end-review-phrases/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-23-2-year-end-review-phrases/cover.jpg",
   "created": "2026-12-21T20:32:10.556063+00:00",
   "date": "2026-12-25",
   "headline": "Year-end review: phrases that show impact",
@@ -14,11 +15,16 @@
     "posts/2026-12-23-2-year-end-review-phrases/reel.mp4",
     "posts/2026-12-23-2-year-end-review-phrases/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-23-2-year-end-review-phrases/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-23-2-year-end-review-phrases/cover.jpg"
+  ],
   "moment": null,
   "photo": "wikimedia-83543553",
   "photo_credit": "Ines Suarez R. / Wikimedia Commons (CC BY-SA 4.0)",
   "pillar": "trending",
   "place": "lomas_chapultepec_cdmx",
+  "published_at": "2026-12-25T14:32:25.174922+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-25T14:30:00+00:00",
   "slides": [
@@ -68,7 +74,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "tr_year_review",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
