@@ -83,6 +83,26 @@
       "url": "https://pixabay.com/get/g67f9a7b39931bdaa98cec9dd338d52f74c5c5e966d6b254b50144d4233fc156106fa52096c4102effde601059c91fc61978617feafae6d266cfee6604486c22d_1280.jpg",
       "verified": true
     },
+    "pixabay-10209985": {
+      "alt": "An older couple smiles as they look together at a laptop on a wooden table in a bright, plant-filled living room.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "geralt / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-10209985",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g5617fc52864cbf458545497fadcb775f60e4293c723ef46f9abcf1c8e812e32ef96c6db8fc2fac21711c2684003d0c1eda560bfc5ba672b8b34535c8b76ed6b9_1280.jpg",
+      "verified": true
+    },
     "pixabay-10219130": {
       "alt": "A woman in a white shirt stretches with her arms overhead at a glass desk beside a open laptop and notebook, with white binders on shelves behind her.",
       "attribution_required": false,
@@ -1320,6 +1340,28 @@
       "url": "https://pixabay.com/get/g7113ae36e1bc69f5e482e4166e7f11452568f4c882dd5df5f2408aec11cca2134da271760541d49a084a2c6a5a4fe4feaf4d9bc9038e12991ca475bf79dc2240_1280.jpg",
       "verified": true
     },
+    "pixabay-2561766": {
+      "alt": "Close-up of a person writing in a notebook with a pen while seated on a blue-upholstered transit seat, with a blurred passenger in the background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "writing",
+        "study",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "StockSnap / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2561766",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "public transit seat (train or bus interior)",
+      "season": "any",
+      "url": "https://pixabay.com/get/g400e688f70281fb0fecfe3f4f2cdcb720daa572acd24701a24063261f319d00a101df997ada74d5360dbfcb67054a7263421e94c46f58d4e7f8fbd9034931ff4_1280.jpg",
+      "verified": true
+    },
     "pixabay-2569404": {
       "alt": "A woman with long wavy hair works on a silver laptop at a wooden table by a bright cafe window, next to a coffee cup, an orange external hard drive, and a gray backpack.",
       "attribution_required": false,
@@ -1732,6 +1774,26 @@
       "place": "Plaza de España (tower with azulejo tilework and brick Renaissance Revival architecture)",
       "season": "any",
       "url": "https://pixabay.com/get/g0e9f1b11f455e8d2f25afbf6418c79cd4d65f192476dad0b734f543567b98df55c3645af6a4dc3eb0b63e4c298ae3205ea99934dd105a02bb46215b219c28ede_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3261769": {
+      "alt": "Two pastel ballpoint pens, one yellow and one mint green, with silver tips rest diagonally on a plain white paper surface.",
+      "attribution_required": false,
+      "categories": [
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JessBaileyDesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3261769",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g9d7f0a348ffb2b3b08dd6df1daecb2f78ddf2b038a4a52b818c6f7c2e2d198ace0286b9b541b553c52a48865b57dc96fe98176bc9c6275284848efffde0dec10_1280.jpg",
       "verified": true
     },
     "pixabay-3278048": {
@@ -3392,6 +3454,27 @@
       "url": "https://pixabay.com/get/gb8e130805219b8d81d0f3fb68793fb4b5c70c102d6f9b1ee3ed8cc66d89afdee1c071dc8a680dc142232ee663282f01b48088c225efb92b6735d034038ac42f1_1280.jpg",
       "verified": true
     },
+    "pixabay-614711": {
+      "alt": "Rows of old leather-bound books fill tall wooden shelves beside an ornate black wrought-iron spiral staircase in a historic library.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "architecture",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "260450 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-614711",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "historic library interior with wooden shelves of old leather-bound books and an ornate black iron spiral staircase",
+      "season": "any",
+      "url": "https://pixabay.com/get/g0af847e00274db0529e1ddb21f9433854e4c1d6fbac9af0788f0afdbec332eb9040b066e6718dfcb9ebca8fd3c2a4192402784ff2c0f29660a0913ddbe23d194_1280.jpg",
+      "verified": true
+    },
     "pixabay-617277": {
       "alt": "A silver laptop, a blank sheet of paper, and a pen rest on a wooden desk, with a wooden pen holder of pens and scissors in the background.",
       "attribution_required": false,
@@ -3756,6 +3839,28 @@
       "url": "https://pixabay.com/get/gd0f7bb859b9ca55d8ad728d046694d503524584a6a192490a12bbc9cade02b3a50baa7ea7b43ee3d312bb3607022e1f87d47792e67be37b9ba0459dd1e320144_1280.jpg",
       "verified": true
     },
+    "pixabay-7131604": {
+      "alt": "A person in a wide-brimmed hat writes in a notebook at a small wooden table by a large window with orange curtains and wall sconces in a dimly lit café.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "cafe",
+        "writing",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "umvtyildiz / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7131604",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "cafe interior",
+      "season": "any",
+      "url": "https://pixabay.com/get/g95f87a821327f025c6b0ed1935718ae26863d543902ab37746b646a293ca72c635ee9489f455e98705fb64acf354324af71f9777c14bbee8695b59c750125a68_1280.jpg",
+      "verified": true
+    },
     "pixabay-7171107": {
       "alt": "Aerial view of the domed Royal Palace of Madrid, with its tree-lined gardens, walking paths, and the red-roofed city stretching into the distance.",
       "attribution_required": false,
@@ -3818,6 +3923,26 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g3cdd36c24128d2c265b7683c14729473a071aa6a220a125c26fb2dcba2e3c3b69b0caacbd37bbb66f511594e710c145e5e134f94d44068603b44cb2631b8cebf_1280.jpg",
+      "verified": true
+    },
+    "pixabay-7466653": {
+      "alt": "A tall stack of hardcover books on a wooden table, topped with an open book, with a person's arms and hands visible behind the stack against a plain gray wall.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "WOKANDAPIX / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7466653",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g395c5d3b8d9fbdf4c0af05b871d2d4dd9441771e15383e9d68881b10c4485dc6f591c8aaa25a6aa98fe6fcd994a8aa538786cf4c29029e5b682b227fad5270df_1280.jpg",
       "verified": true
     },
     "pixabay-7484893": {
@@ -4109,6 +4234,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gfe9cb3f8cec9349a27d87730a6c27964f52c92c68c00dc8e452c5a1054cd028a698288c09ea82b1c753c699162ac7b470a9917b075a218abe6add65e6b290504_1280.jpg",
+      "verified": true
+    },
+    "pixabay-8010479": {
+      "alt": "A smiling woman in glasses and a yellow overall reads a blue hardcover book in front of wooden bookshelves and an exposed brick wall.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "books",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "u_q2vxsh25nv / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8010479",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "indoor bookshop or library with wooden shelves and exposed brick wall",
+      "season": "any",
+      "url": "https://pixabay.com/get/gf6b7ea18f5b9a0c2832b6aead81ec5a709dae0fcf0a6a16bc24259d29ddc444d1007aad1e464fcb20c7b5b0ed96340c039dc4e602e757c428befd8e145ad438b_1280.jpg",
       "verified": true
     },
     "pixabay-805767": {
@@ -4758,6 +4904,27 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1520714760316-984348992242?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-0I75875sRVU": {
+      "alt": "A spiral notebook with a pink pen and a sprig of pink flowers rests on a wooden table, with a glass jar of flowers and a white knit blanket by a window.",
+      "attribution_required": false,
+      "categories": [
+        "writing",
+        "study",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sixteen Miles Out / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-0I75875sRVU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1578941838877-141265f3a898?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk4MjE5Nzk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-0TtXL6EZLH4": {
@@ -5978,6 +6145,28 @@
       "url": "https://images.unsplash.com/photo-1572971693471-267c2514cee3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8U2V2aWxsZSUyMGNhdGhlZHJhbHxlbnwwfDF8fHwxNzk3Mzk2OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-KeYymM4UmAw": {
+      "alt": "A tidy desk with a pink mat holds a spiral notebook with colorful tabs, a striped pen, glasses, earbuds, a lit candle, and potted snake and dieffenbachia plants.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Amy Clark / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-KeYymM4UmAw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1621348004724-ba0fd5864dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fHBsYW5uZXIlMjBkZXNrfGVufDB8MXx8fDE3OTgyMTk4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-KxY-wkaiWmY": {
       "alt": "A festive winter dinner table with a white cloth, gold ornaments, a green glass goblet, and folded napkins on plates, framed by snow-dusted artificial pine branches and a lit Christmas tree.",
       "attribution_required": false,
@@ -6504,6 +6693,27 @@
       "url": "https://images.unsplash.com/photo-1677498727774-e4f66003d1c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-SVAU5uPs7y8": {
+      "alt": "An open book, a laptop, and a dark coffee in a red cup and saucer rest on a weathered wooden outdoor table, with a canvas bag on the paved ground below.",
+      "attribution_required": false,
+      "categories": [
+        "cafe",
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Vladyslav Tobolenko / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-SVAU5uPs7y8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "outdoor cafe table",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1631910081793-db76dce095d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fHJlYWRpbmclMjBjb2ZmZWUlMjBjYWZlfGVufDB8MXx8fDE3OTgyMTk3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-SmYcPgbZakk": {
       "alt": "An empty green chalkboard mounted on a red brick wall, with a yellow sponge eraser and a few pieces of chalk on the wooden ledge.",
       "attribution_required": false,
@@ -6796,6 +7006,25 @@
       "place": "indoor restaurant or hotel lounge with woven pendant lamps and a tree-silhouette wall mural",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1763739530599-44d1f6369a32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Nnx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-WtBZlSwsIV0": {
+      "alt": "A laptop with a purple-lit keyboard and trackpad, a smartphone showing a white screen, and wireless earbuds on a dark desk.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "AltumCode / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-WtBZlSwsIV0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1539784265446-cfa25c64eaaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fGVtYWlsJTIwb24lMjBsYXB0b3B8ZW58MHwxfHx8MTc5ODIxOTgxNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-XRJq8gwyWl0": {
@@ -7992,6 +8221,26 @@
       "url": "https://images.unsplash.com/photo-1603464021578-f327592a89de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk2NDEyNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-n95G8OgWtbA": {
+      "alt": "A person with a ring on their finger types on a silver laptop at a wooden table near a bright window.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Eugenia Pan'kiv / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-n95G8OgWtbA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1636304229039-d3b95008c29f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fGVtYWlsJTIwb24lMjBsYXB0b3B8ZW58MHwxfHx8MTc5ODIxOTgxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-nNMBa7Y1Ymk": {
       "alt": "Two people work at a dark table, one pointing at a laptop screen while the other rests hands together nearby, with a smartphone and a second laptop on the table.",
       "attribution_required": false,
@@ -9177,6 +9426,27 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Woman_on_a_Job_Interview_-_23992122197.jpg/1920px-Woman_on_a_Job_Interview_-_23992122197.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-167996702": {
+      "alt": "A woman with a ring sketches a small drawing in a grid notebook while a young girl rests her head on her hand and watches at a wooden table.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "study",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Nenad Stojkovic / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-167996702",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Child_engaged_in_drawing_activity_with_adult_guidance_indoors_during_daytime_at_home_-_Flickr_-_nenad53.jpg/1920px-Child_engaged_in_drawing_activity_with_adult_guidance_indoors_during_daytime_at_home_-_Flickr_-_nenad53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-169558572": {
