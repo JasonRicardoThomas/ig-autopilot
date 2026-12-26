@@ -238,8 +238,9 @@ def test_publish_now_ignores_schedule_and_custom_gap(monkeypatch):
     import datetime as dt
     from autopilot import pipeline, publisher
     now = dt.datetime(2026, 11, 26, 21, 0, tzinfo=dt.timezone.utc)
-    posts = [{"id": "b", "status": "approved", "scheduled_for": "2026-11-28T01:00:00+00:00", "media": [], "kind": "reel"},
-             {"id": "a", "status": "approved", "scheduled_for": "2026-11-27T14:30:00+00:00", "media": [], "kind": "reel"}]
+    posts = [{"id": "c", "status": "approved", "scheduled_for": "2026-11-26T01:00:00+00:00", "media": [], "kind": "reel"},
+             {"id": "b", "status": "approved", "approved_via": "review", "scheduled_for": "2026-11-28T01:00:00+00:00", "media": [], "kind": "reel"},
+             {"id": "a", "status": "approved", "approved_via": "review", "scheduled_for": "2026-11-27T14:30:00+00:00", "media": [], "kind": "reel"}]
     monkeypatch.setattr(pipeline, "load_posts", lambda: posts)
     monkeypatch.setattr(pipeline.planner, "load_state", lambda: {"last_published": "2026-11-26T19:50:00+00:00"})
     monkeypatch.setattr(publisher, "live_urls", lambda m, **k: ["u"])

@@ -34,10 +34,10 @@ function render(){
     const b=c.querySelector(".btns");
     const btn=(t,cls,fn)=>{const x=document.createElement("button");x.textContent=t;x.className=cls;x.onclick=fn;b.append(x)};
     if(p.status=="pending"){
-      btn("Approve","ok",()=>save(p,{status:"approved"},"approve"));
+      btn("Approve","ok",()=>save(p,{status:"approved",approved_via:"review"},"approve"));
       btn("Edit","ed",()=>{const cap=c.querySelector(".cap");const ta=document.createElement("textarea");ta.value=p.caption;cap.replaceWith(ta);b.innerHTML="";btn("Save edit","ok",()=>save(p,{caption:ta.value},"edit caption"));btn("Cancel","ed",render)});
       btn("Reject","no",()=>save(p,{status:"rejected"},"reject"));
-    }else if(p.status=="approved"||p.status=="rejected"){btn("Undo","un",()=>save(p,{status:"pending"},"undo"))}
+    }else if(p.status=="approved"||p.status=="rejected"){btn("Undo","un",()=>save(p,{status:"pending",approved_via:null},"undo"))}
     list.append(c);
   });
   if(!list.children.length)list.innerHTML="<p style='padding:20px'>Nothing here.</p>";

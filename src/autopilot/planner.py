@@ -1,6 +1,7 @@
 """Daily planning: mix of Reels/carousels/singles, pillars, regions, and max 2 moments per week."""
 import datetime as dt
 import random
+import re
 
 from . import moments as mom
 from .util import cfg, read_json, settings, tz, DATA, write_json
@@ -47,11 +48,38 @@ def pick_topic(pillar, state, day, rng):
         if story:
             return story
     used = state["topic_used"]
-    topics = pillar["topics"]
-    topics_sorted = sorted(topics, key=lambda t: (used.get(t["id"], "0000-00-00"), rng.random()))
-    topic = topics_sorted[0]
+    topic = fresh_topics(pillar, state, day)
+    if not topic:
+        return None
+    topic = sorted(topic, key=lambda t: (used.get(t["id"], "0000-00-00"), rng.random()))[0]
     used[topic["id"]] = day.isoformat()
+    state.setdefault("recent_titles", []).append([day.isoformat(), topic.get("title", "")])
     return topic
+
+
+STOP = set("a an the and or of to in for with your you on at is are how what not vs it its this that by from them up "
+           "english business work like do".split()) - {"do"}
+
+
+def words(title):
+    return {w for w in re.findall(r"[a-z']+", (title or "").lower().replace("{city}", "")) if w not in STOP and len(w) > 1}
+
+
+def similar(a, b):
+    """Two titles cover the same idea when most of their key words are shared (e.g. 'Make vs do' / 'Make or do?')."""
+    wa, wb = words(a), words(b)
+    shared = wa & wb
+    return len(shared) >= 2 and len(shared) / min(len(wa), len(wb)) >= 0.5
+
+
+def fresh_topics(pillar, state, day):
+    """Topics not used in the last `topic_cooldown_days` and not too close to anything posted in that window."""
+    days = settings().get("topic_cooldown_days", 30)
+    cutoff = (day - dt.timedelta(days=days)).isoformat()
+    used = state["topic_used"]
+    recent = [t for d, t in state.get("recent_titles", []) if d > cutoff]
+    return [t for t in pillar["topics"]
+            if used.get(t["id"], "0000-00-00") <= cutoff and not any(similar(t.get("title", ""), r) for r in recent)]
 
 
 def slot_times(day, n):
@@ -87,8 +115,11 @@ def plan_day(day, state=None, rng=None, count=None):
     slots = []
     for i in range(n):
         kind = pick_weighted(s["mix"], state["mix_debt"])
-        pillar_id = pick_weighted({p["id"]: w for p in pillars.values() if (w := pillar_weight(p, day)) > 0},
-                                  state["pillar_debt"])
+        open_pillars = {p["id"]: w for p in pillars.values() if (w := pillar_weight(p, day)) > 0
+                        and (p.get("live") == "news" or fresh_topics(p, state, day))}
+        if not open_pillars:  # everything on cooldown: fall back to the normal rotation
+            open_pillars = {p["id"]: w for p in pillars.values() if (w := pillar_weight(p, day)) > 0}
+        pillar_id = pick_weighted(open_pillars, state["pillar_debt"])
         region_key = pick_weighted({k: v["weight"] for k, v in regions.items()}, state["region_debt"])
         moment = None
         if chosen_moment and i == moment_slot:
@@ -101,6 +132,9 @@ def plan_day(day, state=None, rng=None, count=None):
                     region_key = m["regions"][0]
         pillar = pillars[pillar_id]
         topic = pick_topic(pillar, state, day, rng)
+        if topic is None:  # fallback path: least recently used, ignoring the cooldown
+            topic = sorted(pillar["topics"], key=lambda t: (state["topic_used"].get(t["id"], "0000-00-00"), rng.random()))[0]
+            state["topic_used"][topic["id"]] = day.isoformat()
         place_key = rng.choice(regions[region_key]["places"])
         if kind == "carousel":
             n_slides = rng.choice(s["carousel_sizes"])

@@ -187,7 +187,8 @@ def publish_due(http=None, now=None, dry_run=False, ignore_schedule=False, gap_m
     state = planner.load_state()
     if not publisher.min_gap_ok(state.get("last_published"), now, gap_minutes):
         return {"skipped": "minimum gap not reached"}
-    ready = (lambda p: p["status"] == "approved") if ignore_schedule else (lambda p: publisher.due(p, now))
+    reviewed = lambda p: p.get("approved_via") == "review"  # set only by the review page's Approve button
+    ready = (lambda p: p["status"] == "approved" and reviewed(p)) if ignore_schedule else (lambda p: publisher.due(p, now) and reviewed(p))
     due = sorted([p for p in load_posts() if ready(p)], key=lambda p: p["scheduled_for"])
     if not due:
         return {"skipped": "nothing due"}

@@ -50,5 +50,6 @@
   "clip_reject_below": 0.0,
   "reel_seconds": 80,
   "drain_gap_minutes": 77,
-  "photo_queries_per_run": 12
+  "photo_queries_per_run": 12,
+  "topic_cooldown_days": 30
 }

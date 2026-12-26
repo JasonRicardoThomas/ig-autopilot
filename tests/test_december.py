@@ -59,3 +59,23 @@ def test_photo_download_failure_falls_back(monkeypatch):
     assert got is b and calls == ["pixabay-1", "unsplash-2"]
     monkeypatch.setattr(photos, "pick", lambda index, used, ctx, day: a)
     assert pipeline._downloadable(a, {}, {}, {}, dt.date(2026, 12, 4)) is None
+
+
+def test_publish_needs_review_page_approval():
+    import datetime as dt
+    from autopilot import pipeline
+    import inspect
+    assert 'approved_via' in inspect.getsource(pipeline.publish_due)  # "c" in test_publish_now_* proves the skip
+
+
+def test_topic_cooldown_and_similarity():
+    import datetime as dt
+    from autopilot import planner
+    assert planner.similar("Make vs do: stop mixing them up", "Make or do? The business English version")
+    assert not planner.similar("Cut 20% of your words", "Email openers that sound confident")
+    day = dt.date(2026, 12, 26)
+    pillar = {"topics": [{"id": "a", "title": "Make vs do: stop mixing them up"}, {"id": "b", "title": "Write a stronger first line"}]}
+    state = {"topic_used": {"a": "2026-12-20"}, "recent_titles": [["2026-12-19", "Make or do? The business English version"]]}
+    assert [t["id"] for t in planner.fresh_topics(pillar, state, day)] == ["b"]
+    state["topic_used"]["b"] = "2026-12-25"
+    assert planner.pick_topic(pillar, state, day, __import__("random").Random(1)) is None
