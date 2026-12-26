@@ -58,7 +58,8 @@ def pick_topic(pillar, state, day, rng):
 
 
 STOP = set("a an the and or of to in for with your you on at is are how what not vs it its this that by from them up "
-           "english business work like do".split()) - {"do"}
+           "english business work like do talk talking sounding without stop mixing write which level "
+           "minute minutes speaking say one simple right ask".split()) - {"do"}
 
 
 def words(title):
@@ -79,7 +80,8 @@ def fresh_topics(pillar, state, day):
     used = state["topic_used"]
     recent = [t for d, t in state.get("recent_titles", []) if d > cutoff]
     return [t for t in pillar["topics"]
-            if used.get(t["id"], "0000-00-00") <= cutoff and not any(similar(t.get("title", ""), r) for r in recent)]
+            if day.month in t.get("months", range(1, 13))
+            and used.get(t["id"], "0000-00-00") <= cutoff and not any(similar(t.get("title", ""), r) for r in recent)]
 
 
 def slot_times(day, n):
@@ -133,7 +135,7 @@ def plan_day(day, state=None, rng=None, count=None):
         pillar = pillars[pillar_id]
         topic = pick_topic(pillar, state, day, rng)
         if topic is None:  # fallback path: least recently used, ignoring the cooldown
-            topic = sorted(pillar["topics"], key=lambda t: (state["topic_used"].get(t["id"], "0000-00-00"), rng.random()))[0]
+            topic = sorted([t for t in pillar["topics"] if day.month in t.get("months", range(1, 13))] or pillar["topics"], key=lambda t: (state["topic_used"].get(t["id"], "0000-00-00"), rng.random()))[0]
             state["topic_used"][topic["id"]] = day.isoformat()
         place_key = rng.choice(regions[region_key]["places"])
         if kind == "carousel":

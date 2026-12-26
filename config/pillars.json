@@ -1,1005 +1,2004 @@
 [
- {
-  "id": "business_english",
-  "name": "Business English",
-  "weight": 3,
-  "needs_place": false,
-  "categories": [
-   "work",
-   "people",
-   "city",
-   "study"
-  ],
-  "hashtags": [
-   "#businessenglish",
-   "#englishforwork",
-   "#inglesdenegocios",
-   "#learnenglishonline",
-   "#englishforprofessionals"
-  ],
-  "topics": [
-   {
-    "id": "be_disagree",
-    "title": "5 ways to disagree politely in meetings",
-    "points": [
-     "\"I see your point, however…\"",
-     "\"Could we look at this from another angle?\"",
-     "\"I'd like to offer a different perspective.\"",
-     "\"Let's revisit this once we have the numbers.\""
-    ]
-   },
-   {
-    "id": "be_email_openers",
-    "title": "Email openers that sound confident, not stiff",
-    "points": [
-     "\"I'm writing to confirm…\"",
-     "\"Following up on our call…\"",
-     "\"Just a quick note to flag…\"",
-     "\"Further to your message…\""
-    ]
-   },
-   {
-    "id": "be_negotiate",
-    "title": "Negotiation English: 4 softeners that keep deals alive",
-    "points": [
-     "\"We'd be open to…\"",
-     "\"Would it be possible to…?\"",
-     "\"If we could…, we'd be able to…\"",
-     "\"That might be difficult, but…\""
-    ]
-   },
-   {
-    "id": "be_numbers",
-    "title": "Talk about numbers like a pro",
-    "points": [
-     "Revenue rose by 12%.",
-     "Costs remained flat.",
-     "A slight dip in Q3.",
-     "Year-on-year growth of 8%."
-    ]
-   },
-   {
-    "id": "be_interrupt",
-    "title": "How to interrupt without sounding rude",
-    "points": [
-     "\"Sorry to jump in, but…\"",
-     "\"May I add something here?\"",
-     "\"Before we move on…\"",
-     "\"Can I just clarify one point?\""
-    ]
-   },
-   {
-    "id": "be_smalltalk",
-    "title": "Small talk that builds client trust",
-    "points": [
-     "Ask about their week, then listen.",
-     "\"How was the trip in?\"",
-     "\"What's keeping you busy these days?\"",
-     "Link small talk to the agenda."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 1.5
-  }
- },
- {
-  "id": "english_tips",
-  "name": "English tips",
-  "weight": 2,
-  "needs_place": false,
-  "categories": [
-   "study",
-   "books",
-   "people"
-  ],
-  "hashtags": [
-   "#learnenglish",
-   "#englishgrammar",
-   "#englishvocabulary",
-   "#aprenderingles",
-   "#englishtips"
-  ],
-  "topics": [
-   {
-    "id": "et_false_friends",
-    "title": "False friends: words that look Spanish but aren't",
-    "points": [
-     "embarazada ≠ embarrassed (pregnant)",
-     "actually ≠ actualmente (in fact)",
-     "library ≠ librería (biblioteca)",
-     "assist ≠ asistir (help)"
-    ]
-   },
-   {
-    "id": "et_make_do",
-    "title": "Make vs do: stop mixing them up",
-    "points": [
-     "make a decision, make progress",
-     "do the work, do research",
-     "make a mistake, do your best",
-     "make an effort, do a favour"
-    ]
-   },
-   {
-    "id": "et_used_to",
-    "title": "\"I'm used to working\" vs \"I used to work\"",
-    "points": [
-     "be used to + -ing = familiar with",
-     "used to + verb = a past habit",
-     "I'm used to working late.",
-     "I used to work late."
-    ]
-   },
-   {
-    "id": "et_ed_endings",
-    "title": "The three sounds of -ed endings",
-    "points": [
-     "/t/ after unvoiced sounds: worked",
-     "/d/ after voiced sounds: played",
-     "/ɪd/ after t or d: wanted",
-     "Say it out loud, then record yourself."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 0.5
-  }
- },
- {
-  "id": "writing",
-  "name": "Writing",
-  "weight": 2,
-  "needs_place": false,
-  "categories": [
-   "writing",
-   "books",
-   "cafe"
-  ],
-  "hashtags": [
-   "#writingtips",
-   "#writingcommunity",
-   "#amwriting",
-   "#creativewriting",
-   "#escribir"
-  ],
-  "topics": [
-   {
-    "id": "wr_first_line",
-    "title": "Write a stronger first line",
-    "points": [
-     "Start in the middle of the action.",
-     "Make one specific promise.",
-     "Cut warm-up sentences.",
-     "Read it aloud: does it pull you in?"
-    ]
-   },
-   {
-    "id": "wr_cut_20",
-    "title": "Cut 20% of your words",
-    "points": [
-     "Delete \"very\", \"really\", \"just\".",
-     "Replace weak verb + adverb with one strong verb.",
-     "Remove sentences that repeat.",
-     "Keep what changes the reader."
-    ]
-   },
-   {
-    "id": "wr_habit",
-    "title": "A 5-minute daily writing habit",
-    "points": [
-     "Same time, same place.",
-     "One prompt, five minutes.",
-     "Do not edit while you write.",
-     "Keep a streak, not a standard."
-    ]
-   },
-   {
-    "id": "wr_show",
-    "title": "Show, don't tell: three swaps",
-    "points": [
-     "\"She was nervous\" → her fingers tapped the table.",
-     "\"It was cold\" → breath fogged the glass.",
-     "\"He was tired\" → he read the same line twice.",
-     "Pick one detail the senses can check."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 0.5
-  }
- },
- {
-  "id": "resources",
-  "name": "Teaching resources",
-  "weight": 2,
-  "needs_place": false,
-  "categories": [
-   "classroom",
-   "study",
-   "books"
-  ],
-  "hashtags": [
-   "#eslteacher",
-   "#tefl",
-   "#teachingresources",
-   "#eslresources",
-   "#englishteacher"
-  ],
-  "topics": [
-   {
-    "id": "re_free_plans",
-    "title": "Free lesson plans for English teachers",
-    "points": [
-     "Real news and video, ready to teach.",
-     "Student worksheet + slides + teacher plan.",
-     "Levels A2 to C1.",
-     "New plans on the blog every week."
-    ]
-   },
-   {
-    "id": "re_news_class",
-    "title": "Turn a news article into a 45-minute speaking class",
-    "points": [
-     "Warm-up question from the topic.",
-     "Pre-teach 8 words.",
-     "Read or watch with a task.",
-     "Finish with a role-play."
-    ]
-   },
-   {
-    "id": "re_fact_claim",
-    "title": "Fact, claim or opinion? A B2+ skill",
-    "points": [
-     "Fact: can be checked.",
-     "Claim: someone says it is true.",
-     "Opinion: a personal view.",
-     "Label first, then discuss."
-    ]
-   },
-   {
-    "id": "re_warmups",
-    "title": "Warm-ups that work in 1-to-1 classes",
-    "points": [
-     "Two truths and a lie, at work.",
-     "\"Answer without thinking\" starters.",
-     "A photo and three questions.",
-     "One minute, no pauses."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 0.5
-  }
- },
- {
-  "id": "consulting",
-  "name": "Consulting",
-  "weight": 1.5,
-  "needs_place": false,
-  "categories": [
-   "work",
-   "people",
-   "city"
-  ],
-  "hashtags": [
-   "#corporatetraining",
-   "#languagetraining",
-   "#businesscommunication",
-   "#professionaldevelopment",
-   "#cursodeingles"
-  ],
-  "topics": [
-   {
-    "id": "co_programme",
-    "title": "What a Business English programme should include",
-    "points": [
-     "A level test, not a guess.",
-     "Goals tied to real meetings.",
-     "Practice with your own documents.",
-     "Progress you can measure."
-    ]
-   },
-   {
-    "id": "co_generic",
-    "title": "Why generic courses fail corporate teams",
-    "points": [
-     "They teach topics nobody uses.",
-     "No link to daily tasks.",
-     "No feedback on real emails.",
-     "Progress is never measured."
-    ]
-   },
-   {
-    "id": "co_curriculum",
-    "title": "Curriculum design and teacher training",
-    "points": [
-     "Map levels to job tasks.",
-     "Build units teachers can reuse.",
-     "Train teachers on the method.",
-     "Review results each quarter."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 1
-  }
- },
- {
-  "id": "city_life",
-  "name": "City life",
-  "weight": 1.5,
-  "needs_place": true,
-  "categories": [
-   "city",
-   "architecture",
-   "cafe",
-   "culture",
-   "people"
-  ],
-  "hashtags": [
-   "#expatlife",
-   "#workremote",
-   "#networking",
-   "#internationalbusiness",
-   "#englishspeaking"
-  ],
-  "topics": [
-   {
-    "id": "cl_lunch",
-    "title": "The English you need for a business lunch in {city}",
-    "points": [
-     "Recommend a dish with confidence.",
-     "Move from small talk to business.",
-     "Pay the bill gracefully.",
-     "Follow up the next morning."
-    ]
-   },
-   {
-    "id": "cl_cafe",
-    "title": "A writing hour in a {city} café",
-    "points": [
-     "Pick a corner and a time limit.",
-     "One scene, one email, one page.",
-     "Notebook first, screen later.",
-     "Write about the room you are in."
-    ]
-   },
-   {
-    "id": "cl_intro",
-    "title": "Introduce yourself at a {city} networking event",
-    "points": [
-     "Name, role, one clear result.",
-     "Ask one open question.",
-     "Offer something useful.",
-     "Exchange contacts, then follow up."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 0.5
-  }
- },
- {
-  "id": "level_test",
-  "name": "Free level test",
-  "weight": 1,
-  "needs_place": false,
-  "categories": [
-   "study",
-   "people",
-   "work"
-  ],
-  "hashtags": [
-   "#englishtest",
-   "#englishlevel",
-   "#cefr",
-   "#nivelingles",
-   "#learnenglish"
-  ],
-  "topics": [
-   {
-    "id": "lt_find",
-    "title": "Find your Business English level in 15 minutes",
-    "points": [
-     "Free, online, no sign-up first.",
-     "Covers grammar, vocabulary and reading.",
-     "You get a CEFR level and next steps.",
-     "Then book a free chat."
-    ]
-   },
-   {
-    "id": "lt_levels",
-    "title": "A1 to C1: what each level can do at work",
-    "points": [
-     "A2: simple emails and small talk.",
-     "B1: handle most meetings.",
-     "B2: negotiate and present.",
-     "C1: lead in English."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 1
-  }
- },
- {
-  "id": "sectors",
-  "name": "Sector English",
-  "weight": 3,
-  "needs_place": false,
-  "categories": [
-   "work",
-   "people",
-   "city",
-   "study"
-  ],
-  "hashtags": [
-   "#businessenglish",
-   "#englishforwork",
-   "#professionalenglish",
-   "#englishforprofessionals",
-   "#corporatetraining"
-  ],
-  "topics": [
-   {
-    "id": "sec_fin_1",
-    "title": "Finance: 5 phrases for presenting numbers clearly",
-    "points": [
-     "Revenue is up 8% year on year.",
-     "Margins are under pressure from costs.",
-     "Let me walk you through the variance.",
-     "Our forecast assumes flat demand."
-    ]
-   },
-   {
-    "id": "sec_fin_2",
-    "title": "Finance: Explaining risk to a non-finance audience",
-    "points": [
-     "Say the exposure in plain words.",
-     "Give one number, then the range.",
-     "Separate likely from possible.",
-     "End with the decision needed."
-    ]
-   },
-   {
-    "id": "sec_rail_1",
-    "title": "Railway & construction: Site-meeting English for railway projects",
-    "points": [
-     "Report progress against the schedule.",
-     "Flag a safety issue without blame.",
-     "Confirm a possession or access window.",
-     "Agree actions and owners aloud."
-    ]
-   },
-   {
-    "id": "sec_rail_2",
-    "title": "Railway & construction: Writing a clear method statement",
-    "points": [
-     "One step per sentence.",
-     "Name who does what.",
-     "State the hazard, then the control.",
-     "Use the same term every time."
-    ]
-   },
-   {
-    "id": "sec_retail_1",
-    "title": "Retail: Handling a customer complaint in English",
-    "points": [
-     "Listen first, then apologise once.",
-     "Say what you can do now.",
-     "Offer a clear next step.",
-     "Confirm they are happy to proceed."
-    ]
-   },
-   {
-    "id": "sec_retail_2",
-    "title": "Retail: Talking to suppliers and buyers",
-    "points": [
-     "Ask about lead times politely.",
-     "Negotiate volume, not just price.",
-     "Confirm delivery in writing.",
-     "Follow up after the first order."
-    ]
-   },
-   {
-    "id": "sec_fashion_1",
-    "title": "High fashion: Describing a collection with confidence",
-    "points": [
-     "Lead with the story, then the pieces.",
-     "Use precise words: cut, drape, finish.",
-     "Name the season and the customer.",
-     "Close with availability and price tier."
-    ]
-   },
-   {
-    "id": "sec_fashion_2",
-    "title": "High fashion: English for showroom and press events",
-    "points": [
-     "Greet buyers by name.",
-     "Explain craftsmanship simply.",
-     "Answer sizing and stock questions.",
-     "Invite orders before they leave."
-    ]
-   },
-   {
-    "id": "sec_hr_1",
-    "title": "HR: Running an interview in English",
-    "points": [
-     "Open with a warm, clear structure.",
-     "Ask for one example, not a story.",
-     "Probe with follow-up questions.",
-     "Close by explaining next steps."
-    ]
-   },
-   {
-    "id": "sec_hr_2",
-    "title": "HR: Giving feedback that lands",
-    "points": [
-     "Describe the behaviour, not the person.",
-     "Name the impact.",
-     "Ask for their view.",
-     "Agree one action."
-    ]
-   },
-   {
-    "id": "sec_legal_1",
-    "title": "Legal: Plain English for contracts and clauses",
-    "points": [
-     "Replace 'shall' with 'must' where you can.",
-     "Keep one idea per sentence.",
-     "Define a term once, use it always.",
-     "Say who does what, and by when."
-    ]
-   },
-   {
-    "id": "sec_legal_2",
-    "title": "Legal: Explaining legal risk to the business",
-    "points": [
-     "Lead with the conclusion.",
-     "Rate the risk: low, medium, high.",
-     "Give the options and the cost.",
-     "Recommend, then let them decide."
-    ]
-   },
-   {
-    "id": "sec_logistics_1",
-    "title": "Logistics: Shipping and delivery English you need daily",
-    "points": [
-     "The shipment is delayed at customs.",
-     "Can you confirm the ETA?",
-     "We need the bill of lading today.",
-     "Let's reroute via the nearest hub."
-    ]
-   },
-   {
-    "id": "sec_logistics_2",
-    "title": "Logistics: Handling a delay with a client",
-    "points": [
-     "Give the news early.",
-     "State the cause in one line.",
-     "Offer a new date and an option.",
-     "Confirm the update in writing."
-    ]
-   },
-   {
-    "id": "sec_sales_1",
-    "title": "Sales: Opening a sales call in English",
-    "points": [
-     "Introduce yourself in ten seconds.",
-     "Ask about their goals first.",
-     "Listen, then connect your offer.",
-     "Agree a clear next step."
-    ]
-   },
-   {
-    "id": "sec_sales_2",
-    "title": "Sales: Handling the price objection",
-    "points": [
-     "Acknowledge it, don't argue.",
-     "Compare cost with value.",
-     "Ask what budget they had in mind.",
-     "Offer options, not discounts."
-    ]
-   },
-   {
-    "id": "sec_ops_1",
-    "title": "Operations: Explaining a process step by step",
-    "points": [
-     "First, then, after that, finally.",
-     "Name the owner of each step.",
-     "Show where delays happen.",
-     "Agree one improvement."
-    ]
-   },
-   {
-    "id": "sec_ops_2",
-    "title": "Operations: Running a weekly operations review",
-    "points": [
-     "Start with the numbers.",
-     "Flag blockers early.",
-     "Assign actions with dates.",
-     "Summarise in three lines."
-    ]
-   },
-   {
-    "id": "sec_csuite_1",
-    "title": "C-suite: Speaking with authority in board meetings",
-    "points": [
-     "Lead with your recommendation.",
-     "Use short sentences.",
-     "Pause before the key number.",
-     "Invite challenge, then decide."
-    ]
-   },
-   {
-    "id": "sec_csuite_2",
-    "title": "C-suite: Executive presence in English",
-    "points": [
-     "Say less, mean more.",
-     "Frame every point as a decision.",
-     "Handle tough questions calmly.",
-     "End with the ask."
-    ]
-   },
-   {
-    "id": "sec_startup_1",
-    "title": "Entrepreneurship & start-ups: Pitching your start-up in 60 seconds",
-    "points": [
-     "The problem in one sentence.",
-     "Who feels it and how much.",
-     "Your solution and proof.",
-     "The ask: money, partners or pilots."
-    ]
-   },
-   {
-    "id": "sec_startup_2",
-    "title": "Entrepreneurship & start-ups: English for investor conversations",
-    "points": [
-     "Know your traction numbers.",
-     "Explain your market simply.",
-     "Answer 'why now?' clearly.",
-     "Follow up within 24 hours."
-    ]
-   }
-  ],
-  "weight_by_month": {
-   "12": 1.5
-  }
- },
- {
-  "id": "high_impact",
-  "name": "High-impact tips",
-  "weight": 0,
-  "weight_by_month": {
-   "12": 4
+  {
+    "id": "business_english",
+    "name": "Business English",
+    "weight": 3,
+    "needs_place": false,
+    "categories": [
+      "work",
+      "people",
+      "city",
+      "study"
+    ],
+    "hashtags": [
+      "#businessenglish",
+      "#englishforwork",
+      "#inglesdenegocios",
+      "#learnenglishonline",
+      "#englishforprofessionals"
+    ],
+    "topics": [
+      {
+        "id": "be_disagree",
+        "title": "5 ways to disagree politely in meetings",
+        "points": [
+          "\"I see your point, however…\"",
+          "\"Could we look at this from another angle?\"",
+          "\"I'd like to offer a different perspective.\"",
+          "\"Let's revisit this once we have the numbers.\""
+        ]
+      },
+      {
+        "id": "be_email_openers",
+        "title": "Email openers that sound confident, not stiff",
+        "points": [
+          "\"I'm writing to confirm…\"",
+          "\"Following up on our call…\"",
+          "\"Just a quick note to flag…\"",
+          "\"Further to your message…\""
+        ]
+      },
+      {
+        "id": "be_negotiate",
+        "title": "Negotiation English: 4 softeners that keep deals alive",
+        "points": [
+          "\"We'd be open to…\"",
+          "\"Would it be possible to…?\"",
+          "\"If we could…, we'd be able to…\"",
+          "\"That might be difficult, but…\""
+        ]
+      },
+      {
+        "id": "be_numbers",
+        "title": "Talk about numbers like a pro",
+        "points": [
+          "Revenue rose by 12%.",
+          "Costs remained flat.",
+          "A slight dip in Q3.",
+          "Year-on-year growth of 8%."
+        ]
+      },
+      {
+        "id": "be_interrupt",
+        "title": "How to interrupt without sounding rude",
+        "points": [
+          "\"Sorry to jump in, but…\"",
+          "\"May I add something here?\"",
+          "\"Before we move on…\"",
+          "\"Can I just clarify one point?\""
+        ]
+      },
+      {
+        "id": "be_smalltalk",
+        "title": "Small talk that builds client trust",
+        "points": [
+          "Ask about their week, then listen.",
+          "\"How was the trip in?\"",
+          "\"What's keeping you busy these days?\"",
+          "Link small talk to the agenda."
+        ]
+      },
+      {
+        "id": "be_status_update",
+        "title": "Give a status update in 60 seconds",
+        "points": [
+          "We're on track / slightly behind.",
+          "The main blocker is…",
+          "Next step: … by Friday.",
+          "I need a decision on…"
+        ]
+      },
+      {
+        "id": "be_say_no",
+        "title": "How to say no to a request politely",
+        "points": [
+          "I'd love to help, but this week I can't.",
+          "What I can do is…",
+          "Could we look at it next Monday?",
+          "Let me check my priorities and come back to you."
+        ]
+      },
+      {
+        "id": "be_clarify",
+        "title": "Ask for clarification without sounding lost",
+        "points": [
+          "Just to make sure I understand…",
+          "Could you say a bit more about…?",
+          "When you say X, do you mean…?",
+          "So, to sum up, we're agreeing to…"
+        ]
+      },
+      {
+        "id": "be_bad_news",
+        "title": "Delivering bad news to a client",
+        "points": [
+          "I'm afraid we've hit a problem with…",
+          "Here's what happened and what we're doing.",
+          "The new date is…",
+          "I'm sorry for the inconvenience."
+        ]
+      },
+      {
+        "id": "be_presentation_open",
+        "title": "Open a presentation in three sentences",
+        "points": [
+          "Today I'll show you…",
+          "By the end you'll know…",
+          "Please stop me if you have questions.",
+          "Let's start with the big picture."
+        ]
+      },
+      {
+        "id": "be_qna",
+        "title": "Handle tough questions after a presentation",
+        "points": [
+          "That's a good question.",
+          "I don't have that figure now; I'll send it today.",
+          "If I understand you correctly…",
+          "Let's take that offline."
+        ]
+      },
+      {
+        "id": "be_chair",
+        "title": "Chair a meeting and keep it on time",
+        "points": [
+          "Let's get started.",
+          "We've got 10 minutes for this point.",
+          "Let's park that for now.",
+          "To wrap up, the actions are…"
+        ]
+      },
+      {
+        "id": "be_video_calls",
+        "title": "Video-call English: tech problems and turn-taking",
+        "points": [
+          "You're on mute.",
+          "Sorry, you broke up there.",
+          "Go ahead, you first.",
+          "Can everyone see my screen?"
+        ]
+      },
+      {
+        "id": "be_reminder",
+        "title": "Chase a colleague without sounding pushy",
+        "points": [
+          "Just a quick reminder about…",
+          "Any update on…?",
+          "Is there anything blocking it?",
+          "Would Thursday work as a new date?"
+        ]
+      },
+      {
+        "id": "be_praise",
+        "title": "Give praise at work that sounds sincere",
+        "points": [
+          "Great job on… especially the part where…",
+          "That made a real difference to…",
+          "I really appreciated how you…",
+          "Thanks for going the extra mile."
+        ]
+      },
+      {
+        "id": "be_apologise",
+        "title": "Apologise professionally: own it, fix it",
+        "points": [
+          "I'm sorry, that was my mistake.",
+          "Here's how I'm fixing it.",
+          "It won't happen again because…",
+          "Thanks for your patience."
+        ]
+      },
+      {
+        "id": "be_phone_open",
+        "title": "Answer the phone at work with confidence",
+        "points": [
+          "Good morning, [company], Jason speaking.",
+          "How can I help?",
+          "May I ask who's calling?",
+          "Could you hold for a moment?"
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 1.5,
+      "1": 2.5,
+      "2": 2.5,
+      "3": 2.5
+    }
   },
-  "needs_place": false,
-  "categories": [
-   "work",
-   "people",
-   "study"
-  ],
-  "hashtags": [
-   "#englishtips",
-   "#learnenglish",
-   "#businessenglish",
-   "#englishforwork",
-   "#aprenderingles"
-  ],
-  "brief": "One fix that instantly makes the learner sound more professional or natural. Show the common mistake, then the better version, then why. Concrete, before/after, no filler.",
-  "topics": [
-   {
-    "id": "hi_actually",
-    "title": "Stop saying 'actually' when you mean 'currently'",
-    "points": [
-     "Actually = in fact / really.",
-     "Currently = right now (actualmente).",
-     "'I currently work in sales.'",
-     "'Actually, the deadline moved.'"
-    ]
-   },
-   {
-    "id": "hi_please_find",
-    "title": "Replace 'Please find attached' with something human",
-    "points": [
-     "'I've attached the report.'",
-     "'Here's the deck for tomorrow.'",
-     "'The figures are in the attached file.'",
-     "Shorter, warmer, still professional."
-    ]
-   },
-   {
-    "id": "hi_i_agree",
-    "title": "'I am agree' → 'I agree': the 3-second fix",
-    "points": [
-     "Agree is a verb, not an adjective.",
-     "'I agree with you.'",
-     "'I don't agree.'",
-     "'Are you agree?' → 'Do you agree?'"
-    ]
-   },
-   {
-    "id": "hi_depend",
-    "title": "'It depends of' → 'It depends on'",
-    "points": [
-     "Depend on, rely on, count on.",
-     "'It depends on the budget.'",
-     "'We're relying on your input.'",
-     "Prepositions: learn them with the verb."
-    ]
-   },
-   {
-    "id": "hi_soften",
-    "title": "Sound less direct in one word: 'just', 'quite', 'a bit'",
-    "points": [
-     "'Can you just confirm the date?'",
-     "'It's a bit late for changes.'",
-     "'I'm quite concerned about cost.'",
-     "Small words, softer tone."
-    ]
-   },
-   {
-    "id": "hi_meetings_open",
-    "title": "Open a meeting like a native speaker",
-    "points": [
-     "'Shall we get started?'",
-     "'Thanks for making the time.'",
-     "'The aim today is to…'",
-     "'Let's keep it to 30 minutes.'"
-    ]
-   },
-   {
-    "id": "hi_numbers",
-    "title": "Say big numbers clearly in meetings",
-    "points": [
-     "2.5M = 'two point five million'.",
-     "15% = 'fifteen percent'.",
-     "Q4 = 'Q four', not 'fourth Q'.",
-     "Pause before the number for impact."
-    ]
-   },
-   {
-    "id": "hi_followup",
-    "title": "The follow-up email that actually gets answers",
-    "points": [
-     "Subject: one clear action.",
-     "First line: what you need.",
-     "A date: 'by Thursday'.",
-     "One question only."
-    ]
-   },
-   {
-    "id": "hi_th",
-    "title": "Fix the 'th' sound in 30 seconds",
-    "points": [
-     "Tongue lightly between your teeth.",
-     "Think, three, thanks: air out.",
-     "This, that, there: add voice.",
-     "Practise: 'three things this Thursday'."
-    ]
-   },
-   {
-    "id": "hi_since_for",
-    "title": "'Since' or 'for'? Never mix them up again",
-    "points": [
-     "For + a period: for two years.",
-     "Since + a starting point: since 2021.",
-     "'I've worked here for six months.'",
-     "'…since June.'"
-    ]
-   },
-   {
-    "id": "hi_make_do",
-    "title": "Make or do? The business English version",
-    "points": [
-     "Make a decision, a call, a proposal.",
-     "Do business, a deal (or make a deal), research.",
-     "Do your best, do the numbers.",
-     "Make progress, make money."
-    ]
-   },
-   {
-    "id": "hi_ending_calls",
-    "title": "End a call politely without sounding rude",
-    "points": [
-     "'I'll let you get back to your day.'",
-     "'Let's pick this up on Monday.'",
-     "'Thanks, that was really helpful.'",
-     "'Speak soon.'"
-    ]
-   }
-  ]
- },
- {
-  "id": "trending",
-  "name": "Trending now",
-  "weight": 0,
-  "weight_by_month": {
-   "12": 3
+  {
+    "id": "english_tips",
+    "name": "English tips",
+    "weight": 2,
+    "needs_place": false,
+    "categories": [
+      "study",
+      "books",
+      "people"
+    ],
+    "hashtags": [
+      "#learnenglish",
+      "#englishgrammar",
+      "#englishvocabulary",
+      "#aprenderingles",
+      "#englishtips"
+    ],
+    "topics": [
+      {
+        "id": "et_false_friends",
+        "title": "False friends: words that look Spanish but aren't",
+        "points": [
+          "embarazada ≠ embarrassed (pregnant)",
+          "actually ≠ actualmente (in fact)",
+          "library ≠ librería (biblioteca)",
+          "assist ≠ asistir (help)"
+        ]
+      },
+      {
+        "id": "et_make_do",
+        "title": "Make vs do: stop mixing them up",
+        "points": [
+          "make a decision, make progress",
+          "do the work, do research",
+          "make a mistake, do your best",
+          "make an effort, do a favour"
+        ]
+      },
+      {
+        "id": "et_used_to",
+        "title": "\"I'm used to working\" vs \"I used to work\"",
+        "points": [
+          "be used to + -ing = familiar with",
+          "used to + verb = a past habit",
+          "I'm used to working late.",
+          "I used to work late."
+        ]
+      },
+      {
+        "id": "et_ed_endings",
+        "title": "The three sounds of -ed endings",
+        "points": [
+          "/t/ after unvoiced sounds: worked",
+          "/d/ after voiced sounds: played",
+          "/ɪd/ after t or d: wanted",
+          "Say it out loud, then record yourself."
+        ]
+      },
+      {
+        "id": "et_in_on_at",
+        "title": "In, on or at for time: the simple rule",
+        "points": [
+          "at 9:00, at night",
+          "on Monday, on 14 February",
+          "in March, in 2027, in the morning",
+          "no preposition: next week, this Friday"
+        ]
+      },
+      {
+        "id": "et_present_perfect_simple",
+        "title": "Past simple or present perfect?",
+        "points": [
+          "finished time → past simple: I sent it yesterday.",
+          "no time / until now → present perfect: I've sent it.",
+          "ever / never / already / yet → present perfect",
+          "Did you send it? / Have you sent it yet?"
+        ]
+      },
+      {
+        "id": "et_much_many",
+        "title": "Much, many or a lot of?",
+        "points": [
+          "many + countable: many emails",
+          "much + uncountable: much time",
+          "a lot of: both, in positive sentences",
+          "How much time? How many people?"
+        ]
+      },
+      {
+        "id": "et_will_going_to",
+        "title": "Will or going to? Plans vs decisions",
+        "points": [
+          "decided before: I'm going to call her.",
+          "deciding now: I'll call her.",
+          "evidence: It's going to rain.",
+          "promises/offers: I'll send it today."
+        ]
+      },
+      {
+        "id": "et_phrasal_work",
+        "title": "5 phrasal verbs you'll hear at work",
+        "points": [
+          "follow up on",
+          "set up (a meeting)",
+          "put off (postpone)",
+          "come up with (an idea)"
+        ]
+      },
+      {
+        "id": "et_questions",
+        "title": "Ask questions correctly: do/does/did",
+        "points": [
+          "Do you work here? (not 'You work here?')",
+          "Where does she live?",
+          "What did they decide?",
+          "Question words + auxiliary + subject"
+        ]
+      },
+      {
+        "id": "et_comparatives",
+        "title": "Comparatives: bigger, more expensive, better",
+        "points": [
+          "short words: -er (cheaper)",
+          "long words: more (more reliable)",
+          "good → better, bad → worse",
+          "than, not 'that': cheaper than"
+        ]
+      },
+      {
+        "id": "et_conditionals",
+        "title": "If I had… I would: the second conditional",
+        "points": [
+          "If I had more time, I would study.",
+          "imaginary now/future",
+          "If I were you, I'd ask.",
+          "Compare: If I have time, I'll call. (real)"
+        ]
+      },
+      {
+        "id": "et_silent_letters",
+        "title": "Silent letters that trip up learners",
+        "points": [
+          "receipt (silent p)",
+          "Wednesday (silent d)",
+          "debt (silent b)",
+          "listen (silent t)"
+        ]
+      },
+      {
+        "id": "et_gerund_inf",
+        "title": "Enjoy doing, want to do: verb patterns",
+        "points": [
+          "enjoy / finish / avoid + -ing",
+          "want / need / decide + to",
+          "stop doing vs stop to do",
+          "I avoided answering. I decided to answer."
+        ]
+      },
+      {
+        "id": "et_countable",
+        "title": "Countable or uncountable? Business words",
+        "points": [
+          "uncountable: equipment, furniture, research",
+          "countable: tool, chair, study",
+          "a piece of equipment",
+          "some research / a research project"
+        ]
+      },
+      {
+        "id": "et_th_vs_d",
+        "title": "Think, this, then: two 'th' sounds",
+        "points": [
+          "voiceless: think, three, thanks",
+          "voiced: this, that, then",
+          "tongue between the teeth",
+          "Practise: 'Thanks for this.'"
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 0.5,
+      "1": 2,
+      "2": 2,
+      "3": 2
+    }
   },
-  "needs_place": false,
-  "categories": [
-   "work",
-   "people",
-   "city",
-   "culture"
-  ],
-  "hashtags": [
-   "#learnenglish",
-   "#englishvocabulary",
-   "#businessenglish",
-   "#trending",
-   "#aprenderingles"
-  ],
-  "brief": "Use a topic people are talking about this month as the doorway to useful English: the words and phrases they need to talk about it at work or with friends. Timely, light, practical. Never mention prices or make claims you can't support.",
-  "topics": [
-   {
-    "id": "tr_wrapped",
-    "title": "Your year 'Wrapped': English to review your year",
-    "points": [
-     "'My biggest win this year was…'",
-     "'I'm proud that I…'",
-     "'Looking back, I'd…'",
-     "'Next year I want to…'"
-    ]
-   },
-   {
-    "id": "tr_ai_work",
-    "title": "Talking about AI tools at work in English",
-    "points": [
-     "'I use it to draft, not to decide.'",
-     "'It saves me time on…'",
-     "'We still double-check the output.'",
-     "Vocabulary: prompt, draft, workflow, automate."
-    ]
-   },
-   {
-    "id": "tr_office_party",
-    "title": "English for the office holiday party",
-    "points": [
-     "'How's your December been?'",
-     "'Any plans for the break?'",
-     "'Cheers to a great year!'",
-     "Leave politely: 'I'm going to head off.'"
-    ]
-   },
-   {
-    "id": "tr_out_of_office",
-    "title": "Write the perfect out-of-office for the holidays",
-    "points": [
-     "'I'm away until 5 January.'",
-     "'For urgent matters, contact…'",
-     "'I'll reply when I'm back.'",
-     "Short, clear, friendly."
-    ]
-   },
-   {
-    "id": "tr_year_review",
-    "title": "The year-end review: phrases that show impact",
-    "points": [
-     "'I led…' / 'I delivered…'",
-     "'This resulted in…'",
-     "'One area to develop is…'",
-     "'Next year I'd like to take on…'"
-    ]
-   },
-   {
-    "id": "tr_resolutions",
-    "title": "New Year's resolutions: 'going to' vs 'will'",
-    "points": [
-     "Plans: 'I'm going to study 20 minutes a day.'",
-     "Promises: 'I'll reply faster.'",
-     "Hopes: 'I hope to…'",
-     "Make it specific and small."
-    ]
-   },
-   {
-    "id": "tr_cyber_monday",
-    "title": "Shopping English: deals, discounts and returns",
-    "points": [
-     "'Is this on sale?'",
-     "'Can I return it if…?'",
-     "'It's out of stock.'",
-     "Vocabulary: deal, voucher, refund, checkout."
-    ]
-   },
-   {
-    "id": "tr_gifts",
-    "title": "Secret Santa English: giving and thanking",
-    "points": [
-     "'I hope you like it!'",
-     "'You shouldn't have!'",
-     "'It's just a little something.'",
-     "'That's so thoughtful, thank you.'"
-    ]
-   },
-   {
-    "id": "tr_greetings",
-    "title": "Season's greetings for clients (not just 'Merry Christmas')",
-    "points": [
-     "'Wishing you a restful break.'",
-     "'All the best for the new year.'",
-     "'Thank you for a great year working together.'",
-     "Inclusive and professional."
-    ]
-   },
-   {
-    "id": "tr_travel",
-    "title": "Holiday travel English: delays, gates and changes",
-    "points": [
-     "'My flight's been delayed.'",
-     "'Which gate are we boarding from?'",
-     "'Can I change to an earlier flight?'",
-     "'Is there a later connection?'"
-    ]
-   }
-  ]
- },
- {
-  "id": "news_english",
-  "name": "English from the news",
-  "weight": 0,
-  "weight_by_month": {
-   "12": 4
+  {
+    "id": "writing",
+    "name": "Writing",
+    "weight": 2,
+    "needs_place": false,
+    "categories": [
+      "writing",
+      "books",
+      "cafe"
+    ],
+    "hashtags": [
+      "#writingtips",
+      "#writingcommunity",
+      "#amwriting",
+      "#creativewriting",
+      "#escribir"
+    ],
+    "topics": [
+      {
+        "id": "wr_first_line",
+        "title": "Write a stronger first line",
+        "points": [
+          "Start in the middle of the action.",
+          "Make one specific promise.",
+          "Cut warm-up sentences.",
+          "Read it aloud: does it pull you in?"
+        ]
+      },
+      {
+        "id": "wr_cut_20",
+        "title": "Cut 20% of your words",
+        "points": [
+          "Delete \"very\", \"really\", \"just\".",
+          "Replace weak verb + adverb with one strong verb.",
+          "Remove sentences that repeat.",
+          "Keep what changes the reader."
+        ]
+      },
+      {
+        "id": "wr_habit",
+        "title": "A 5-minute daily writing habit",
+        "points": [
+          "Same time, same place.",
+          "One prompt, five minutes.",
+          "Do not edit while you write.",
+          "Keep a streak, not a standard."
+        ]
+      },
+      {
+        "id": "wr_show",
+        "title": "Show, don't tell: three swaps",
+        "points": [
+          "\"She was nervous\" → her fingers tapped the table.",
+          "\"It was cold\" → breath fogged the glass.",
+          "\"He was tired\" → he read the same line twice.",
+          "Pick one detail the senses can check."
+        ]
+      },
+      {
+        "id": "wr_subject_lines",
+        "title": "Email subject lines people actually open",
+        "points": [
+          "Action needed: sign by Friday",
+          "Quick question about the Q1 budget",
+          "Notes from today's call",
+          "Be specific; put the ask first."
+        ]
+      },
+      {
+        "id": "wr_bullets",
+        "title": "Turn a wall of text into 3 bullets",
+        "points": [
+          "one idea per bullet",
+          "start with a verb",
+          "keep them parallel",
+          "bold the deadline"
+        ]
+      },
+      {
+        "id": "wr_linkers",
+        "title": "Linking words that make writing flow",
+        "points": [
+          "however / on the other hand",
+          "as a result / therefore",
+          "in addition / also",
+          "for example / such as"
+        ]
+      },
+      {
+        "id": "wr_passive",
+        "title": "Active vs passive: when to use each",
+        "points": [
+          "active is clearer: We sent the order.",
+          "passive hides who: The order was sent.",
+          "use passive when the doer doesn't matter",
+          "avoid passive in apologies"
+        ]
+      },
+      {
+        "id": "wr_plain_english",
+        "title": "Plain English: 5 swaps",
+        "points": [
+          "utilise → use",
+          "commence → start",
+          "in order to → to",
+          "at this point in time → now"
+        ]
+      },
+      {
+        "id": "wr_linkedin_post",
+        "title": "Write a LinkedIn post that gets read",
+        "points": [
+          "hook in line one",
+          "one story, one lesson",
+          "short lines, white space",
+          "end with a question"
+        ]
+      },
+      {
+        "id": "wr_summary",
+        "title": "Write a 3-line summary of any meeting",
+        "points": [
+          "What we decided",
+          "Who does what by when",
+          "What's still open",
+          "Send it within the hour."
+        ]
+      },
+      {
+        "id": "wr_proofread",
+        "title": "Proofread in 2 minutes: a checklist",
+        "points": [
+          "read it aloud",
+          "check names, numbers, dates",
+          "search for 'its/it's'",
+          "cut the first sentence if it's warm-up"
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 0.5,
+      "1": 1.5,
+      "2": 1.5,
+      "3": 1.5
+    }
   },
-  "needs_place": false,
-  "live": "news",
-  "categories": [
-   "work",
-   "city",
-   "people",
-   "study"
-  ],
-  "hashtags": [
-   "#englishvocabulary",
-   "#englishgrammar",
-   "#learnenglish",
-   "#newsenglish",
-   "#aprenderingles"
-  ],
-  "brief": "Learn real English from this week's business and tech news: the words reporters use, and the grammar behind headlines.",
-  "topics": [
-   {
-    "id": "ne_verbs",
-    "title": "5 verbs reporters love: soar, slump, surge, slip, rebound",
-    "points": [
-     "Soar / surge = rise fast.",
-     "Slump / slip = fall.",
-     "Rebound = go back up.",
-     "'Sales surged 20% in November.'"
+  {
+    "id": "resources",
+    "name": "Teaching resources",
+    "weight": 2,
+    "needs_place": false,
+    "categories": [
+      "classroom",
+      "study",
+      "books"
+    ],
+    "hashtags": [
+      "#eslteacher",
+      "#tefl",
+      "#teachingresources",
+      "#eslresources",
+      "#englishteacher"
+    ],
+    "topics": [
+      {
+        "id": "re_free_plans",
+        "title": "Free lesson plans for English teachers",
+        "points": [
+          "Real news and video, ready to teach.",
+          "Student worksheet + slides + teacher plan.",
+          "Levels A2 to C1.",
+          "New plans on the blog every week."
+        ]
+      },
+      {
+        "id": "re_news_class",
+        "title": "Turn a news article into a 45-minute speaking class",
+        "points": [
+          "Warm-up question from the topic.",
+          "Pre-teach 8 words.",
+          "Read or watch with a task.",
+          "Finish with a role-play."
+        ]
+      },
+      {
+        "id": "re_fact_claim",
+        "title": "Fact, claim or opinion? A B2+ skill",
+        "points": [
+          "Fact: can be checked.",
+          "Claim: someone says it is true.",
+          "Opinion: a personal view.",
+          "Label first, then discuss."
+        ]
+      },
+      {
+        "id": "re_warmups",
+        "title": "Warm-ups that work in 1-to-1 classes",
+        "points": [
+          "Two truths and a lie, at work.",
+          "\"Answer without thinking\" starters.",
+          "A photo and three questions.",
+          "One minute, no pauses."
+        ]
+      },
+      {
+        "id": "re_flashcards",
+        "title": "How to use flashcards that actually stick",
+        "points": [
+          "Review a little every day.",
+          "Learn phrases, not single words.",
+          "Say it aloud.",
+          "Retire cards you know well."
+        ]
+      },
+      {
+        "id": "re_podcasts",
+        "title": "5 free ways to practise listening every day",
+        "points": [
+          "short news podcasts",
+          "YouTube with subtitles off",
+          "audiobooks at 0.9× speed",
+          "shadow one minute a day"
+        ]
+      },
+      {
+        "id": "re_shadowing",
+        "title": "Shadowing: the 5-minute speaking drill",
+        "points": [
+          "Pick a 30-second clip.",
+          "Listen once.",
+          "Speak along with it.",
+          "Record yourself and compare."
+        ]
+      },
+      {
+        "id": "re_journal",
+        "title": "A 3-sentence English journal",
+        "points": [
+          "What I did today",
+          "One new word I used",
+          "One thing I'll do tomorrow",
+          "Write it before bed."
+        ]
+      },
+      {
+        "id": "re_teacher_games",
+        "title": "3 quick classroom games for adult learners",
+        "points": [
+          "Two truths and a lie",
+          "Taboo with business words",
+          "Just a minute (speak 60 s)",
+          "Ten minutes, zero prep."
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 0.5,
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "id": "consulting",
+    "name": "Consulting",
+    "weight": 1.5,
+    "needs_place": false,
+    "categories": [
+      "work",
+      "people",
+      "city"
+    ],
+    "hashtags": [
+      "#corporatetraining",
+      "#languagetraining",
+      "#businesscommunication",
+      "#professionaldevelopment",
+      "#cursodeingles"
+    ],
+    "topics": [
+      {
+        "id": "co_programme",
+        "title": "What a Business English programme should include",
+        "points": [
+          "A level test, not a guess.",
+          "Goals tied to real meetings.",
+          "Practice with your own documents.",
+          "Progress you can measure."
+        ]
+      },
+      {
+        "id": "co_generic",
+        "title": "Why generic courses fail corporate teams",
+        "points": [
+          "They teach topics nobody uses.",
+          "No link to daily tasks.",
+          "No feedback on real emails.",
+          "Progress is never measured."
+        ]
+      },
+      {
+        "id": "co_curriculum",
+        "title": "Curriculum design and teacher training",
+        "points": [
+          "Map levels to job tasks.",
+          "Build units teachers can reuse.",
+          "Train teachers on the method.",
+          "Review results each quarter."
+        ]
+      },
+      {
+        "id": "co_needs_analysis",
+        "title": "How we find out what your team really needs",
+        "points": [
+          "We interview managers and staff.",
+          "We test real tasks, not grammar.",
+          "We map the gaps to goals.",
+          "You get a clear plan in a week."
+        ]
+      },
+      {
+        "id": "co_measure",
+        "title": "Measuring ROI on English training",
+        "points": [
+          "Set targets at the start.",
+          "Test again after 12 weeks.",
+          "Track real tasks: calls, emails, meetings.",
+          "Report results to leaders."
+        ]
+      },
+      {
+        "id": "co_blended",
+        "title": "Blended training: live classes plus self-study",
+        "points": [
+          "Short live sessions",
+          "Micro-lessons between classes",
+          "Real work tasks as homework",
+          "Monthly progress check"
+        ]
+      },
+      {
+        "id": "co_onboarding",
+        "title": "English onboarding for new international hires",
+        "points": [
+          "Week-one survival phrases",
+          "Team and tool vocabulary",
+          "A buddy for practice",
+          "Check-in after 30 days"
+        ]
+      },
+      {
+        "id": "co_leaders",
+        "title": "Coaching leaders to present in English",
+        "points": [
+          "Find their message first",
+          "Practise with real slides",
+          "Work on pace and pauses",
+          "Rehearse the Q&A"
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "id": "city_life",
+    "name": "City life",
+    "weight": 1.5,
+    "needs_place": true,
+    "categories": [
+      "city",
+      "architecture",
+      "cafe",
+      "culture",
+      "people"
+    ],
+    "hashtags": [
+      "#expatlife",
+      "#workremote",
+      "#networking",
+      "#internationalbusiness",
+      "#englishspeaking"
+    ],
+    "topics": [
+      {
+        "id": "cl_lunch",
+        "title": "The English you need for a business lunch in {city}",
+        "points": [
+          "Recommend a dish with confidence.",
+          "Move from small talk to business.",
+          "Pay the bill gracefully.",
+          "Follow up the next morning."
+        ]
+      },
+      {
+        "id": "cl_cafe",
+        "title": "A writing hour in a {city} café",
+        "points": [
+          "Pick a corner and a time limit.",
+          "One scene, one email, one page.",
+          "Notebook first, screen later.",
+          "Write about the room you are in."
+        ]
+      },
+      {
+        "id": "cl_intro",
+        "title": "Introduce yourself at a {city} networking event",
+        "points": [
+          "Name, role, one clear result.",
+          "Ask one open question.",
+          "Offer something useful.",
+          "Exchange contacts, then follow up."
+        ]
+      },
+      {
+        "id": "cl_taxi",
+        "title": "Getting around {city}: taxi and ride-app English",
+        "points": [
+          "Could you take me to…?",
+          "How long will it take?",
+          "Can you stop here, please?",
+          "Can I pay by card?"
+        ]
+      },
+      {
+        "id": "cl_coworking",
+        "title": "A morning at a {city} co-working space",
+        "points": [
+          "Is this desk free?",
+          "What's the Wi-Fi password?",
+          "Do you work here often?",
+          "Want to grab a coffee?"
+        ]
+      },
+      {
+        "id": "cl_market",
+        "title": "Shopping at a {city} market in English",
+        "points": [
+          "How much is this?",
+          "Could you do a better price?",
+          "I'll take two.",
+          "Do you have a bag?"
+        ]
+      },
+      {
+        "id": "cl_hotel",
+        "title": "Checking into a hotel in {city} for business",
+        "points": [
+          "I have a booking under…",
+          "Is breakfast included?",
+          "Could I get a late check-out?",
+          "Can you recommend a restaurant nearby?"
+        ]
+      },
+      {
+        "id": "cl_restaurant_order",
+        "title": "Ordering dinner with clients in {city}",
+        "points": [
+          "What do you recommend?",
+          "I'll have the…",
+          "Could we have the bill, please?",
+          "This is on me."
+        ]
+      },
+      {
+        "id": "cl_directions",
+        "title": "Asking for directions in {city}",
+        "points": [
+          "Excuse me, how do I get to…?",
+          "Is it far from here?",
+          "Go straight on and turn left.",
+          "It's opposite the station."
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 0.5,
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "id": "level_test",
+    "name": "Free level test",
+    "weight": 1,
+    "needs_place": false,
+    "categories": [
+      "study",
+      "people",
+      "work"
+    ],
+    "hashtags": [
+      "#englishtest",
+      "#englishlevel",
+      "#cefr",
+      "#nivelingles",
+      "#learnenglish"
+    ],
+    "topics": [
+      {
+        "id": "lt_find",
+        "title": "Find your Business English level in 15 minutes",
+        "points": [
+          "Free, online, no sign-up first.",
+          "Covers grammar, vocabulary and reading.",
+          "You get a CEFR level and next steps.",
+          "Then book a free chat."
+        ]
+      },
+      {
+        "id": "lt_levels",
+        "title": "A1 to C1: what each level can do at work",
+        "points": [
+          "A2: simple emails and small talk.",
+          "B1: handle most meetings.",
+          "B2: negotiate and present.",
+          "C1: lead in English."
+        ]
+      },
+      {
+        "id": "lt_b1_b2",
+        "title": "B1 or B2? Five signs you've moved up",
+        "points": [
+          "You follow meetings without notes.",
+          "You write emails without a translator.",
+          "You can explain a problem and a fix.",
+          "You understand most podcasts."
+        ]
+      },
+      {
+        "id": "lt_speaking",
+        "title": "How we assess your speaking level",
+        "points": [
+          "a short conversation",
+          "a task from your job",
+          "fluency, accuracy, range",
+          "results with a plan"
+        ]
+      },
+      {
+        "id": "lt_cefr_jobs",
+        "title": "Which CEFR level do employers ask for?",
+        "points": [
+          "Customer-facing roles: B2",
+          "Managers: B2–C1",
+          "International leadership: C1",
+          "Check the job ad's wording."
+        ]
+      },
+      {
+        "id": "lt_plateau",
+        "title": "Stuck at B1? How to break the plateau",
+        "points": [
+          "Use English for real tasks.",
+          "Learn chunks, not words.",
+          "Get feedback on mistakes.",
+          "Take the level check every 3 months."
+        ]
+      },
+      {
+        "id": "lt_ielts_vs_business",
+        "title": "IELTS or a Business English level? Which you need",
+        "points": [
+          "IELTS: study and visas",
+          "Business level: your job",
+          "Different skills, different tests",
+          "Try both free checks on our site."
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1
+    }
+  },
+  {
+    "id": "sectors",
+    "name": "Sector English",
+    "weight": 3,
+    "needs_place": false,
+    "categories": [
+      "work",
+      "people",
+      "city",
+      "study"
+    ],
+    "hashtags": [
+      "#businessenglish",
+      "#englishforwork",
+      "#professionalenglish",
+      "#englishforprofessionals",
+      "#corporatetraining"
+    ],
+    "topics": [
+      {
+        "id": "sec_fin_1",
+        "title": "Finance: 5 phrases for presenting numbers clearly",
+        "points": [
+          "Revenue is up 8% year on year.",
+          "Margins are under pressure from costs.",
+          "Let me walk you through the variance.",
+          "Our forecast assumes flat demand."
+        ]
+      },
+      {
+        "id": "sec_fin_2",
+        "title": "Finance: Explaining risk to a non-finance audience",
+        "points": [
+          "Say the exposure in plain words.",
+          "Give one number, then the range.",
+          "Separate likely from possible.",
+          "End with the decision needed."
+        ]
+      },
+      {
+        "id": "sec_rail_1",
+        "title": "Railway & construction: Site-meeting English for railway projects",
+        "points": [
+          "Report progress against the schedule.",
+          "Flag a safety issue without blame.",
+          "Confirm a possession or access window.",
+          "Agree actions and owners aloud."
+        ]
+      },
+      {
+        "id": "sec_rail_2",
+        "title": "Railway & construction: Writing a clear method statement",
+        "points": [
+          "One step per sentence.",
+          "Name who does what.",
+          "State the hazard, then the control.",
+          "Use the same term every time."
+        ]
+      },
+      {
+        "id": "sec_retail_1",
+        "title": "Retail: Handling a customer complaint in English",
+        "points": [
+          "Listen first, then apologise once.",
+          "Say what you can do now.",
+          "Offer a clear next step.",
+          "Confirm they are happy to proceed."
+        ]
+      },
+      {
+        "id": "sec_retail_2",
+        "title": "Retail: Talking to suppliers and buyers",
+        "points": [
+          "Ask about lead times politely.",
+          "Negotiate volume, not just price.",
+          "Confirm delivery in writing.",
+          "Follow up after the first order."
+        ]
+      },
+      {
+        "id": "sec_fashion_1",
+        "title": "High fashion: Describing a collection with confidence",
+        "points": [
+          "Lead with the story, then the pieces.",
+          "Use precise words: cut, drape, finish.",
+          "Name the season and the customer.",
+          "Close with availability and price tier."
+        ]
+      },
+      {
+        "id": "sec_fashion_2",
+        "title": "High fashion: English for showroom and press events",
+        "points": [
+          "Greet buyers by name.",
+          "Explain craftsmanship simply.",
+          "Answer sizing and stock questions.",
+          "Invite orders before they leave."
+        ]
+      },
+      {
+        "id": "sec_hr_1",
+        "title": "HR: Running an interview in English",
+        "points": [
+          "Open with a warm, clear structure.",
+          "Ask for one example, not a story.",
+          "Probe with follow-up questions.",
+          "Close by explaining next steps."
+        ]
+      },
+      {
+        "id": "sec_hr_2",
+        "title": "HR: Giving feedback that lands",
+        "points": [
+          "Describe the behaviour, not the person.",
+          "Name the impact.",
+          "Ask for their view.",
+          "Agree one action."
+        ]
+      },
+      {
+        "id": "sec_legal_1",
+        "title": "Legal: Plain English for contracts and clauses",
+        "points": [
+          "Replace 'shall' with 'must' where you can.",
+          "Keep one idea per sentence.",
+          "Define a term once, use it always.",
+          "Say who does what, and by when."
+        ]
+      },
+      {
+        "id": "sec_legal_2",
+        "title": "Legal: Explaining legal risk to the business",
+        "points": [
+          "Lead with the conclusion.",
+          "Rate the risk: low, medium, high.",
+          "Give the options and the cost.",
+          "Recommend, then let them decide."
+        ]
+      },
+      {
+        "id": "sec_logistics_1",
+        "title": "Logistics: Shipping and delivery English you need daily",
+        "points": [
+          "The shipment is delayed at customs.",
+          "Can you confirm the ETA?",
+          "We need the bill of lading today.",
+          "Let's reroute via the nearest hub."
+        ]
+      },
+      {
+        "id": "sec_logistics_2",
+        "title": "Logistics: Handling a delay with a client",
+        "points": [
+          "Give the news early.",
+          "State the cause in one line.",
+          "Offer a new date and an option.",
+          "Confirm the update in writing."
+        ]
+      },
+      {
+        "id": "sec_sales_1",
+        "title": "Sales: Opening a sales call in English",
+        "points": [
+          "Introduce yourself in ten seconds.",
+          "Ask about their goals first.",
+          "Listen, then connect your offer.",
+          "Agree a clear next step."
+        ]
+      },
+      {
+        "id": "sec_sales_2",
+        "title": "Sales: Handling the price objection",
+        "points": [
+          "Acknowledge it, don't argue.",
+          "Compare cost with value.",
+          "Ask what budget they had in mind.",
+          "Offer options, not discounts."
+        ]
+      },
+      {
+        "id": "sec_ops_1",
+        "title": "Operations: Explaining a process step by step",
+        "points": [
+          "First, then, after that, finally.",
+          "Name the owner of each step.",
+          "Show where delays happen.",
+          "Agree one improvement."
+        ]
+      },
+      {
+        "id": "sec_ops_2",
+        "title": "Operations: Running a weekly operations review",
+        "points": [
+          "Start with the numbers.",
+          "Flag blockers early.",
+          "Assign actions with dates.",
+          "Summarise in three lines."
+        ]
+      },
+      {
+        "id": "sec_csuite_1",
+        "title": "C-suite: Speaking with authority in board meetings",
+        "points": [
+          "Lead with your recommendation.",
+          "Use short sentences.",
+          "Pause before the key number.",
+          "Invite challenge, then decide."
+        ]
+      },
+      {
+        "id": "sec_csuite_2",
+        "title": "C-suite: Executive presence in English",
+        "points": [
+          "Say less, mean more.",
+          "Frame every point as a decision.",
+          "Handle tough questions calmly.",
+          "End with the ask."
+        ]
+      },
+      {
+        "id": "sec_startup_1",
+        "title": "Entrepreneurship & start-ups: Pitching your start-up in 60 seconds",
+        "points": [
+          "The problem in one sentence.",
+          "Who feels it and how much.",
+          "Your solution and proof.",
+          "The ask: money, partners or pilots."
+        ]
+      },
+      {
+        "id": "sec_startup_2",
+        "title": "Entrepreneurship & start-ups: English for investor conversations",
+        "points": [
+          "Know your traction numbers.",
+          "Explain your market simply.",
+          "Answer 'why now?' clearly.",
+          "Follow up within 24 hours."
+        ]
+      },
+      {
+        "id": "sec_tourism_1",
+        "title": "Tourism & hotels: Checking guests in politely",
+        "points": [
+          "Welcome! Do you have a reservation?",
+          "Could I see your passport, please?",
+          "Breakfast is served from 7 to 10.",
+          "Is there anything else I can help with?"
+        ]
+      },
+      {
+        "id": "sec_health_1",
+        "title": "Healthcare: Explaining a procedure simply",
+        "points": [
+          "This will take about 20 minutes.",
+          "You may feel a little pressure.",
+          "Let me know if you need a break.",
+          "Do you have any questions before we start?"
+        ]
+      },
+      {
+        "id": "sec_tech_1",
+        "title": "Tech & IT: Explaining a bug to non-tech users",
+        "points": [
+          "The issue happens when…",
+          "We've found the cause.",
+          "A fix is coming on…",
+          "In the meantime, you can…"
+        ]
+      },
+      {
+        "id": "sec_marketing_1",
+        "title": "Marketing: Presenting campaign results",
+        "points": [
+          "The campaign reached…",
+          "Engagement was up 12%.",
+          "What worked best was…",
+          "Next quarter we'll test…"
+        ]
+      },
+      {
+        "id": "sec_finance_3",
+        "title": "Finance: Budget meetings and forecasts",
+        "points": [
+          "We're over budget by 5%.",
+          "This is a one-off cost.",
+          "Let's reallocate from…",
+          "The forecast assumes…"
+        ]
+      },
+      {
+        "id": "sec_customer_1",
+        "title": "Customer service: Calming an angry customer",
+        "points": [
+          "I understand how frustrating this is.",
+          "Let me look into it right now.",
+          "Here's what I can do.",
+          "I'll call you back by 3 p.m."
+        ]
+      },
+      {
+        "id": "sec_education_1",
+        "title": "Education: English for parent-teacher meetings",
+        "points": [
+          "Your child is making good progress in…",
+          "One area to work on is…",
+          "At home, you could try…",
+          "Let's check in again next month."
+        ]
+      },
+      {
+        "id": "sec_manufacturing_1",
+        "title": "Manufacturing: Safety briefings in English",
+        "points": [
+          "Wear your PPE at all times.",
+          "This area is restricted.",
+          "Report any incident immediately.",
+          "Does everyone understand?"
+        ]
+      },
+      {
+        "id": "sec_real_estate_1",
+        "title": "Real estate: Describing a property",
+        "points": [
+          "It's a bright two-bedroom flat.",
+          "It's close to transport.",
+          "The rent includes…",
+          "Would you like to arrange a viewing?"
+        ]
+      },
+      {
+        "id": "sec_procurement_1",
+        "title": "Procurement: Asking suppliers for quotes",
+        "points": [
+          "Could you send us a quote for…?",
+          "What are your lead times?",
+          "Is there a discount for volume?",
+          "Please include delivery costs."
+        ]
+      },
+      {
+        "id": "sec_aviation_1",
+        "title": "Aviation & airports: Announcements and delays",
+        "points": [
+          "We apologise for the delay.",
+          "Boarding will begin at…",
+          "Please have your boarding pass ready.",
+          "The flight has been moved to gate 12."
+        ]
+      },
+      {
+        "id": "sec_pharma_1",
+        "title": "Pharma: Talking about trials and results",
+        "points": [
+          "The study involved 400 patients.",
+          "Results were statistically significant.",
+          "Side effects were mild.",
+          "Further research is needed."
+        ]
+      }
+    ],
+    "weight_by_month": {
+      "12": 1.5,
+      "1": 2,
+      "2": 2,
+      "3": 2
+    }
+  },
+  {
+    "id": "high_impact",
+    "name": "High-impact tips",
+    "weight": 0,
+    "weight_by_month": {
+      "12": 4,
+      "1": 3,
+      "2": 3,
+      "3": 3
+    },
+    "needs_place": false,
+    "categories": [
+      "work",
+      "people",
+      "study"
+    ],
+    "hashtags": [
+      "#englishtips",
+      "#learnenglish",
+      "#businessenglish",
+      "#englishforwork",
+      "#aprenderingles"
+    ],
+    "brief": "One fix that instantly makes the learner sound more professional or natural. Show the common mistake, then the better version, then why. Concrete, before/after, no filler.",
+    "topics": [
+      {
+        "id": "hi_actually",
+        "title": "Stop saying 'actually' when you mean 'currently'",
+        "points": [
+          "Actually = in fact / really.",
+          "Currently = right now (actualmente).",
+          "'I currently work in sales.'",
+          "'Actually, the deadline moved.'"
+        ]
+      },
+      {
+        "id": "hi_please_find",
+        "title": "Replace 'Please find attached' with something human",
+        "points": [
+          "'I've attached the report.'",
+          "'Here's the deck for tomorrow.'",
+          "'The figures are in the attached file.'",
+          "Shorter, warmer, still professional."
+        ]
+      },
+      {
+        "id": "hi_i_agree",
+        "title": "'I am agree' → 'I agree': the 3-second fix",
+        "points": [
+          "Agree is a verb, not an adjective.",
+          "'I agree with you.'",
+          "'I don't agree.'",
+          "'Are you agree?' → 'Do you agree?'"
+        ]
+      },
+      {
+        "id": "hi_depend",
+        "title": "'It depends of' → 'It depends on'",
+        "points": [
+          "Depend on, rely on, count on.",
+          "'It depends on the budget.'",
+          "'We're relying on your input.'",
+          "Prepositions: learn them with the verb."
+        ]
+      },
+      {
+        "id": "hi_soften",
+        "title": "Sound less direct in one word: 'just', 'quite', 'a bit'",
+        "points": [
+          "'Can you just confirm the date?'",
+          "'It's a bit late for changes.'",
+          "'I'm quite concerned about cost.'",
+          "Small words, softer tone."
+        ]
+      },
+      {
+        "id": "hi_meetings_open",
+        "title": "Open a meeting like a native speaker",
+        "points": [
+          "'Shall we get started?'",
+          "'Thanks for making the time.'",
+          "'The aim today is to…'",
+          "'Let's keep it to 30 minutes.'"
+        ]
+      },
+      {
+        "id": "hi_numbers",
+        "title": "Say big numbers clearly in meetings",
+        "points": [
+          "2.5M = 'two point five million'.",
+          "15% = 'fifteen percent'.",
+          "Q4 = 'Q four', not 'fourth Q'.",
+          "Pause before the number for impact."
+        ]
+      },
+      {
+        "id": "hi_followup",
+        "title": "The follow-up email that actually gets answers",
+        "points": [
+          "Subject: one clear action.",
+          "First line: what you need.",
+          "A date: 'by Thursday'.",
+          "One question only."
+        ]
+      },
+      {
+        "id": "hi_th",
+        "title": "Fix the 'th' sound in 30 seconds",
+        "points": [
+          "Tongue lightly between your teeth.",
+          "Think, three, thanks: air out.",
+          "This, that, there: add voice.",
+          "Practise: 'three things this Thursday'."
+        ]
+      },
+      {
+        "id": "hi_since_for",
+        "title": "'Since' or 'for'? Never mix them up again",
+        "points": [
+          "For + a period: for two years.",
+          "Since + a starting point: since 2021.",
+          "'I've worked here for six months.'",
+          "'…since June.'"
+        ]
+      },
+      {
+        "id": "hi_make_do",
+        "title": "Make or do? The business English version",
+        "points": [
+          "Make a decision, a call, a proposal.",
+          "Do business, a deal (or make a deal), research.",
+          "Do your best, do the numbers.",
+          "Make progress, make money."
+        ]
+      },
+      {
+        "id": "hi_ending_calls",
+        "title": "End a call politely without sounding rude",
+        "points": [
+          "'I'll let you get back to your day.'",
+          "'Let's pick this up on Monday.'",
+          "'Thanks, that was really helpful.'",
+          "'Speak soon.'"
+        ]
+      },
+      {
+        "id": "hi_discuss_about",
+        "title": "'Discuss about' → 'discuss': drop one word",
+        "points": [
+          "We discussed the budget (no 'about').",
+          "'Talk about' keeps 'about'; 'discuss' never does.",
+          "Same with 'explain': explain the plan (not 'explain me').",
+          "Explain the plan TO me."
+        ]
+      },
+      {
+        "id": "hi_informations",
+        "title": "'Informations' and 'advices' don't exist",
+        "points": [
+          "information, advice, feedback, equipment: no -s",
+          "a piece of advice / some feedback",
+          "How much information? (not 'how many')",
+          "Thanks for the feedback (not 'feedbacks')."
+        ]
+      },
+      {
+        "id": "hi_assist",
+        "title": "'Assist' a meeting? You 'attend' it",
+        "points": [
+          "attend a meeting / a course",
+          "assist = help someone",
+          "I attended the conference in March.",
+          "Can I assist you with the report?"
+        ]
+      },
+      {
+        "id": "hi_look_forward",
+        "title": "'I look forward to hear' → 'to hearing'",
+        "points": [
+          "look forward to + -ing",
+          "I look forward to meeting you.",
+          "Same pattern: I'm used to working late.",
+          "Also: object to, committed to + -ing."
+        ]
+      },
+      {
+        "id": "hi_people_is",
+        "title": "'People is' → 'people are'",
+        "points": [
+          "people = plural: people are, people have",
+          "the police are on their way",
+          "news = singular: the news is good",
+          "staff: our staff are / our team is"
+        ]
+      },
+      {
+        "id": "hi_have_years",
+        "title": "'I have 30 years' → 'I'm 30'",
+        "points": [
+          "I'm 30 (years old).",
+          "I've worked here for 5 years.",
+          "I'm hungry / I'm right (not 'I have')",
+          "be + age, temperature, feelings"
+        ]
+      },
+      {
+        "id": "hi_explain_me",
+        "title": "'Explain me' → 'explain to me'",
+        "points": [
+          "Could you explain it to me?",
+          "Tell me / show me / send me: no 'to'",
+          "Explain, describe, suggest + to me",
+          "Could you describe the process to us?"
+        ]
+      },
+      {
+        "id": "hi_its_its",
+        "title": "It's or its? One rule",
+        "points": [
+          "it's = it is / it has",
+          "its = belonging to it",
+          "It's been a great year.",
+          "The company changed its logo."
+        ]
+      },
+      {
+        "id": "hi_fun_funny",
+        "title": "Fun or funny? Don't confuse your team",
+        "points": [
+          "fun = enjoyable",
+          "funny = makes you laugh (or strange)",
+          "The offsite was fun.",
+          "That's funny: the file disappeared."
+        ]
+      },
+      {
+        "id": "hi_borrow_lend",
+        "title": "Borrow or lend? Say it right the first time",
+        "points": [
+          "lend = give for a time",
+          "borrow = take for a time",
+          "Can you lend me your charger?",
+          "Can I borrow your charger?"
+        ]
+      },
+      {
+        "id": "hi_say_tell",
+        "title": "Say or tell? Stop mixing them up",
+        "points": [
+          "tell someone something",
+          "say something (to someone)",
+          "She told me the date.",
+          "She said the date was fixed."
+        ]
+      },
+      {
+        "id": "hi_since_ago",
+        "title": "'Since two years' → 'for two years' or 'two years ago'",
+        "points": [
+          "for + period: for two years",
+          "since + start point: since 2024",
+          "ago + past simple: I joined two years ago",
+          "I've lived here since March."
+        ]
+      },
+      {
+        "id": "hi_eventually",
+        "title": "'Eventually' isn't 'eventualmente'",
+        "points": [
+          "eventually = in the end, finally",
+          "possibly / occasionally = eventualmente",
+          "We eventually signed the deal.",
+          "I occasionally work from home."
+        ]
+      },
+      {
+        "id": "hi_stress_words",
+        "title": "Word stress that changes meaning: REcord vs reCORD",
+        "points": [
+          "REcord (noun) / reCORD (verb)",
+          "PREsent / preSENT",
+          "PROject / proJECT",
+          "CONtract / conTRACT"
+        ]
+      },
+      {
+        "id": "hi_schwa",
+        "title": "The schwa: the sound that makes you fluent",
+        "points": [
+          "the most common English sound: /ə/",
+          "about, banana, problem, today",
+          "unstressed words shrink: 'to' → /tə/",
+          "Try: 'I want to go' → 'I wanna go'"
+        ]
+      }
     ]
-   },
-   {
-    "id": "ne_headlines",
-    "title": "Why headlines drop words (and how to read them)",
-    "points": [
-     "Articles disappear: 'Firm cuts costs'.",
-     "Present simple for past news.",
-     "'To' + verb for the future: 'CEO to step down'.",
-     "Passive without 'be': 'Deal signed'."
+  },
+  {
+    "id": "trending",
+    "name": "Trending now",
+    "weight": 0,
+    "weight_by_month": {
+      "12": 3,
+      "1": 1.5,
+      "2": 1.5,
+      "3": 1.5
+    },
+    "needs_place": false,
+    "categories": [
+      "work",
+      "people",
+      "city",
+      "culture"
+    ],
+    "hashtags": [
+      "#learnenglish",
+      "#englishvocabulary",
+      "#businessenglish",
+      "#trending",
+      "#aprenderingles"
+    ],
+    "brief": "Use a topic people are talking about this month as the doorway to useful English: the words and phrases they need to talk about it at work or with friends. Timely, light, practical. Never mention prices or make claims you can't support.",
+    "topics": [
+      {
+        "id": "tr_wrapped",
+        "title": "Your year 'Wrapped': English to review your year",
+        "points": [
+          "'My biggest win this year was…'",
+          "'I'm proud that I…'",
+          "'Looking back, I'd…'",
+          "'Next year I want to…'"
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_ai_work",
+        "title": "Talking about AI tools at work in English",
+        "points": [
+          "'I use it to draft, not to decide.'",
+          "'It saves me time on…'",
+          "'We still double-check the output.'",
+          "Vocabulary: prompt, draft, workflow, automate."
+        ]
+      },
+      {
+        "id": "tr_office_party",
+        "title": "English for the office holiday party",
+        "points": [
+          "'How's your December been?'",
+          "'Any plans for the break?'",
+          "'Cheers to a great year!'",
+          "Leave politely: 'I'm going to head off.'"
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_out_of_office",
+        "title": "Write the perfect out-of-office for the holidays",
+        "points": [
+          "'I'm away until 5 January.'",
+          "'For urgent matters, contact…'",
+          "'I'll reply when I'm back.'",
+          "Short, clear, friendly."
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_year_review",
+        "title": "The year-end review: phrases that show impact",
+        "points": [
+          "'I led…' / 'I delivered…'",
+          "'This resulted in…'",
+          "'One area to develop is…'",
+          "'Next year I'd like to take on…'"
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_resolutions",
+        "title": "New Year's resolutions: 'going to' vs 'will'",
+        "points": [
+          "Plans: 'I'm going to study 20 minutes a day.'",
+          "Promises: 'I'll reply faster.'",
+          "Hopes: 'I hope to…'",
+          "Make it specific and small."
+        ],
+        "months": [
+          12,
+          1
+        ]
+      },
+      {
+        "id": "tr_cyber_monday",
+        "title": "Shopping English: deals, discounts and returns",
+        "points": [
+          "'Is this on sale?'",
+          "'Can I return it if…?'",
+          "'It's out of stock.'",
+          "Vocabulary: deal, voucher, refund, checkout."
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_gifts",
+        "title": "Secret Santa English: giving and thanking",
+        "points": [
+          "'I hope you like it!'",
+          "'You shouldn't have!'",
+          "'It's just a little something.'",
+          "'That's so thoughtful, thank you.'"
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_greetings",
+        "title": "Season's greetings for clients (not just 'Merry Christmas')",
+        "points": [
+          "'Wishing you a restful break.'",
+          "'All the best for the new year.'",
+          "'Thank you for a great year working together.'",
+          "Inclusive and professional."
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_travel",
+        "title": "Holiday travel English: delays, gates and changes",
+        "points": [
+          "'My flight's been delayed.'",
+          "'Which gate are we boarding from?'",
+          "'Can I change to an earlier flight?'",
+          "'Is there a later connection?'"
+        ],
+        "months": [
+          11,
+          12
+        ]
+      },
+      {
+        "id": "tr_new_year_goals",
+        "title": "New Year work goals: talk about plans in English",
+        "points": [
+          "This year I'm going to…",
+          "My main goal is to…",
+          "I'd like to get better at…",
+          "By June I want to…"
+        ],
+        "months": [
+          1
+        ]
+      },
+      {
+        "id": "tr_back_to_work",
+        "title": "Back-to-work English after the holidays",
+        "points": [
+          "How was your break?",
+          "I'm still catching up on emails.",
+          "Let's get back on track.",
+          "What's top priority this week?"
+        ],
+        "months": [
+          1
+        ]
+      },
+      {
+        "id": "tr_blue_monday",
+        "title": "Blue Monday: talking about mood at work",
+        "points": [
+          "I'm feeling a bit flat today.",
+          "I could use a coffee.",
+          "Let's keep it light this week.",
+          "How are you holding up?"
+        ],
+        "months": [
+          1
+        ]
+      },
+      {
+        "id": "tr_valentines",
+        "title": "Valentine's Day: polite, office-safe English",
+        "points": [
+          "Happy Valentine's Day!",
+          "These are for the team.",
+          "It's a nice gesture.",
+          "Keep it friendly and inclusive."
+        ],
+        "months": [
+          2
+        ]
+      },
+      {
+        "id": "tr_carnival",
+        "title": "Carnival season: describing festivals in English",
+        "points": [
+          "It's a week-long celebration.",
+          "People dress up in costumes.",
+          "The parade goes through the centre.",
+          "Have you ever been?"
+        ],
+        "months": [
+          2
+        ]
+      },
+      {
+        "id": "tr_superbowl",
+        "title": "Big-game English: idioms from sport at work",
+        "points": [
+          "move the goalposts",
+          "a level playing field",
+          "drop the ball",
+          "touch base"
+        ],
+        "months": [
+          2
+        ]
+      },
+      {
+        "id": "tr_womens_day",
+        "title": "International Women's Day: language for recognition",
+        "points": [
+          "I'd like to recognise…",
+          "She led the project with…",
+          "Role model / mentor / trailblazer",
+          "Gender-neutral job titles: chair, spokesperson"
+        ],
+        "months": [
+          3
+        ]
+      },
+      {
+        "id": "tr_spring_clean",
+        "title": "Spring-clean your English: phrases to retire",
+        "points": [
+          "'Hope this email finds you well'",
+          "'Per my last email'",
+          "'Kindly do the needful'",
+          "Better: get to the point politely."
+        ],
+        "months": [
+          3
+        ]
+      },
+      {
+        "id": "tr_tax_season",
+        "title": "Tax season English: receipts, deductions and deadlines",
+        "points": [
+          "Keep your receipts.",
+          "Is this tax-deductible?",
+          "The deadline is 30 April.",
+          "I need to file my return."
+        ],
+        "months": [
+          3
+        ]
+      },
+      {
+        "id": "tr_daylight",
+        "title": "Clocks change: talking about time zones",
+        "points": [
+          "The clocks go forward this weekend.",
+          "We're now 6 hours behind London.",
+          "Let's meet at 9 your time.",
+          "What time is that for you?"
+        ],
+        "months": [
+          3
+        ]
+      }
     ]
-   },
-   {
-    "id": "ne_reporting",
-    "title": "Reporting verbs: said, claimed, announced, warned",
-    "points": [
-     "Announced: official news.",
-     "Claimed: not proven.",
-     "Warned: a risk.",
-     "'The company announced a new product.'"
+  },
+  {
+    "id": "news_english",
+    "name": "English from the news",
+    "weight": 0,
+    "weight_by_month": {
+      "12": 4,
+      "1": 3,
+      "2": 3,
+      "3": 3
+    },
+    "needs_place": false,
+    "live": "news",
+    "categories": [
+      "work",
+      "city",
+      "people",
+      "study"
+    ],
+    "hashtags": [
+      "#englishvocabulary",
+      "#englishgrammar",
+      "#learnenglish",
+      "#newsenglish",
+      "#aprenderingles"
+    ],
+    "brief": "Learn real English from this week's business and tech news: the words reporters use, and the grammar behind headlines.",
+    "topics": [
+      {
+        "id": "ne_verbs",
+        "title": "5 verbs reporters love: soar, slump, surge, slip, rebound",
+        "points": [
+          "Soar / surge = rise fast.",
+          "Slump / slip = fall.",
+          "Rebound = go back up.",
+          "'Sales surged 20% in November.'"
+        ]
+      },
+      {
+        "id": "ne_headlines",
+        "title": "Why headlines drop words (and how to read them)",
+        "points": [
+          "Articles disappear: 'Firm cuts costs'.",
+          "Present simple for past news.",
+          "'To' + verb for the future: 'CEO to step down'.",
+          "Passive without 'be': 'Deal signed'."
+        ]
+      },
+      {
+        "id": "ne_reporting",
+        "title": "Reporting verbs: said, claimed, announced, warned",
+        "points": [
+          "Announced: official news.",
+          "Claimed: not proven.",
+          "Warned: a risk.",
+          "'The company announced a new product.'"
+        ]
+      },
+      {
+        "id": "ne_present_perfect",
+        "title": "Present perfect: the tense of breaking news",
+        "points": [
+          "'Prices have risen.'",
+          "'The company has launched…'",
+          "Focus on the result now.",
+          "Past simple for the details: 'It launched on Monday.'"
+        ]
+      }
     ]
-   },
-   {
-    "id": "ne_present_perfect",
-    "title": "Present perfect: the tense of breaking news",
-    "points": [
-     "'Prices have risen.'",
-     "'The company has launched…'",
-     "Focus on the result now.",
-     "Past simple for the details: 'It launched on Monday.'"
-    ]
-   }
-  ]
- }
+  }
 ]

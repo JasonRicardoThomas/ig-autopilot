@@ -12,7 +12,7 @@ def test_pillar_weight_by_month():
     assert planner.pillar_weight({"weight": 0, "weight_by_month": {"12": 3}}, dt.date(2027, 1, 2)) == 0
 
 
-def test_new_pillars_only_in_december(monkeypatch):
+def test_news_and_high_impact_run_dec_to_mar(monkeypatch):
     monkeypatch.setattr(news, "fetch_stories", lambda timeout=20: [])
     state = {"mix_debt": {}, "pillar_debt": {}, "region_debt": {}, "topic_used": {}, "moment_posts": {}, "moment_week": {}}
     dec = set()
@@ -23,7 +23,7 @@ def test_new_pillars_only_in_december(monkeypatch):
     state = {"mix_debt": {}, "pillar_debt": {}, "region_debt": {}, "topic_used": {}, "moment_posts": {}, "moment_week": {}}
     jan = set()
     for d in range(1, 31):
-        slots, state = planner.plan_day(dt.date(2027, 1, d), state)
+        slots, state = planner.plan_day(dt.date(2027, 4, d), state)
         jan |= {s["pillar"] for s in slots}
     assert not jan & {"high_impact", "trending", "news_english"}
 
@@ -79,3 +79,16 @@ def test_topic_cooldown_and_similarity():
     assert [t["id"] for t in planner.fresh_topics(pillar, state, day)] == ["b"]
     state["topic_used"]["b"] = "2026-12-25"
     assert planner.pick_topic(pillar, state, day, __import__("random").Random(1)) is None
+
+
+def test_q1_has_news_and_seasonal_topics(monkeypatch):
+    monkeypatch.setattr(news, "fetch_stories", lambda timeout=20: [])
+    state = {"mix_debt": {}, "pillar_debt": {}, "region_debt": {}, "topic_used": {}, "moment_posts": {}, "moment_week": {}}
+    seen, titles = set(), []
+    for d in range(1, 32):
+        slots, state = planner.plan_day(dt.date(2027, 1, d), state)
+        seen |= {s["pillar"] for s in slots}
+        titles += [s["topic"]["title"] for s in slots]
+    assert {"high_impact", "news_english", "trending"} <= seen
+    assert not any("holiday party" in t.lower() or "Wrapped" in t for t in titles)  # December-only topics stay out
+    assert len(titles) - len(set(titles)) <= 3  # almost no repeats in a 93-post month
