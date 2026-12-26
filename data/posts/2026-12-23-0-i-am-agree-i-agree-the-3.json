@@ -1,9 +1,10 @@
 {
   "alt_text": "Visitors row boats on the canal at Plaza de España in Seville, with the ornate brick-and-tile Renaissance Revival buildings, arched arcades, and a small bridge in the background. in Plaza de España, Seville. Text on the image: 'I am agree' → 'I agree': the 3-second fix",
   "approved_via": "review",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "'I am agree' is one of the most common slips we hear from Spanish-speaking professionals, and it makes complete sense. In Spanish you say 'estoy de acuerdo', so it feels natural to reach for 'to be' in English too. But in English, agree is a verb, not an adjective. So it's 'I agree', 'I don't agree' and 'Do you agree?'. With he, she or it, add the -s: 'She agrees.' It takes three seconds to fix, and you'll hear the difference in your next meeting. Try saying three sentences about your work today using 'agree' out loud.\n\n#learnenglish #englishtips #englishforwork #sevilla #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-23-0-i-am-agree-i-agree-the-3/cover.jpg",
+  "cover_url": "https://raw.githubusercontent.com/JasonRicardoThomas/ig-autopilot/media/posts/2026-12-23-0-i-am-agree-i-agree-the-3/cover.jpg",
   "created": "2026-12-21T20:30:02.486424+00:00",
   "date": "2026-12-26",
   "headline": "'I am agree' → 'I agree': the 3-second fix",
@@ -15,11 +16,16 @@
     "posts/2026-12-23-0-i-am-agree-i-agree-the-3/reel.mp4",
     "posts/2026-12-23-0-i-am-agree-i-agree-the-3/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-23-0-i-am-agree-i-agree-the-3/reel.mp4",
+    "https://raw.githubusercontent.com/JasonRicardoThomas/ig-autopilot/media/posts/2026-12-23-0-i-am-agree-i-agree-the-3/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-4332989",
   "photo_credit": "MrsBrown / Pixabay",
   "pillar": "high_impact",
   "place": "plaza_espana_seville",
+  "published_at": "2026-12-26T14:32:03.236577+00:00",
   "region": "seville",
   "scheduled_for": "2026-12-26T14:30:00+00:00",
   "slides": [
@@ -69,7 +75,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_i_agree",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
