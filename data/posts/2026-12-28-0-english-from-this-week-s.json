@@ -1,0 +1,84 @@
+{
+  "alt_text": "A man in a dark turtleneck and khaki trousers talks on his phone by a window, looking out at the mosaic facade of Casa Batlló in Barcelona with autumn trees below. in Barri Gòtic, Barcelona. Text on the image: English from this week's cinema business news",
+  "attempts": 0,
+  "caption": "Cinema ticket sales in Hollywood have passed $10bn for the first time since the pandemic, with two big new films helping. It's a handy story for learning how news English works. Three useful words:\n• box office: money a film earns from tickets\n• milestone: an important point of progress\n• record-breaking: better than anything before Grammar: news headlines often use the present perfect (\"Sales have passed...\") to connect a recent event to now. The details that follow usually move to the past simple (\"Two films opened on Friday\"). Try it with your own news: \"Our team has reached a milestone. We signed the contract on Monday.\" Story: BBC News\n\n#englishgrammar #englishvocabulary #aprenderingles #barcelona #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-28-0-english-from-this-week-s/cover.jpg",
+  "created": "2026-12-26T17:01:29.084205+00:00",
+  "date": "2026-12-28",
+  "headline": "English from this week's cinema business news",
+  "id": "2026-12-28-0-english-from-this-week-s",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_de12a778f5",
+    "live": "news",
+    "points": [
+      "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
+  },
+  "location_id": null,
+  "location_name": "Barri Gòtic, Barcelona",
+  "media": [
+    "posts/2026-12-28-0-english-from-this-week-s/reel.mp4",
+    "posts/2026-12-28-0-english-from-this-week-s/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-7934812",
+  "photo_credit": "LandingAgency / Pixabay",
+  "pillar": "news_english",
+  "place": "gothic_barcelona",
+  "region": "barcelona",
+  "scheduled_for": "2026-12-28T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "A film-business story with three useful words and one grammar point inside.",
+      "headline": "Cinemas had a big year",
+      "role": "cover"
+    },
+    {
+      "body": "Hollywood ticket sales have passed $10bn for the first time since the pandemic, helped by two big new films.",
+      "headline": "The story in one sentence",
+      "role": "body"
+    },
+    {
+      "body": "The money a film earns from ticket sales. Example: The new film did very well at the box office.",
+      "headline": "Word 1: box office",
+      "role": "body"
+    },
+    {
+      "body": "An important point of progress. Example: Reaching 100 clients was a real milestone for our small team.",
+      "headline": "Word 2: milestone",
+      "role": "body"
+    },
+    {
+      "body": "Better than anything before it. Example: The company announced a record-breaking quarter.",
+      "headline": "Word 3: record-breaking",
+      "role": "body"
+    },
+    {
+      "body": "Use have/has + past participle to link a recent event to now. Example: Sales have passed a new level.",
+      "headline": "Grammar: present perfect in news",
+      "role": "body"
+    },
+    {
+      "body": "Headline: present perfect. Details: past simple. Example: Sales have grown. Two films opened on Friday.",
+      "headline": "Then switch to past simple",
+      "role": "body"
+    },
+    {
+      "body": "Real stories, real grammar, practical English for your working life.",
+      "headline": "Learn English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_de12a778f5",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

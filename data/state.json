@@ -1,8 +1,8 @@
 {
   "last_published": "2026-12-26T14:32:03.236577+00:00",
   "mix_debt": {
-    "carousel": 0.20000000000000054,
-    "reel": 0.20000000000000417,
+    "carousel": 0.35000000000000053,
+    "reel": 0.05000000000000426,
     "single": -0.4
   },
   "moment_posts": {
@@ -32,31 +32,32 @@
     "news_8b234aed04": "Anthropic boss says 'we don't know how' AI models work",
     "news_a79877a86c": "NHS contract with Palantir to cost three times original estimate",
     "news_a8cde5b0fd": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "news_b43160d56f": "Wall Street to launch all-night share trading"
+    "news_b43160d56f": "Wall Street to launch all-night share trading",
+    "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": 0.32211538461538414,
-    "city_life": -0.2972756410256405,
-    "consulting": -0.3806089743589738,
-    "english_tips": -0.03525641025640974,
-    "high_impact": 0.3333333333333325,
-    "level_test": 0.35737179487179527,
-    "news_english": 0.3333333333333325,
-    "resources": -0.03525641025640952,
-    "sectors": -0.06250000000000043,
+    "business_english": 0.4221153846153841,
+    "city_life": -0.2639423076923072,
+    "consulting": -0.31394230769230713,
+    "english_tips": -0.0019230769230764097,
+    "high_impact": 0.5999999999999992,
+    "level_test": 0.4240384615384619,
+    "news_english": -0.4000000000000008,
+    "resources": -0.0019230769230761877,
+    "sectors": 0.037499999999999575,
     "trending": -0.5000000000000012,
-    "writing": -0.03525641025640963
+    "writing": -0.0019230769230762987
   },
   "region_debt": {
-    "barcelona": 0.23999999999999955,
-    "basque_country": 0.19999999999999998,
-    "cantabria": 0.14000000000000073,
-    "galicia": 0.16000000000000064,
-    "madrid": -0.4000000000000003,
-    "mallorca": 0.12000000000000016,
-    "mexico_city": -0.14000000000000057,
-    "seville": -0.43999999999999884,
-    "valladolid": 0.11999999999999994
+    "barcelona": -0.6400000000000005,
+    "basque_country": 0.3,
+    "cantabria": 0.21000000000000074,
+    "galicia": 0.24000000000000066,
+    "madrid": -0.3500000000000003,
+    "mallorca": 0.18000000000000016,
+    "mexico_city": 0.2899999999999994,
+    "seville": -0.4099999999999988,
+    "valladolid": 0.17999999999999994
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
