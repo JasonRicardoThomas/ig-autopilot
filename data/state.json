@@ -1,13 +1,14 @@
 {
   "last_published": "2026-12-27T14:32:19.488524+00:00",
   "mix_debt": {
-    "carousel": 0.35000000000000053,
-    "reel": 0.05000000000000426,
+    "carousel": 0.5000000000000006,
+    "reel": -0.09999999999999576,
     "single": -0.4
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
     "fil_guadalajara:2026-11-28": 2,
+    "new_year_goals:2027-01-01": 1,
     "posadas:2026-12-16": 4
   },
   "moment_week": {
@@ -15,7 +16,8 @@
     "2026-W48": 2,
     "2026-W49": 2,
     "2026-W50": 2,
-    "2026-W51": 2
+    "2026-W51": 2,
+    "2026-W53": 1
   },
   "news_used": {
     "news_01549ef386": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
@@ -36,28 +38,34 @@
     "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": 0.4221153846153841,
-    "city_life": -0.2639423076923072,
-    "consulting": -0.31394230769230713,
-    "english_tips": -0.0019230769230764097,
-    "high_impact": 0.5999999999999992,
-    "level_test": 0.4240384615384619,
-    "news_english": -0.4000000000000008,
-    "resources": -0.0019230769230761877,
-    "sectors": 0.037499999999999575,
+    "business_english": 0.5221153846153841,
+    "city_life": -0.23060897435897387,
+    "consulting": -0.24727564102564048,
+    "english_tips": 0.03141025641025692,
+    "high_impact": -0.1333333333333342,
+    "level_test": 0.49070512820512857,
+    "news_english": -0.13333333333333414,
+    "resources": 0.031410256410257145,
+    "sectors": 0.13749999999999957,
     "trending": -0.5000000000000012,
-    "writing": -0.0019230769230762987
+    "writing": 0.031410256410257034
   },
+  "recent_titles": [
+    [
+      "2026-12-29",
+      "'Informations' and 'advices' don't exist"
+    ]
+  ],
   "region_debt": {
-    "barcelona": -0.6400000000000005,
-    "basque_country": 0.3,
-    "cantabria": 0.21000000000000074,
-    "galicia": 0.24000000000000066,
-    "madrid": -0.3500000000000003,
-    "mallorca": 0.18000000000000016,
-    "mexico_city": 0.2899999999999994,
-    "seville": -0.4099999999999988,
-    "valladolid": 0.17999999999999994
+    "barcelona": -0.5200000000000005,
+    "basque_country": 0.4,
+    "cantabria": 0.28000000000000075,
+    "galicia": 0.3200000000000007,
+    "madrid": -0.3000000000000003,
+    "mallorca": 0.24000000000000016,
+    "mexico_city": -0.2800000000000006,
+    "seville": -0.3799999999999988,
+    "valladolid": 0.23999999999999994
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -81,6 +89,7 @@
     "hi_ending_calls": "2026-12-21",
     "hi_followup": "2026-12-08",
     "hi_i_agree": "2026-12-23",
+    "hi_informations": "2026-12-29",
     "hi_make_do": "2026-12-20",
     "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
