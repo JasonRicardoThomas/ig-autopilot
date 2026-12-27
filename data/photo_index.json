@@ -408,6 +408,50 @@
       "url": "https://pixabay.com/get/g60d6ed9c3fed9c5b8cc1b9811f7e074a217ca117bf2580512b38abfaa1e47e3d76118f519794ba0e50bcdc9e15e9b4809fc64b092c21fd38d9178938ce431520_1280.jpg",
       "verified": true
     },
+    "pixabay-106748": {
+      "alt": "The ornate white baroque Churrigueresque facade of the Palacio de San Telmo in Seville, Spain, under a clear blue sky, with its sculpted portal and wrought-iron gate.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "12019 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-106748",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Palacio de San Telmo main baroque portal",
+      "season": "any",
+      "url": "https://pixabay.com/get/ge00c2c644e34d7949eb210493ab9f22ec3dab7c16600a6b1918338630b1c4eac70bdd275898f883bea3d25589653e33d2908149119ef7c55c202f546ba8d5f3b_1280.jpg",
+      "verified": true
+    },
+    "pixabay-106852": {
+      "alt": "The golden-domed Torre del Oro rises above the Guadalquivir riverbank in Seville, with palm trees, flowering shrubs, and a Spanish flag under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "12019 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-106852",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Torre del Oro, on the bank of the Guadalquivir River",
+      "season": "summer",
+      "url": "https://pixabay.com/get/gfbac5dde34804f957f6f346fcc87fa69701dc2e9d20fb9f825e71f4fba75249774529ccc03b2318792c2d8d6e4c0431d50ea482bddd324c25c25dca31346adcb_1280.jpg",
+      "verified": true
+    },
     "pixabay-1179528": {
       "alt": "Red and dark paper star lanterns with intricate dotted and paisley-style patterns, glowing from within against a dark background.",
       "attribution_required": false,
@@ -2300,6 +2344,27 @@
       "url": "https://pixabay.com/get/g4ebe43dd56fe78583546f29e499a488d4009d7febfc92510f3562d4facf926d2dc02c388bb9b8bcb2c77fc09304dd8043f05bd80e10fffced5f44703236e8d1a_1280.jpg",
       "verified": true
     },
+    "pixabay-3822492": {
+      "alt": "A smiling woman with long wavy brown hair sits at a dark wooden desk with a laptop, papers, and a pen, in an indoor office setting with a table lamp behind her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "styles66 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3822492",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gb491304c62908c3ddc943f7c9de7e9b6a20c1da96f5e762f99dab2b724837d8e563e87cd6de189b83732f9b38a87efd5aa8992f42e1ed26220c3d644af6b830b_1280.jpg",
+      "verified": true
+    },
     "pixabay-3842150": {
       "alt": "An upside-down reflection in water of an ornate Neo-Mudéjar palace with twin towers, tiled roofs, ornamental lampposts and a fountain under a cloudy blue sky.",
       "attribution_required": false,
@@ -3135,6 +3200,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g3a6bd9c1621757f5312769a76577c1a5e4a6c5a3aa3496a712034264d45b44339cc3967ac6ef0a3e446427cdd7517d31caf43295a2daf014e893c2efc2384598_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5224755": {
+      "alt": "A pale colonial-era church with twin bell towers rises above dense tropical trees under a bright blue sky with scattered clouds.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "nature"
+      ],
+      "city": "Valladolid",
+      "country": "Mexico",
+      "credit": "eduardsil92 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-5224755",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "San Servacio church (Convent of San Bernardino de Siena), Valladolid, Yucatán",
+      "season": "any",
+      "url": "https://pixabay.com/get/gd76fa1dd7ac17c2393d1332a74155e6797b651b0cb37b39ab7d7e0f7a1af2854250a3615bd502bf67a64e11d0a416587a924329c1f22bab258d7333169d51130_1280.jpg",
       "verified": true
     },
     "pixabay-5252373": {
@@ -4990,6 +5077,28 @@
       "url": "https://pixabay.com/get/ge382fcffbfcf1d371f61ed8f2fe6f4850af732135cd7681f23c4b1fa74fa1e4dc03ad75dd5f8c8ce33046c140aeea7e735c6f6dffa8f1aafb9d21b5be0b461b2_1280.jpg",
       "verified": true
     },
+    "unsplash--09N5f2gsNo": {
+      "alt": "Warm late-day light catches the ornate pinnacled tower of a stone Beaux-Arts building against a pale blue sky, with bare tree branches in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "sunset"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Emilio Garcia / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash--09N5f2gsNo",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Palacio de Cibeles (Plaza de Cibeles)",
+      "season": "winter",
+      "url": "https://images.unsplash.com/photo-1609863514348-c89c31b16311?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk4MzkxNzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash--YLqPkEjDNI": {
       "alt": "A kraft-paper gift box with white stripes and twine sits on a red-and-black buffalo plaid cloth beside a spool of jute twine, with a white pitcher of evergreen branches and fairy lights in the background.",
       "attribution_required": false,
@@ -5998,6 +6107,26 @@
       "url": "https://images.unsplash.com/photo-1642543492366-a92039433543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTcwNDc1OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-CkAo_eXgbso": {
+      "alt": "A narrow sunlit street in Seville lined with yellow ochre buildings, wrought-iron balconies, and a red-bordered traffic sign on a pole.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Timur Seyfelmlyukov / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-CkAo_eXgbso",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "narrow residential street in the historic centre with yellow wall-mounted buildings and wrought-iron balconies",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1785250949644-2e5c785ffd2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fFNldmlsbGUlMjBzdHJlZXR8ZW58MHwxfHx8MTc5ODM5MTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-Cnm1FgMIUHA": {
       "alt": "A man in a mustard-yellow shirt sits with his head bowed at a wooden table in a dimly lit cafe, with green foliage visible through the window behind him.",
       "attribution_required": false,
@@ -6225,6 +6354,29 @@
       "url": "https://images.unsplash.com/photo-1771054244002-4445dc1da2eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4MDQ3ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-Gyr6rbkocjE": {
+      "alt": "A smiling woman in a red headwrap and embroidered white blouse with colorful beaded necklaces stands in front of the ornate pink-stone baroque facade of Santo Domingo de Guzmán church in Oaxaca, Mexico.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture",
+        "architecture",
+        "city",
+        "attractions"
+      ],
+      "city": "Oaxaca",
+      "country": "Mexico",
+      "credit": "Marisol Benitez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-Gyr6rbkocjE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Santo Domingo de Guzmán church facade",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1567795690579-ef47642729f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjN8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTgzOTE0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-H-o28jg1mjw": {
       "alt": "A black and gold fountain pen with its cap beside it rests on an open notebook with blank cream pages against a dark leather surface.",
       "attribution_required": false,
@@ -6347,6 +6499,25 @@
       "place": "Plaza Mayor",
       "season": "summer",
       "url": "https://images.unsplash.com/photo-1533403611115-5b62680b6318?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Jrq1Bmb2Mmk": {
+      "alt": "Empty office meeting room with orange upholstered swivel chairs around a light wooden table, a blank wall screen, and a potted plant by the window.",
+      "attribution_required": false,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Jakub Żerdzicki / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Jrq1Bmb2Mmk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "office meeting room",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1771147372627-7fffe86cf00b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fHRlYW0lMjBtZWV0aW5nJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTgzOTE3MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-JvbNsRCXXic": {
@@ -6829,6 +7000,30 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1663524789647-090d8cbd834b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTl8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4MDQ3ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-PbwKSCq9aVo": {
+      "alt": "A woman in a black woven headwrap, white embroidered blouse, and red coral beads stands in front of a baroque stone church with twin domed towers, with other people in traditional dress around her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture",
+        "architecture",
+        "events",
+        "city",
+        "attractions"
+      ],
+      "city": "Oaxaca",
+      "country": "Mexico",
+      "credit": "Marisol Benitez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-PbwKSCq9aVo",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Santo Domingo de Guzmán church, Oaxaca (likely)",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1590562004069-e5a484c890dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTgzOTE0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-QsusPXj3f54": {
@@ -8129,6 +8324,47 @@
       "url": "https://images.unsplash.com/photo-1737290261061-456d54ad73b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OXx8U2V2aWxsZSUyMHN0cmVldHxlbnwwfDF8fHwxNzk3MzIyMjQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-haYdzay1pL4": {
+      "alt": "Two people walk down a sunlit, narrow whitewashed alley with ochre trim, wrought-iron balconies, and a parked scooter, in an Andalusian-style street.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "people"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Mulberry Digital / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-haYdzay1pL4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "narrow whitewashed alley with ochre trim and iron grilles, possibly the Santa Cruz area",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1572625560245-6283a1867c18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fFNldmlsbGUlMjBzdHJlZXR8ZW58MHwxfHx8MTc5ODM5MTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-hlYSnQzVFEg": {
+      "alt": "Four people chat casually in a bright office break room, with shelves of bottles and pendant lamps behind them and a blurred plant in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Thriday / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-hlYSnQzVFEg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "office break room or kitchen area",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1672826979255-2e4e5ef2c8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fGJ1c2luZXNzJTIwbWVldGluZyUyMHByb2Zlc3Npb25hbHN8ZW58MHwxfHx8MTc5ODM5MTY5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-ix8nCJflKhk": {
       "alt": "Pedestrians stroll along a sunny street lined with orange trees and outdoor cafe tables, with the Giralda bell tower of Seville Cathedral rising in the background.",
       "attribution_required": false,
@@ -8342,6 +8578,30 @@
       "url": "https://images.unsplash.com/photo-1574132190990-cfd62178bb1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y2xhc3Nyb29tJTIwdGVhY2hlcnxlbnwwfDF8fHwxNzk3MTI4OTE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-lcJAeHp3tcQ": {
+      "alt": "A rain-soaked cobblestone street at dusk in Seville, with the illuminated Torre del Oro on the left, orange trees with fruit along the sidewalk, and pedestrians under umbrellas.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "sunset",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Nazrin Babashova / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-lcJAeHp3tcQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Torre del Oro and Paseo de Cristóbal Colón, rainy dusk street with orange trees",
+      "season": "winter",
+      "url": "https://images.unsplash.com/photo-1653133937976-43cbbb8f62c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fFNldmlsbGUlMjBzdHJlZXR8ZW58MHwxfHx8MTc5ODM5MTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-lhua6nSF-ns": {
       "alt": "A hand holds a wooden face-shaped ornament with an engraved portrait of a man in glasses, in front of a blurred Christmas tree with warm string lights.",
       "attribution_required": false,
@@ -8488,6 +8748,28 @@
       "url": "https://images.unsplash.com/photo-1603464021578-f327592a89de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk2NDEyNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-mdo3_9Y_cAg": {
+      "alt": "A black-and-white photo of the winged Angel of Independence statue, holding a laurel wreath, atop its tall column against an overcast sky in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Florian Hahn / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-mdo3_9Y_cAg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Ángel de la Independencia (Angel of Independence monument), Paseo de la Reforma",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1794039062689-b953af7ce9d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTgzOTE0NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-mldhjSPs0Uc": {
       "alt": "A silhouetted crowd with raised hands faces a bright stage with sheer white curtains, speakers hanging overhead, and performers visible in the background.",
       "attribution_required": false,
@@ -8566,6 +8848,26 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1780733057947-7b57f5108f68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fGpvYiUyMGludGVydmlld3xlbnwwfDF8fHwxNzk3NjExNTkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-oDvHj0RWUUQ": {
+      "alt": "A dense pile of brightly painted ceramic sugar-skull (calavera) figurines in vivid colors with flower and dot patterns, typical of Mexican Day of the Dead folk art.",
+      "attribution_required": false,
+      "categories": [
+        "culture",
+        "attractions"
+      ],
+      "city": null,
+      "country": "Mexico",
+      "credit": "Mateo Coello / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-oDvHj0RWUUQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "market stall or shop display of painted clay Day of the Dead skulls (calaveras)",
+      "season": "autumn",
+      "url": "https://images.unsplash.com/photo-1688304997602-d0e57bc643eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTgzOTE0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-pLybV75vkP4": {
