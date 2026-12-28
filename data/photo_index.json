@@ -21,6 +21,27 @@
       "url": "https://pixabay.com/get/g3db5ddb0d8a0e8ddaca14ad450a6bdde4180eeed645de2e7c6a79071e860377aadec9964d10e33a214ad8109f15a7b6ccd88c8d44d4950639636d00d36a8ef7d_1280.png",
       "verified": true
     },
+    "pixabay-1012049": {
+      "alt": "A clear-sky view of Valencia's City of Arts and Sciences, showing the white cable-stayed Assut d'Or bridge arching over a reflecting pool toward the blue dome of the Hemisfèric.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Valencia",
+      "country": "Spain",
+      "credit": "wallner / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-1012049",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "City of Arts and Sciences (Ciutat de les Arts i les Ciències), with the Hemisfèric and Puente de l'Assut d'Or",
+      "season": "any",
+      "url": "https://pixabay.com/get/g363c7bd2ad8337cb8cd79c1d394955b68065f212a831cf04cf99bd1532b293be5870c9690e8327e98a8ae720c065aaa39de39c4ab1278d694e8fdd3c2b0b5912_1280.jpg",
+      "verified": true
+    },
     "pixabay-10134852": {
       "alt": "A black-and-white photo of a bearded older man in glasses and a tweed jacket reading a hardcover book under a desk lamp in front of bookshelves.",
       "attribution_required": false,
@@ -2201,6 +2222,28 @@
       "url": "https://pixabay.com/get/g7158ea1d93b8e8cb3c3abae05888805a1cddc2268aaf879c6b7cb2b62721ff31ecf22d7a9603f3aebef4c1ce968515bfb00361d241611504f09cfde5d133c5a4_1280.jpg",
       "verified": true
     },
+    "pixabay-3703645": {
+      "alt": "The gilded bronze Angel of Independence, a winged figure holding a laurel wreath, stands atop its black stone column against a clear blue sky in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "CarlosAlcazar / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3703645",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Ángel de la Independencia (Angel of Independence), Paseo de la Reforma",
+      "season": "any",
+      "url": "https://pixabay.com/get/gec06273a62dde2fe6974a05c4613e7834b9b068fa663210c2fd4ef513ca32b9547e47596eef5b825b3ed267d4bd78feddb3f772d88b2868af4a49acf1b4df359_1280.jpg",
+      "verified": true
+    },
     "pixabay-3706752": {
       "alt": "A young woman sits barefoot on a tiled kitchen floor, offering a treat to a white Samoyed dog that is raising its paw.",
       "attribution_required": false,
@@ -4280,6 +4323,29 @@
       "url": "https://pixabay.com/get/g9cdbd40183cc0ccdd139a838b8b331ab298fa24a00df12e762aaaec70555a97fb1e2bba48d1c984fb434ae37e98912b8035e75cad905da6f39691b0761ba5ea9_1280.jpg",
       "verified": true
     },
+    "pixabay-7485636": {
+      "alt": "Visitors walk and sit along the steps and canal of Seville's Plaza de España, framed by a brick archway and its ornate tower on a clear summer day.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Makalu / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-7485636",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "summer",
+      "url": "https://pixabay.com/get/gdb543e5545bf3e3a245951b15e18738e5baeb9704539ae5ef855b36bca3343c8eba52963c12cc848876ab5edbabbb13796c07ac6f533c9ae2330077f8463ddb5_1280.jpg",
+      "verified": true
+    },
     "pixabay-7502314": {
       "alt": "A group of people sits at tables arranged in a U-shape in a large, modern indoor hall with exposed steel trusses and stage lights while a presenter speaks at a podium beside a screen.",
       "attribution_required": false,
@@ -4425,6 +4491,28 @@
       "place": "indoor home study or sitting room",
       "season": "any",
       "url": "https://pixabay.com/get/gaa0232646d30c80696dce276f6f56f48849d932132130ba94d6e4ca664215138f07309173f2c46df80ac8ad5793e07cb982182730e7361d365a52cb58a801bc2_1280.jpg",
+      "verified": true
+    },
+    "pixabay-779669": {
+      "alt": "A round stone tower with arched windows and balustrades rises above trimmed green hedges, with a Mexican flag flying from its roof under a bright blue sky at Chapultepec Castle in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "culture",
+        "nature"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "1048025 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-779669",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Castillo de Chapultepec (Chapultepec Castle), tower with Mexican flag",
+      "season": "summer",
+      "url": "https://pixabay.com/get/g017f6b547aac9a1fcc27952508a4e4886a4a7c9d6e30007ea1f899212d1260ff325a9da8c66cb407b22215d2657f563998482fad5083f8660a915adaf85fa094_1280.jpg",
       "verified": true
     },
     "pixabay-7895953": {
@@ -5099,6 +5187,27 @@
       "url": "https://images.unsplash.com/photo-1609863514348-c89c31b16311?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk4MzkxNzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash--Rh-o_XeWA8": {
+      "alt": "Looking up at an ornate Renaissance dome with radiating ribs and a central relief, above a Gothic-style vaulted arch and a gilded altarpiece inside a cathedral interior.",
+      "attribution_required": false,
+      "categories": [
+        "culture",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Córdoba",
+      "country": "Spain",
+      "credit": "Betty Subrizi / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash--Rh-o_XeWA8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Mezquita-Catedral de Córdoba (interior of the cathedral's Renaissance dome and altarpiece)",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1599578751690-3dff6bbb8e5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash--YLqPkEjDNI": {
       "alt": "A kraft-paper gift box with white stripes and twine sits on a red-and-black buffalo plaid cloth beside a spool of jute twine, with a white pitcher of evergreen branches and fairy lights in the background.",
       "attribution_required": false,
@@ -5384,6 +5493,50 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1765005204058-10418f5123c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTB8fGpvYiUyMGludGVydmlld3xlbnwwfDF8fHwxNzk2OTYxNTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-2StfYicVXJE": {
+      "alt": "The Plaza de España in Seville, Spain, showing its brick Renaissance Revival buildings with a tall tiled tower, ornate azulejo tile details, a Spanish flag, and a decorative balustrade under a blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Aleksei Zaitcev / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-2StfYicVXJE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1593686849830-ae58e0a40e5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-3cxmNSju6WQ": {
+      "alt": "A brick Renaissance Revival tower with tiled details and a blue-and-white azulejo lamppost at Plaza de España in Seville, under a partly cloudy blue sky with bare winter trees.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Dina Spencer / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-3cxmNSju6WQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "winter",
+      "url": "https://images.unsplash.com/photo-1711104439358-b930b86cf226?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-3gAiajAfjXI": {
@@ -5917,6 +6070,27 @@
       "url": "https://images.unsplash.com/photo-1701010781532-629806b9839f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTY2ODg0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-9Xq3JN4fHwE": {
+      "alt": "The illuminated golden dome and ornate white stone facade of the Palacio de Bellas Artes glow against a dark night sky in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Juan Humberto Reyes Lule / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-9Xq3JN4fHwE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Palacio de Bellas Artes",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1697834995127-805eaf86d2e9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fFBhbGFjaW8lMjBkZSUyMEJlbGxhcyUyMEFydGVzfGVufDB8MXx8fDE3OTg0OTI1MDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-A74fJnb6JMg": {
       "alt": "Interior of Seville Cathedral showing a ribbed Gothic vault, stained-glass window, a large painting above the altar, and an ornate silver monstrance on a red-draped platform.",
       "attribution_required": false,
@@ -6352,6 +6526,29 @@
       "place": "indoor office or coworking space",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1771054244002-4445dc1da2eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4MDQ3ODM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Gy-GIcjsjlI": {
+      "alt": "Visitors stroll along the canal and arched bridge at Plaza de España in Seville, beneath the tall tower of the ornate brick building on a clear blue day.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Pierre Archi / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-Gy-GIcjsjlI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España, Seville",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1594308253141-4d026d7c365a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTl8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Gyr6rbkocjE": {
@@ -6816,6 +7013,29 @@
       "url": "https://images.unsplash.com/photo-1788882679829-fee300e8ae4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fGNsYXNzcm9vbSUyMHRlYWNoZXJ8ZW58MHwxfHx8MTc5NzY5NDk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-NppKWxUh5ZM": {
+      "alt": "The circular, cone-roofed new Basilica of Guadalupe in Mexico City under a cloudy sky, with cars passing on the street and people walking along the hedged plaza.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture",
+        "people"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Darien Attridge / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-NppKWxUh5ZM",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Basílica de Santa María de Guadalupe (new basilica)",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1796711154413-88c9f3922476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fE1leGljbyUyMENpdHklMjBhcmNoaXRlY3R1cmV8ZW58MHwxfHx8MTc5ODQ5MjU5NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-O4nTgxWr5Sc": {
       "alt": "A woman with her hair in a bun and a red scrunchie works on a laptop at a wooden desk beside a potted plant, a mug, and a notebook, under a framed black-and-white mountain photo.",
       "attribution_required": false,
@@ -6918,6 +7138,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1759903553693-844710c7b898?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTR8fHZpZGVvJTIwY2FsbCUyMGxhcHRvcCUyMHdvcmt8ZW58MHwxfHx8MTc5NzUyNjgxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-OnSxQMnOnS8": {
+      "alt": "The painted facade and clock tower of the Casa de la Panadería on Madrid's Plaza Mayor under an overcast sky, with a red-brown building and wrought-iron balconies beside it.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "city",
+        "attractions",
+        "culture"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Lucas Mayer / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-OnSxQMnOnS8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Plaza Mayor (Casa de la Panadería)",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1702566342490-1560dc7b2507?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fE1hZHJpZCUyMHBsYXphJTIwbWF5b3J8ZW58MHwxfHx8MTc5ODQ5MjY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Oy2kgWg0k_w": {
@@ -7234,6 +7476,28 @@
       "url": "https://images.unsplash.com/photo-1653463174308-518cff322388?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8Y293b3JraW5nJTIwc3BhY2UlMjBwZW9wbGV8ZW58MHwxfHx8MTc5Njg2NTM3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-Tzq3X5aonZU": {
+      "alt": "Low-angle view of the Giralda bell tower in Seville, with its brick Moorish-style lattice patterns and balconies rising against a deep blue sky, beside the Gothic cathedral.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Fadi Al Shami / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-Tzq3X5aonZU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Giralda tower and Seville Cathedral",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1664354565957-7ae562004e96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjN8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-UaMCMWxms1I": {
       "alt": "A silver mechanical pencil rests on a grey notebook with a snap-button leather strap, set against a black textured leather surface.",
       "attribution_required": false,
@@ -7298,6 +7562,30 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1716471453667-94383b1e4859?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8c3R1ZGVudCUyMHN0dWR5aW5nJTIwbGFwdG9wfGVufDB8MXx8fDE3OTY5NjE2MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-V9Ht1HfJ1F8": {
+      "alt": "Pedestrians stroll along an orange-tree-lined street toward the Giralda tower of Seville Cathedral, with sunlight flaring across the sky and outdoor café umbrellas on the right.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "city",
+        "architecture",
+        "cafe",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Marwan Aboul-Zelof / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-V9Ht1HfJ1F8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Giralda bell tower of Seville Cathedral, viewed down an orange-tree-lined pedestrian street",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1715463781821-9994033b5626?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-VUtVWShLlmM": {
@@ -7592,6 +7880,26 @@
       "url": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8aGFuZHNoYWtlJTIwYnVzaW5lc3N8ZW58MHwxfHx8MTc5NTk4NTcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-Ys9lVXQ-EhU": {
+      "alt": "A smiling woman in a white button-up shirt works on a laptop at a wooden table in front of a white lattice wall with a plant.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Ys9lVXQ-EhU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1765648684630-ac9c15ac98d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fHZpZGVvJTIwY2FsbCUyMGxhcHRvcCUyMHdvcmt8ZW58MHwxfHx8MTc5ODQ5Mjc1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-Z22qMTTCYHs": {
       "alt": "Evening view over a dense, low-rise cityscape of flat rooftops with water tanks, rising toward the tall spired Torre Latinoamericana under a hazy sky.",
       "attribution_required": false,
@@ -7737,6 +8045,28 @@
       "url": "https://images.unsplash.com/photo-1700561570982-5f845601c505?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8d2hpdGVib2FyZCUyMG1lZXRpbmd8ZW58MHwxfHx8MTc5NjMwMzAzNnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ZoluTNeldUU": {
+      "alt": "A sunny view across Seville's Plaza de España, showing its ornate brick Renaissance Revival buildings, tiled azulejo balustrades, a small canal and bridge, and a Spanish flag under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Joan Oger / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-ZoluTNeldUU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Plaza de España",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1559564477-d5a61d8f77b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-_eApKH0CFIs": {
       "alt": "A Christmas tree decorated with lace snowflakes, straw ornaments, and glass baubles stands beside a wooden nativity stable with small figurines in a warmly lit holiday display.",
       "attribution_required": false,
@@ -7859,6 +8189,29 @@
       "place": "modern office meeting room",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1577415124269-fc1140a69e91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8YnVzaW5lc3MlMjBtZWV0aW5nJTIwcHJvZmVzc2lvbmFsc3xlbnwwfDF8fHwxNzk0ODk2NzA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-atxYd8YgTAU": {
+      "alt": "Tourists stroll across the brick-and-tile Plaza de España in Seville under a clear blue sky, beneath its tall central tower and curved arcaded galleries.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Marwan Aboul-Zelof / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-atxYd8YgTAU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1715463293644-49ffee992692?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-bA-KlAX-1nw": {
@@ -8094,6 +8447,28 @@
       "url": "https://images.unsplash.com/photo-1600786704871-7c6da7c02232?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk3OTYxODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-dsDFvaMf7e4": {
+      "alt": "A brick Renaissance Revival tower with blue-tiled spire, framed by stone columns and an arch at Seville's Plaza de España under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Hernan Gonzalez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-dsDFvaMf7e4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Plaza de España, tower with blue-tiled spire seen through the arcade",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1650322651097-7c47497f7e30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjN8fFNldmlsbGUlMjBwbGF6YXxlbnwwfDF8fHwxNzk4NDkyNjUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-duL8ZKR4QD4": {
       "alt": "Two people in hats stand silhouetted in a dark archway, looking out at the sunlit tiled courtyard and ornate brick-and-tile arches of Seville's Plaza de España.",
       "attribution_required": false,
@@ -8238,6 +8613,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1602409202922-63b07e8dc61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk3MTI5MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-fJpxcAiL6jc": {
+      "alt": "A view across the Gothic pinnacles, tracery windows, and stone balustrade of a cathedral's rooftop under an overcast sky.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "culture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Nazrin Babashova / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-fJpxcAiL6jc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Seville Cathedral rooftop terraces",
+      "season": "winter",
+      "url": "https://images.unsplash.com/photo-1653136946610-1c9188cc4548?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTl8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ffkzerqk03Y": {
@@ -8602,6 +8999,28 @@
       "url": "https://images.unsplash.com/photo-1653133937976-43cbbb8f62c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fFNldmlsbGUlMjBzdHJlZXR8ZW58MHwxfHx8MTc5ODM5MTYxMHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ldIUBpr4PJA": {
+      "alt": "The Giralda tower, with its Moorish-style lattice patterns and Renaissance belfry topped by a weathervane, rises above orange trees and cream-colored buildings under a clear blue sky in Seville.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Matthew Waring / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-ldIUBpr4PJA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Giralda bell tower of Seville Cathedral",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1634156589964-22e88b7ab336?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-lhua6nSF-ns": {
       "alt": "A hand holds a wooden face-shaped ornament with an engraved portrait of a man in glasses, in front of a blurred Christmas tree with warm string lights.",
       "attribution_required": false,
@@ -8788,6 +9207,28 @@
       "place": "indoor event venue with stage and audience",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1659123086991-a2dfd827810f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fGNvbmZlcmVuY2UlMjBldmVudHxlbnwwfDF8fHwxNzk4MzAzNTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-moCexie9Qbo": {
+      "alt": "The painted facade and clock tower of the Casa de la Panadería on Madrid's Plaza Mayor, topped with a slate spire and golden finial under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Kristijan Arsov / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-moCexie9Qbo",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Casa de la Panadería, Plaza Mayor",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1658922185384-e2e40ed89330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fE1hZHJpZCUyMHBsYXphJTIwbWF5b3J8ZW58MHwxfHx8MTc5ODQ5MjY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-n95G8OgWtbA": {
