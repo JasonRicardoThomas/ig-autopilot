@@ -1,0 +1,72 @@
+{
+  "alt_text": "Close-up of a person writing in a notebook with a pen while seated on a blue-upholstered transit seat, with a blurred passenger in the background. in La Concha, San Sebastián. Text on the image: Chase a colleague without sounding pushy",
+  "attempts": 0,
+  "caption": "Following up is one of the most common moments in a working week, and one of the easiest to get wrong in English. Say too little and nothing moves. Say it too bluntly and a polite request can sound like criticism. The fix is a short sequence. Start with a light reminder that names the task. Ask for an update. Check whether anything is blocking it, which turns you from chaser into helper. Then suggest a specific new date, because a concrete day is far easier to answer than a vague \"soon\". Save the four phrases and adapt them to your next email or message. Small changes in tone make a big difference.\n\n#businessenglish #englishforprofessionals #learnenglishonline #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg",
+  "created": "2026-12-28T21:44:42.077508+00:00",
+  "date": "2026-12-30",
+  "headline": "Chase a colleague without sounding pushy",
+  "id": "2026-12-30-0-chase-a-colleague-withou",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "La Concha, San Sebastián",
+  "media": [
+    "posts/2026-12-30-0-chase-a-colleague-withou/reel.mp4",
+    "posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "pixabay-2561766",
+  "photo_credit": "StockSnap / Pixabay",
+  "pillar": "business_english",
+  "place": "la_concha_san_sebastian",
+  "region": "basque_country",
+  "scheduled_for": "2026-12-30T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Four phrases for follow-ups that stay polite and still get a reply.",
+      "headline": "Chase a colleague without sounding pushy",
+      "role": "cover"
+    },
+    {
+      "body": "Too direct sounds cold. Too soft gets ignored. The balance is a clear request in a friendly tone.",
+      "headline": "Why chasing feels awkward",
+      "role": "body"
+    },
+    {
+      "body": "\"Just a quick reminder about the budget file.\" Naming the item keeps the message clear and the tone light.",
+      "headline": "Start with a gentle nudge",
+      "role": "body"
+    },
+    {
+      "body": "\"Any update on the budget file?\" This asks for information, not an excuse. Add \"when you have a moment\" to soften it.",
+      "headline": "Ask for status, not blame",
+      "role": "body"
+    },
+    {
+      "body": "\"Is there anything blocking it?\" You stop being the chaser and become a helper. It invites them to explain what's stuck.",
+      "headline": "Offer help, find the blocker",
+      "role": "body"
+    },
+    {
+      "body": "\"Would Thursday work as a new date?\" A specific day is easier to agree to than \"soon\" or \"when you can\".",
+      "headline": "Propose a new date",
+      "role": "body"
+    },
+    {
+      "body": "\"Quick reminder about the budget file. Is anything blocking it? Would Thursday work as a new date?\"",
+      "headline": "Put it all together",
+      "role": "body"
+    },
+    {
+      "body": "Practise real workplace phrases with a teacher who adapts every lesson to your job.",
+      "headline": "Business English, taught with care",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "be_reminder",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
