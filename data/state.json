@@ -1,8 +1,8 @@
 {
   "last_published": "2026-12-29T14:32:17.473335+00:00",
   "mix_debt": {
-    "carousel": 0.6500000000000006,
-    "reel": -0.24999999999999578,
+    "carousel": -0.1999999999999994,
+    "reel": 0.6000000000000042,
     "single": -0.4
   },
   "moment_posts": {
@@ -38,17 +38,17 @@
     "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": -0.37788461538461593,
-    "city_life": -0.19727564102564055,
-    "consulting": -0.18060897435897383,
-    "english_tips": 0.06474358974359026,
-    "high_impact": 0.13333333333333247,
-    "level_test": 0.5573717948717952,
-    "news_english": 0.13333333333333253,
-    "resources": 0.06474358974359049,
-    "sectors": 0.23749999999999957,
+    "business_english": -0.27788461538461595,
+    "city_life": -0.16394230769230722,
+    "consulting": -0.11394230769230716,
+    "english_tips": 0.09807692307692359,
+    "high_impact": 0.39999999999999913,
+    "level_test": -0.3759615384615381,
+    "news_english": 0.3999999999999992,
+    "resources": 0.09807692307692381,
+    "sectors": 0.3374999999999996,
     "trending": -0.5000000000000012,
-    "writing": 0.06474358974359037
+    "writing": 0.0980769230769237
   },
   "recent_titles": [
     [
@@ -58,18 +58,22 @@
     [
       "2026-12-30",
       "Chase a colleague without sounding pushy"
+    ],
+    [
+      "2026-12-31",
+      "Which CEFR level do employers ask for?"
     ]
   ],
   "region_debt": {
-    "barcelona": -0.40000000000000047,
-    "basque_country": -0.5,
-    "cantabria": 0.35000000000000075,
-    "galicia": 0.4000000000000007,
-    "madrid": -0.25000000000000033,
-    "mallorca": 0.30000000000000016,
-    "mexico_city": 0.1499999999999994,
-    "seville": -0.34999999999999876,
-    "valladolid": 0.29999999999999993
+    "barcelona": -0.28000000000000047,
+    "basque_country": -0.4,
+    "cantabria": 0.42000000000000076,
+    "galicia": 0.4800000000000007,
+    "madrid": -0.20000000000000034,
+    "mallorca": 0.36000000000000015,
+    "mexico_city": -0.4200000000000006,
+    "seville": -0.31999999999999873,
+    "valladolid": 0.35999999999999993
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -102,6 +106,7 @@
     "hi_since_for": "2026-12-11",
     "hi_soften": "2026-12-13",
     "hi_th": "2026-12-16",
+    "lt_cefr_jobs": "2026-12-31",
     "lt_find": "2026-12-13",
     "lt_levels": "2026-12-19",
     "re_fact_claim": "2026-11-27",

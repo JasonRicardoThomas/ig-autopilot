@@ -1,0 +1,58 @@
+{
+  "alt_text": "The circular, cone-roofed new Basilica of Guadalupe in Mexico City under a cloudy sky, with cars passing on the street and people walking along the hedged plaza. in Centro Histórico, Mexico City. Text on the image: Which CEFR level do employers ask for?",
+  "attempts": 0,
+  "caption": "Which CEFR level do employers ask for?. • Customer-facing roles: B2\n• Managers: B2–C1\n• International leadership: C1\n• Check the job ad's wording.\n\n#cefr #nivelingles #learnenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "created": "2026-12-29T19:17:10.200733+00:00",
+  "date": "2026-12-31",
+  "headline": "Which CEFR level do employers ask for?",
+  "id": "2026-12-31-0-which-cefr-level-do-empl",
+  "kind": "carousel",
+  "location_id": null,
+  "location_name": "Centro Histórico, Mexico City",
+  "media": [
+    "posts/2026-12-31-0-which-cefr-level-do-empl/slide_1.jpg",
+    "posts/2026-12-31-0-which-cefr-level-do-empl/slide_2.jpg",
+    "posts/2026-12-31-0-which-cefr-level-do-empl/slide_3.jpg",
+    "posts/2026-12-31-0-which-cefr-level-do-empl/slide_4.jpg",
+    "posts/2026-12-31-0-which-cefr-level-do-empl/slide_5.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-NppKWxUh5ZM",
+  "photo_credit": "Darien Attridge / Unsplash",
+  "pillar": "level_test",
+  "place": "centro_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2026-12-31T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "",
+      "headline": "Which CEFR level do employers ask for?",
+      "role": "cover"
+    },
+    {
+      "body": "Customer-facing roles: B2",
+      "headline": "1",
+      "role": "body"
+    },
+    {
+      "body": "Managers: B2–C1",
+      "headline": "2",
+      "role": "body"
+    },
+    {
+      "body": "International leadership: C1",
+      "headline": "3",
+      "role": "body"
+    },
+    {
+      "body": "WhatsApp +52 1 55 1370 6864",
+      "headline": "Book your free level chat",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "lt_cefr_jobs",
+  "warnings": [
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
