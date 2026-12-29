@@ -1,5 +1,24 @@
 {
   "photos": {
+    "pixabay-1004258": {
+      "alt": "Two wine glasses with a dark wine bottle silhouetted against a black background, lit with warm and blue edge highlights on a reflective surface.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Quadronet_Webdesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1004258",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g7285a6767079d0a0fc7ecf96e19d1847446ef689b219fc1e990380a7d19ff56d4016f678a8e5143189330af8695b752016df6d23258937f0ddf2ef528e332ffa_1280.jpg",
+      "verified": true
+    },
     "pixabay-10096664": {
       "alt": "A smiling woman in glasses and a beige blazer writes in a notebook at a bright office desk beside a laptop, a phone, and printed charts.",
       "attribution_required": false,
@@ -1176,6 +1195,25 @@
       "place": "narrow medieval street with stone buildings, wrought-iron balconies and ornate lanterns (resembles the Gothic Quarter)",
       "season": "any",
       "url": "https://pixabay.com/get/gd429c7821e6e4c1ea4ff4d0c4d7ee0c1de9b614e646a83fba5d34764c27b7c0478ef3292c49afc1d849424050608d1f0ab39a1962c566afadf41856ce3c25350_1280.jpg",
+      "verified": true
+    },
+    "pixabay-2196216": {
+      "alt": "A black-and-white studio portrait of a smiling woman with a ponytail touching paws with a Doberman wearing a pearl necklace, against a plain light backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "YamaBSM / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2196216",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g3b04757bfb575a232a68234c933e64f2246e90cdf611dbfaad188132541907b5f55d4f6cef9a52abb1b264da0d78c14a23582a471b9ab34ac0cfcd766015020c_1280.jpg",
       "verified": true
     },
     "pixabay-2245807": {
@@ -2654,6 +2692,25 @@
       "url": "https://pixabay.com/get/gff6e35b11810a4642b34fd3c75404f5d7102166300a3322bd82350b87a75cc4251079d15981330191c3d3a7a3f50d7a670b00124d8ea0f91f9afff50ac0e5f41_1280.jpg",
       "verified": true
     },
+    "pixabay-422138": {
+      "alt": "A pint of amber ale with a white foam head sits on a wooden table, backlit by warm sunlight that casts a shadow across the wood.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "stux / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-422138",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g15ee5d6603cafa1ca57eb3b2c3e43e34c80ca723f4dbd35e3188e91e1d75d42324e50b460a8d768a6bc761ad1e0340c56b5d3fa0bcaee3e79c670128bb56c516_1280.jpg",
+      "verified": true
+    },
     "pixabay-4222025": {
       "alt": "A steaming patterned mug, a pair of wire-rimmed glasses, and an open laptop sit on a white desk in a bright, softly lit workspace.",
       "attribution_required": false,
@@ -2772,6 +2829,28 @@
       "url": "https://pixabay.com/get/g5f263d44893d12bd0680b3aa2a04b7a2e78c2fc367ebf24c6c41043d7bdf696ecb74e2e8669141648ad98d43ba9269c4e6bf29c8b4b4fc9a914474946212c80c_1280.jpg",
       "verified": true
     },
+    "pixabay-4292264": {
+      "alt": "A bright, modern co-working or library corridor with navy shelving, orange lounge chairs, pendant lamps, and rows of tables and chairs along floor-to-ceiling windows.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study",
+        "books",
+        "architecture"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "dnlrmrzsnz / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4292264",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "modern library or co-working space with a long window-lined corridor",
+      "season": "any",
+      "url": "https://pixabay.com/get/gc14e26b26c8494ad9a497b232c71225fd16f23b5efa656c8163ee616135d43f9e5d1628fa8cde8010a64e361115a9f812999786118ae47d9a8988ee0d02156b7_1280.jpg",
+      "verified": true
+    },
     "pixabay-4332989": {
       "alt": "Visitors row boats on the canal at Plaza de España in Seville, with the ornate brick-and-tile Renaissance Revival buildings, arched arcades, and a small bridge in the background.",
       "attribution_required": false,
@@ -2855,6 +2934,25 @@
       "url": "https://pixabay.com/get/g7b5558fc04f490f1bfea139a40c803f1351bc13212e117b321e2376eea53b4425e9a33452abb9aab3d2b8a783bfa89a25b06616dd0720075dd918473af2689ed_1280.jpg",
       "verified": true
     },
+    "pixabay-4455840": {
+      "alt": "Square pieces of dark chocolate embossed with cacao pod designs sit on a dark wooden surface beside scattered cocoa shavings, a wooden-handled utensil, and a crumpled blue cloth.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "jan_photo / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4455840",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g888952ff11f15b602df8a7e6acc5e9142b6ab7c41ff33af1b7021c5ec9d9eca9b1141f33ff9f29be0d4a06659ec31d0638b24e36238586f98c791989a14b2a50_1280.jpg",
+      "verified": true
+    },
     "pixabay-4515218": {
       "alt": "A blue microphone on a stand in the foreground faces a blurred event hall with round tables under white cloths, ceiling spotlights, and guests in the background.",
       "attribution_required": false,
@@ -2914,6 +3012,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gb7f6ec9638d61c892a90f00041f34be64a6a6fa6d63fa657a28822e7381a89868ac8748005f7fd8d8db2a5cd950d565a799bd9a231624ba3e8dc696e13a249f1_1280.jpg",
+      "verified": true
+    },
+    "pixabay-4568762": {
+      "alt": "A man in a black suit, white shirt, black tie, and dark-framed glasses sits on a stool against a dark studio backdrop, wearing a metal wristwatch.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "elsimage / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4568762",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g528e7747ecb8ec05dcc89130fca90ece895459e7675721ecefab1b9793b2a06f7b69a2e93617537dce3c9b41c835176e766d3a55607fc28b72da579364eec984_1280.jpg",
       "verified": true
     },
     "pixabay-4591173": {
@@ -3344,6 +3461,25 @@
       "url": "https://pixabay.com/get/g47fbb678e9041b332ee151452b9a94fedaa631bade58610a080588e25d2552c20888ab01b1a6800d8ad318853ee17e495889f9da089e3b1fd07bde28558d13f9_1280.jpg",
       "verified": true
     },
+    "pixabay-5342927": {
+      "alt": "A man in a dark checked suit, white shirt and dark tie holds a black fedora while seated in a chair against a dark studio backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "RingoStudio / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5342927",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g204161e8a13115c1afb907e95f2523574c115cc14e532138ac5ca283ffd187afab4480cf091736cfdb387b806c300bb3dec77f4abe236d8ab2896dd750b0476e_1280.jpg",
+      "verified": true
+    },
     "pixabay-5350109": {
       "alt": "Visitors stroll across the brick-paved Plaza de España in Seville, past its ornate Renaissance Revival tower and arcaded buildings with tiled benches along the edge.",
       "attribution_required": false,
@@ -3384,6 +3520,26 @@
       "place": "ballet studio with barre against a plain white backdrop",
       "season": "any",
       "url": "https://pixabay.com/get/g0a7eafc0b139c26fb10005f517d1bb26545ab5cca1f99ce6119a052de96b8becc7ab8aa2e896d18683db52973c19fdba7c31a51c0e9d27c873d68a71711b0989_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5374568": {
+      "alt": "A plate of chocolate madeleines topped with chopped nuts sits beside a stack of old books, vintage photographs, a copper pan, and a jar of dried flowers on a linen tablecloth.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "blandinejoannic / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5374568",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gd02ca78d7be31f40533dc75abe7a40242048b113a21130090ec72bb2d7275720ecc8f8276940c8ab29cb2ce6f261bbcf49dab3b362494c5e4d65a84ac4350c92_1280.jpg",
       "verified": true
     },
     "pixabay-5433224": {
@@ -3745,6 +3901,26 @@
       "url": "https://pixabay.com/get/gb8e130805219b8d81d0f3fb68793fb4b5c70c102d6f9b1ee3ed8cc66d89afdee1c071dc8a680dc142232ee663282f01b48088c225efb92b6735d034038ac42f1_1280.jpg",
       "verified": true
     },
+    "pixabay-6031155": {
+      "alt": "A man in a grey suit, glasses, and a checked orange-and-navy shirt holds a phone to his ear and adjusts his tie against a plain black studio background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "michael_schueller / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6031155",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g6da76b7b6f05fd1317fc046c6d633b126be766162e88ed9432753383084db79bed3625abe30d538cccfc62d89a6b17020dcd17975bab421c187b93c8c213d409_1280.jpg",
+      "verified": true
+    },
     "pixabay-614711": {
       "alt": "Rows of old leather-bound books fill tall wooden shelves beside an ornate black wrought-iron spiral staircase in a historic library.",
       "attribution_required": false,
@@ -4002,6 +4178,27 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g1e559bf565f6d236e567ac6e52b545084cfb1f8e8d17ad11577ecc6af36747c9c2059c3750370623ee0d8669699ed941ebcd8964f1c6f27f549c61b57d14c2e3_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6798956": {
+      "alt": "A woman in a black business suit holds a blank white clipboard in front of her face against a plain white studio background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Mariakray / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6798956",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gda963f543a3ba0a651b94dfff60894cb67be30817240d6c084f729bb6ce21da669c0d58bbf9fb186f910f7e937a85147ff95969859234b393cb695646a8f4d54_1280.jpg",
       "verified": true
     },
     "pixabay-6889027": {
@@ -4411,6 +4608,26 @@
       "url": "https://pixabay.com/get/g367ff898743170370a11e415d98d0b9d59e46e3bfa0ec0b7c1d9cd9872da9f9d881d09b66be5ae57682748c440d8f4f64538150000fbce109948da4a2ff86051_1280.jpg",
       "verified": true
     },
+    "pixabay-7607385": {
+      "alt": "A man in a white polo shirt and glasses holds a phone to his ear while standing behind a smiling woman seated at a desk with a laptop, in front of a colorful feather-patterned wall.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "F1Digitals / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7607385",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "indoor office or studio",
+      "season": "any",
+      "url": "https://pixabay.com/get/g5419b0d94759987234804ba066da381b9293682e1f2f0409f5fa1f0bc791e736bee7774ed30b8ab351a34c9393772c034892564cf1298de87346f7c187ea67f5_1280.jpg",
+      "verified": true
+    },
     "pixabay-7631742": {
       "alt": "A plate of mixed salad with thinly sliced cured ham, melon, cherry tomato, radicchio, lettuce and shaved cheese, with drinking glasses and another dish on the table behind it.",
       "attribution_required": false,
@@ -4448,6 +4665,26 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g7efd17a5d9d058a86406ff90158b5d1640a4f26926937dc4f25d52e7bf13ed38c48aa1f46fd4dd93f6b414a8fed75cf027fdf2165570acc62a8ed9e7eedf4452_1280.jpg",
+      "verified": true
+    },
+    "pixabay-7743567": {
+      "alt": "A woman with a blonde bob and a black-and-gold patterned shawl smiles while adjusting knobs on an audio mixing console in a studio with blue curtains.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Nasimlola / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-7743567",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "recording studio or audio control room",
+      "season": "any",
+      "url": "https://pixabay.com/get/g6254de5b1dbf2d32489862cda352283915ba2f8f05ab6a61b65bb5f5932c998eb08387a4caf29a00713a2294a0e6eadf589fa59776da7597fadc9d0f25c457eb_1280.jpg",
       "verified": true
     },
     "pixabay-7747563": {
@@ -4693,6 +4930,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g9572d508da395f500c5585e42882dbcaeef9465532f6a5662998fae8ec09f8bb2dcef863ab401d04e4bcc8b9db976708b4ebda6c4a7be7345006f0dcac6d5a8e_1280.jpg",
+      "verified": true
+    },
+    "pixabay-8180481": {
+      "alt": "A smiling young man with short dark hair wears a white oversized t-shirt against a plain pink studio backdrop.",
+      "attribution_required": false,
+      "categories": [
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "AngelRound / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8180481",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g8bc0fb991d16cd27a119980c20cf5c9e4ad261e0d5346d1180e09c2ad3109796a624812fa125752b9b7960aee71474283d15ffe0b5cd3ca6da4925660147ad2c_1280.jpg",
       "verified": true
     },
     "pixabay-8227623": {
@@ -5120,6 +5376,26 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g92b1ba55d6304f539260939176dd994ab01281b53c951c0f2ea70cb0e38bcc7c1609e8a01f3c3ac73e0be2b12e93d7f0fd81ec53873b12800aebf2e6ccc73bea_1280.jpg",
+      "verified": true
+    },
+    "pixabay-9735441": {
+      "alt": "A dusted berry tart with raspberries, blueberries, and a blackberry sits on a dark plate beside a spoon, with dandelion seed heads in a copper jug and a black mug on a wooden table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "guvo59 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-9735441",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "summer",
+      "url": "https://pixabay.com/get/ge74cfb8a02a615af44cd1c2109e8c948c6d53ebc1a148b331f1546c1706551fdc600f505fc367e606f6fd72bd2ec8e7a4bc625f3c733dc71b781ea0d425bc2f5_1280.jpg",
       "verified": true
     },
     "pixabay-974242": {
@@ -7013,6 +7289,26 @@
       "url": "https://images.unsplash.com/photo-1788882679829-fee300e8ae4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fGNsYXNzcm9vbSUyMHRlYWNoZXJ8ZW58MHwxfHx8MTc5NzY5NDk2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-NcpGG8t37Bw": {
+      "alt": "A smiling woman in a white button-up shirt works on a laptop at a wooden table, seated on a wooden bench beside a white lattice wall and a leafy plant.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-NcpGG8t37Bw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1765648684555-de2d0f6af467?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4NTY4NjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-NppKWxUh5ZM": {
       "alt": "The circular, cone-roofed new Basilica of Guadalupe in Mexico City under a cloudy sky, with cars passing on the street and people walking along the hedged plaza.",
       "attribution_required": false,
@@ -7397,6 +7693,26 @@
       "url": "https://images.unsplash.com/photo-1677498727774-e4f66003d1c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-S3DuK-7Ug28": {
+      "alt": "A dark silhouette of a man in a suit with earphones sits at a desk in front of a bright window, working at a computer.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Erik Mclean / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-S3DuK-7Ug28",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1635519514639-ee2bcd35ef37?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fG1hbiUyMG9uJTIwcGhvbmUlMjBjYWxsJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTg1Njg3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-SVAU5uPs7y8": {
       "alt": "An open book, a laptop, and a dark coffee in a red cup and saucer rest on a weathered wooden outdoor table, with a canvas bag on the paved ground below.",
       "attribution_required": false,
@@ -7416,6 +7732,28 @@
       "place": "outdoor cafe table",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1631910081793-db76dce095d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fHJlYWRpbmclMjBjb2ZmZWUlMjBjYWZlfGVufDB8MXx8fDE3OTgyMTk3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-ScanyB_RFAs": {
+      "alt": "A woman with curly hair and glasses writes in a notebook beside a laptop at a wooden desk in a bright room with large windows, a blue sofa, and lush green plants outside.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Sweet Life / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ScanyB_RFAs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1683534239440-3b741f48a7ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4NTY4NjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-SmYcPgbZakk": {
@@ -8701,6 +9039,27 @@
       "url": "https://images.unsplash.com/photo-1734120113509-f2813e863650?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTN8fHN0dWRlbnQlMjBzdHVkeWluZyUyMGxhcHRvcHxlbnwwfDF8fHwxNzk3NjExNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-gb9qCyPKUm8": {
+      "alt": "A pensive man with a mustache rests his chin on his hand in a dim room while loose blank sheets of paper and a corded telephone surround him.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Lennart Rothe / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-gb9qCyPKUm8",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1753955671270-57a5dd1295db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fG1hbiUyMG9uJTIwcGhvbmUlMjBjYWxsJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTg1Njg3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-hF9TAvD6VRY": {
       "alt": "An empty, sunny street in a small Spanish town lined with white and red-trimmed houses, wrought-iron balconies, and a red no-entry sign under a clear blue sky.",
       "attribution_required": false,
@@ -8784,6 +9143,26 @@
       "place": "Giralda bell tower, Seville Cathedral area",
       "season": "summer",
       "url": "https://images.unsplash.com/photo-1739582767254-0c15c69b4e0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8U2V2aWxsZSUyMGNhdGhlZHJhbHxlbnwwfDF8fHwxNzk2NTgzNzE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-j46DYwOSj_M": {
+      "alt": "Several people work on laptops at a long conference table in a plain indoor meeting room with a wall-mounted TV and a whiteboard, one wearing a face mask.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Rizal Ramadhany / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-j46DYwOSj_M",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1744411417299-7a4d1280d1d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fGNvd29ya2luZyUyMHNwYWNlJTIwcGVvcGxlfGVufDB8MXx8fDE3OTg1Njg4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-kGkGReJ6yUc": {
@@ -9311,6 +9690,26 @@
       "url": "https://images.unsplash.com/photo-1688304997602-d0e57bc643eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTgzOTE0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-p2I8GsHn46Y": {
+      "alt": "A woman in a white shirt and black trousers works on a laptop at a wooden table on an outdoor terrace beside a white lattice wall and a wooden bench.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "FOTOGRAFÍA EDITORIAL / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-p2I8GsHn46Y",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "outdoor seating area with wooden bench and lattice wall",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1765648684604-fd0accdbe617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjl8fHdvbWFuJTIwd29ya2luZyUyMGxhcHRvcCUyMG9mZmljZXxlbnwwfDF8fHwxNzk4NTY4NjgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-pLybV75vkP4": {
       "alt": "A bearded man in a dark jacket and cap types on a open silver laptop with a blank dark screen, in a blurred, neutral indoor setting.",
       "attribution_required": false,
@@ -9491,6 +9890,26 @@
       "place": "Palacio de Bellas Artes",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1628301764660-af899e6151bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8TWV4aWNvJTIwQ2l0eSUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk2NTgzNzc3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-sRve5kxcoUY": {
+      "alt": "A woman in a striped top works at a computer inside a beige glass-walled acoustic booth in an office with a exposed wooden ceiling.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Ewan Buck / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-sRve5kxcoUY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "office with a glass acoustic pod",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1674916975508-cbd2b00176c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjl8fGNvd29ya2luZyUyMHNwYWNlJTIwcGVvcGxlfGVufDB8MXx8fDE3OTg1Njg4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-scZgf1cBPps": {
@@ -10208,6 +10627,25 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Study_Areas_on_3rd_Floor_at_the_HCC.jpg/1920px-Study_Areas_on_3rd_Floor_at_the_HCC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-106149106": {
+      "alt": "Two corn tortilla tacos filled with saucy braised beef sit on a dark plate with lime wedges, with more dishes and salsa on a wooden table behind them.",
+      "attribution_required": true,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Valeria Monserrat Gomez / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-106149106",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tacos_de_mole_de_res.jpg/1920px-Tacos_de_mole_de_res.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-106186752": {
       "alt": "A man in a gray suit and a woman in a dark blazer sit across from each other at a glass conference table in a plain office, with the man holding a small paper and the woman holding a pen.",
       "attribution_required": true,
@@ -10248,6 +10686,46 @@
       "place": "Almudena Cathedral and the Royal Palace area",
       "season": "summer",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Madrid_cathedral_2020_-_view_from_the_dome.jpg/1920px-Madrid_cathedral_2020_-_view_from_the_dome.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-113588276": {
+      "alt": "Several people wearing black face masks and lanyards sit in a row, lit by warm light, at an indoor event with a plain wall behind them.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist / Wikimedia Commons (Public domain)",
+      "generic_ok": true,
+      "id": "wikimedia-113588276",
+      "license": "Public domain",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/World_Food_Prize_2021_20211021-OSEC-LSC-0217_%2851618668961%29.jpg/1920px-World_Food_Prize_2021_20211021-OSEC-LSC-0217_%2851618668961%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-113588280": {
+      "alt": "Two men in dark suits sit on stage at an indoor event with microphones, one gesturing as he speaks, while a large screen with blue lighting shows a man's face behind them.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "U.S. Department of Agriculture Lance Cheung/Multimedia PhotoJournalist / Wikimedia Commons (Public domain)",
+      "generic_ok": true,
+      "id": "wikimedia-113588280",
+      "license": "Public domain",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/World_Food_Prize_2021_20211021-OSEC-LSC-0192_%2851619537650%29.jpg/1920px-World_Food_Prize_2021_20211021-OSEC-LSC-0192_%2851619537650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-136530209": {
@@ -12030,6 +12508,25 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Julia_Row_New_Orleans_Mexican_Restaurant_Lunch_01.jpg/1920px-Julia_Row_New_Orleans_Mexican_Restaurant_Lunch_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-9716742": {
+      "alt": "An empty open-plan office with blue-gray cubicle partitions, carpet tiles, and blue structural columns, with one person visible at a desk in the far background.",
+      "attribution_required": true,
+      "categories": [
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Asa Wilson / Wikimedia Commons (CC BY-SA 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-9716742",
+      "license": "CC BY-SA 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "open-plan office with cubicles",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/CubeSpace.jpg/1920px-CubeSpace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-98179213": {
