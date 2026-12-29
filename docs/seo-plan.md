@@ -30,7 +30,7 @@ so the queue is ranked by what already works on the site plus clear search inten
 - [x] AI English: the top 100 words and phrases (free list) — sector series — scheduled 23 Dec 2026, 09:00 Mexico City (not emailed; links the 12 Dec C1 AI lesson and the IT list): https://livinwithme.net/2026/12/23/ai-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=9412&action=edit)
 - [x] IT and tech English: the top 100 words and phrases — sector series — published 16 Dec 2026 (Jason approved; emailed to subscribers, Jetpack Social, Instagram carousel + story, Facebook): https://livinwithme.net/2026/12/16/it-english-vocabulary-top-100/ (edit: https://livinwithme.net/wp-admin/post.php?post=9171&action=edit)
 - [x] English phrases for meetings: open, interrupt, disagree and close politely — scheduled 26 Dec 2026, 09:00 Mexico City (not emailed; 5 in-text images; links the email templates post and the A1–A2 online meetings lesson): https://livinwithme.net/2026/12/26/english-phrases-for-meetings/ (edit: https://livinwithme.net/wp-admin/post.php?post=9548&action=edit)
-- [ ] Falsos amigos en el inglés de trabajo: actually, assist, eventually y más — Spanish
+- [x] Falsos amigos en el inglés de trabajo: actually, assist, eventually y más — Spanish — scheduled 30 Dec 2026, 09:00 Mexico City (not emailed; 5 in-text images; links the correo formal and meeting phrases posts): https://livinwithme.net/2026/12/30/falsos-amigos-en-ingles-trabajo/ (edit: https://livinwithme.net/wp-admin/post.php?post=10495&action=edit)
 - [ ] Job interview in English: 15 common questions and strong sample answers
 - [ ] Hospitality and tourism English: the top 100 words and phrases — sector series
 - [ ] CEFR levels explained: A1 to C2 and what each means at work
