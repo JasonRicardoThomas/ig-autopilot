@@ -1,9 +1,10 @@
 {
   "alt_text": "A woman in a dark top rests her chin on her hand while working on a laptop covered in stickers, with a phone on the table and blurred string lights behind her in a dim, black-and-white indoor setting. in Centro Histórico, Mexico City. Text on the image: 'Informations' doesn't exist",
   "approved_via": "review",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Spanish says \"consejos\" and \"informaciones\", so it feels natural to say \"advices\" and \"informations\" in English. But in English, information, advice, feedback and equipment are uncountable. They have no plural form. Try this: \"Thanks for the feedback\", not \"feedbacks\". \"Some advice\", not \"advices\". If you need to count, use \"a piece of\": a piece of advice, a piece of information. And ask \"How much information?\", not \"how many\". It is a small change, but it is one of the quickest ways to make your emails and meetings sound more polished. A useful goal for the new year: fix one habit like this each week, and it will soon sound natural.\n\n#englishforwork #englishtips #businessenglish #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-29-0-informations-doesn-t-exi/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-29-0-informations-doesn-t-exi/cover.jpg",
   "created": "2026-12-27T17:33:11.170650+00:00",
   "date": "2026-12-29",
   "headline": "'Informations' doesn't exist",
@@ -15,11 +16,16 @@
     "posts/2026-12-29-0-informations-doesn-t-exi/reel.mp4",
     "posts/2026-12-29-0-informations-doesn-t-exi/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-29-0-informations-doesn-t-exi/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-29-0-informations-doesn-t-exi/cover.jpg"
+  ],
   "moment": "new_year_goals",
   "photo": "unsplash-_gZcwffbZ9k",
   "photo_credit": "Murat / Unsplash",
   "pillar": "high_impact",
   "place": "centro_cdmx",
+  "published_at": "2026-12-29T14:32:17.473335+00:00",
   "region": "mexico_city",
   "scheduled_for": "2026-12-29T14:30:00+00:00",
   "slides": [
@@ -59,7 +65,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_informations",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
