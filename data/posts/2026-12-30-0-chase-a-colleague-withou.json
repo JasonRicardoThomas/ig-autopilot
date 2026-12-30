@@ -1,9 +1,10 @@
 {
   "alt_text": "Close-up of a person writing in a notebook with a pen while seated on a blue-upholstered transit seat, with a blurred passenger in the background. in La Concha, San Sebastián. Text on the image: Chase a colleague without sounding pushy",
   "approved_via": "review",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Following up is one of the most common moments in a working week, and one of the easiest to get wrong in English. Say too little and nothing moves. Say it too bluntly and a polite request can sound like criticism. The fix is a short sequence. Start with a light reminder that names the task. Ask for an update. Check whether anything is blocking it, which turns you from chaser into helper. Then suggest a specific new date, because a concrete day is far easier to answer than a vague \"soon\". Save the four phrases and adapt them to your next email or message. Small changes in tone make a big difference.\n\n#businessenglish #englishforprofessionals #learnenglishonline #euskadi #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg",
   "created": "2026-12-28T21:44:42.077508+00:00",
   "date": "2026-12-30",
   "headline": "Chase a colleague without sounding pushy",
@@ -15,11 +16,16 @@
     "posts/2026-12-30-0-chase-a-colleague-withou/reel.mp4",
     "posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-30-0-chase-a-colleague-withou/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2026-12-30-0-chase-a-colleague-withou/cover.jpg"
+  ],
   "moment": null,
   "photo": "pixabay-2561766",
   "photo_credit": "StockSnap / Pixabay",
   "pillar": "business_english",
   "place": "la_concha_san_sebastian",
+  "published_at": "2026-12-30T14:32:16.473249+00:00",
   "region": "basque_country",
   "scheduled_for": "2026-12-30T14:30:00+00:00",
   "slides": [
@@ -64,7 +70,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "be_reminder",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
