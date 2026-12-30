@@ -1,0 +1,79 @@
+{
+  "alt_text": "A woman with curly hair and glasses writes in a notebook beside a laptop at a wooden desk in a bright room with large windows, a blue sofa, and lush green plants outside. in Torre de Hércules, A Coruña. Text on the image: Footfall, year on year: English from retail news",
+  "attempts": 0,
+  "caption": "Fewer people visited UK shopping areas on Boxing Day than a year earlier, according to one set of figures. It's a good story for learning how reporters write about numbers. Three useful pieces of language:\n• footfall: the number of people visiting a shop or area\n• year on year: compared with the same period last year\n• below last year's level: lower than before Grammar point: news reports often use the present simple for the source and the past simple for the result. \"Figures show footfall fell.\" Try writing one sentence about your own sector using \"year on year\". Story: BBC News\n\n#englishgrammar #newsenglish #learnenglish #galicia #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2026-12-31-0-footfall-year-on-year-en/cover.jpg",
+  "created": "2026-12-30T18:47:38.735116+00:00",
+  "date": "2026-12-31",
+  "headline": "Footfall, year on year: English from retail news",
+  "id": "2026-12-31-0-footfall-year-on-year-en",
+  "kind": "reel",
+  "live_topic": {
+    "id": "news_0c258764dd",
+    "live": "news",
+    "points": [
+      "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level."
+    ],
+    "source": {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+    },
+    "title": "Boxing Day sales footfall down 11% year on year"
+  },
+  "location_id": null,
+  "location_name": "Torre de Hércules, A Coruña",
+  "media": [
+    "posts/2026-12-31-0-footfall-year-on-year-en/reel.mp4",
+    "posts/2026-12-31-0-footfall-year-on-year-en/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-ScanyB_RFAs",
+  "photo_credit": "Sweet Life / Unsplash",
+  "pillar": "news_english",
+  "place": "torre_hercules_coruna",
+  "region": "galicia",
+  "scheduled_for": "2026-12-31T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "One retail news story, three phrases and one grammar point.",
+      "headline": "Quiet shops, useful English",
+      "role": "cover"
+    },
+    {
+      "body": "Shopper visits across UK retail areas fell 11% compared with last year, according to MRI Software figures.",
+      "headline": "The story, in plain English",
+      "role": "body"
+    },
+    {
+      "body": "Footfall: the number of people who visit a shop or area. Example: \"Footfall rose near the station.\"",
+      "headline": "Word 1: footfall",
+      "role": "body"
+    },
+    {
+      "body": "Year on year: compared with the same period last year. Example: \"Online orders grew year on year.\"",
+      "headline": "Phrase 2: year on year",
+      "role": "body"
+    },
+    {
+      "body": "Below last year's level: lower than before. Example: \"Attendance was below last year's level.\"",
+      "headline": "Phrase 3: below last year's level",
+      "role": "body"
+    },
+    {
+      "body": "Reporters use present simple for the source, past simple for the result: \"Figures show footfall fell.\"",
+      "headline": "Grammar: present simple, then past simple",
+      "role": "body"
+    },
+    {
+      "body": "Practical, premium English teaching for professionals, built around the way you work.",
+      "headline": "Business English from real news",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "news_0c258764dd",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}

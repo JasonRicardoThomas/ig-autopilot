@@ -1,14 +1,14 @@
 {
   "last_published": "2026-12-30T14:32:16.473249+00:00",
   "mix_debt": {
-    "carousel": -0.1999999999999994,
-    "reel": 0.6000000000000042,
+    "carousel": 0.10000000000000059,
+    "reel": 0.30000000000000426,
     "single": -0.4
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
     "fil_guadalajara:2026-11-28": 2,
-    "new_year_goals:2027-01-01": 1,
+    "new_year_goals:2027-01-01": 2,
     "posadas:2026-12-16": 4
   },
   "moment_week": {
@@ -17,10 +17,11 @@
     "2026-W49": 2,
     "2026-W50": 2,
     "2026-W51": 2,
-    "2026-W53": 1
+    "2026-W53": 2
   },
   "news_used": {
     "news_01549ef386": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "news_0c258764dd": "Boxing Day sales footfall down 11% year on year",
     "news_1f475a1b7e": "When will Poundland shops close? Five key questions answered",
     "news_3e51323a05": "Millions of drivers face possible payment delays after car finance compensation ",
     "news_40bdd26225": "What is happening to UK prices?",
@@ -38,17 +39,17 @@
     "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": -0.27788461538461595,
-    "city_life": -0.16394230769230722,
-    "consulting": -0.11394230769230716,
-    "english_tips": 0.09807692307692359,
-    "high_impact": 0.39999999999999913,
-    "level_test": -0.3759615384615381,
-    "news_english": 0.3999999999999992,
-    "resources": 0.09807692307692381,
-    "sectors": 0.3374999999999996,
-    "trending": -0.5000000000000012,
-    "writing": 0.0980769230769237
+    "business_english": -0.04967948717948775,
+    "city_life": -0.07932692307692261,
+    "consulting": 0.004006410256410783,
+    "english_tips": 0.23397435897435948,
+    "high_impact": -0.1794871794871803,
+    "level_test": -0.2580128205128202,
+    "news_english": -0.1794871794871803,
+    "resources": 0.18269230769230843,
+    "sectors": 0.5400641025641021,
+    "trending": -0.4230769230769243,
+    "writing": 0.20833333333333395
   },
   "recent_titles": [
     [
@@ -62,18 +63,22 @@
     [
       "2026-12-31",
       "Which CEFR level do employers ask for?"
+    ],
+    [
+      "2027-01-01",
+      "The schwa: the sound that makes you fluent"
     ]
   ],
   "region_debt": {
-    "barcelona": -0.28000000000000047,
-    "basque_country": -0.4,
-    "cantabria": 0.42000000000000076,
-    "galicia": 0.4800000000000007,
-    "madrid": -0.20000000000000034,
-    "mallorca": 0.36000000000000015,
-    "mexico_city": -0.4200000000000006,
-    "seville": -0.31999999999999873,
-    "valladolid": 0.35999999999999993
+    "barcelona": -0.04000000000000048,
+    "basque_country": -0.20000000000000004,
+    "cantabria": -0.4399999999999993,
+    "galicia": -0.35999999999999927,
+    "madrid": -0.10000000000000035,
+    "mallorca": 0.48000000000000015,
+    "mexico_city": 0.4399999999999994,
+    "seville": -0.2599999999999987,
+    "valladolid": 0.4799999999999999
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -103,6 +108,7 @@
     "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
     "hi_please_find": "2026-12-18",
+    "hi_schwa": "2027-01-01",
     "hi_since_for": "2026-12-11",
     "hi_soften": "2026-12-13",
     "hi_th": "2026-12-16",
