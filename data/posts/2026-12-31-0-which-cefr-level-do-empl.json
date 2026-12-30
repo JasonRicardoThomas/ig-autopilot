@@ -50,7 +50,7 @@
       "role": "cta"
     }
   ],
-  "status": "pending",
+  "status": "rejected",
   "topic_id": "lt_cefr_jobs",
   "warnings": [
     "no Facebook location ID yet (run Find location IDs)"
