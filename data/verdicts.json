@@ -1443,6 +1443,25 @@
     "source_key": "pixabay-1278139",
     "stage": "claude"
   },
+  "pixabay-1280961": {
+    "alt": "A smiling woman with both arms raised in celebration sits at a desk with a silver laptop and a red mug in a glass-walled office.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "office",
+    "season": "any",
+    "source_key": "pixabay-1280961",
+    "stage": "claude"
+  },
   "pixabay-1280964": {
     "alt": "A smiling woman with long highlighted hair claps her hands at a white desk beside a silver laptop and a red mug, with a red chair and glass office walls behind her.",
     "categories": [
@@ -1935,6 +1954,26 @@
     "source_key": "pixabay-1574417",
     "stage": "claude"
   },
+  "pixabay-1576792": {
+    "alt": "A stack of notebooks and hardcover books with a yellow cover decorated with hand-lettered text and red hearts sits beside a row of sharpened colored pencils on a white surface.",
+    "categories": [
+      "books",
+      "study",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1576792",
+    "stage": "claude"
+  },
   "pixabay-1596210": {
     "alt": "A woman with curly blonde hair, wearing a gray tweed blazer over a black top and a gold bird necklace, speaks into a handheld microphone at an indoor event with a blurred light background.",
     "categories": [
@@ -2066,6 +2105,25 @@
     "place": "studio portrait against a plain gray backdrop",
     "season": "any",
     "source_key": "pixabay-1685853",
+    "stage": "claude"
+  },
+  "pixabay-1692549": {
+    "alt": "Close-up of a man and a child working together with brushes and carving tools on a white plaster or clay surface, in an indoor setting with no identifiable location.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1692549",
     "stage": "claude"
   },
   "pixabay-1707664": {
@@ -2221,6 +2279,26 @@
     "place": "Almudena Cathedral seen from the Plaza de la Armería near the Royal Palace",
     "season": "winter",
     "source_key": "pixabay-183493",
+    "stage": "claude"
+  },
+  "pixabay-1841116": {
+    "alt": "A barefoot person in cuffed jeans sits on a tall stack of books while reading a magazine against a plain white background.",
+    "categories": [
+      "people",
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-1841116",
     "stage": "claude"
   },
   "pixabay-1845578": {
@@ -2765,6 +2843,24 @@
     "place": "unknown",
     "season": "autumn",
     "source_key": "pixabay-2044037",
+    "stage": "claude"
+  },
+  "pixabay-2052888": {
+    "alt": "A shirtless, tattooed man in black athletic shorts walks across a concrete outdoor area beside a red bucket, with a graffiti-covered wall behind him.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.7,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor area with a graffiti-covered wall and concrete ground",
+    "season": "any",
+    "source_key": "pixabay-2052888",
     "stage": "claude"
   },
   "pixabay-2114512": {
@@ -4471,6 +4567,27 @@
     "source_key": "pixabay-2703456",
     "stage": "claude"
   },
+  "pixabay-2707043": {
+    "alt": "A flat-lay of a marble-covered 'Hello Day' diary, glasses, an Apple Watch, pencils, a pen, binder clips, a 'delete' eraser, and a Chanel No5 perfume bottle on a black marble surface.",
+    "categories": [
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-2707043",
+    "stage": "claude"
+  },
   "pixabay-2709123": {
     "alt": "An ornate cream-stone early 20th-century building with a clock tower, wrought-iron balconies, and columned bays under a clear blue sky.",
     "categories": [
@@ -4510,6 +4627,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-2725655",
+    "stage": "claude"
+  },
+  "pixabay-2725807": {
+    "alt": "A woman in a purple top stands beside library shelves, hugging a stack of books with her eyes closed.",
+    "categories": [
+      "people",
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "library",
+    "season": "any",
+    "source_key": "pixabay-2725807",
     "stage": "claude"
   },
   "pixabay-2730650": {
@@ -4931,6 +5068,26 @@
     "source_key": "pixabay-3047528",
     "stage": "claude"
   },
+  "pixabay-306602": {
+    "alt": "A young boy in a white short-sleeved uniform shirt and navy shorts sits cross-legged on a mat, looking at the camera, while other children sit blurred in a classroom behind him.",
+    "categories": [
+      "people",
+      "classroom",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "classroom",
+    "season": "any",
+    "source_key": "pixabay-306602",
+    "stage": "claude"
+  },
   "pixabay-3070613": {
     "alt": "A woman in a grey cardigan and a 'LETTUCE EAT' tee holds a white plate of kale salad topped with avocado slices, cucumber, edamame, almonds, carrot shreds, and glass noodles.",
     "categories": [
@@ -5187,6 +5344,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-319302",
+    "stage": "claude"
+  },
+  "pixabay-3194092": {
+    "alt": "A smiling young child wearing a teal and gold graduation cap and gown holds a rolled diploma beside an open picture book and a globe on a blue table, with a playground slide in the background.",
+    "categories": [
+      "people",
+      "study",
+      "books",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor preschool playground with a table",
+    "season": "any",
+    "source_key": "pixabay-3194092",
     "stage": "claude"
   },
   "pixabay-3212177": {
@@ -6733,6 +6911,24 @@
     "source_key": "pixabay-4075134",
     "stage": "claude"
   },
+  "pixabay-408364": {
+    "alt": "Close-up sepia photo of a large rusty cast-iron gear wheel meshing with a worm gear on an old industrial machine, with a bolted metal frame and pipes in the background.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-408364",
+    "stage": "claude"
+  },
   "pixabay-4087628": {
     "alt": "A person in a fuzzy pink sweater types on a silver laptop beside a cup of tea on a wooden table.",
     "categories": [
@@ -7312,6 +7508,28 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-4280369",
+    "stage": "claude"
+  },
+  "pixabay-4280766": {
+    "alt": "A young schoolboy in a navy vest and tie holds an open Russian-language nature book beside a bouquet of flowers in a classroom, with a classmate visible behind him.",
+    "categories": [
+      "people",
+      "books",
+      "classroom",
+      "study",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "school classroom",
+    "season": "any",
+    "source_key": "pixabay-4280766",
     "stage": "claude"
   },
   "pixabay-4292254": {
@@ -8836,6 +9054,28 @@
     "source_key": "pixabay-4843604",
     "stage": "claude"
   },
+  "pixabay-4844441": {
+    "alt": "A bearded man in a dark sweater studies a printed page at a desk while holding a pen over a spiral notebook, with open books and papers around him against a dark background.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.95,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-4844441",
+    "stage": "claude"
+  },
   "pixabay-4847393": {
     "alt": "A Vietnamese-style phin coffee filter drips dark coffee into a glass beside a small white creamer pitcher, a spoon, and scattered coffee beans, while a person in a dark apron stands with clasped hands behind the table.",
     "categories": [
@@ -9352,6 +9592,27 @@
     "source_key": "pixabay-4967953",
     "stage": "claude"
   },
+  "pixabay-4969594": {
+    "alt": "A woman with shoulder-length brown hair sits at a white desk, resting her chin on her hand and holding a pen above a spiral notebook, with a cup of black coffee on a saucer in front of her.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "studio shot on white background",
+    "season": "any",
+    "source_key": "pixabay-4969594",
+    "stage": "claude"
+  },
   "pixabay-4980890": {
     "alt": "The illuminated Giralda bell tower of Seville Cathedral stands against a dark night sky with a full moon hanging to its left.",
     "categories": [
@@ -9509,6 +9770,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-5069328",
+    "stage": "claude"
+  },
+  "pixabay-5073845": {
+    "alt": "A man with a hand on his forehead writes in a notebook beside a calculator, scattered papers, and a white coffee cup on a dark desk against a navy background.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5073845",
     "stage": "claude"
   },
   "pixabay-5078457": {
@@ -10556,6 +10837,26 @@
     "source_key": "pixabay-5590119",
     "stage": "claude"
   },
+  "pixabay-5593459": {
+    "alt": "A smiling boy in a green checked shirt examines a slide under a BioLight 200 microscope in front of a green chalkboard.",
+    "categories": [
+      "people",
+      "classroom",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-5593459",
+    "stage": "claude"
+  },
   "pixabay-5609001": {
     "alt": "A smiling young woman with reddish-blonde hair in a pink ribbed sweater and jeans holds textbooks and wears a red backpack against a plain white background.",
     "categories": [
@@ -10793,6 +11094,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-5712780",
+    "stage": "claude"
+  },
+  "pixabay-5717485": {
+    "alt": "A book with its pages fanned open rests on a stack of books with colorful sticky-note tabs, and a bright orange autumn leaf is tucked between the pages.",
+    "categories": [
+      "books",
+      "study",
+      "writing",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "autumn",
+    "source_key": "pixabay-5717485",
     "stage": "claude"
   },
   "pixabay-5725319": {
@@ -11130,6 +11452,27 @@
     "place": "Midtown Manhattan street with a cyclist at a crosswalk",
     "season": "winter",
     "source_key": "pixabay-5832393",
+    "stage": "claude"
+  },
+  "pixabay-5902990": {
+    "alt": "A grand neo-Gothic bookstore interior with a stained-glass ceiling, curving red-carpeted staircase, and floor-to-ceiling wooden bookshelves.",
+    "categories": [
+      "architecture",
+      "books",
+      "attractions",
+      "culture"
+    ],
+    "city": "Porto",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "Livraria Lello",
+    "season": "any",
+    "source_key": "pixabay-5902990",
     "stage": "claude"
   },
   "pixabay-5906362": {
@@ -12345,6 +12688,27 @@
     "source_key": "pixabay-6889027",
     "stage": "claude"
   },
+  "pixabay-6907222": {
+    "alt": "Two young children in red shirts sit at a metal-framed desk with open books, one with his hand near his mouth, while another child is visible behind them in a classroom.",
+    "categories": [
+      "people",
+      "study",
+      "books",
+      "classroom"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "classroom",
+    "season": "any",
+    "source_key": "pixabay-6907222",
+    "stage": "claude"
+  },
   "pixabay-6914175": {
     "alt": "A steep cobblestone street lined with parked cars, palm trees, and orange and white buildings, with a bay and green mountains visible in the distance under a blue sky.",
     "categories": [
@@ -12460,6 +12824,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-6939775",
+    "stage": "claude"
+  },
+  "pixabay-6947862": {
+    "alt": "A smiling woman sits at a wooden desk in a room lined with bookshelves, with a potted plant, a stack of books tied with ribbon, and a typewriter at the edge of the frame.",
+    "categories": [
+      "people",
+      "books",
+      "writing",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-6947862",
     "stage": "claude"
   },
   "pixabay-6973881": {
@@ -13470,6 +13855,25 @@
     "source_key": "pixabay-7485636",
     "stage": "claude"
   },
+  "pixabay-7493614": {
+    "alt": "An open German-language book lies on a white fur rug beside a smartphone showing a fantasy artwork of a woman reading a glowing book.",
+    "categories": [
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-7493614",
+    "stage": "claude"
+  },
   "pixabay-7494376": {
     "alt": "A person with short dark hair and glasses works at a desk by a large window, looking out at a hazy, warm-toned city skyline with church spires.",
     "categories": [
@@ -13758,6 +14162,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-7564972",
+    "stage": "claude"
+  },
+  "pixabay-7571376": {
+    "alt": "A dark-gray laptop stands on its edge against a gold cobra figurine on a black wooden table, with leather-bound items at the right edge.",
+    "categories": [
+      "work",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "pixabay-7571376",
     "stage": "claude"
   },
   "pixabay-7575438": {
@@ -14787,6 +15210,25 @@
     "source_key": "pixabay-791185",
     "stage": "claude"
   },
+  "pixabay-791766": {
+    "alt": "A hand holds open a printed novel outdoors in bright sunlight, with green grass and leafy trees blurred in the background.",
+    "categories": [
+      "books",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "spring",
+    "source_key": "pixabay-791766",
+    "stage": "claude"
+  },
   "pixabay-791942": {
     "alt": "Several people sit at tables in a dimly lit cafe with whitewashed brick walls, industrial pendant lights, and a large arched window with a grid of panes.",
     "categories": [
@@ -15343,6 +15785,26 @@
     "source_key": "pixabay-8236497",
     "stage": "claude"
   },
+  "pixabay-8246764": {
+    "alt": "A vintage rangefinder camera, a red velvet beret, and a kraft-paper notebook with metal rings lie on grass among autumn leaves.",
+    "categories": [
+      "books",
+      "writing",
+      "nature"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "autumn",
+    "source_key": "pixabay-8246764",
+    "stage": "claude"
+  },
   "pixabay-8246779": {
     "alt": "A woven fedora, a green leather journal with anchor and ship-wheel charms, a quill pen, and a fallen maple leaf are arranged on autumn grass.",
     "categories": [
@@ -15611,6 +16073,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "pixabay-8373618",
+    "stage": "claude"
+  },
+  "pixabay-8375477": {
+    "alt": "A copper alarm clock and a closed notebook sit on a worn windowsill, with bare and budding trees visible through the white-framed window.",
+    "categories": [
+      "books",
+      "writing",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "spring",
+    "source_key": "pixabay-8375477",
     "stage": "claude"
   },
   "pixabay-838742": {
@@ -17164,6 +17646,25 @@
     "source_key": "pixabay-9787080",
     "stage": "claude"
   },
+  "pixabay-9800178": {
+    "alt": "A spiral-bound German desk planner with a weekly layout, showing Samstag and Sonntag entries and a 'Tag der Dt. Einheit' note, decorated with a dried flower bouquet on a plain gray background.",
+    "categories": [
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "autumn",
+    "source_key": "pixabay-9800178",
+    "stage": "claude"
+  },
   "pixabay-9815455": {
     "alt": "A smiling woman in a red and black motorsport-style jacket with headphones poses in a city street in front of a dark SUV with a Russian license plate, beside European-style apartment buildings.",
     "categories": [
@@ -17815,6 +18316,26 @@
     "source_key": "unsplash-01hQvBUC7rI",
     "stage": "claude"
   },
+  "unsplash-02DAiwIZ0_8": {
+    "alt": "Two people write and arrange colorful sticky notes on a flip chart listing features of a library, playground, and fire station.",
+    "categories": [
+      "work",
+      "writing",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-02DAiwIZ0_8",
+    "stage": "claude"
+  },
   "unsplash-03wFmOPaTMA": {
     "alt": "A woman with long brown hair in a white blouse types on a laptop at an indoor desk, with no visible location clues.",
     "categories": [
@@ -17833,6 +18354,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-03wFmOPaTMA",
+    "stage": "claude"
+  },
+  "unsplash-08ykyhLtnzE": {
+    "alt": "Two martial artists in white uniforms and dark hakama practice together in a dimly lit dojo, one gesturing while the other holds a wooden sword.",
+    "categories": [
+      "people",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor martial arts dojo with a dark tiled wall",
+    "season": "any",
+    "source_key": "unsplash-08ykyhLtnzE",
     "stage": "claude"
   },
   "unsplash-0A8oKWiJaYk": {
@@ -17893,6 +18433,26 @@
     "source_key": "unsplash-0FUPsJWQQhU",
     "stage": "claude"
   },
+  "unsplash-0Fs-mTtGo9s": {
+    "alt": "A black-and-white close-up of a pen marked 'Made in France' resting on a lined notebook page in dim light.",
+    "categories": [
+      "writing",
+      "study",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-0Fs-mTtGo9s",
+    "stage": "claude"
+  },
   "unsplash-0HgPViWeIb8": {
     "alt": "A pale wooden floating shelf holds a row of cream and white paperback books beside a small white pot with trailing green heart-leaf vine, against a plain wall.",
     "categories": [
@@ -17949,6 +18509,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-0J47TNJn_rs",
+    "stage": "claude"
+  },
+  "unsplash-0NNB8gvosvo": {
+    "alt": "A person in a wide-brimmed hat and green top types on a silver laptop showing a website challenge page, with a handwritten notebook beside it on a wooden desk.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-0NNB8gvosvo",
     "stage": "claude"
   },
   "unsplash-0RRKNIlgRZA": {
@@ -18164,6 +18744,27 @@
     "place": "wooden desk with a MacBook Air showing a YouTube channel page",
     "season": "any",
     "source_key": "unsplash-0thM4xh3gxM",
+    "stage": "claude"
+  },
+  "unsplash-11-15cYOiQc": {
+    "alt": "A navy notebook with a gold-edged cover and a gray pen rests on a white wooden table beside a cappuccino in a white cup and saucer.",
+    "categories": [
+      "cafe",
+      "writing",
+      "work",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-11-15cYOiQc",
     "stage": "claude"
   },
   "unsplash-14AGfpEr2Yo": {
@@ -18844,6 +19445,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-3xNn1zGvBwY",
+    "stage": "claude"
+  },
+  "unsplash-41Q5Ios3Bvw": {
+    "alt": "A latte with a leaf-pattern foam sits on a round wooden cafe table beside two paperback books and a tote bag with a bookshelf illustration.",
+    "categories": [
+      "cafe",
+      "books",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "cafe table with latte and books",
+    "season": "any",
+    "source_key": "unsplash-41Q5Ios3Bvw",
     "stage": "claude"
   },
   "unsplash-455BtJLeuRM": {
@@ -19646,6 +20267,25 @@
     "source_key": "unsplash-6j7wwr1gNt4",
     "stage": "claude"
   },
+  "unsplash-6qCY541_OYc": {
+    "alt": "A person with curly hair sits on a light wooden bench outdoors, typing on a laptop that displays an analytics dashboard, with wooden slats and a leafy plant behind them.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.3,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "summer",
+    "source_key": "unsplash-6qCY541_OYc",
+    "stage": "claude"
+  },
   "unsplash-6rLFNSw0Uuw": {
     "alt": "Heavy snow falls under bright street lamps on a blue-lit city transit platform at night, with blue signs, a few distant pedestrians, and tall office buildings rising behind.",
     "categories": [
@@ -20050,6 +20690,25 @@
     "source_key": "unsplash-7kWqz1jWOBY",
     "stage": "claude"
   },
+  "unsplash-7rTeEHasTLI": {
+    "alt": "A red glazed telephone box filled with secondhand paperback novels on wooden shelves, including titles by Ian Rankin, James Patterson, and Helen Fielding.",
+    "categories": [
+      "books",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "red telephone box converted into a book exchange",
+    "season": "any",
+    "source_key": "unsplash-7rTeEHasTLI",
+    "stage": "claude"
+  },
   "unsplash-7ufpb3_iBbA": {
     "alt": "A wide view over Monterrey's city skyline and elevated highway interchanges, with rugged mountains under a blue sky with cumulus clouds in warm late-afternoon light.",
     "categories": [
@@ -20250,6 +20909,24 @@
     "place": "Cobblestone street in Bernal, Querétaro, with the Peña de Bernal monolith in the background",
     "season": "any",
     "source_key": "unsplash-8FshqIxvoUY",
+    "stage": "claude"
+  },
+  "unsplash-8GwrCpwfLWw": {
+    "alt": "A smiling man in a white polo shirt with a 'Vivir sin dolor' logo stands beside a woman lying on a leg press machine in a gym with teal walls.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor gym",
+    "season": "any",
+    "source_key": "unsplash-8GwrCpwfLWw",
     "stage": "claude"
   },
   "unsplash-8HMqm-ZLM9g": {
@@ -21314,6 +21991,28 @@
     "source_key": "unsplash-BBs1EFivtWs",
     "stage": "claude"
   },
+  "unsplash-BDROVEqpoOI": {
+    "alt": "A woman in a light blue sleeveless dress writes purple marker notes on a whiteboard titled 'How to Set Up a Social Wall' with numbered steps and an arrow diagram.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "classroom",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or classroom with a whiteboard",
+    "season": "any",
+    "source_key": "unsplash-BDROVEqpoOI",
+    "stage": "claude"
+  },
   "unsplash-BGNO2J-xj8s": {
     "alt": "Traffic moves along Madrid's Gran Vía past white Beaux-Arts buildings and a domed corner building with a clock, with white taxis in the foreground under an overcast sky.",
     "categories": [
@@ -21418,6 +22117,26 @@
     "source_key": "unsplash-BJGaNu-DoEY",
     "stage": "claude"
   },
+  "unsplash-BNnWGmwrdkg": {
+    "alt": "Overhead view of an open math textbook, handwritten notebook pages, and a blue pen and pencil on a floral tablecloth, lit by warm sunlight through a window.",
+    "categories": [
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-BNnWGmwrdkg",
+    "stage": "claude"
+  },
   "unsplash-BV-g0XAhNxM": {
     "alt": "Colorful backpacks hang from a blue iron window grille beside potted plants on a whitewashed wall above a stone sidewalk.",
     "categories": [
@@ -21490,6 +22209,25 @@
     "place": "home kitchen countertop",
     "season": "any",
     "source_key": "unsplash-Bc4YXZmYN-U",
+    "stage": "claude"
+  },
+  "unsplash-Bc6qPj_f-r0": {
+    "alt": "A marble desk with a gold-sand hourglass, gold binder and triangle clips, and a German-language 'Monats FOKUS' monthly planner, with no visible location clues.",
+    "categories": [
+      "work",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-Bc6qPj_f-r0",
     "stage": "claude"
   },
   "unsplash-BcH3eX-GWqc": {
@@ -21592,6 +22330,28 @@
     "place": "café interior with a painted bicycle mural",
     "season": "any",
     "source_key": "unsplash-BqAwcBMqWfg",
+    "stage": "claude"
+  },
+  "unsplash-BtHRjAiNDR4": {
+    "alt": "A woman with long auburn hair in a blue knit sweater holds a pen over an open planner on a wooden table, with reading glasses beside it and a sofa in the soft-lit background.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-BtHRjAiNDR4",
     "stage": "claude"
   },
   "unsplash-C8uR8vG4A8k": {
@@ -21735,6 +22495,28 @@
     "place": "indoor cafe or lounge with a window view of a street",
     "season": "any",
     "source_key": "unsplash-CU1-mnDCqfo",
+    "stage": "claude"
+  },
+  "unsplash-CV3G9bIsL8I": {
+    "alt": "A gray-haired man in a green T-shirt and cargo shorts gestures while speaking to seated listeners in a wood-paneled room with whiteboards and a red carpet.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "work",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor classroom or training room with wood-paneled walls and red carpet",
+    "season": "any",
+    "source_key": "unsplash-CV3G9bIsL8I",
     "stage": "claude"
   },
   "unsplash-CawaAgNuLdw": {
@@ -22309,6 +23091,26 @@
     "source_key": "unsplash-EPdKKb-hflg",
     "stage": "claude"
   },
+  "unsplash-EQ_VS-4Gskk": {
+    "alt": "A woman in a light blue dress writes 'success!' with a purple marker on a whiteboard titled 'How to Set Up a Social Wall', with numbered steps including 'Customize'.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor office or meeting room with a whiteboard",
+    "season": "any",
+    "source_key": "unsplash-EQ_VS-4Gskk",
+    "stage": "claude"
+  },
   "unsplash-EROY47mrCWo": {
     "alt": "People in winter coats and hats gather at a festive night-time market food stall decorated with evergreen garland, string lights, and a glowing 'fries' sign, while steam drifts through the air.",
     "categories": [
@@ -22365,6 +23167,26 @@
     "place": "residential street lined with trees, balconied apartment blocks and parked cars",
     "season": "any",
     "source_key": "unsplash-EXdkLVJiy7g",
+    "stage": "claude"
+  },
+  "unsplash-Em40ER_I88Y": {
+    "alt": "A man with his hand on his chin reads a business newspaper at a café table beside a red cup and saucer.",
+    "categories": [
+      "people",
+      "cafe",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "café interior with a man reading a printed business newspaper priced in pounds (£1.29)",
+    "season": "any",
+    "source_key": "unsplash-Em40ER_I88Y",
     "stage": "claude"
   },
   "unsplash-EnjeBJ1VsGs": {
@@ -22688,6 +23510,24 @@
     "source_key": "unsplash-FYFKBiWLq88",
     "stage": "claude"
   },
+  "unsplash-FYjFrvi62i0": {
+    "alt": "Close-up of a black-and-silver laptop keyboard showing keys such as esc, tab, caps lock, shift, fn, Q, A, S and Z, with a screen notification edge visible in the lower left.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-FYjFrvi62i0",
+    "stage": "claude"
+  },
   "unsplash-F_WPdz_Qp3Q": {
     "alt": "A wood-mounted print of the Pink Floyd album cover, showing two men in suits shaking hands in a street while one is on fire, displayed on a white pegboard shelf.",
     "categories": [
@@ -22858,6 +23698,26 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-GA3RibgYFds",
+    "stage": "claude"
+  },
+  "unsplash-GC2GM722rZU": {
+    "alt": "Two musicians play wooden woodwind instruments, one a long curved bassoon-like pipe, while a seated audience watches in a plain indoor room with white walls.",
+    "categories": [
+      "people",
+      "events",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-GC2GM722rZU",
     "stage": "claude"
   },
   "unsplash-GCwrj5073FA": {
@@ -23356,6 +24216,44 @@
     "place": "meeting room",
     "season": "any",
     "source_key": "unsplash-I-YvZzFmxVk",
+    "stage": "claude"
+  },
+  "unsplash-I2l20Ae8ktE": {
+    "alt": "A laptop, speaker, and acoustic guitar sit on a desk in a cozy home office, with books on a white shelf behind it.",
+    "categories": [
+      "work",
+      "study",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "home office desk with bookshelf",
+    "season": "any",
+    "source_key": "unsplash-I2l20Ae8ktE",
+    "stage": "claude"
+  },
+  "unsplash-IIJ9YcjLO0E": {
+    "alt": "A purple hardcover book with Khmer-script title text sits in front of a green palm frond on a white studio background.",
+    "categories": [
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-IIJ9YcjLO0E",
     "stage": "claude"
   },
   "unsplash-IPX_OiuK4po": {
@@ -26173,6 +27071,26 @@
     "source_key": "unsplash-PCpmcMlhkzk",
     "stage": "claude"
   },
+  "unsplash-PD92ts7iqbw": {
+    "alt": "An open Bible to the Book of James sits beside a blank notebook and a teal mug of cinnamon-dusted latte on a dark table.",
+    "categories": [
+      "books",
+      "study",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-PD92ts7iqbw",
+    "stage": "claude"
+  },
   "unsplash-PFb-x7thzrE": {
     "alt": "The illuminated golden dome and sculpted facade of the Palacio de Bellas Artes at night, with the inscription 'Palacio de Bellas Artes' above the entrance.",
     "categories": [
@@ -26513,6 +27431,26 @@
     "source_key": "unsplash-QCSbDOsWfEw",
     "stage": "claude"
   },
+  "unsplash-QKYDiH_rERM": {
+    "alt": "A hand holding a black pen over a grid notepad with handwritten notes and a sticky note reading 'Be the Best Photographer' on a dark wooden desk.",
+    "categories": [
+      "work",
+      "writing",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-QKYDiH_rERM",
+    "stage": "claude"
+  },
   "unsplash-QN7AroFKRE0": {
     "alt": "A flat-lay desk scene with black-framed glasses, a black smartphone, wireless earbuds on a grey felt pouch, and a lined notebook labeled 'Subject' and 'Date' with a pen resting on it.",
     "categories": [
@@ -26837,6 +27775,25 @@
     "source_key": "unsplash-RBwOnPPNxMo",
     "stage": "claude"
   },
+  "unsplash-RC3sWx5FnHw": {
+    "alt": "Wooden bookshelves filled with English-language cookbooks, grilling guides, and other hardcover and paperback books, with no people visible.",
+    "categories": [
+      "books",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-RC3sWx5FnHw",
+    "stage": "claude"
+  },
   "unsplash-RD9mL-CaW8M": {
     "alt": "Two men stand in a gym talking, one gesturing with a black box, while others watch behind red-and-white barrier tape near racks of weights and a barbell.",
     "categories": [
@@ -27073,6 +28030,27 @@
     "place": "cafe terrace seen through a glass window",
     "season": "any",
     "source_key": "unsplash-RjeFsAsI5ho",
+    "stage": "claude"
+  },
+  "unsplash-Rk-k1K2WIsc": {
+    "alt": "A woman stands at a whiteboard holding up a jacket while a classmate with a braid sits at a table in a wood-paneled classroom with a projector screen.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "classroom with wood-paneled walls, a projector screen, and a whiteboard",
+    "season": "any",
+    "source_key": "unsplash-Rk-k1K2WIsc",
     "stage": "claude"
   },
   "unsplash-RkJ6tMIAviU": {
@@ -27371,6 +28349,27 @@
     "source_key": "unsplash-So6djcnUXYg",
     "stage": "claude"
   },
+  "unsplash-SsFkepusWUQ": {
+    "alt": "A lined notebook with the word \"One\" handwritten at the top sits beside a laptop trackpad and a black pen with an elastic closure on a white desk.",
+    "categories": [
+      "work",
+      "study",
+      "writing",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-SsFkepusWUQ",
+    "stage": "claude"
+  },
   "unsplash-Su1XYFlftXA": {
     "alt": "A person's hand rests on the keyboard of an HP laptop displaying a code editor and a colorful grid chart, with no visible location clues.",
     "categories": [
@@ -27542,6 +28541,27 @@
     "place": "Bronze statue of Benito Juárez on a white marble pedestal, photographed from behind; the plaque says soil from Guelatao, Oaxaca, was deposited here on 21 March 1970",
     "season": "any",
     "source_key": "unsplash-TKQzXod7FWY",
+    "stage": "claude"
+  },
+  "unsplash-TLSmrGBcf3k": {
+    "alt": "A man in a white linen shirt, seen from behind, reaches toward a wall-mounted magnetic whiteboard with notes and cards, beside a plant and books on a wooden sideboard.",
+    "categories": [
+      "people",
+      "work",
+      "study",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor home office or study with wall planning boards",
+    "season": "any",
+    "source_key": "unsplash-TLSmrGBcf3k",
     "stage": "claude"
   },
   "unsplash-TXr7dcpxt_s": {
@@ -28705,6 +29725,27 @@
     "source_key": "unsplash-XAg7CqxcIx4",
     "stage": "claude"
   },
+  "unsplash-XBiD7SORgKY": {
+    "alt": "A woman in a cap and a 'BLESSED' tank top gestures while presenting to seated students in a wood-paneled classroom with a whiteboard and a skeleton model.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor classroom with wood-paneled walls, a whiteboard, and a human skeleton model",
+    "season": "any",
+    "source_key": "unsplash-XBiD7SORgKY",
+    "stage": "claude"
+  },
   "unsplash-XM_qzmWSz-Q": {
     "alt": "People eat and work at a large round wooden table in an open industrial-style cafe with exposed concrete columns, a long bar, and a partially visible illuminated sign overhead.",
     "categories": [
@@ -28724,6 +29765,47 @@
     "place": "food hall or coworking cafe with a large illuminated sign (partially cut off)",
     "season": "any",
     "source_key": "unsplash-XM_qzmWSz-Q",
+    "stage": "claude"
+  },
+  "unsplash-XNwy-SuaH4M": {
+    "alt": "An open daily planner dated Thursday, 15 July 2021 lies beside a white Apple Magic Mouse on a light wooden board against a plain white background.",
+    "categories": [
+      "work",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-XNwy-SuaH4M",
+    "stage": "claude"
+  },
+  "unsplash-XPw1lvDtNuQ": {
+    "alt": "An antique wooden secretary desk with glass-front bookcase filled with old leather-bound books, an open handwritten ledger, a quill pen, and a cane-seat chair in a vintage study.",
+    "categories": [
+      "books",
+      "writing",
+      "study",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-XPw1lvDtNuQ",
     "stage": "claude"
   },
   "unsplash-XRJq8gwyWl0": {
@@ -28867,6 +29949,26 @@
     "source_key": "unsplash-XrjTjJcOqs8",
     "stage": "claude"
   },
+  "unsplash-Y1bd-PXUXIM": {
+    "alt": "Close-up of a person with bangle bracelets typing on a silver laptop while a text document with bullet points is open on the screen.",
+    "categories": [
+      "people",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-Y1bd-PXUXIM",
+    "stage": "claude"
+  },
   "unsplash-Y59g5NEu3dU": {
     "alt": "A smiling man in a light beige sweatshirt and a dark cord necklace works on a silver Apple laptop while standing by a window in a softly lit indoor space.",
     "categories": [
@@ -28925,6 +30027,48 @@
     "place": "Taquería El Torito street taqueria",
     "season": "any",
     "source_key": "unsplash-Y76XDPdDjTA",
+    "stage": "claude"
+  },
+  "unsplash-YCTrFbLGlLc": {
+    "alt": "A person in a black shirt works on a silver laptop at a wooden outdoor café table beside a red cup of black coffee, a book, sunglasses, and a phone.",
+    "categories": [
+      "people",
+      "cafe",
+      "work",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "outdoor cafe table",
+    "season": "summer",
+    "source_key": "unsplash-YCTrFbLGlLc",
+    "stage": "claude"
+  },
+  "unsplash-YJO9LOb0XIc": {
+    "alt": "A copy of the book 'How to Have a Good Day' leans on a small wooden stand on a desk beside a dark pen holder with red and blue pens.",
+    "categories": [
+      "books",
+      "work",
+      "study",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-YJO9LOb0XIc",
     "stage": "claude"
   },
   "unsplash-YLsv-qRmLqQ": {
@@ -28986,6 +30130,24 @@
     "place": "residential street with colonial-revival townhouses, possibly Colonia Condesa or Roma",
     "season": "any",
     "source_key": "unsplash-YOdCC7hb6Sg",
+    "stage": "claude"
+  },
+  "unsplash-YQg2wxJAINQ": {
+    "alt": "Two men in black training gear practice a grappling drill barefoot on a grey mat in a high-ceilinged gym, with other trainees in the background.",
+    "categories": [
+      "people"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor martial arts training gym",
+    "season": "any",
+    "source_key": "unsplash-YQg2wxJAINQ",
     "stage": "claude"
   },
   "unsplash-YRn-wkuUEuE": {
@@ -29465,6 +30627,25 @@
     "place": "covered market hall with oversized golden Christmas bells and a mirror disco ball",
     "season": "winter",
     "source_key": "unsplash-ZTs6G6pXAoo",
+    "stage": "claude"
+  },
+  "unsplash-ZX8jQ8l6KJA": {
+    "alt": "A close-up of a hand in a plaid jacket and silver ring writing with a green fountain pen in a notebook with handwritten notes and a small stamp, set against a blurred green background.",
+    "categories": [
+      "writing",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-ZX8jQ8l6KJA",
     "stage": "claude"
   },
   "unsplash-ZYLpkhhS04g": {
@@ -30271,6 +31452,25 @@
     "source_key": "unsplash-alw-CwGFmwQ",
     "stage": "claude"
   },
+  "unsplash-ammk9IbXoF4": {
+    "alt": "A smiling woman with tattoos crouches on a gym floor in a black t-shirt while teammates stand behind her near a whiteboard listing a workout titled 'Louvre Classic'.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor gym or training facility",
+    "season": "any",
+    "source_key": "unsplash-ammk9IbXoF4",
+    "stage": "claude"
+  },
   "unsplash-aoPTKjGo6u8": {
     "alt": "A woman in a cream knit sweater sits by a window in a dimly lit café, holding a cup and looking out at a street, with a checkered floor and a teal banquette nearby.",
     "categories": [
@@ -30331,6 +31531,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-b1D2DGMMv2k",
+    "stage": "claude"
+  },
+  "unsplash-b4DtZhxJjPM": {
+    "alt": "A flat-lay desk scene with marble-cover notebooks, a wristwatch, a silver keyboard, a black pen holder with a pink tag, and a ruler, with no visible location clues.",
+    "categories": [
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-b4DtZhxJjPM",
     "stage": "claude"
   },
   "unsplash-bA-KlAX-1nw": {
@@ -30940,6 +32161,25 @@
     "source_key": "unsplash-cZu7gcVNpCY",
     "stage": "claude"
   },
+  "unsplash-cayeoMy6wHQ": {
+    "alt": "A man in a black cap, glasses, and a yellow shirt looks down at a laptop while a woman with a hair bun in a yellow top stands in front of a whiteboard in a bright office.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-cayeoMy6wHQ",
+    "stage": "claude"
+  },
   "unsplash-cbOgtT3iLtM": {
     "alt": "Pedestrians walk along a snow-covered sidewalk on a historic European-style street at night, with glowing lanterns, parked cars, and falling snow.",
     "categories": [
@@ -30957,6 +32197,25 @@
     "place": "snowy old-town street at night with historic stone-facade buildings and a no-parking sign",
     "season": "winter",
     "source_key": "unsplash-cbOgtT3iLtM",
+    "stage": "claude"
+  },
+  "unsplash-ceXTuiEvMbM": {
+    "alt": "A woman with long red hair in a cream cable-knit sweater reaches for a book on a tall wooden shelf in a narrow bookshop aisle.",
+    "categories": [
+      "people",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor bookshop aisle with tall wooden shelves",
+    "season": "any",
+    "source_key": "unsplash-ceXTuiEvMbM",
     "stage": "claude"
   },
   "unsplash-ckB5dHbCsCM": {
@@ -32056,6 +33315,28 @@
     "source_key": "unsplash-fUu1Px8jtok",
     "stage": "claude"
   },
+  "unsplash-fYVABLo5yxs": {
+    "alt": "A woman in a cap and gray tank top stands at the front of an indoor workshop room with a projector screen, a whiteboard listing a phone number and 'Parking Lot,' and seated participants at wooden tables.",
+    "categories": [
+      "people",
+      "classroom",
+      "work",
+      "study",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.5,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-fYVABLo5yxs",
+    "stage": "claude"
+  },
   "unsplash-ffkzerqk03Y": {
     "alt": "Visitors stroll across the plaza in front of Madrid's Almudena Cathedral, with its grey stone facade, dome, and twin bell towers under a partly cloudy sky, while bare winter trees line the square.",
     "categories": [
@@ -32456,6 +33737,27 @@
     "source_key": "unsplash-hF9TAvD6VRY",
     "stage": "claude"
   },
+  "unsplash-hHLL81kxEPo": {
+    "alt": "A tidy white desk with a marble-covered notebook labeled STIL, a gold mesh-band wristwatch, a white stapler, a black ruler, a silver wireless keyboard, and a black-and-cream cup.",
+    "categories": [
+      "work",
+      "study",
+      "books",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-hHLL81kxEPo",
+    "stage": "claude"
+  },
   "unsplash-hIBl6LCFhDc": {
     "alt": "Shoppers browse a street stall hung with Mexico-branded jerseys and flag-colored souvenirs in front of an ornate white historic building.",
     "categories": [
@@ -32653,6 +33955,25 @@
     "source_key": "unsplash-iEfEfTB7Nd0",
     "stage": "claude"
   },
+  "unsplash-iTgA_ARetdU": {
+    "alt": "A person in a green jacket and denim shorts types on a bright blue laptop showing an email inbox while sitting on a gray couch, with a mint-green smartphone resting on the armrest.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-iTgA_ARetdU",
+    "stage": "claude"
+  },
   "unsplash-iWPLP8n0BFw": {
     "alt": "A wooden desk with a notebook and pen, a highlighter, a potted plant, a mug on a cork coaster, a stone, a keyboard, and a monitor showing a blue sea, with framed prints on the wall behind.",
     "categories": [
@@ -32735,6 +34056,27 @@
     "source_key": "unsplash-ijuL7YiYua4",
     "stage": "claude"
   },
+  "unsplash-iqPAE_bNqTw": {
+    "alt": "An open lined notebook with a yellow pencil and a yellow highlighter resting on a round dark wooden stool over a hardwood floor.",
+    "categories": [
+      "study",
+      "writing",
+      "books",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": false,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-iqPAE_bNqTw",
+    "stage": "claude"
+  },
   "unsplash-iqXRrkovFVs": {
     "alt": "Three men sit around a dark conference table in a modern office, with papers, a laptop, a calculator, and a phone, while one man speaks and the others listen beside large windows.",
     "categories": [
@@ -32771,6 +34113,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-iqq66eLfsVs",
+    "stage": "claude"
+  },
+  "unsplash-ir8lU7vRHm8": {
+    "alt": "Wooden bookshelf cubbies in a bookstore hold books with Chinese-language covers, including a book titled 深夜加油站遇见苏格拉底 2, viewed through the open shelving.",
+    "categories": [
+      "books",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "bookstore interior with wooden shelving",
+    "season": "any",
+    "source_key": "unsplash-ir8lU7vRHm8",
     "stage": "claude"
   },
   "unsplash-ix8nCJflKhk": {
@@ -33814,6 +35175,26 @@
     "source_key": "unsplash-mJIeUxk1QIk",
     "stage": "claude"
   },
+  "unsplash-mOJGAV0Fvpw": {
+    "alt": "An open magazine with interior design photos and a donut on a plate sits beside a glass mason jar of iced coffee on a wooden table.",
+    "categories": [
+      "cafe",
+      "books",
+      "food"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-mOJGAV0Fvpw",
+    "stage": "claude"
+  },
   "unsplash-mTIer0UVf2k": {
     "alt": "A woman with wavy blonde hair, seen from behind, holds a ceramic cup of coffee while working on a laptop at a wooden table beside a small pastry on a white plate.",
     "categories": [
@@ -34385,6 +35766,26 @@
     "source_key": "unsplash-nXKEBi2KRgQ",
     "stage": "claude"
   },
+  "unsplash-nbEAejJMCG8": {
+    "alt": "A hand with a black pen writes handwritten notes in a small notebook resting on a dark fabric-covered lap, with warm sunlight falling across the page.",
+    "categories": [
+      "people",
+      "writing",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-nbEAejJMCG8",
+    "stage": "claude"
+  },
   "unsplash-ndnMpU22VkM": {
     "alt": "A man with glasses and a green plaid shirt and lanyard stands at an indoor industrial trade event beside a Hasel banner about explosion-proof automation equipment, with other attendees around him.",
     "categories": [
@@ -34584,6 +35985,24 @@
     "place": "primary school classroom",
     "season": "autumn",
     "source_key": "unsplash-nw-viHamgmU",
+    "stage": "claude"
+  },
+  "unsplash-nywYWQDjv3w": {
+    "alt": "Wooden shelves hold a crowded collection of mostly English-language cookbooks and travel and reference books, with a white lace garment hanging to the left.",
+    "categories": [
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-nywYWQDjv3w",
     "stage": "claude"
   },
   "unsplash-o36eXbGKd1g": {
@@ -35689,6 +37108,26 @@
     "source_key": "unsplash-rUc0PQMM2No",
     "stage": "claude"
   },
+  "unsplash-rVdcUsFhc4Q": {
+    "alt": "Printed planner sheets titled 'Focus de la Semaine,' 'Focus du Jour,' and 'To Do List' lie on a light wooden desk beside a ceramic vase and a faceted wooden object.",
+    "categories": [
+      "work",
+      "study",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-rVdcUsFhc4Q",
+    "stage": "claude"
+  },
   "unsplash-rYps4YuEiRw": {
     "alt": "Aerial view of the white marble Palacio de Bellas Artes in Mexico City, with its domed glass roof and crowds of people walking across the plaza below.",
     "categories": [
@@ -35788,6 +37227,25 @@
     "source_key": "unsplash-rp5KaRweZ5Q",
     "stage": "claude"
   },
+  "unsplash-s2omxFHFdOU": {
+    "alt": "An open printed Bible with tabbed pages and ribbon bookmarks lies on a dark wooden table beside a cream marble bowl, with no visible location clues.",
+    "categories": [
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-s2omxFHFdOU",
+    "stage": "claude"
+  },
   "unsplash-s4YlgXq5fqM": {
     "alt": "The domed Metrópolis building in Madrid, with its gilded dome, white sculpted facade, winged Fame statue on top, and a Spanish flag, seen under an overcast sky with bare trees in the foreground.",
     "categories": [
@@ -35842,6 +37300,25 @@
     "place": "flagpole under a clear blue sky, location unknown",
     "season": "any",
     "source_key": "unsplash-sDkbcxKh1Gc",
+    "stage": "claude"
+  },
+  "unsplash-sHXCGe1iqp0": {
+    "alt": "A bearded man in a light blue shirt deadlifts a barbell loaded with red Eleiko plates in a gym while others look on.",
+    "categories": [
+      "people",
+      "events"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "CrossFit-style gym with a man deadlifting a barbell",
+    "season": "any",
+    "source_key": "unsplash-sHXCGe1iqp0",
     "stage": "claude"
   },
   "unsplash-sPaBUiZZVPI": {
@@ -36213,6 +37690,24 @@
     "source_key": "unsplash-t4Jki271X8g",
     "stage": "claude"
   },
+  "unsplash-t5SfH5KowBM": {
+    "alt": "A laptop glows in a dark room, its screen showing a design portfolio page with the headline 'Crafting design that helps Business stand out'.",
+    "categories": [
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-t5SfH5KowBM",
+    "stage": "claude"
+  },
   "unsplash-t6TV3-19IL8": {
     "alt": "Two men in a bright, black-and-white office stand by a glass wall where one pins papers and notes to a board while the other watches.",
     "categories": [
@@ -36565,6 +38060,28 @@
     "source_key": "unsplash-u11e_vf3LE0",
     "stage": "claude"
   },
+  "unsplash-uHDaLi05is4": {
+    "alt": "A woman with glasses in a gray t-shirt gestures while presenting in a wood-paneled classroom with a projected slide, a flipchart, and students seated at tables.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "work",
+      "writing"
+    ],
+    "city": "unknown",
+    "confidence": 0.85,
+    "country": "other",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "classroom with wood-paneled walls, projector and whiteboard",
+    "season": "any",
+    "source_key": "unsplash-uHDaLi05is4",
+    "stage": "claude"
+  },
   "unsplash-uNzsvDXXQQQ": {
     "alt": "A dot-grid notebook on a light surface with a blue gel pen and a teal Staedtler Triplus fineliner lying across the page.",
     "categories": [
@@ -36643,6 +38160,27 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-ufw5Fggw8GU",
+    "stage": "claude"
+  },
+  "unsplash-uj4tyULEkTI": {
+    "alt": "A woman in a dark green t-shirt and black shorts stands in a wood-paneled classroom beside a whiteboard, with a projector mounted on the wall.",
+    "categories": [
+      "people",
+      "classroom",
+      "study",
+      "work"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "indoor classroom or workshop with wood-paneled walls and a whiteboard",
+    "season": "any",
+    "source_key": "unsplash-uj4tyULEkTI",
     "stage": "claude"
   },
   "unsplash-ujTIkY_OAas": {
@@ -37218,6 +38756,26 @@
     "source_key": "unsplash-wS73LE0GnKs",
     "stage": "claude"
   },
+  "unsplash-wWEVFhOehww": {
+    "alt": "A smiling woman sits cross-legged barefoot on a wooden floor against a plain white wall, reading a paperback copy of James Clear's Atomic Habits, with a red mug and stacked books beside her.",
+    "categories": [
+      "people",
+      "books",
+      "study"
+    ],
+    "city": "unknown",
+    "confidence": 0.9,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "unknown",
+    "season": "any",
+    "source_key": "unsplash-wWEVFhOehww",
+    "stage": "claude"
+  },
   "unsplash-waNAJOI7Jz8": {
     "alt": "Flat-lay desk scene with a January 2018 wall calendar held by wooden clothespins, a eucalyptus sprig, paper clips, and crumpled kraft paper on a white surface.",
     "categories": [
@@ -37496,6 +39054,25 @@
     "place": "unknown",
     "season": "any",
     "source_key": "unsplash-x7ZD34QEQyM",
+    "stage": "claude"
+  },
+  "unsplash-xJwfe6DqgJw": {
+    "alt": "Shelves of English-language paperbacks and hardcovers, mostly by UK crime and fiction authors, fill a red telephone box that has been turned into a book exchange.",
+    "categories": [
+      "books",
+      "culture"
+    ],
+    "city": "unknown",
+    "confidence": 0.6,
+    "country": "other",
+    "generic_scene": false,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": false,
+    "place": "red telephone box converted into a book exchange, likely in the UK",
+    "season": "any",
+    "source_key": "unsplash-xJwfe6DqgJw",
     "stage": "claude"
   },
   "unsplash-xM8dyR4jnNo": {
@@ -37821,6 +39398,26 @@
     "place": "Palacio de Bellas Artes",
     "season": "any",
     "source_key": "unsplash-yHA1eQdFnjc",
+    "stage": "claude"
+  },
+  "unsplash-yJxFznT7TNs": {
+    "alt": "A person reads an open book at a wooden café table beside two pink-and-white cups of latte art and a vintage film camera.",
+    "categories": [
+      "people",
+      "cafe",
+      "books"
+    ],
+    "city": "unknown",
+    "confidence": 0.8,
+    "country": "unknown",
+    "generic_scene": true,
+    "has_text_or_logo": true,
+    "is_drawing_or_graphic": false,
+    "is_photograph": true,
+    "people_present": true,
+    "place": "cafe",
+    "season": "any",
+    "source_key": "unsplash-yJxFznT7TNs",
     "stage": "claude"
   },
   "unsplash-yK5f4NpE-Rs": {
