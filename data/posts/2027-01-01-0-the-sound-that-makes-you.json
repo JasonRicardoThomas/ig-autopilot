@@ -1,9 +1,10 @@
 {
   "alt_text": "A woman with long brown hair rests her head in her hands while holding her glasses at a wooden desk beside an open planner, a laptop, a pen, and a red mug, with warm light from a window behind her. in Palacio de la Magdalena, Santander. Text on the image: The sound that makes you fluent",
   "approved_via": "review",
-  "attempts": 0,
+  "attempts": 1,
   "caption": "Most learners try to fix fluency by speaking faster. The real shift is smaller: learning to say less of some syllables. The schwa, /ə/, is the most common sound in English. It's the soft vowel in about, banana, problem and today. It also appears when small words like to, for and can shrink in connected speech. If you pronounce every vowel in full, your English can sound careful but choppy. Give the stressed syllable its moment, relax the rest, and the rhythm starts to sound natural. This is why 'I want to go' often sounds like 'I wanna go' in casual conversation. Use that in speech, not in formal emails. A good goal for the new year: listen for the weak syllables, not just the strong ones.\n\n📷 Shixart1985 / Wikimedia Commons (CC BY 2.0)\n\n#learnenglish #businessenglish #aprenderingles #cantabria #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
   "cover_path": "posts/2027-01-01-0-the-sound-that-makes-you/cover.jpg",
+  "cover_url": "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2027-01-01-0-the-sound-that-makes-you/cover.jpg",
   "created": "2026-12-30T18:48:32.854210+00:00",
   "date": "2027-01-01",
   "headline": "The sound that makes you fluent",
@@ -15,11 +16,16 @@
     "posts/2027-01-01-0-the-sound-that-makes-you/reel.mp4",
     "posts/2027-01-01-0-the-sound-that-makes-you/cover.jpg"
   ],
+  "media_urls": [
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2027-01-01-0-the-sound-that-makes-you/reel.mp4",
+    "https://cdn.jsdelivr.net/gh/JasonRicardoThomas/ig-autopilot@media/posts/2027-01-01-0-the-sound-that-makes-you/cover.jpg"
+  ],
   "moment": "new_year_goals",
   "photo": "wikimedia-186687254",
   "photo_credit": "Shixart1985 / Wikimedia Commons (CC BY 2.0)",
   "pillar": "high_impact",
   "place": "magdalena_santander",
+  "published_at": "2027-01-01T14:32:20.229546+00:00",
   "region": "cantabria",
   "scheduled_for": "2027-01-01T14:30:00+00:00",
   "slides": [
@@ -69,7 +75,7 @@
       "role": "cta"
     }
   ],
-  "status": "approved",
+  "status": "published",
   "topic_id": "hi_schwa",
   "warnings": [
     "Reels location tag may not be applied through the API; place name is in the caption",
