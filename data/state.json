@@ -1,14 +1,14 @@
 {
-  "last_published": "2026-12-29T14:32:17.473335+00:00",
+  "last_published": "2027-01-01T14:32:20.229546+00:00",
   "mix_debt": {
-    "carousel": -0.1999999999999994,
-    "reel": 0.6000000000000042,
+    "carousel": 0.4000000000000006,
+    "reel": 4.440892098500626e-15,
     "single": -0.4
   },
   "moment_posts": {
     "black_friday:2026-11-24": 3,
     "fil_guadalajara:2026-11-28": 2,
-    "new_year_goals:2027-01-01": 1,
+    "new_year_goals:2027-01-01": 2,
     "posadas:2026-12-16": 4
   },
   "moment_week": {
@@ -17,10 +17,11 @@
     "2026-W49": 2,
     "2026-W50": 2,
     "2026-W51": 2,
-    "2026-W53": 1
+    "2026-W53": 2
   },
   "news_used": {
     "news_01549ef386": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+    "news_0c258764dd": "Boxing Day sales footfall down 11% year on year",
     "news_1f475a1b7e": "When will Poundland shops close? Five key questions answered",
     "news_3e51323a05": "Millions of drivers face possible payment delays after car finance compensation ",
     "news_40bdd26225": "What is happening to UK prices?",
@@ -38,17 +39,17 @@
     "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": -0.27788461538461595,
-    "city_life": -0.16394230769230722,
-    "consulting": -0.11394230769230716,
-    "english_tips": 0.09807692307692359,
-    "high_impact": 0.39999999999999913,
-    "level_test": -0.3759615384615381,
-    "news_english": 0.3999999999999992,
-    "resources": 0.09807692307692381,
-    "sectors": 0.3374999999999996,
-    "trending": -0.5000000000000012,
-    "writing": 0.0980769230769237
+    "business_english": 0.20673076923076864,
+    "city_life": 0.023237179487179946,
+    "consulting": 0.10657051282051334,
+    "english_tips": -0.5608974358974355,
+    "high_impact": 0.12820512820512742,
+    "level_test": -0.15544871794871767,
+    "news_english": 0.12820512820512742,
+    "resources": 0.28525641025641096,
+    "sectors": -0.25480769230769285,
+    "trending": -0.26923076923077044,
+    "writing": 0.36217948717948784
   },
   "recent_titles": [
     [
@@ -62,18 +63,30 @@
     [
       "2026-12-31",
       "Which CEFR level do employers ask for?"
+    ],
+    [
+      "2027-01-01",
+      "The schwa: the sound that makes you fluent"
+    ],
+    [
+      "2027-01-02",
+      "Legal: Plain English for contracts and clauses"
+    ],
+    [
+      "2027-01-03",
+      "Will or going to? Plans vs decisions"
     ]
   ],
   "region_debt": {
-    "barcelona": -0.28000000000000047,
-    "basque_country": -0.4,
-    "cantabria": 0.42000000000000076,
-    "galicia": 0.4800000000000007,
-    "madrid": -0.20000000000000034,
-    "mallorca": 0.36000000000000015,
-    "mexico_city": -0.4200000000000006,
-    "seville": -0.31999999999999873,
-    "valladolid": 0.35999999999999993
+    "barcelona": 0.1999999999999995,
+    "basque_country": -2.7755575615628914e-17,
+    "cantabria": -0.29999999999999927,
+    "galicia": -0.19999999999999923,
+    "madrid": -3.469446951953614e-16,
+    "mallorca": -0.3999999999999999,
+    "mexico_city": 0.29999999999999943,
+    "seville": -0.19999999999999868,
+    "valladolid": 0.5999999999999999
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -93,6 +106,7 @@
     "et_false_friends": "2026-12-07",
     "et_make_do": "2026-12-19",
     "et_used_to": "2026-11-29",
+    "et_will_going_to": "2027-01-03",
     "hi_actually": "2026-12-09",
     "hi_depend": "2026-12-12",
     "hi_ending_calls": "2026-12-21",
@@ -103,6 +117,7 @@
     "hi_meetings_open": "2026-12-15",
     "hi_numbers": "2026-12-06",
     "hi_please_find": "2026-12-18",
+    "hi_schwa": "2027-01-01",
     "hi_since_for": "2026-12-11",
     "hi_soften": "2026-12-13",
     "hi_th": "2026-12-16",
@@ -119,6 +134,7 @@
     "sec_fashion_2": "2026-11-29",
     "sec_hr_1": "2026-11-24",
     "sec_hr_2": "2026-12-10",
+    "sec_legal_1": "2027-01-02",
     "sec_legal_2": "2026-11-28",
     "sec_ops_1": "2026-12-22",
     "sec_rail_1": "2026-12-18",

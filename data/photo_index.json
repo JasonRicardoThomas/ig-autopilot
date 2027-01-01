@@ -550,6 +550,26 @@
       "url": "https://pixabay.com/get/g4355663f0149e4a7e70eae37cdd8f38fc8cf46033682a9ef557c16e902a189d023b9c115ac712dc1e1dd23ac392dad71254a1a4ef6fc0a105c8f2ead077865a8_1280.jpg",
       "verified": true
     },
+    "pixabay-1280961": {
+      "alt": "A smiling woman with both arms raised in celebration sits at a desk with a silver laptop and a red mug in a glass-walled office.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "jerrykimbrell10 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1280961",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "office",
+      "season": "any",
+      "url": "https://pixabay.com/get/ga8da278bd4e8b919739ac35d4fcb827895fe8d0313051a33be796938e210a8cc010b42da879c75c44e79aa688e5a494de9e1d843dc60a27e28bc523701cf4e38_1280.jpg",
+      "verified": true
+    },
     "pixabay-1280964": {
       "alt": "A smiling woman with long highlighted hair claps her hands at a white desk beside a silver laptop and a red mug, with a red chair and glass office walls behind her.",
       "attribution_required": false,
@@ -838,6 +858,26 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/ga945e840350567c2d39e7ecefe14fe19f33f5b37ccf7e730cea3fb52d994bddb783bdda003f08e9e7a2e398ece68a8ddeaddaac9857a4722e59c6c73ae31ff1f_1280.jpg",
+      "verified": true
+    },
+    "pixabay-1692549": {
+      "alt": "Close-up of a man and a child working together with brushes and carving tools on a white plaster or clay surface, in an indoor setting with no identifiable location.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "laterjay / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1692549",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/ga99dd74c2df2b540449230e3e55b9d7b2f03d6b013c4c53e0e34122856a3d3b4c351cc8e85c5f99a3df92974be607457b74f0e8657e844ef377e0769c54b417e_1280.jpg",
       "verified": true
     },
     "pixabay-183493": {
@@ -1592,6 +1632,27 @@
       "url": "https://pixabay.com/get/g053d12bc522f16434ab59b6be4f357c54be63c1e2938d632f1924a0fe00986e307936b5af26011ab5b078427edcff536f5cc1a08d44bcb4777f0ddaf9f240ed6_1280.jpg",
       "verified": true
     },
+    "pixabay-2613029": {
+      "alt": "A burgundy marbled ballpoint pen with chrome fittings rests diagonally on a stack of white paper in a clear acrylic memo holder.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Alexas_Fotos / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-2613029",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/ged93b46c25fb2ac3adcc2a1d436cfe1d639b5d29f6565e0452779915ee4f8ab40b061bca258017d7ab746cdec657bdd53443973f6df961409813be1dd11b6026_1280.png",
+      "verified": true
+    },
     "pixabay-2618795": {
       "alt": "Overhead view of a hand holding a dark mug of coffee in front of a silver laptop keyboard on a wooden desk.",
       "attribution_required": false,
@@ -1798,6 +1859,47 @@
       "url": "https://pixabay.com/get/g060363ce08f23028b6602d1a094f480483652e34c50c2a3adc4df88ac9b410839afcbfd8f08fac3fe2f567a25b70663786f06cd4a9e46ed49755f2a2f417f8c8_1280.jpg",
       "verified": true
     },
+    "pixabay-306602": {
+      "alt": "A young boy in a white short-sleeved uniform shirt and navy shorts sits cross-legged on a mat, looking at the camera, while other children sit blurred in a classroom behind him.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "classroom",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "akshayapatra / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-306602",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "classroom",
+      "season": "any",
+      "url": "https://pixabay.com/get/g89484d9a426593d131a640d386ad8da25a46bae552ee82ba6ec0cb460075b4825a6d5fdcc805341b850b26f1f7d0dd3ab997bf00912fcecf641ddcc307339a18_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3082621": {
+      "alt": "Rose gold push pins and paper clips sit in glass jars and scattered on a white surface, styled like a tidy office or study desk.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JessBaileyDesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3082621",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g38678a55e681f98e3ad9678356231dd86ee4d033d6fe4f2b19af784a14d914f5ec604d991e651a0f57bc83d723a670d79c0cdebe3d7984cc24a63db8ff32000f_1280.jpg",
+      "verified": true
+    },
     "pixabay-3082624": {
       "alt": "A tipped-over glass jar spills black push pins onto a white surface, with its metal lid lying nearby.",
       "attribution_required": false,
@@ -1874,6 +1976,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g349ec665f1884d1fde803d835a62ce02203b705775fc4842d2914d618ea738ab32f10b08bdbbc3791040655e6c1a17ca6c8700545c13948cce82c75323e58aa9_1280.jpg",
+      "verified": true
+    },
+    "pixabay-3194092": {
+      "alt": "A smiling young child wearing a teal and gold graduation cap and gown holds a rolled diploma beside an open picture book and a globe on a blue table, with a playground slide in the background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "books",
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "damiansalazarrodrigu / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3194092",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "outdoor preschool playground with a table",
+      "season": "any",
+      "url": "https://pixabay.com/get/g7b64f3ed7e928279310349c5b5fd658791d2d9359875e79883d2fc15e24df88a9a499a9245cfa8b80e9ac00c24eb0755ff69e5d142afda65c3c68eebd5161f3d_1280.jpg",
       "verified": true
     },
     "pixabay-3212177": {
@@ -2107,6 +2231,28 @@
       "url": "https://pixabay.com/get/gae352a10be74a8df90f55b02bd3e0760ca9f73b9743515b4100446e45b2ec07c0cb0ebcb1d9d421eab4d3ceebfcf812d0c369e3ac33fcfe101d4ec2c619d4b45_1280.jpg",
       "verified": true
     },
+    "pixabay-3485547": {
+      "alt": "A flat-lay desk scene on a white surface with a pink-covered notebook with lined pages, a gold-faced wristwatch with a pink strap, a purple pen, a pink pen, and a gold pen cap.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JessBaileyDesign / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-3485547",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g95c67920ac2c761de99f6d4897107caa241c714b61a46c8e84405575515d4b0f2d70f7f8600b61225f6762646186ae050d9bbcfc87c3dd610e18bfb7e3f3dafe_1280.jpg",
+      "verified": true
+    },
     "pixabay-3485548": {
       "alt": "A flat-lay desk scene with a pink-strapped wristwatch, pink and gold notebooks, pens, and a purple flower on a white fabric background.",
       "attribution_required": false,
@@ -2127,6 +2273,29 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/gdada19e14d49ddc33524140f3e87d8957e4155c8772d3b4e7bdbaf6a99e8e864bd0356ce307944264741c59f88b52fc291183638347e65ec4e8280371df4d159_1280.jpg",
+      "verified": true
+    },
+    "pixabay-351977": {
+      "alt": "A girl in a white uniform writes with a pencil in a notebook at a wooden desk in a crowded classroom, with other students and open picture books visible around her.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "books",
+        "writing",
+        "classroom"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Pieter01 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-351977",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "classroom",
+      "season": "any",
+      "url": "https://pixabay.com/get/g3201884c422bccf1ea7fc784971bd22445d75a36c19ef84f3a13ba364f0ae3a572efbe75f1557ad0ad7a29e605264e0fb744499595e03dbb486658fba6033a58_1280.jpg",
       "verified": true
     },
     "pixabay-3529977": {
@@ -2692,6 +2861,26 @@
       "url": "https://pixabay.com/get/gff6e35b11810a4642b34fd3c75404f5d7102166300a3322bd82350b87a75cc4251079d15981330191c3d3a7a3f50d7a670b00124d8ea0f91f9afff50ac0e5f41_1280.jpg",
       "verified": true
     },
+    "pixabay-4191695": {
+      "alt": "A gourmet sesame-topped burger with melted cheese, greens, and a green sauce on a dotted white plate, with a glass of white wine and another burger blurred in the background at a restaurant table.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "TumePlond / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4191695",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g492926eb5a8123554c0cd150eb1003ec28ba990865ec1cb9957faff28c59bb81a640316b2089f625a2d49b6942dcac7feb37adbb7247fc2758ae2ecf1904beb2_1280.jpg",
+      "verified": true
+    },
     "pixabay-422138": {
       "alt": "A pint of amber ale with a white foam head sits on a wooden table, backlit by warm sunlight that casts a shadow across the wood.",
       "attribution_required": false,
@@ -3220,6 +3409,29 @@
       "url": "https://pixabay.com/get/g961520946c2a925f71e4203ca3f87b4cd666b91983aa089320da01ddf43c546cfd7e2ab1ebf9517a8ddc57c379e80c0df95d7d1a47153980246ae308655d5c6f_1280.jpg",
       "verified": true
     },
+    "pixabay-4844441": {
+      "alt": "A bearded man in a dark sweater studies a printed page at a desk while holding a pen over a spiral notebook, with open books and papers around him against a dark background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ds_30 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-4844441",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g6513713ae8ea133450b9371e1e0363a5af8fb373257ffd1afb1e59ef3fd035c931d6803c30c2be0c0bfc32d533a6e6ebe5703f7528e1877df0684abe65b88a88_1280.jpg",
+      "verified": true
+    },
     "pixabay-4858231": {
       "alt": "A sunset street in a Mexican town, with colorful papel picado banners strung across the road, parked pickup trucks and cars, and a stone wall with a planter on the sidewalk.",
       "attribution_required": false,
@@ -3322,6 +3534,27 @@
       "place": "Giralda tower, Seville Cathedral",
       "season": "any",
       "url": "https://pixabay.com/get/gbae43da0a62c032d1fa80ea7badfc9ccd60eaab01316982951c4444aef053ad66b4521a0413b72e3738c5610d25e56300068f00ab43414127ade1f18a54ffcb8_1280.jpg",
+      "verified": true
+    },
+    "pixabay-5073845": {
+      "alt": "A man with a hand on his forehead writes in a notebook beside a calculator, scattered papers, and a white coffee cup on a dark desk against a navy background.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ds_30 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5073845",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g3571b844624035cf5ef8a63060ea585f5717d14f994b8e0fa60c3b803081cbcf73e4048a7bc22dce0e7d009bc0dd36e848477c9596463631ce2cc713b64d9ef2_1280.jpg",
       "verified": true
     },
     "pixabay-5146826": {
@@ -3778,6 +4011,28 @@
       "url": "https://pixabay.com/get/g0f59a2cf59f8da8e0859ba6ca2a28cb211583c98fd4c72cdaf3d4b7e9ddde8b65d270bfce7996ecd7eec3a017b1d1411012b2a221c61617377e39a0de5b824dc_1280.jpg",
       "verified": true
     },
+    "pixabay-5717485": {
+      "alt": "A book with its pages fanned open rests on a stack of books with colorful sticky-note tabs, and a bright orange autumn leaf is tucked between the pages.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "study",
+        "writing",
+        "nature"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "wal_172619 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-5717485",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "autumn",
+      "url": "https://pixabay.com/get/gcba389c33a26c20dd6244424defb871a35f5c39aa12093b65837a34771238e2020a6701805481f31ac4bf5d4dff5581bbf043fb29679c80fe8814ad9a88e099c_1280.jpg",
+      "verified": true
+    },
     "pixabay-5737040": {
       "alt": "The Plaza de España in Seville, Spain, with its brick Renaissance Revival palace, decorative blue-and-white tiled bench along the canal, lantern-lit walkways, and a Spanish flag flying under a clear blue sky.",
       "attribution_required": false,
@@ -3899,6 +4154,26 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://pixabay.com/get/gb8e130805219b8d81d0f3fb68793fb4b5c70c102d6f9b1ee3ed8cc66d89afdee1c071dc8a680dc142232ee663282f01b48088c225efb92b6735d034038ac42f1_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6012873": {
+      "alt": "A tidy white desk with a laptop, brass desk lamp, and potted white flowers sits in front of a light wood slatted wall, with a grey upholstered chair and a bed partly visible at the right.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "sandraicrei / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6012873",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/ga98a9fc2766e9db0c94894f2f3e29b48bb31be4a8a2cf042b98bbd5beae95067132e2c01f9200e6555c6cceaff3e8beec29c0037a2554ceab8c0da4d1207c3a4_1280.jpg",
       "verified": true
     },
     "pixabay-6031155": {
@@ -4222,6 +4497,28 @@
       "url": "https://pixabay.com/get/g82c016896b6b87fbc7f5893f9d2a783ac42242314f15061b6275a87a70354ebe315c65546c4e7215f638df5cf8263ea8bd25dfcbd35df9680f85ee1d3601493e_1280.jpg",
       "verified": true
     },
+    "pixabay-6907222": {
+      "alt": "Two young children in red shirts sit at a metal-framed desk with open books, one with his hand near his mouth, while another child is visible behind them in a classroom.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "study",
+        "books",
+        "classroom"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "CT_Memmories / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6907222",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "classroom",
+      "season": "any",
+      "url": "https://pixabay.com/get/g8ec828f04db10055f0996a238e17c2b64a0adc51f56d78c1e26aaa2c5e46a4ed6c6600da53f865f86120de567f9dd619ff254ac17a6cf2011a7df8cc7a76f08d_1280.jpg",
+      "verified": true
+    },
     "pixabay-6915819": {
       "alt": "Lit sparklers fizz in a champagne flute on a table scattered with gold star confetti, with warm string fairy lights glowing in the background.",
       "attribution_required": false,
@@ -4239,6 +4536,23 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/ge60bb7b28ba8f8ac5b3f228c226ed2d536ca6882567c8041b2ee6b5a97eb2df1896e628fa6332dc38939579c3e8e871b7f1243565022f450263ed74a9b56c021_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6920456": {
+      "alt": "A red audio cable with a gold-tipped 3.5mm jack lies in a loose curve on a glossy dark red surface, with its reflection visible below.",
+      "attribution_required": false,
+      "categories": [],
+      "city": null,
+      "country": null,
+      "credit": "8618939 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6920456",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/ge6eaf36c291d53541935827bc41ade4f24fc2b87cf44ade16b14a2f9294c770fa091b2275ce48288bd539d41245e401f425153243de16d6fadcad72532fa7e77_1280.jpg",
       "verified": true
     },
     "pixabay-6939775": {
@@ -4261,6 +4575,28 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g7eb1e321041556614fb280fb369f77ac42f4be8f7d868eb4f8cc054d7c2268e6e70c55668b7c20cd8e9d993309922053e0767499e6eb34bc938b49bcd309c56f_1280.jpg",
+      "verified": true
+    },
+    "pixabay-6947862": {
+      "alt": "A smiling woman sits at a wooden desk in a room lined with bookshelves, with a potted plant, a stack of books tied with ribbon, and a typewriter at the edge of the frame.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "books",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "OlgaVolkovitskaia / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-6947862",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/gdb5328334db2fba02331fdef841d1110005d1322a3201a02ea409ee9a0e2db2474c3b9fe027b0a379219902ed6b27dc6163f6689bd41c445f7dbdbdc4584e655_1280.jpg",
       "verified": true
     },
     "pixabay-6981855": {
@@ -4951,6 +5287,26 @@
       "url": "https://pixabay.com/get/g8bc0fb991d16cd27a119980c20cf5c9e4ad261e0d5346d1180e09c2ad3109796a624812fa125752b9b7960aee71474283d15ffe0b5cd3ca6da4925660147ad2c_1280.jpg",
       "verified": true
     },
+    "pixabay-8193741": {
+      "alt": "A white plate of desserts, including a crumb-topped yellow cake, a red velvet-style roll with a white chocolate garnish, and a glass of lemon mousse, with diners and a server in a bright restaurant in the background.",
+      "attribution_required": false,
+      "categories": [
+        "food",
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Swipe9 / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8193741",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g7dc5f4b373c7a732885018bfdbf492b792715807ae17b3fd1f89dc4b7508ef241203d5c2a00efb4fc8d275a7f44d1c328da9984fdd51327ee4c1e6f3df709598_1280.jpg",
+      "verified": true
+    },
     "pixabay-8227623": {
       "alt": "A bar of cream-colored soap rests in a carved wooden dish on a rustic wooden board, beside a wooden nail brush, dried cream flowers, and a folded grey towel on a white surface.",
       "attribution_required": false,
@@ -5071,6 +5427,27 @@
       "url": "https://pixabay.com/get/gd9900d496ace3b65ce3fbfdf5c92013d23d37aea872119bef1ee18f78fcd719715a3f1d0588fd3a6453c267f1aeba6acf626334cbb425eecfdd41a4055c6b505_1280.jpg",
       "verified": true
     },
+    "pixabay-8375477": {
+      "alt": "A copper alarm clock and a closed notebook sit on a worn windowsill, with bare and budding trees visible through the white-framed window.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "RuslanSikunov / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8375477",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "spring",
+      "url": "https://pixabay.com/get/gd1322ed4c3199a4aa79d22a1a258bcef3f145aaf2e577481b684050188627bc00619d32b3a110c5575340084d19d3db4c1eab702a344c62e35f761acb8a2c7c3_1280.jpg",
+      "verified": true
+    },
     "pixabay-839233": {
       "alt": "A black-and-white photo of a white ceramic mug of hot drink on a dark wooden table, with steam curling upward against a dark background.",
       "attribution_required": false,
@@ -5183,6 +5560,25 @@
       "place": "indoor studio with dark backdrop",
       "season": "any",
       "url": "https://pixabay.com/get/g4f853fec0b553156235b65043dbe47d3c48c6a6415e817b8768a600a6857927d228dadaacad140f2196b524924936a283fc543b584f8326ec525a751b5b13edf_1280.jpg",
+      "verified": true
+    },
+    "pixabay-861437": {
+      "alt": "A gray handheld microphone with a silver mesh head and a black cable lies on a plain white surface.",
+      "attribution_required": false,
+      "categories": [
+        "events"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Bru-nO / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-861437",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g8888cf9afe6bd30ee20648f84329dd7d8d39ddf506b16e501b159cb248581154e1de8153f1bb973ae451ccccfa4fce83443fdb913300a10c189b261efec2b215_1280.jpg",
       "verified": true
     },
     "pixabay-9108350": {
@@ -5710,6 +6106,48 @@
       "url": "https://images.unsplash.com/photo-1675848311787-d2706fce4aed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjR8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5ODMwMzQ2MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-11-15cYOiQc": {
+      "alt": "A navy notebook with a gold-edged cover and a gray pen rests on a white wooden table beside a cappuccino in a white cup and saucer.",
+      "attribution_required": false,
+      "categories": [
+        "cafe",
+        "writing",
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Bookblock / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-11-15cYOiQc",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1510922903530-28ecf3f00362?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fHdyaXRpbmclMjBub3RlYm9vayUyMHBlbnxlbnwwfDF8fHwxNzk4NzQxMjgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-14AGfpEr2Yo": {
+      "alt": "A man in a dark blazer and striped shirt sits at a round wooden table by a large window, gazing out with his hands clasped, in a bright indoor space with no identifiable location details.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Josue Ladoo Pelegrin / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-14AGfpEr2Yo",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1583791292203-c915bc55ad7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fGpvYiUyMGludGVydmlld3xlbnwwfDF8fHwxNzk4NjU0MjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-19j818eW0s8": {
       "alt": "A dark navy ballpoint pen with silver accents lies diagonally on a textured, marbled grey-and-white background of torn paper sheets.",
       "attribution_required": false,
@@ -5832,6 +6270,27 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1604881991405-b273c7a4386a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8Y29sbGVhZ3VlcyUyMHRhbGtpbmclMjBjb2ZmZWV8ZW58MHwxfHx8MTc5NTk4NTYyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-4-drmMq00s0": {
+      "alt": "A man in a dark suit speaks into a headset microphone beside a lectern on a stage, with a large screen behind him showing close-up hands holding open pages.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "AMONWAT DUMKRUT / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-4-drmMq00s0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor stage with a speaker's lectern and a large screen",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1769755449119-f4251aa313cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fGNvbmZlcmVuY2UlMjBldmVudHxlbnwwfDF8fHwxNzk4ODI4ODQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-4kewXN-htAg": {
@@ -6087,6 +6546,27 @@
       "place": "Ángel de la Independencia, Paseo de la Reforma",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1699842490367-f640500f6576?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTV8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTc4ODMzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-7cHA62PmwhQ": {
+      "alt": "A open laptop, spiral notebook, pen, and phone sit on a light wooden table in a bright room with a radiator, potted plants, and an acoustic guitar against the wall.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-7cHA62PmwhQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1663524789649-be7ffa0877a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjd8fG5vdGVzJTIwYW5kJTIwbGFwdG9wJTIwZGVza3xlbnwwfDF8fHwxNzk4NjU0Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-7ilpPBxTavU": {
@@ -6742,6 +7222,27 @@
       "url": "https://images.unsplash.com/photo-1690191896755-7cd5d5998d1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTh8fHRlYW0lMjBtZWV0aW5nJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTc0NTE4Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-GC2GM722rZU": {
+      "alt": "Two musicians play wooden woodwind instruments, one a long curved bassoon-like pipe, while a seated audience watches in a plain indoor room with white walls.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events",
+        "culture"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Pierre Goiffon / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-GC2GM722rZU",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1779189236048-46b10f1f79f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjd8fHRyYWluaW5nJTIwd29ya3Nob3AlMjBhZHVsdHN8ZW58MHwxfHx8MTc5ODc0MTM5MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-GkWP64truqg": {
       "alt": "A person with a blue braided hairstyle, seen from behind, faces a seated audience in an indoor hall lit by string lights.",
       "attribution_required": false,
@@ -7120,6 +7621,26 @@
       "url": "https://images.unsplash.com/photo-1658096719610-93a52614c495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8U2V2aWxsZSUyMHBsYXphfGVufDB8MXx8fDE3OTQ4OTc3MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-LLTTk7Pm5XY": {
+      "alt": "A wooden desk with a white wireless keyboard, a white mouse on a black mousepad, a glass of tea, and a teal mesh office chair in front of a shelf with books and a bag.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "books"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "ergonofis / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-LLTTk7Pm5XY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1623177623458-8139031f7593?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5ODgyODcyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-LdXkySHBhlU": {
       "alt": "A bearded man in a dark blazer and floral shirt sits beside a woman in a white dress, their hands clasped together on a white surface in a bright, softly lit indoor room.",
       "attribution_required": false,
@@ -7353,6 +7874,26 @@
       "url": "https://images.unsplash.com/photo-1581668181500-08c6a6e006f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8d29tYW4lMjB3b3JraW5nJTIwbGFwdG9wJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTYwODI0OTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-OPZzCRJdReQ": {
+      "alt": "A man in glasses and a floral apron leans over a wooden table and garnishes a plate of grilled chicken with lime and herbs, with potted plants beside it against a bright yellow wall.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kuntal Maity / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-OPZzCRJdReQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1710438595788-830de4226891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjd8fHN0dWRlbnQlMjBzdHVkeWluZyUyMGxhcHRvcHxlbnwwfDF8fHwxNzk4NjU0MzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-OYRn1L7RgJk": {
       "alt": "Low-angle view of the Monumento a la Revolución in Mexico City, showing its stone arch, copper-clad dome, and sculpted figures against a pale blue sky.",
       "attribution_required": false,
@@ -7562,6 +8103,26 @@
       "place": "Santo Domingo de Guzmán church, Oaxaca (likely)",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1590562004069-e5a484c890dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjJ8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTgzOTE0ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-Q5QKxuJr6mw": {
+      "alt": "Three women talk closely together in an office meeting room with black chairs and a desk, while large windows behind them overlook a hazy city skyline.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Joao paulo m ramos paulo / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-Q5QKxuJr6mw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "office meeting room",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1637979910686-ef82f715361b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzJ8fGJ1c2luZXNzJTIwbWVldGluZyUyMHByb2Zlc3Npb25hbHN8ZW58MHwxfHx8MTc5ODgyODkzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-QsusPXj3f54": {
@@ -7834,6 +8395,27 @@
       "place": "Giralda tower and Seville Cathedral",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1664354565957-7ae562004e96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjN8fFNldmlsbGUlMjBjYXRoZWRyYWx8ZW58MHwxfHx8MTc5ODQ5MjU1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-UNGTuQdqVss": {
+      "alt": "A silver laptop, a red cup of black coffee on a red saucer, and a glass of water sit on a wooden table in a dimly lit indoor setting.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "food",
+        "cafe"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Olena Bohovyk / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-UNGTuQdqVss",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1659693201040-bc1291f3cbb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fGxhcHRvcCUyMGFuZCUyMGNvZmZlZSUyMG1vcm5pbmd8ZW58MHwxfHx8MTc5ODgyODc4MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-UaMCMWxms1I": {
@@ -8113,6 +8695,28 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1539784265446-cfa25c64eaaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjF8fGVtYWlsJTIwb24lMjBsYXB0b3B8ZW58MHwxfHx8MTc5ODIxOTgxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-XPw1lvDtNuQ": {
+      "alt": "An antique wooden secretary desk with glass-front bookcase filled with old leather-bound books, an open handwritten ledger, a quill pen, and a cane-seat chair in a vintage study.",
+      "attribution_required": false,
+      "categories": [
+        "books",
+        "writing",
+        "study",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kellen Riggin / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-XPw1lvDtNuQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1787722907615-01acc8265d98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fG9wZW4lMjBib29rJTIwZGVza3xlbnwwfDF8fHwxNzk4NzQxMjEyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-XRJq8gwyWl0": {
@@ -8953,6 +9557,26 @@
       "url": "https://images.unsplash.com/photo-1602409202922-63b07e8dc61c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk3MTI5MTEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ejiaULZfrCs": {
+      "alt": "A minimalist home workspace with a laptop, desk lamp, and grey chair set beneath a wooden staircase, with a potted plant visible in the adjoining room.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JP Lockwood / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ejiaULZfrCs",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "home interior with a desk beneath a staircase",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1614250836169-b2c6119d9160?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjl8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5ODgyODcyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-fJpxcAiL6jc": {
       "alt": "A view across the Gothic pinnacles, tracery windows, and stone balustrade of a cathedral's rooftop under an overcast sky.",
       "attribution_required": false,
@@ -9119,6 +9743,28 @@
       "place": "office break room or kitchen area",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1672826979255-2e4e5ef2c8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fGJ1c2luZXNzJTIwbWVldGluZyUyMHByb2Zlc3Npb25hbHN8ZW58MHwxfHx8MTc5ODM5MTY5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-iqPAE_bNqTw": {
+      "alt": "An open lined notebook with a yellow pencil and a yellow highlighter resting on a round dark wooden stool over a hardwood floor.",
+      "attribution_required": false,
+      "categories": [
+        "study",
+        "writing",
+        "books",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-iqPAE_bNqTw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1661732017132-28b644cbcf9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fGxlYXJuaW5nJTIwZW5nbGlzaCUyMG5vdGVib29rfGVufDB8MXx8fDE3OTg3NDExNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-ix8nCJflKhk": {
@@ -9546,6 +10192,27 @@
       "url": "https://images.unsplash.com/photo-1603464021578-f327592a89de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8bGFwdG9wJTIwYW5kJTIwY29mZmVlJTIwbW9ybmluZ3xlbnwwfDF8fHwxNzk2NDEyNjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-mdfqrE7hUhA": {
+      "alt": "Indoor networking event where a smiling man with glasses and a blue blazer laughs with colleagues while another man in a tan jacket talks on a phone.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "events",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Rodrigo Rodrigues | WOLF Λ R T / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-mdfqrE7hUhA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1784217066854-b5ed4178bd3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fGNvbmZlcmVuY2UlMjBldmVudHxlbnwwfDF8fHwxNzk4ODI4ODQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-mdo3_9Y_cAg": {
       "alt": "A black-and-white photo of the winged Angel of Independence statue, holding a laurel wreath, atop its tall column against an overcast sky in Mexico City.",
       "attribution_required": false,
@@ -9610,6 +10277,26 @@
       "url": "https://images.unsplash.com/photo-1658922185384-e2e40ed89330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjB8fE1hZHJpZCUyMHBsYXphJTIwbWF5b3J8ZW58MHwxfHx8MTc5ODQ5MjY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-mvOhQZX_LBk": {
+      "alt": "A pair of black over-ear headphones with green-and-black cables rests on a white desk beside a dark case and a microphone stand.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "2H Media / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-mvOhQZX_LBk",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1656302793378-7031372c350b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzJ8fHRlYW0lMjBtZWV0aW5nJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTg4Mjg5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-n95G8OgWtbA": {
       "alt": "A person with a ring on their finger types on a silver laptop at a wooden table near a bright window.",
       "attribution_required": false,
@@ -9648,6 +10335,27 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1579389083046-e3df9c2b3325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8YnVzaW5lc3MlMjBtZWV0aW5nJTIwcHJvZmVzc2lvbmFsc3xlbnwwfDF8fHwxNzk0ODk3NTk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-nXH5bYQmglQ": {
+      "alt": "A laptop, smartphone, pencil, and spiral notebook sit on a wooden table in a bright room with potted plants, a radiator, and an acoustic guitar in the background.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "writing",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Kelly Sikkema / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-nXH5bYQmglQ",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1663524789735-83fabcdd00bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjl8fG5vdGVzJTIwYW5kJTIwbGFwdG9wJTIwZGVza3xlbnwwfDF8fHwxNzk4NjU0Mzk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-niyAwrzx8jc": {
@@ -9789,6 +10497,26 @@
       "place": "office workspace with hanging paper airplane decorations",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1629904888132-038af9df34ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8M3x8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-qNXIzo-2miI": {
+      "alt": "A man in glasses, a black blazer, and a white turtleneck sits at a round wooden table by a bright window, holding a glass of water and looking out.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Josue Ladoo Pelegrin / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-qNXIzo-2miI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1583791205331-42296faa6d0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fGpvYiUyMGludGVydmlld3xlbnwwfDF8fHwxNzk4NjU0MjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-qV0uZSffBb4": {
@@ -10243,6 +10971,26 @@
       "url": "https://images.unsplash.com/photo-1613147137932-6ba4934b542c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-vYXBUftnh9s": {
+      "alt": "A blurred person walks past a small wooden desk with a laptop, notebook, and black lamp tucked beneath a wooden staircase in a bright, white-walled room.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "study"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "JP Lockwood / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-vYXBUftnh9s",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "home interior with desk under a wooden staircase",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1614250836482-b596f7494f2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fG9mZmljZSUyMGRlc2slMjB3b3Jrc3BhY2V8ZW58MHwxfHx8MTc5ODgyODcyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-vYcADOyUrdA": {
       "alt": "A woman in a grey cap sits alone in a dimly lit cafe, reading a book at a small wooden table beneath a spotlight on a textured concrete wall.",
       "attribution_required": false,
@@ -10522,6 +11270,26 @@
       "url": "https://images.unsplash.com/photo-1632855022158-848e5949f7f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTc4ODMzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-ylx85nvunvw": {
+      "alt": "People work on laptops at white desks in a modern coworking space with wicker pendant lamps, a dark exposed ceiling, and houseplants in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Labib Jaffar / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-ylx85nvunvw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "coworking space",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1666698809123-44e998e93f23?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzF8fHRlYW0lMjBtZWV0aW5nJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTg4Mjg5NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-z7M_3Lw6ksg": {
       "alt": "A woman in a black t-shirt, wearing rings and a watch, types on a silver laptop at a wooden table in a bright indoor room.",
       "attribution_required": false,
@@ -10728,6 +11496,26 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/World_Food_Prize_2021_20211021-OSEC-LSC-0192_%2851619537650%29.jpg/1920px-World_Food_Prize_2021_20211021-OSEC-LSC-0192_%2851619537650%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-116874528": {
+      "alt": "Employees work at computers in an open-plan office with gray cubicle partitions, orange columns, and landline phones on the desks.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Selenocentric / Wikimedia Commons (CC BY-SA 4.0)",
+      "generic_ok": true,
+      "id": "wikimedia-116874528",
+      "license": "CC BY-SA 4.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "open-plan office with cubicles",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/S3.49.18_AM.png/1920px-S3.49.18_AM.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-136530209": {
       "alt": "Tourists stroll across the cobblestone Plaza Mayor in Madrid, past the bronze equestrian statue of Philip III and the red-brick arcaded buildings under a clear blue sky.",
       "attribution_required": true,
@@ -10853,6 +11641,27 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg/1920px-Sevilla_-_Plaza_de_Espa%C3%B1a_-_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-149975046": {
+      "alt": "A man in a grey suit, red patterned tie and glasses speaks into a handheld microphone beside a wooden podium in front of a dark curtain at an indoor event.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "events",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "TheAHL / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-149975046",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "indoor event stage with black curtain backdrop and wooden podium",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2023_AHL_Team_Business_Meetings_IMG_4323_%2852995680847%29.jpg/1920px-2023_AHL_Team_Business_Meetings_IMG_4323_%2852995680847%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-155777837": {
@@ -11236,6 +12045,29 @@
       "place": null,
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg/1920px-Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-186687254": {
+      "alt": "A woman with long brown hair rests her head in her hands while holding her glasses at a wooden desk beside an open planner, a laptop, a pen, and a red mug, with warm light from a window behind her.",
+      "attribution_required": true,
+      "categories": [
+        "people",
+        "work",
+        "study",
+        "books",
+        "writing"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Shixart1985 / Wikimedia Commons (CC BY 2.0)",
+      "generic_ok": true,
+      "id": "wikimedia-186687254",
+      "license": "CC BY 2.0",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Depressed_businesswoman_reading_notes_and_managing_stress_while_working_at_a_desk.jpg/1920px-Depressed_businesswoman_reading_notes_and_managing_stress_while_working_at_a_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-186777185": {
@@ -12054,6 +12886,26 @@
       "place": null,
       "season": "any",
       "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Reading%2C_interior%2C_bookshelf_Fortepan_11603.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "verified": true
+    },
+    "wikimedia-51224080": {
+      "alt": "Two people stand in a corridor of an office with green striped walls, leaf-shaped wall panels, green carpet, and upholstered partition seating.",
+      "attribution_required": false,
+      "categories": [
+        "work",
+        "people"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Carol M. Highsmith / Wikimedia Commons (Public domain)",
+      "generic_ok": true,
+      "id": "wikimedia-51224080",
+      "license": "Public domain",
+      "origin": "wikimedia",
+      "people_present": true,
+      "place": "office interior with green striped walls and leaf-shaped wall decor",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Inter_office_space%2C_Sidney_Yates_Federal_Building%2C_Washington%2C_D.C_LCCN2014650002.tif/lossy-page1-1920px-Inter_office_space%2C_Sidney_Yates_Federal_Building%2C_Washington%2C_D.C_LCCN2014650002.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-57230081": {
