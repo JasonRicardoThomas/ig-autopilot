@@ -1,8 +1,8 @@
 {
   "last_published": "2027-01-01T14:32:20.229546+00:00",
   "mix_debt": {
-    "carousel": 0.25000000000000056,
-    "reel": 0.15000000000000435,
+    "carousel": 0.4000000000000006,
+    "reel": 4.440892098500626e-15,
     "single": -0.4
   },
   "moment_posts": {
@@ -39,17 +39,17 @@
     "news_de12a778f5": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic"
   },
   "pillar_debt": {
-    "business_english": 0.07852564102564044,
-    "city_life": -0.028044871794871334,
-    "consulting": 0.055288461538462064,
-    "english_tips": 0.336538461538462,
-    "high_impact": -0.025641025641026438,
-    "level_test": -0.20673076923076894,
-    "news_english": -0.025641025641026438,
-    "resources": 0.2339743589743597,
-    "sectors": -0.3573717948717954,
-    "trending": -0.34615384615384737,
-    "writing": 0.2852564102564109
+    "business_english": 0.20673076923076864,
+    "city_life": 0.023237179487179946,
+    "consulting": 0.10657051282051334,
+    "english_tips": -0.5608974358974355,
+    "high_impact": 0.12820512820512742,
+    "level_test": -0.15544871794871767,
+    "news_english": 0.12820512820512742,
+    "resources": 0.28525641025641096,
+    "sectors": -0.25480769230769285,
+    "trending": -0.26923076923077044,
+    "writing": 0.36217948717948784
   },
   "recent_titles": [
     [
@@ -71,18 +71,22 @@
     [
       "2027-01-02",
       "Legal: Plain English for contracts and clauses"
+    ],
+    [
+      "2027-01-03",
+      "Will or going to? Plans vs decisions"
     ]
   ],
   "region_debt": {
-    "barcelona": 0.07999999999999952,
-    "basque_country": -0.10000000000000003,
-    "cantabria": -0.3699999999999993,
-    "galicia": -0.27999999999999925,
-    "madrid": -0.05000000000000035,
-    "mallorca": 0.5400000000000001,
-    "mexico_city": -0.13000000000000056,
-    "seville": -0.22999999999999868,
-    "valladolid": 0.5399999999999999
+    "barcelona": 0.1999999999999995,
+    "basque_country": -2.7755575615628914e-17,
+    "cantabria": -0.29999999999999927,
+    "galicia": -0.19999999999999923,
+    "madrid": -3.469446951953614e-16,
+    "mallorca": -0.3999999999999999,
+    "mexico_city": 0.29999999999999943,
+    "seville": -0.19999999999999868,
+    "valladolid": 0.5999999999999999
   },
   "topic_used": {
     "be_disagree": "2026-12-15",
@@ -102,6 +106,7 @@
     "et_false_friends": "2026-12-07",
     "et_make_do": "2026-12-19",
     "et_used_to": "2026-11-29",
+    "et_will_going_to": "2027-01-03",
     "hi_actually": "2026-12-09",
     "hi_depend": "2026-12-12",
     "hi_ending_calls": "2026-12-21",
