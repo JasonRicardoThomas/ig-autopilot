@@ -1,0 +1,77 @@
+{
+  "alt_text": "An open notebook, a latte with leaf-pattern foam, and eyeglasses rest on a wooden folding chair in sunlight, with steps and bollards visible behind a wall. in Santa Fe, Mexico City. Text on the image: Linking words that make writing flow",
+  "attempts": 0,
+  "caption": "Short sentences can be correct and still feel disconnected. Linking words are the bridges that tell your reader what is coming next: a contrast, a consequence, an extra point or an example. A quick guide: 'however' and 'on the other hand' for contrast; 'as a result' and 'therefore' for consequences; 'in addition' and 'also' for extra information; 'for example' and 'such as' for illustration. One detail to remember: 'however' and 'for example' usually start a new sentence and take a comma, while 'such as' works inside the sentence, before a list. Try rereading your last email and see where a link could help.\n\n#writingtips #escribir #creativewriting #cdmx #growingconnections\n\n💬 Free 15-min level chat on WhatsApp: livinwithme.net/chat (+52 1 55 1370 6864)\n💬 Llamada gratis de nivel por WhatsApp: livinwithme.net/chat/es",
+  "cover_path": "posts/2027-01-04-0-linking-words-that-make/cover.jpg",
+  "created": "2027-01-02T17:37:07.296188+00:00",
+  "date": "2027-01-04",
+  "headline": "Linking words that make writing flow",
+  "id": "2027-01-04-0-linking-words-that-make",
+  "kind": "reel",
+  "location_id": null,
+  "location_name": "Santa Fe, Mexico City",
+  "media": [
+    "posts/2027-01-04-0-linking-words-that-make/reel.mp4",
+    "posts/2027-01-04-0-linking-words-that-make/cover.jpg"
+  ],
+  "moment": null,
+  "photo": "unsplash-cPWb8IPMcmY",
+  "photo_credit": "Jojo Yuen (sharemyfoodd) / Unsplash",
+  "pillar": "writing",
+  "place": "santa_fe_cdmx",
+  "region": "mexico_city",
+  "scheduled_for": "2027-01-04T14:30:00+00:00",
+  "slides": [
+    {
+      "body": "Four pairs of connectors for clearer emails, reports and proposals.",
+      "headline": "Linking words that make writing flow",
+      "role": "cover"
+    },
+    {
+      "body": "Linking words show the reader how ideas connect: contrast, result, extra information or example.",
+      "headline": "Without links, writing sounds like a list",
+      "role": "body"
+    },
+    {
+      "body": "Place it at the start, followed by a comma: 'The offer is good. However, the deadline is tight.'",
+      "headline": "However: contrast between two sentences",
+      "role": "body"
+    },
+    {
+      "body": "Use it to balance options: 'Remote work saves time. On the other hand, it can reduce team contact.'",
+      "headline": "On the other hand: weigh two sides",
+      "role": "body"
+    },
+    {
+      "body": "'The supplier was late. As a result, we moved the launch.' Therefore is more formal: 'We therefore moved it.'",
+      "headline": "As a result / therefore: show the effect",
+      "role": "body"
+    },
+    {
+      "body": "'In addition' starts a sentence and sounds formal. 'Also' usually goes before the main verb: 'We also offer training.'",
+      "headline": "In addition / also: add information",
+      "role": "body"
+    },
+    {
+      "body": "'For example' begins a new sentence. 'Such as' introduces items inside one: 'We serve sectors such as retail and finance.'",
+      "headline": "For example / such as: give evidence",
+      "role": "body"
+    },
+    {
+      "body": "Sales grew. However, costs rose. As a result, we cut spending. In addition, we reviewed suppliers, such as packaging.",
+      "headline": "All four in one short paragraph",
+      "role": "body"
+    },
+    {
+      "body": "Bring a draft email or report, and we'll work on how your ideas connect.",
+      "headline": "Make your writing flow",
+      "role": "cta"
+    }
+  ],
+  "status": "pending",
+  "topic_id": "wr_linkers",
+  "warnings": [
+    "Reels location tag may not be applied through the API; place name is in the caption",
+    "no Facebook location ID yet (run Find location IDs)"
+  ]
+}
