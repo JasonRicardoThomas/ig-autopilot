@@ -880,6 +880,28 @@
       "url": "https://pixabay.com/get/ga99dd74c2df2b540449230e3e55b9d7b2f03d6b013c4c53e0e34122856a3d3b4c351cc8e85c5f99a3df92974be607457b74f0e8657e844ef377e0769c54b417e_1280.jpg",
       "verified": true
     },
+    "pixabay-1694359": {
+      "alt": "A silhouetted woman stands on a wet beach at sunset, with the tall Maspalomas Lighthouse rising against an orange and blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "sunset",
+        "beach",
+        "attractions"
+      ],
+      "city": "Maspalomas",
+      "country": "Spain",
+      "credit": "summerstock / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-1694359",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Faro de Maspalomas (Maspalomas Lighthouse), Gran Canaria, Canary Islands",
+      "season": "any",
+      "url": "https://pixabay.com/get/g7035e7624713f503f24e4231bda871954626ef00016d7c06626d28f639cc9d8f814a8a46095cca036f992a8d0425334c325c6ed4c4b3cc39bbbdacc1630b3c12_1280.jpg",
+      "verified": true
+    },
     "pixabay-183493": {
       "alt": "An ornate gold-and-black street lamp frames a foggy view of the twin-towered Almudena Cathedral across an empty stone plaza, with a lone pedestrian walking by.",
       "attribution_required": false,
@@ -899,6 +921,26 @@
       "place": "Almudena Cathedral seen from the Plaza de la Armería near the Royal Palace",
       "season": "winter",
       "url": "https://pixabay.com/get/g8ff08ca77ae75d70e7057eaaaf8b7f00f489e56aabb69e66fbdbdeff10559bf14e8ba516aad892924041a5ba4ec86cb1faa75026685f6a525e1e76c993935573_1280.jpg",
+      "verified": true
+    },
+    "pixabay-1850005": {
+      "alt": "A smiling woman with a ponytail in a navy polo shirt leans forward to look at a laptop at a table, with a blurred bright room behind her and a glass in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Pexels / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-1850005",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g633b60469c4189cc28097e73cea6203125fa84b2507b753af5c1c7441f2b3dd58cae8b576fdc18362f0c16693bffc838ac98a68d03467cc5e4e8cb1c29ed6650_1280.jpg",
       "verified": true
     },
     "pixabay-1850268": {
@@ -2678,6 +2720,28 @@
       "url": "https://pixabay.com/get/g7400b2160e9bab681cf88450a57cde37a72c2d9c6c7acc3263de397d73aaedb1566fba57c01671e7dc39fd351be1233f9a0a669f40d5a91400fdafdde1433fd0_1280.jpg",
       "verified": true
     },
+    "pixabay-3887478": {
+      "alt": "A view over Seville's rooftops from crenellated old city walls, with palm trees in the foreground, a church bell tower in the middle distance, and the modern Torre Sevilla skyscraper on the horizon.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Jonny_Joka / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-3887478",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": "Rooftop view over Seville's old town from the Alcázar walls, with the Torre Sevilla skyscraper visible",
+      "season": "any",
+      "url": "https://pixabay.com/get/gdcaba9b5e9e7f5edd9a4534506a7d2119f159c4e3dac6d0212302ffb1b0d564b13013fa22fa9cdb9d5cb1f515cf2eab9b620ea7383270a6975cad7687aaccf89_1280.jpg",
+      "verified": true
+    },
     "pixabay-3888314": {
       "alt": "The central tower of Seville's Plaza de España rises above the canal, with its blue-and-white azulejo tiled balustrades and benches in the foreground and green trees lining the water.",
       "attribution_required": false,
@@ -4176,6 +4240,29 @@
       "url": "https://pixabay.com/get/ga98a9fc2766e9db0c94894f2f3e29b48bb31be4a8a2cf042b98bbd5beae95067132e2c01f9200e6555c6cceaff3e8beec29c0037a2554ceab8c0da4d1207c3a4_1280.jpg",
       "verified": true
     },
+    "pixabay-601683": {
+      "alt": "Pedestrians walk along a narrow stone-paved street in Barcelona's Gothic Quarter, with ornate balconies and the Gothic Bishop's Bridge arching overhead.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "city",
+        "architecture",
+        "culture",
+        "attractions"
+      ],
+      "city": "Barcelona",
+      "country": "Spain",
+      "credit": "image43 / Pixabay",
+      "generic_ok": false,
+      "id": "pixabay-601683",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": "Carrer del Bisbe, Barri Gòtic, beneath the Pont del Bisbe",
+      "season": "spring",
+      "url": "https://pixabay.com/get/g84f197a70b5773efd92fd056b6d4c5dedcd64127da539cd4138b43c9f550cc984eb694a761d51ff89cdc9d6a38a1f86b36693aa357e24ecb4461df13ec5c72b8_1280.jpg",
+      "verified": true
+    },
     "pixabay-6031155": {
       "alt": "A man in a grey suit, glasses, and a checked orange-and-navy shirt holds a phone to his ear and adjusts his tie against a plain black studio background.",
       "attribution_required": false,
@@ -5268,6 +5355,26 @@
       "url": "https://pixabay.com/get/g9572d508da395f500c5585e42882dbcaeef9465532f6a5662998fae8ec09f8bb2dcef863ab401d04e4bcc8b9db976708b4ebda6c4a7be7345006f0dcac6d5a8e_1280.jpg",
       "verified": true
     },
+    "pixabay-8154290": {
+      "alt": "Close-up of a person's hands typing on a silver laptop with a blank green screen, seated on a woven rattan chair in a bright, plain room.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "pablodesarrollos / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8154290",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": true,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g00967877a2b7fbd5062a60cc05ce80074b040f3ea7d90ff622c1e3e8abac6582de2afb068da44f3432f45b647cf128873732c8fdac79a007a9ce920090048002_1280.png",
+      "verified": true
+    },
     "pixabay-8180481": {
       "alt": "A smiling young man with short dark hair wears a white oversized t-shirt against a plain pink studio backdrop.",
       "attribution_required": false,
@@ -5305,6 +5412,25 @@
       "place": null,
       "season": "any",
       "url": "https://pixabay.com/get/g7dc5f4b373c7a732885018bfdbf492b792715807ae17b3fd1f89dc4b7508ef241203d5c2a00efb4fc8d275a7f44d1c328da9984fdd51327ee4c1e6f3df709598_1280.jpg",
+      "verified": true
+    },
+    "pixabay-8211269": {
+      "alt": "Fresh red plum tomatoes with water droplets in a rustic metal pot on a weathered wooden table, with whole-wheat spaghetti and basil leaves beside them.",
+      "attribution_required": false,
+      "categories": [
+        "food"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Ylanite / Pixabay",
+      "generic_ok": true,
+      "id": "pixabay-8211269",
+      "license": "Pixabay Content License",
+      "origin": "pixabay",
+      "people_present": false,
+      "place": null,
+      "season": "any",
+      "url": "https://pixabay.com/get/g45b521a4405e60fbf2d1b3d45e1e515608d915787d10442928e2700508097940c7faff4f2a44d8fbbbea264a12909b8aade02f4dc2a257eb44af5bacedbab0f2_1280.jpg",
       "verified": true
     },
     "pixabay-8227623": {
@@ -6503,6 +6629,28 @@
       "url": "https://images.unsplash.com/photo-1690191927885-5a4b0d734741?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTZ8fHRlYW0lMjBtZWV0aW5nJTIwb2ZmaWNlfGVufDB8MXx8fDE3OTc0NTE4Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-6CLsPVJPpaI": {
+      "alt": "The gilded Angel of Independence statue rises above its column in Mexico City, framed by leafy green trees with a glass office tower behind it.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Florian Hahn / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-6CLsPVJPpaI",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Ángel de la Independencia monument, Paseo de la Reforma",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1794039062691-5f4cd7569d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTg5MTAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-6OW3drsmVGM": {
       "alt": "Low-angle view of La Giralda, the former minaret turned bell tower of Seville Cathedral, with its brick lattice patterns and Renaissance belfry under a clear blue sky, framed by orange trees and a horse-drawn carriage at the street level.",
       "attribution_required": false,
@@ -6887,6 +7035,29 @@
       "url": "https://images.unsplash.com/photo-1496115965489-21be7e6e59a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mnx8aGFuZHNoYWtlJTIwYnVzaW5lc3N8ZW58MHwxfHx8MTc5NTk4NTcxNHww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-AZEn3P9hIIE": {
+      "alt": "A golden winged angel statue holding a laurel wreath atop the Angel of Independence monument in Mexico City, framed by branches with purple jacaranda blossoms at dusk.",
+      "attribution_required": false,
+      "categories": [
+        "attractions",
+        "architecture",
+        "city",
+        "nature",
+        "sunset"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Angel Maldonado / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-AZEn3P9hIIE",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Angel of Independence monument (Ángel de la Independencia), Paseo de la Reforma",
+      "season": "spring",
+      "url": "https://images.unsplash.com/photo-1776291691238-9aec6f10efce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTg5MTAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-B11QUuM5fvI": {
       "alt": "Three men sit around a modern office conference table with papers and a calculator, talking in a bright room with large windows overlooking trees and buildings.",
       "attribution_required": false,
@@ -6905,6 +7076,28 @@
       "place": "office meeting room",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1791472656672-79d47c383e94?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8YnVzaW5lc3MlMjBtZWV0aW5nJTIwcHJvZmVzc2lvbmFsc3xlbnwwfDF8fHwxNzk2NzY3OTU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-BEAN_e3Ohz4": {
+      "alt": "The ornate cream-colored Palacio de Comunicaciones in Madrid's Plaza de Cibeles glows in warm evening light beneath a blue sky with wispy clouds, with its clock tower and Spanish flag visible.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "sunset"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Sergio Pérez Mateo / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-BEAN_e3Ohz4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Palacio de Comunicaciones, Plaza de Cibeles",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1663963475501-9a0c47faf39a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk4OTEwMjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-BI78HzYUetA": {
@@ -7473,6 +7666,26 @@
       "place": "Plaza Mayor",
       "season": "summer",
       "url": "https://images.unsplash.com/photo-1533403611115-5b62680b6318?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8TWFkcmlkJTIwcGxhemElMjBtYXlvcnxlbnwwfDF8fHwxNzk2Njg4NTMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-JYzU-T9Ghuo": {
+      "alt": "A smiling woman with long auburn hair lies on a light gray sofa, resting her chin on her hand while working on a rose-gold laptop.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "work"
+      ],
+      "city": null,
+      "country": null,
+      "credit": "Aleksandra Sapozhnikova / Unsplash",
+      "generic_ok": true,
+      "id": "unsplash-JYzU-T9Ghuo",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "indoor home setting, sofa with laptop",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1770199105616-9ab258399099?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzZ8fHZpZGVvJTIwY2FsbCUyMGxhcHRvcCUyMHdvcmt8ZW58MHwxfHx8MTc5ODkxMDI5Mnww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-Jrq1Bmb2Mmk": {
@@ -9306,6 +9519,26 @@
       "url": "https://images.unsplash.com/photo-1594201504622-dceb80974ee6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8N3x8cmVhZGluZyUyMGNvZmZlZSUyMGNhZmV8ZW58MHwxfHx8MTc5NzA0NzUzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-cR-0TaSVpf0": {
+      "alt": "A Mexican flag waves from a tall pole above dry shrubs and golden grass beside a concrete path under a clear blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "nature",
+        "culture"
+      ],
+      "city": null,
+      "country": "Mexico",
+      "credit": "Chris Kursikowski / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-cR-0TaSVpf0",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "dry scrubland with a concrete footpath and a tall flagpole flying the Mexican flag",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1676729904344-f82caef4cc5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTg5MTAwNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-d5vpK2XFF5E": {
       "alt": "Ornate cream-stone Beaux-Arts facade of the Palacio de Cibeles in Madrid under a bright blue sky, with a Spanish flag flying from the roofline.",
       "attribution_required": false,
@@ -10539,6 +10772,28 @@
       "url": "https://images.unsplash.com/photo-1733685372632-a611004ae5b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NXx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTYwODI2MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-qYEGQTMpb4s": {
+      "alt": "The golden Ángel de la Independencia statue atop its tall column in Mexico City, framed by branches of purple jacaranda trees.",
+      "attribution_required": false,
+      "categories": [
+        "architecture",
+        "attractions",
+        "city",
+        "nature"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Angel Maldonado / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-qYEGQTMpb4s",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "Ángel de la Independencia monument, Paseo de la Reforma",
+      "season": "spring",
+      "url": "https://images.unsplash.com/photo-1776291690723-ce4db6cd9c26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTg5MTAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-qa1wvrlWCio": {
       "alt": "A woman with a hair bun in a dark t-shirt and black leggings stretches sideways on a blue yoga mat in a bright room, with a laptop playing a yoga video on the wood floor behind her.",
       "attribution_required": false,
@@ -10575,6 +10830,29 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1731336251044-92beac562bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8bWFuJTIwb24lMjBwaG9uZSUyMGNhbGwlMjBvZmZpY2V8ZW58MHwxfHx8MTc5NjA4MjU0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-rC-a34JQ1mw": {
+      "alt": "Almudena Cathedral in Madrid glows against a pink-orange sunset sky, with street lamps, traffic, and pedestrians in the plaza below.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "sunset",
+        "people"
+      ],
+      "city": "Madrid",
+      "country": "Spain",
+      "credit": "Hernan Gonzalez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-rC-a34JQ1mw",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Almudena Cathedral",
+      "season": "winter",
+      "url": "https://images.unsplash.com/photo-1643500995482-07aeffafd88a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjh8fE1hZHJpZCUyMGFyY2hpdGVjdHVyZXxlbnwwfDF8fHwxNzk4OTEwMjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-rRWiVQzLm7k": {
@@ -10868,6 +11146,29 @@
       "url": "https://images.unsplash.com/photo-1605634570363-fbd77b754aec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8OHx8am9iJTIwaW50ZXJ2aWV3fGVufDB8MXx8fDE3OTY5NjE1NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-tSs3IryfyoA": {
+      "alt": "Visitors walk past ornate lamps and a tiled bridge at Seville's Plaza de España, with a fountain and a tall tower of the brick Renaissance Revival building behind them under a bright blue sky.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Marwan Aboul-Zelof / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-tSs3IryfyoA",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Plaza de España",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1715463065537-25facb747b85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjV8fFNldmlsbGUlMjBzdHJlZXR8ZW58MHwxfHx8MTc5ODkxMDE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-tZpGTZ8fUxs": {
       "alt": "Rows of tall wooden bookshelves filled with books run down a carpeted library aisle under fluorescent ceiling lights, with wooden study tables and chairs visible on the left.",
       "attribution_required": false,
@@ -10908,6 +11209,29 @@
       "url": "https://images.unsplash.com/photo-1661877854265-48a976379af4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MTd8fHN0dWRlbnQlMjBzdHVkeWluZyUyMGxhcHRvcHxlbnwwfDF8fHwxNzk3NjExNjIwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
+    "unsplash-txzNJqynveY": {
+      "alt": "A woman in a wide-brimmed hat and striped dress looks toward red-domed colonial stone buildings behind a bamboo fence lined with tall cacti at the Mitla archaeological site in Oaxaca, Mexico.",
+      "attribution_required": false,
+      "categories": [
+        "people",
+        "culture",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Mitla",
+      "country": "Mexico",
+      "credit": "Alexandra Tran / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-txzNJqynveY",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Mitla archaeological site and church, Oaxaca",
+      "season": "summer",
+      "url": "https://images.unsplash.com/photo-1652763612332-9c15caf03d1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MzB8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTg5MTAwNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
     "unsplash-u11e_vf3LE0": {
       "alt": "A white chair with chrome X-shaped legs sits on a stage in front of a purple and orange velvet backdrop lit by vertical light tubes, with dark chairs in the foreground.",
       "attribution_required": false,
@@ -10946,6 +11270,27 @@
       "place": "cafe window seat",
       "season": "any",
       "url": "https://images.unsplash.com/photo-1491975474562-1f4e30bc9468?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MXx8c3R1ZGVudCUyMHN0dWR5aW5nJTIwbGFwdG9wfGVufDB8MXx8fDE3OTQ4OTc2MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-v1bLoFolUK4": {
+      "alt": "A quiet cobblestone street lined with orange colonial-style buildings, potted flowers, and parked cars under a partly cloudy sky.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "nature"
+      ],
+      "city": null,
+      "country": "Mexico",
+      "credit": "Rafael Cisneros Méndez / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-v1bLoFolUK4",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": false,
+      "place": "colonial-style street with terracotta-orange buildings, cobblestone paving, and potted plants, likely in Yucatán",
+      "season": "any",
+      "url": "https://images.unsplash.com/photo-1604436467632-895049fa868b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8MjZ8fENveW9hY2FuJTIwTWV4aWNvfGVufDB8MXx8fDE3OTg5MTAwNDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-vP8GtqpgjjU": {
@@ -11182,6 +11527,29 @@
       "place": null,
       "season": "any",
       "url": "https://images.unsplash.com/photo-1587135991058-8816b028691f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8NHx8d3JpdGluZyUyMG5vdGVib29rJTIwcGVufGVufDB8MXx8fDE3OTYzMDI4NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "verified": true
+    },
+    "unsplash-x85aKfJuiEg": {
+      "alt": "Pedestrians walk toward the golden Angel of Independence monument on its tall column, framed by tree-lined Paseo de la Reforma in Mexico City.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "people",
+        "nature"
+      ],
+      "city": "Mexico City",
+      "country": "Mexico",
+      "credit": "Angel Maldonado / Unsplash",
+      "generic_ok": false,
+      "id": "unsplash-x85aKfJuiEg",
+      "license": "Unsplash License",
+      "origin": "unsplash",
+      "people_present": true,
+      "place": "Ángel de la Independencia on Paseo de la Reforma",
+      "season": "spring",
+      "url": "https://images.unsplash.com/photo-1776291690930-3a7982170964?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTM2NDAwfDB8MXxzZWFyY2h8Mjd8fFJlZm9ybWElMjBNZXhpY28lMjBDaXR5fGVufDB8MXx8fDE3OTg5MTAwMDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "verified": true
     },
     "unsplash-y61uwVCKu9I": {
@@ -12564,6 +12932,27 @@
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/CoA_Emperor_Charles_V_Cathedral_Seville_Spain.jpg/1920px-CoA_Emperor_Charles_V_Cathedral_Seville_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
+    "wikimedia-22619546": {
+      "alt": "The ornate Baroque stone portal of the Palacio de San Telmo in Seville, framed by yellow and red brick wings under a clear blue sky, with flagpoles and an iron fence in front.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Jebulon / Wikimedia Commons (CC0)",
+      "generic_ok": false,
+      "id": "wikimedia-22619546",
+      "license": "CC0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "Palacio de San Telmo",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Palacio_San_Telmo_facade_Seville_Spain.jpg/1920px-Palacio_San_Telmo_facade_Seville_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
     "wikimedia-22962702": {
       "alt": "A bronze statue of Mercury stands atop an ornate stone fountain basin in a pool, with rustic grotto-style stonework and painted frescoes behind it in the Alcázar gardens of Seville.",
       "attribution_required": false,
@@ -12605,6 +12994,28 @@
       "place": "Torre del Oro",
       "season": "summer",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Torre_del_Oro_flag_Seville_Spain.jpg/1920px-Torre_del_Oro_flag_Seville_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-23046145": {
+      "alt": "The white single-pylon cable-stayed Alamillo Bridge by Santiago Calatrava crosses the Guadalquivir River in Seville under a clear blue sky, with green riverbank trees in the foreground.",
+      "attribution_required": false,
+      "categories": [
+        "city",
+        "architecture",
+        "attractions",
+        "nature"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Jebulon / Wikimedia Commons (CC0)",
+      "generic_ok": false,
+      "id": "wikimedia-23046145",
+      "license": "CC0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "Puente del Alamillo over the Guadalquivir River",
+      "season": "any",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Puente_del_Alamillo_Guadalquivir_Seville_Spain.jpg/1920px-Puente_del_Alamillo_Guadalquivir_Seville_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-24935139": {
@@ -12715,6 +13126,26 @@
       "place": "Plaza de España",
       "season": "any",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg/1920px-Plaza_de_Espa%C3%B1a_%28Sevilla%29_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "verified": true
+    },
+    "wikimedia-46280931": {
+      "alt": "A narrow cobbled street in a historic Andalusian-style town lined with whitewashed buildings, wrought-iron balconies with flower pots, wooden grilles, and an arched iron-gated doorway.",
+      "attribution_required": true,
+      "categories": [
+        "city",
+        "architecture"
+      ],
+      "city": "Seville",
+      "country": "Spain",
+      "credit": "Berthold Werner / Wikimedia Commons (CC BY-SA 3.0)",
+      "generic_ok": false,
+      "id": "wikimedia-46280931",
+      "license": "CC BY-SA 3.0",
+      "origin": "wikimedia",
+      "people_present": false,
+      "place": "narrow historic street with wrought-iron balconies and an arched iron-gated doorway",
+      "season": "spring",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Spain_Andalusia_Seville_BW_2015-10-23_12-00-18.jpg/1920px-Spain_Andalusia_Seville_BW_2015-10-23_12-00-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "verified": true
     },
     "wikimedia-46391480": {
